@@ -1,0 +1,475 @@
+{
+ "titulo": "Préstamos encontrados y resultados no esperados",
+ "bloques": [
+  {
+   "tipo": "parrafo",
+   "texto": "Los resultados anteriores dicen cuántos préstamos hay y dónde se concentran. Esta sección muestra cuáles son: primero una selección de ejemplos reales del corpus por dominio, después las formas más frecuentes por sección y por periódico, los préstamos nuevos que solo encuentran los patrones y ejemplos de lo que deja ver cada análisis, y al final los resultados que no se esperaban. Los ejemplos por dominio salen de la muestra de 300 aciertos validada a mano, así que cada uno está confirmado como anglicismo no asimilado según la definición operativa."
+  }
+ ],
+ "subsecciones": [
+  {
+   "titulo": "Ejemplos por dominio",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Los ejemplos se escogen para cubrir los cinco dominios donde más aparecen préstamos y para mostrar formas de frecuencia muy distinta, desde *reality*, con cientos de apariciones, hasta *aquaplaning*, que aparece una sola vez. Los fragmentos están recortados para que quepan en la tabla, pero no modificados:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Dominio",
+      "Préstamo",
+      "Fragmento de la oración",
+      "Periódico"
+     ],
+     "anchos": [
+      1.5,
+      1.5,
+      5.2,
+      1.6
+     ],
+     "alineacion": "izquierda",
+     "filas": [
+      [
+       "Tecnología",
+       "*malware*",
+       "al instalar un *malware* se pueden bloquear tus dispositivos",
+       "El Financiero"
+      ],
+      [
+       "Tecnología",
+       "*roaming*",
+       "el tipo de *roaming* que esté utilizando tu línea",
+       "Milenio"
+      ],
+      [
+       "Tecnología",
+       "*offline*",
+       "Garantizar la preservación de los modos *offline*",
+       "TV Azteca"
+      ],
+      [
+       "Tecnología",
+       "*trend*",
+       "¿En qué consiste el nuevo *trend* de ChatGPT…?",
+       "TV Azteca"
+      ],
+      [
+       "Tecnología",
+       "*click*",
+       "puedes consultarlo dando *click* aquí",
+       "Aristegui"
+      ],
+      [
+       "Tecnología",
+       "*backend*",
+       "herramientas de edición visual, infraestructura *backend*, comercio electrónico…",
+       "Publimetro"
+      ],
+      [
+       "Espectáculos",
+       "*reality*",
+       "el ambiente dentro del *reality* ya estaba mucho más tenso",
+       "Milenio"
+      ],
+      [
+       "Espectáculos",
+       "*crush*",
+       "¿Qué dijo La Bebeshita sobre tener un “*crush*”…?",
+       "Milenio"
+      ],
+      [
+       "Espectáculos",
+       "*looks*",
+       "uno de sus *looks* más recordados de Hollywood",
+       "Publimetro"
+      ],
+      [
+       "Espectáculos",
+       "*sneakers*",
+       "una camisa Dolce & Gabbana y *sneakers* blancos",
+       "Publimetro"
+      ],
+      [
+       "Espectáculos",
+       "*blazer*",
+       "camisa, sudadera, *blazer* oversize, gorra y lentes de sol",
+       "Publimetro"
+      ],
+      [
+       "Espectáculos",
+       "*performance*",
+       "la *performance* y la acción persisten como prácticas de resistencia",
+       "Aristegui"
+      ],
+      [
+       "Deportes",
+       "*outs*",
+       "a pesar de tener dos *outs* en el episodio",
+       "Milenio"
+      ],
+      [
+       "Deportes",
+       "*tackle*",
+       "el *tackle* se perdería los compromisos contra Arizona Cardinals",
+       "TV Azteca"
+      ],
+      [
+       "Deportes",
+       "*top*",
+       "Sinner, Zverev y Alcaraz inamovibles en el *top* 3",
+       "Aristegui"
+      ],
+      [
+       "Deportes",
+       "*quarterback*",
+       "de la mano de su entonces novato *Quarterback* Jayden Daniels",
+       "El Heraldo"
+      ],
+      [
+       "Deportes",
+       "*ring*",
+       "ambos pugilistas entreguen todo sobre el *ring*",
+       "El Heraldo"
+      ],
+      [
+       "Deportes",
+       "*aquaplaning*",
+       "los pilotos informan que aún hay *aquaplaning*",
+       "El Financiero"
+      ],
+      [
+       "Negocios",
+       "*nearshoring*",
+       "aprovechar las oportunidades del *nearshoring*, la relocalización de empresas…",
+       "Proceso"
+      ],
+      [
+       "Negocios",
+       "*traders*",
+       "Los *traders* no necesitan descargar software",
+       "Excélsior"
+      ],
+      [
+       "Negocios",
+       "*cashback*",
+       "Gastar más para recibir *cashback* puede terminar anulando el supuesto ahorro",
+       "Publimetro"
+      ],
+      [
+       "Negocios",
+       "*kilowatt*",
+       "7.131 pesos por *kilowatt*-hora (kWh) en Baja California Sur",
+       "El Financiero"
+      ],
+      [
+       "Sociedad",
+       "*lifting*",
+       "un efecto de rejuvenecimiento y sutil *lifting* en 7 días",
+       "Excélsior"
+      ],
+      [
+       "Sociedad",
+       "*spa*",
+       "Estaba en un *spa* y al parecer tomaron esas fotos",
+       "Excélsior"
+      ],
+      [
+       "Sociedad",
+       "*fracking*",
+       "En relación al *fracking*, yo quisiera decirles…",
+       "Proceso"
+      ]
+     ],
+     "pie": "Anglicismos no asimilados del corpus, validados en la auditoría de precisión, con un fragmento de la oración donde aparecen."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Más allá de la lista, los ejemplos enseñan cómo se acomoda el préstamo dentro de la oración española. Casi todos llevan artículo español y reciben un género: *el reality*, *un crush*, *la performance*, y en otras notas del corpus *un influencer* o *la influencer* según de quién se hable. El plural, en cambio, se queda en inglés con -s (*looks*, *sneakers*, *outs*, *traders*), pero los adjetivos que lo acompañan concuerdan como en español, como en *sneakers* blancos. También hay préstamos que funcionan como adjetivo pospuesto e invariable, como en modos *offline* e infraestructura *backend*, y préstamos que entran a una locución verbal española, como dar *click*."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Otro patrón que se repite es la glosa: cuando el préstamo es reciente o técnico, el periodista lo explica en la misma oración. Así pasa con *nearshoring*, que Proceso acompaña de “la relocalización de empresas que buscan acercar su producción al mercado estadounidense”, y con *scraping*, que aparece como “raspado de datos (data *scraping*)”. En cambio, los préstamos ya establecidos como *reality* o *ring* nunca llevan explicación, porque el medio da por hecho que el lector los entiende."
+    }
+   ]
+  },
+  {
+   "titulo": "Los préstamos más frecuentes",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Los 20 lemas más frecuentes del detector, con su conteo en bruto y corregido por precisión, quedan así:"
+    },
+    {
+     "tipo": "imagen",
+     "ruta": "figuras/r06_top20_lemas.png",
+     "ancho_cm": 15,
+     "pie": "Los 20 lemas más frecuentes del detector, en bruto y corregidos por la precisión de su estrato. Se marcan los que también están en el top 20 de Lázaro."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Como se observa en la Figura 11, el primer lugar es *fan*, con 613 apariciones, seguido de *influencer* con 535, *show* con 510 y *reality* con 368. Diez de los 20 lemas están también en el top 20 de Lázaro: *influencer*, *app*, *reality*, *streaming*, *ranking*, *top*, *podcast*, *show*, *software* y *post*. De los diez que no comparten, seis son formas marcadas como asimiladas en la auditoría (*pop*, *rock*, *chip*, *chat*, *set* y *meme*), que Lázaro no cuenta porque el DLE probablemente ya las registra. Los otros cuatro son *fan*, *ring*, *country* y *with*, y este último es un error: sale de citas y tuits en inglés. Eso sí, el conteo corregido de cada lema es una estimación por estrato y no por forma; *post*, por ejemplo, sale casi siempre de “Washington Post” y su conteo real como préstamo es mucho menor."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Del lado de Lázaro, los que no aparecen en el top 20 mexicano son *look*, *online*, *marketing*, *newsletter*, *thriller*, *shock*, *startup*, *smartphone*, *casting* y *prime time*. El caso más llamativo es *look*, que es el primer lugar de Lázaro con 108,915 apariciones. Esto se debe a que Lázaro incluye revistas de moda como Elle y una sección de moda con 10.47 préstamos por mil tokens, mientras que en el corpus mexicano la moda solo aparece dentro de espectáculos. *Prime time* tampoco podría aparecer, porque el detector trabaja palabra por palabra. Por sección, las formas más frecuentes son estas:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Sección",
+      "Formas más frecuentes (apariciones)"
+     ],
+     "anchos": [
+      1.6,
+      6
+     ],
+     "alineacion": "izquierda",
+     "filas": [
+      [
+       "Espectáculos",
+       "*fans* 366, *influencer* 358, *reality* 322, *show* 312, *pop* 249, *rock* 229, *streaming* 106, *setlist* 51"
+      ],
+      [
+       "Tecnología",
+       "*software* 89, *fans* 86, *chip* 75, *gaming* 73, *app* 59, *chat* 54, *streaming* 49, *trading* 39, *online* 37"
+      ],
+      [
+       "Deportes",
+       "*ring* 124, *show* 81, *fans* 60, *playoffs* 58, *top* 53, *ranking* 48, *podcast* 44, *set* 41, *coach* 37"
+      ],
+      [
+       "Negocios",
+       "*chips* 56, *online* 34, *nearshoring* 33, *app* 30, *streaming* 29, *top* 26, *software* 22, *trading* 21"
+      ],
+      [
+       "Internacional",
+       "*post* 46, *influencer* 27, *chips* 26, *with* 24, *sheriff* 14"
+      ],
+      [
+       "Nacional",
+       "*saffir* 31, *app* 31, *memes* 20, *ranking* 19, *cashback* 12"
+      ],
+      [
+       "Estados",
+       "*data* 17, *rock* 17, *scooters* 14"
+      ],
+      [
+       "Sociedad",
+       "*spa* 10, *kits* 5, *brackets* 4"
+      ]
+     ],
+     "pie": "Formas más frecuentes que marca el detector en cada sección, en bruto. En las secciones de baja expectativa varias son errores."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "La tabla deja ver la diferencia entre los dos grupos de secciones mejor que cualquier promedio. En las secciones de alta expectativa, cada una tiene su vocabulario propio: espectáculos vive de *fans*, *influencer* y *reality*; tecnología de *software*, *chip* y *gaming*; deportes de *ring*, *playoffs* y *ranking*; y negocios de *chips*, *nearshoring* y *trading*. En las de baja expectativa los conteos son de decenas y aparecen errores entre los primeros lugares: *post* de “Washington Post”, *with* de citas en inglés, *saffir* de la escala de huracanes Saffir-Simpson y *data* del verbo datar. La variedad también es muy distinta, ya que las secciones de alta tienen 1,952 formas distintas y las de baja 885, menos de la mitad."
+    }
+   ]
+  },
+  {
+   "titulo": "Los préstamos de cada periódico",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Como cada periódico aporta la misma cantidad de notas de cada grupo, sus formas más frecuentes se pueden comparar directamente. Son estas:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Periódico",
+      "Formas más frecuentes (apariciones)"
+     ],
+     "anchos": [
+      2.2,
+      5.4
+     ],
+     "alineacion": "izquierda",
+     "filas": [
+      [
+       "TV Azteca",
+       "*fans* 124, *influencer* 56, *pop* 46, *rock* 40, *streaming* 30, *show* 30"
+      ],
+      [
+       "La Crónica de Hoy",
+       "*rock* 75, *streaming* 44, *fans* 43, *pop* 35, *top* 31, *show* 27"
+      ],
+      [
+       "SDP Noticias",
+       "*fans* 103, *influencer* 33, *pop* 32, *show* 31, *setlist* 26, *streaming* 23"
+      ],
+      [
+       "Milenio",
+       "*reality* 66, *influencer* 55, *chips* 32, *app* 26, *chip* 23, *show* 23"
+      ],
+      [
+       "El Financiero",
+       "*reality* 64, *show* 64, *influencer* 47, *ring* 40, *fans* 39, *app* 30"
+      ],
+      [
+       "El Heraldo de México",
+       "*reality* 53, *show* 53, *influencer* 52, *chat* 34, *pop* 25, *ring* 24"
+      ],
+      [
+       "Excélsior",
+       "*trading* 48, *fans* 47, *software* 31, *pop* 28, *rock* 24, *show* 23"
+      ],
+      [
+       "Publimetro",
+       "*reality* 88, *show* 64, *influencer* 62, *pop* 51, *fans* 24, *streamer* 18"
+      ],
+      [
+       "La Razón",
+       "*influencer* 86, *fans* 66, *show* 55, *reality* 43, *streaming* 15, *crack* 14"
+      ],
+      [
+       "24 Horas",
+       "*show* 45, *rock* 35, *fans* 24, *pop* 18, *data* 17, *top* 14"
+      ],
+      [
+       "Proceso",
+       "*post* 28, *show* 23, *pop* 23, *rock* 21, *chip* 17, *influencer* 16"
+      ],
+      [
+       "Aristegui Noticias",
+       "*with* 28, *chips* 14, *gay* 14, *thriller* 13, *pop* 11, *mette* 11"
+      ]
+     ],
+     "pie": "Las seis formas más frecuentes que marca el detector en cada periódico, en bruto, ordenados de mayor a menor densidad."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Los doce periódicos comparten un núcleo de cinco formas, *show*, *fans*, *influencer*, *pop* y *reality*, que aparecen entre los primeros lugares de casi todos y vienen de espectáculos. Lo que distingue a cada medio está en la orilla de ese núcleo. Excélsior es el único donde gana *trading*, por una serie de notas de tecnología sobre plataformas de inversión; La Crónica de Hoy tiene a *rock* en primer lugar por su cobertura musical, con 66 apariciones en espectáculos; SDP Noticias destaca por *setlist*, y La Razón por *crack*, el jugador sobresaliente en el futbol, aunque sus 14 apariciones vienen de un mismo titular repetido en los enlaces a notas relacionadas. En los dos periódicos con menos préstamos, Proceso y Aristegui Noticias, los primeros lugares son errores: *post* de “Washington Post” y *with* y *mette* de citas y nombres en otros idiomas. Es decir, cuanto menos préstamos tiene un medio, más pesan los errores del detector en su conteo, que es lo mismo que pasa con las secciones de baja expectativa."
+    }
+   ]
+  },
+  {
+   "titulo": "Patrones productivos",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Los patrones ortográficos tienen una precisión baja, entre 12% y 33%, pero cumplen una función que la lista no puede cumplir: encontrar préstamos que nadie había documentado. Las apariciones que aporta cada patrón en todo el corpus son estas: el dígrafo sh 683, la terminación -ing 597, la w inicial 563, el dígrafo ck 500, la vocal doble oo 321, la doble tt 301, la doble ff 159, la doble s final 105, el grupo ght 88, la w final 84 y el grupo kn 11. Entre los aciertos de patrón de la muestra, los validados como anglicismos no asimilados son estos 24:"
+    },
+    {
+     "tipo": "lista",
+     "numerada": false,
+     "items": [
+      "Con -ing: *offloading*, *aquaplaning*, *fracking*, *scraping*, *karting*, *sparring*, *featuring*, *nearshoring*, *smishing* y *antidumping*.",
+      "Con sh: *crush*, *cashback*, *ship*, *kosher* y *sheriff*.",
+      "Con ck: *stickers*, *blockchain*, *tracks*, *backend* y *rockabilly*.",
+      "Con w, tt u oo: *wave*, *kilowatt*, *woofer* y *unfollow*."
+     ]
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Casi todos son vocabulario técnico o especializado: industria petrolera (*offloading*, *fracking*), automovilismo (*aquaplaning*, *karting*), seguridad informática (*smishing*, *scraping*), comercio (*nearshoring*, *antidumping*, *cashback*) y redes sociales (*unfollow*). Es decir, la lista cubre los préstamos que ya circulan y los patrones encuentran la orilla del vocabulario, las palabras que entran a la prensa por un tema del momento. La terminación -ing es la más productiva porque forma sustantivos de proceso que el español no tiene en una sola palabra; *nearshoring* aparece 33 veces en negocios y no estaba en la lista original. Esto coincide con lo que reporta Lázaro, que describe el préstamo como una clase abierta {@lazaro}."
+    }
+   ]
+  },
+  {
+   "titulo": "Ejemplos en cada análisis",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Cada análisis del proyecto mira a los préstamos desde un nivel distinto de la lengua. La tabla siguiente reúne, para cada uno, lo que se observa y un ejemplo concreto del corpus:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Análisis",
+      "Qué se observa",
+      "Ejemplos del corpus"
+     ],
+     "anchos": [
+      2,
+      2.8,
+      4.8
+     ],
+     "alineacion": "izquierda",
+     "filas": [
+      [
+       "Limpieza del corpus",
+       "Los filtros descartan nombres propios y préstamos adaptados antes de buscar anglicismos",
+       "Nombres propios: Sheinbaum (2,370), IMSS (943), Google (707), Washington (606). Adaptados: club, futbol, boxeo, internet"
+      ],
+      [
+       "Estadística del lenguaje",
+       "Las formas más frecuentes y la diferencia de densidad entre secciones",
+       "*fans*, *influencer*, *show* y *reality*; tecnología con 5.35 por mil palabras contra 0.57 en estados"
+      ],
+      [
+       "Análisis morfosintáctico",
+       "El etiquetador no reconoce el préstamo y le asigna una categoría equivocada",
+       "*app* como PROPN el 97.4% de sus 155 apariciones y *hardware* el 79.5%; *influencer* como VERB; *gamer* como ADJ"
+      ],
+      [
+       "Análisis sintáctico",
+       "El préstamo ocupa las funciones de un sustantivo español, con determinante y concordancia",
+       "“los *fans* de los videojuegos han sufrido” (sujeto); “tras participar en un *reality*” (complemento); “La *influencer* señaló” (sujeto con artículo femenino). Error: “una edificación que *data* de 1953”"
+      ],
+      [
+       "Análisis semántico",
+       "El préstamo y su equivalente quedan cerca en el espacio vectorial, pero el modelo rara vez propone el equivalente",
+       "Word2Vec: *app*–aplicación 0.720, *fans*–aficionados 0.698, *show*–espectáculo 0.682. BETO: *tour*–gira 0.942; propone “transmisión” solo en el 5% de los contextos de *streaming*"
+      ],
+      [
+       "Comparación con pylazaro",
+       "Segmentos que marca el modelo de Lázaro y que el detector no cubre",
+       "*gameplay* (29), *premium* (17), *chance* (15), *chatbot* (10); de varias palabras, *reality show*, *hip hop*, *data centers* y *carry trade*"
+      ]
+     ],
+     "pie": "Ejemplos de lo que muestra cada análisis sobre los préstamos del corpus."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Los ejemplos muestran que cada nivel ve una cara distinta del mismo fenómeno. En la morfología el préstamo se delata porque el etiquetador no lo conoce, en la sintaxis se comporta casi como cualquier sustantivo y en la semántica ocupa el lugar de su equivalente sin llegar a sustituirlo. El caso de *data* aparece en dos análisis y sirve de recordatorio: la misma cadena puede ser un préstamo en *data centers* y una forma del verbo datar en una nota sobre un edificio, y solo el contexto los separa."
+    }
+   ]
+  },
+  {
+   "titulo": "Resultados no esperados",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Varios resultados son distintos a lo que se esperaba al plantear el proyecto. Se separan en tres grupos: los que tienen que ver con el detector, los que salen de los análisis del corpus y los que aparecen al corregir por precisión."
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "En el detector"
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Se esperaba que los errores del detector fueran palabras españolas raras, y casi no las hay: solo 4 de 300. Los errores que sí aparecen son de otro tipo. *With*, con 92 apariciones, llega al lugar 20 de todo el corpus por tuits citados en inglés, como uno de TV Azteca sobre sismos que dice “The Ring of Fire has been rattling… *with* at least 187 earthquakes”. *Saffir* es la forma más frecuente de la sección nacional con 31 apariciones, y viene de la escala Saffir-Simpson, porque la ventana de recolección cae en temporada de huracanes. *Data* aparece 17 veces en estados como forma del verbo datar, y *deshacer* cae en el patrón sh porque el dígrafo se forma entre el prefijo des- y hacer. Por último, *rapero* está en la lista aunque ya es un préstamo adaptado con sufijo español."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "El hallazgo más útil de este grupo sale al medir cuánto descarta cada filtro, que es parte del tercer objetivo. Como muestra la tabla del efecto de los filtros en Métodos, el de nombres propios descarta el 56.2% de los candidatos en bruto, más que todos los demás juntos, y aun así es el que más falla en la auditoría, porque se le escapan los apellidos y títulos que aparecen pocas veces. Lo inesperado es que también se come préstamos verdaderos: *vip* (398), *tour* (363) y *ceo* (210) quedan fuera porque casi siempre se escriben con mayúscula o dentro de un nombre, como “PGA Tour”."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Con los asimilados pasa algo que no se anticipaba. pylazaro no los trata como grupo: marca como inglés *meme*, *hardware*, *software*, *punks*, *jet* y *whisky*, y deja sin marcar *chat*, *set*, *rock*, *pop*, *chip*, *rap*, *gay* y *coach*. Es decir, el modelo de Lázaro traza la frontera de la asimilación por otro lado que la auditoría, probablemente siguiendo lo que el DLE ya registra en redonda, y eso confirma que la frontera entre préstamo no asimilado y asimilado no es una propiedad de la palabra sino una decisión de quien anota."
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "En los análisis del corpus"
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "H1b no se cumple. Se esperaba que los préstamos se integraran a la oración igual que un sustantivo español, y con 11,880 apariciones la diferencia es significativa: llevan determinante el 49.0% de las veces contra el 56.1% del control y adjetivo el 19.1% contra el 24.8%. En el Análisis morfosintáctico, la señal PROPN sin léxico, que mide cuántas palabras etiqueta spaCy como nombre propio sin consultar la lista, se invierte entre grupos: 38.56 por mil en alta contra 46.17 en baja. Esto se debe a que esa señal capta sobre todo nombres propios, que abundan en internacional y nacional, y no préstamos."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "En el Análisis semántico, el periódico deja huella en el espacio vectorial, con una ganancia de +0.169 sobre el azar, aunque los doce son diarios de información general y tienen la misma cuota de secciones. Tampoco se esperaba que spaCy etiquetara *influencer* como verbo: lo lee como un infinitivo terminado en -er, y eso explica casi todo el 6.2% de préstamos con etiqueta VERB. Y en la prueba de sustitución, BETO nunca propone “famoso” para *influencer*, sino cantante, joven o actriz, lo cual dice que para el modelo *influencer* no es sinónimo de famoso sino una profesión."
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Al corregir por precisión"
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Se esperaba que corregir por precisión debilitara la hipótesis H2, porque al quitar errores las densidades bajan en todas las secciones. Pasa lo contrario: la razón entre grupos sube de 4.6 a 6.0, porque los errores se concentran en las secciones de baja expectativa, donde solo el 26% de los aciertos son préstamos contra el 52% en las de alta. El otro resultado que no se anticipaba es el peso de los asimilados en las formas frecuentes: en el estrato alto la precisión pasa de 0.79 a 0.43 cuando los asimilados cuentan como error. Por lo que la diferencia entre el criterio de este trabajo y el de Lázaro casi no importa en las formas raras, pero cambia por completo la lectura de las más usadas."
+    }
+   ]
+  }
+ ]
+}

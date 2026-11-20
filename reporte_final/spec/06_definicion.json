@@ -1,0 +1,20 @@
+{"titulo": "Definición operativa del anglicismo no asimilado",
+ "bloques": [
+  {"tipo": "parrafo", "texto": "Con la teoría anterior se puede contestar la primera pregunta del proyecto: qué es un anglicismo no asimilado y cómo se define. En este trabajo es una palabra de origen inglés que se usa dentro de un discurso en español y que conserva su grafía original. La definición tiene tres partes, y cada una descarta un tipo de error distinto. “De origen inglés” deja fuera los galicismos como *boutique*, *ballet* o *vedette*, que también conservan su grafía pero vienen del francés. “Dentro de un discurso en español” deja fuera el cambio de código, es decir, las citas, tuits y títulos completos en inglés, siguiendo a Poplack y Dion {@poplack12}. Y “conserva su grafía original” deja fuera los préstamos adaptados, como hackear, overol o futbol, que son los préstamos adaptados de Gómez Capuz {@gomezcapuz}."},
+  {"tipo": "parrafo", "texto": "El criterio es ortográfico a propósito. Es el que mejor se ajusta a un detector que trabaja sobre texto escrito, coincide con la noción de extranjerismo crudo de la *Ortografía* {@rae_ortografia} y no depende de un diccionario hecho en España. Su costo es que cuenta como anglicismo no asimilado a palabras como *rock*, *chat* o *set*, que conservan la grafía inglesa pero que cualquier hablante mexicano siente como propias. COALAS y Lázaro, en cambio, las descartan si el DLE las registra en redonda, es decir, como palabras españolas {@coalas}."},
+  {"tipo": "parrafo", "texto": "Para no perder esa diferencia, en la auditoría de precisión se agrega la etiqueta “asimilado” para las formas de grafía inglesa que se consideran ya integradas al español: *chat*, *set*, *rock*, *pop*, *rap*, *punk*, *chip*, *gay*, *meme*, *hardware*, *software*, *jet*, *coach* y *whisky*. El criterio para separarlas es que no tienen una traducción directa al español, que es la noción de préstamo necesario. Con esa etiqueta se reportan dos precisiones: la principal, que cuenta los asimilados como aciertos porque cumplen la definición, y una versión sin asimilados que se acerca al criterio de COALAS. La tabla siguiente resume qué entra y qué no:"},
+  {"tipo": "tabla", "encabezados": ["Caso", "¿Cuenta?", "Ejemplos del corpus", "Etiqueta en la auditoría"], "anchos": [3, 1.3, 3.4, 2.2], "alineacion": "izquierda",
+   "filas": [
+    ["Palabra inglesa con grafía original en una oración española", "Sí", "*influencer*, *streaming*, *spoiler*, *malware*, *quarterback*", "TP"],
+    ["Grafía inglesa, pero ya integrada al español", "Sí (principal) / No (sin asimilados)", "*chat*, *rock*, *set*, *chip*, *software*", "asimilado"],
+    ["Préstamo adaptado a la ortografía o morfología española", "No", "hackear, hackeo, overol, demo", "adaptado"],
+    ["Palabra de un pasaje en inglés (cita, tuit)", "No", "“Something *went* wrong”", "cambio_codigo"],
+    ["Nombre propio, marca, título o sigla", "No", "*The Good Wife*, *Woodbine* Chance, *Ace* Combat", "nombre_propio"],
+    ["Préstamo de otra lengua", "No", "*boutique*, *amateur*, *ballet*, *vedette*", "otro_idioma"],
+    ["Palabra española que activa un patrón", "No", "deshacer, deshidratadores, rickettsiosis", "palabra_espanola"],
+    ["Pedazo de un préstamo con guion", "No (relajada: sí)", "pop-*punk*, *pick*-up, tie-*break*", "frontera"],
+    ["Pedazo de URL, usuario o error de tokenización", "No", "@*axifyclipping*, Łę*cka*", "fragmento"]
+   ],
+   "pie": "Definición operativa y etiquetas de la auditoría de precisión."},
+  {"tipo": "parrafo", "texto": "La definición se aplica a mano sobre una muestra de aciertos del detector, lo que permite medir qué tanto se acerca el detector a ella."}
+ ]}

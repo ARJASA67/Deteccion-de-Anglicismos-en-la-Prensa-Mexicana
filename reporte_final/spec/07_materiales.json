@@ -1,0 +1,84 @@
+{"titulo": "Materiales",
+ "bloques": [
+  {"tipo": "parrafo", "texto": "Esta sección describe el corpus de prensa mexicana sobre el que se trabaja, los recursos externos que sirven como punto de comparación y el software con el que se procesa todo."}
+ ],
+ "subsecciones": [
+  {"titulo": "El corpus de prensa mexicana",
+   "bloques": [
+    {"tipo": "parrafo", "texto": "El corpus es un material propio, recolectado para este proyecto entre el 18 de agosto y el 17 de noviembre de 2026. Su diseño sigue dos reglas. La primera es que todos los periódicos pesen lo mismo: se toman exactamente 1,000 notas de cada uno. La segunda es que, dentro de cada periódico, la mitad de las notas venga de secciones de alta expectativa de préstamos (tecnología, espectáculos, deportes y negocios) y la otra mitad de secciones de baja expectativa (nacional, internacional, estados y sociedad). Así, ni el tamaño de un medio ni su tema dominante se pueden colar como variables escondidas en las comparaciones. Las cifras generales son estas:"},
+    {"tipo": "tabla", "encabezados": ["Característica", "Valor"], "anchos": [3, 2],
+     "filas": [
+      ["Notas periodísticas", "12,000"],
+      ["Periódicos", "12 (1,000 notas cada uno)"],
+      ["Secciones canónicas", "8 (4 de alta y 4 de baja expectativa)"],
+      ["Tokens de palabra (NLTK, sin puntuación)", "5,928,859"],
+      ["Palabras usadas para la densidad de préstamos", "5,801,495"],
+      ["Tokens etiquetados por spaCy (con puntuación)", "6,838,620"],
+      ["Vocabulario (formas distintas)", "103,899"],
+      ["Hapax legomena", "39,632 (38.1% del vocabulario)"],
+      ["Oraciones (NLTK / spaCy)", "224,809 / 220,542"],
+      ["Tokens para entrenar los vectores", "5,431,977"]
+     ],
+     "pie": "Composición del corpus. Los conteos difieren según la herramienta porque spaCy segmenta además la puntuación y separa distinto los guiones y apóstrofos."},
+    {"tipo": "parrafo", "texto": "Los doce periódicos son diarios o portales nacionales de información general, unos de registro formal y otros de corte popular. Su aporte al corpus es el siguiente:"},
+    {"tipo": "tabla", "encabezados": ["Periódico", "Tokens", "Oraciones", "Palabras por nota", "Vocabulario"], "anchos": [2.4, 1.3, 1.2, 1.4, 1.3],
+     "filas": [
+      ["Proceso", "591,874", "21,075", "591.9", "35,094"],
+      ["Aristegui Noticias", "584,583", "21,572", "584.6", "36,935"],
+      ["El Financiero", "546,689", "22,211", "546.7", "31,125"],
+      ["La Crónica de Hoy", "528,720", "19,333", "528.7", "33,369"],
+      ["Excélsior", "519,591", "20,775", "519.6", "32,933"],
+      ["Milenio", "514,305", "20,656", "514.3", "32,024"],
+      ["Publimetro", "504,533", "20,238", "504.5", "28,133"],
+      ["La Razón", "477,599", "17,472", "477.6", "28,665"],
+      ["El Heraldo de México", "454,328", "17,401", "454.3", "28,210"],
+      ["24 Horas", "428,314", "14,957", "428.3", "29,891"],
+      ["TV Azteca", "395,304", "15,734", "395.3", "28,727"],
+      ["SDP Noticias", "383,019", "13,385", "383.0", "26,130"]
+     ],
+     "pie": "Composición del corpus por periódico. Todos aportan 1,000 notas, pero no la misma cantidad de texto."},
+    {"tipo": "parrafo", "texto": "Igualar el número de notas no iguala el número de palabras: una nota de Proceso tiene en promedio 592 palabras y una de SDP Noticias 383. Por eso todas las comparaciones de este reporte se hacen con densidades por mil palabras o por mil tokens, nunca con conteos absolutos. Por sección, nacional es la más grande con 2,667 notas y 1,325,794 palabras, y sociedad la más chica con 309 notas y 192,405 palabras, porque no todos los periódicos tienen esa sección y la cuota de la mitad baja se completa con las demás."},
+    {"tipo": "parrafo", "texto": "La lista de periódicos no es la que se planeó al principio. Cinco medios quedan fuera porque no se pueden recolectar de forma automática y respetuosa: El Universal prohíbe en su archivo robots.txt el acceso de cualquier programa, La Jornada y Sin Embargo tienen una verificación contra robots que no se puede pasar sin un navegador, y El Sol de México y La Prensa, de la misma organización editorial, devuelven error de acceso a todas las peticiones. En su lugar entran La Crónica de Hoy, 24 Horas, Aristegui Noticias y TV Azteca. TV Azteca no tiene sección de negocios, por lo que toda su mitad baja cae en nacional."},
+    {"tipo": "nota", "etiqueta": "Condiciones de uso:", "texto": "La recolección respeta el archivo robots.txt de cada sitio, se identifica con un agente de usuario propio con correo de contacto y deja una pausa entre peticiones. El texto completo de las notas no se redistribuye: lo que el proyecto puede publicar son las direcciones, los metadatos y las anotaciones propias."}
+   ]},
+  {"titulo": "Recursos externos de referencia",
+   "bloques": [
+    {"tipo": "parrafo", "texto": "Tres recursos externos sirven como punto de comparación. COALAS es el corpus anotado de préstamos más cercano a este trabajo: 372,701 tokens de prensa española con 3,161 segmentos marcados como préstamo, divididos en entrenamiento (231,126 tokens), desarrollo (82,578) y prueba (58,997) {@coalas}. ADoBo define la forma estándar de evaluar a un detector, con medida F1 a nivel de segmento {@adobo}. Y el Observatorio Lázaro aporta dos cosas: las cifras publicadas de su base de datos, contra las que se comparan la densidad, la distribución y el vocabulario {@lazaro}, y su modelo entrenado, que se corre sobre el corpus mexicano a través de pylazaro {@pylazaro}."},
+    {"tipo": "parrafo", "texto": "La base de Lázaro empieza en abril de 2020 con 8 medios generalistas y, desde septiembre de 2022, revisa todos los días 26 medios españoles. Hasta julio de 2026 acumula 1,880,377 artículos y 993.4 millones de tokens {@lazaro}. Sus fuentes actuales, agrupadas por tipo de publicación, son las siguientes:"},
+    {"tipo": "tabla", "encabezados": ["Tipo de publicación", "Medios"], "anchos": [2.2, 5], "alineacion": "izquierda",
+     "filas": [
+      ["Diarios generalistas", "El País, El Mundo, La Vanguardia, elDiario.es, ABC, 20minutos, El Confidencial y Público"],
+      ["Agencia de noticias", "EFE"],
+      ["Deportes", "Marca"],
+      ["Economía y negocios", "El Economista, Cinco Días y Expansión"],
+      ["Revistas de moda, estilo, cine y divulgación", "Elle, Fotogramas, Rolling Stone, Men's Health, Muy Interesante y Diez Minutos"],
+      ["Medios independientes y de opinión", "El Salto, La Marea, Jot Down y Pikara"],
+      ["Ciencia y clima", "SINC y Climática"],
+      ["Humor", "El Mundo Today"]
+     ],
+     "pie": "Los 26 medios que revisa el Observatorio Lázaro desde septiembre de 2022."},
+    {"tipo": "parrafo", "texto": "La diferencia de diseño importa para cualquier comparación. Lázaro mezcla diarios con revistas de moda, música y estilo de vida, que son justo las secciones con más préstamos, mientras que el corpus mexicano solo tiene periódicos de información general con cuotas iguales por medio y por grupo de secciones. Por eso las comparaciones de densidad se hacen sección por sección siempre que es posible, y no solo con la cifra global."},
+    {"tipo": "parrafo", "texto": "El modelo de Lázaro se aplica a tres materiales del corpus mexicano: los 300 aciertos de la auditoría de precisión, una muestra de 2,000 oraciones para estimar la exhaustividad relativa del detector y una muestra grande de 60,000 oraciones, con 2,500 por cada combinación de periódico y grupo de expectativa, que suma 1,618,342 palabras. Cómo se saca cada muestra se describe en Métodos."}
+   ]},
+  {"titulo": "Software y bibliotecas",
+   "bloques": [
+    {"tipo": "parrafo", "texto": "Todo el proyecto corre en Python 3.12 sobre cuadernos de Jupyter, en un entorno virtual propio. Las bibliotecas y la función de cada una se resumen enseguida:"},
+    {"tipo": "tabla", "encabezados": ["Biblioteca", "Versión", "Función en el proyecto"], "anchos": [2.2, 1, 4.2], "alineacion": "izquierda",
+     "filas": [
+      ["trafilatura", "2.2.0", "Extraer el texto de la nota y descartar menús, anuncios y pies de página {@trafilatura}"],
+      ["feedparser, requests, BeautifulSoup", "6.0 / 2.34 / 4.15", "Leer canales RSS, descargar páginas y recorrer sitemaps y portadas"],
+      ["pandas, NumPy", "3.0 / 2.5", "Estructurar el corpus en tablas, contar y calcular razones"],
+      ["matplotlib", "3.11", "Todas las gráficas del proyecto"],
+      ["NLTK", "3.10", "Tokenización, palabras vacías, stemming Snowball y etiquetador sobre cess_esp {@nltk}"],
+      ["spaCy con es_core_news_sm y _md", "3.8", "Lemas, etiquetas UPOS, dependencias y vectores preentrenados {@spacy}"],
+      ["gensim", "4.4", "Entrenar Word2Vec y FastText sobre el corpus {@gensim}"],
+      ["sentence-transformers", "6.3", "Vectores de oración con paraphrase-multilingual-MiniLM-L12-v2 {@sbert}"],
+      ["transformers con BETO", "5.23", "Vectores contextuales y prueba de sustitución con [MASK] {@beto}"],
+      ["scikit-learn", "1.9", "Regresión logística, validación cruzada y reducción de dimensión"],
+      ["pylazaro (entorno aparte)", "1.2.0", "Modelo BiLSTM-CRF de Lázaro, sobre flair 0.13.1 y torch 2.5.1 {@flair}"]
+     ],
+     "pie": "Bibliotecas utilizadas y su función dentro del proyecto."},
+    {"tipo": "parrafo", "texto": "Todas son de código abierto y de uso gratuito, con licencias de tipo MIT, BSD o Apache 2.0, salvo gensim, que se distribuye bajo LGPL 2.1. La única complicación es pylazaro: exige versiones de torch y transformers anteriores a las que usa BETO en el Análisis semántico, así que se instala en un segundo entorno virtual, `.venv_lazaro`, para no romper el principal."},
+    {"tipo": "nota", "etiqueta": "Instalación:", "texto": "En el entorno principal, `pip install -r requirements.txt` y `python -m spacy download es_core_news_md`. Para pylazaro, un entorno aparte con `pip install torch==2.5.1 flair==0.13.1 transformers==4.45.2 pylazaro==1.2.0`."}
+   ]}
+ ]}

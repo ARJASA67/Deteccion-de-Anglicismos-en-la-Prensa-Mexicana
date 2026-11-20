@@ -1,0 +1,19 @@
+{
+  "config": {
+    "estilo_referencias": "IEEE",
+    "numeracion": "desde_uno",
+    "indice": true,
+    "numerar_secciones": true,
+    "secciones_en_pagina_nueva": true
+  },
+  "portada": {
+    "titulo": "Detección de anglicismos no asimilados en la prensa digital mexicana",
+    "subtitulo": "Proyecto semestral",
+    "materia": "Procesamiento del Lenguaje Natural",
+    "fecha": "20 de noviembre de 2026",
+    "autores": ["Arturo Jaramillo Salmerón"],
+    "profesor": "Fernando Soto",
+    "carrera": "Licenciatura en Ciencia de Datos",
+    "lugar": "Naucalpan de Juárez, Estado de México"
+  }
+}

@@ -1,0 +1,1188 @@
+{
+ "titulo": "Resultados",
+ "bloques": [
+  {
+   "tipo": "parrafo",
+   "texto": "Los resultados se presentan en el orden de los análisis y después los de la auditoría de precisión y la comparación con Lázaro. Antes del detalle, este es el panorama:"
+  },
+  {
+   "tipo": "tabla",
+   "encabezados": [
+    "Análisis",
+    "Hallazgo principal"
+   ],
+   "anchos": [
+    2.2,
+    5.2
+   ],
+   "alineacion": "izquierda",
+   "filas": [
+    [
+     "Limpieza del corpus",
+     "12,000 notas y 5.9 millones de palabras; 18,913 nombres propios aprendidos"
+    ],
+    [
+     "Estadística del lenguaje",
+     "2.16 préstamos por mil palabras; 4.63 veces más en secciones de alta expectativa"
+    ],
+    [
+     "Análisis morfosintáctico",
+     "Los préstamos van a PROPN 2.09 veces más que el resto"
+    ],
+    [
+     "Análisis sintáctico",
+     "Los préstamos llevan menos determinante (49.0% contra 56.1%) y menos adjetivo (19.1% contra 24.8%)"
+    ],
+    [
+     "Análisis semántico",
+     "La sección separa mejor (+0.497) y el periódico también deja huella (+0.169)"
+    ],
+    [
+     "Auditoría",
+     "Precisión de 0.546 ponderada por tokens; lista entre 0.61 y 0.79, patrones entre 0.12 y 0.33"
+    ],
+    [
+     "Contra Lázaro",
+     "Densidad corregida de 1.00 por mil tokens contra 1.76; mismo orden de secciones"
+    ],
+    [
+     "Modelo de Lázaro (60,000 oraciones)",
+     "1.18 préstamos por mil palabras, la mitad que en la prensa española; razón alta/baja de 5.71"
+    ]
+   ],
+   "pie": "Resumen de los resultados del proyecto."
+  }
+ ],
+ "subsecciones": [
+  {
+   "titulo": "Estadística del lenguaje",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "El corpus se comporta como texto natural en las dos leyes clásicas. Los valores son estos:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Medida",
+      "Valor",
+      "Lectura"
+     ],
+     "anchos": [
+      2.2,
+      1.2,
+      3.6
+     ],
+     "alineacion": "izquierda",
+     "filas": [
+      [
+       "Pendiente de Zipf",
+       "−1.060",
+       "Prácticamente la pendiente teórica de −1"
+      ],
+      [
+       "Exponente de Heaps (β)",
+       "0.491",
+       "Dentro del rango típico de la prensa, 0.4 a 0.6"
+      ],
+      [
+       "Hapax legomena",
+       "39,632 (38.1%)",
+       "Algo más de un tercio del vocabulario aparece una sola vez"
+      ],
+      [
+       "Cobertura del 50% del texto",
+       "171 formas",
+       "El 0.2% del vocabulario cubre la mitad de los tokens"
+      ],
+      [
+       "Entropía H(X)",
+       "10.594 bits",
+       "Incertidumbre sobre la siguiente palabra sin contexto (perplejidad 1,546)"
+      ],
+      [
+       "Entropía condicional",
+       "6.691 bits",
+       "Incertidumbre una vez vista la palabra anterior (perplejidad 103)"
+      ],
+      [
+       "Información mutua",
+       "3.903 bits",
+       "Lo que aporta conocer la palabra previa"
+      ]
+     ],
+     "pie": "Medidas estadísticas del corpus completo."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "El exponente de Heaps de 0.491 indica que, con casi 6 millones de palabras, el vocabulario ya empieza a saturarse: cada forma nueva requiere cada vez más texto para aparecer. Así se ve la relación entre rango y frecuencia:"
+    },
+    {
+     "tipo": "imagen",
+     "ruta": "figuras/p2_zipf.png",
+     "ancho_cm": 15,
+     "pie": "Ley de Zipf en el corpus, en escala logarítmica. La pendiente ajustada es de −1.060."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Por periódico, la entropía va de 10.30 bits en La Razón a 10.48 en Excélsior, y la similitud de vocabulario entre medios, medida con el índice de Jaccard, va de 0.338 entre Aristegui y TV Azteca a 0.429 entre El Financiero y Publimetro. Es decir, los doce periódicos comparten entre un tercio y cuatro décimos de su vocabulario, y los dos extremos son justamente el medio de análisis político y el portal de televisión."
+    }
+   ]
+  },
+  {
+   "titulo": "Densidad de préstamos y la hipótesis H2",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "El detector marca 12,526 apariciones de 2,526 formas distintas sobre 5,801,495 palabras, una densidad global de 2.16 por mil. De esas apariciones, 9,114 entran por la lista (72.8%) y 3,412 por algún patrón ortográfico. Los patrones que más aportan son el dígrafo sh con 683 apariciones, la terminación -ing con 597, la w inicial con 563 y el dígrafo ck con 500. La diferencia entre grupos, que es la hipótesis H2, queda así:"
+    },
+    {
+     "tipo": "imagen",
+     "ruta": "figuras/p2_h2.png",
+     "ancho_cm": 16.5,
+     "pie": "Formas más frecuentes, densidad por sección y contraste de H2. Las secciones de alta expectativa van en dorado y las de baja en azul."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Como se observa en la Figura 2, las secciones de alta expectativa llegan a 3.53 préstamos por mil palabras y las de baja a 0.76, sobre 2,925,456 y 2,876,039 palabras respectivamente. La razón es de 4.63, con un intervalo *bootstrap* de 4.22 a 5.06 y un $G^2$ de 5,600.6. El orden por sección es tecnología (5.35), espectáculos (4.67), deportes (2.70), negocios (1.53), internacional (1.39), sociedad (0.58), nacional (0.58) y estados (0.57)."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "La Estadística del lenguaje incluye también el control del diseño. Entre periódicos, la densidad va de 1.41 en Aristegui a 3.52 en TV Azteca, un rango de 2.11 por mil; entre grupos el rango es de 2.77. El tema separa más que el periódico, que es lo que H2 predice. Ahora bien, esas cifras son en bruto, y la auditoría muestra que los errores del detector no se reparten igual entre grupos. Corregidas por la precisión de cada celda quedan así:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Grupo o sección",
+      "Bruta",
+      "Corregida",
+      "Sin asimilados"
+     ],
+     "anchos": [
+      2.4,
+      1.2,
+      1.2,
+      1.4
+     ],
+     "filas": [
+      [
+       "Alta expectativa",
+       "3.07",
+       "1.75",
+       "1.23"
+      ],
+      [
+       "Baja expectativa",
+       "0.67",
+       "0.29",
+       "0.23"
+      ],
+      [
+       "Razón alta / baja",
+       "4.6×",
+       "6.0×",
+       "5.3×"
+      ],
+      [
+       "Tecnología",
+       "4.70",
+       "2.60",
+       "1.94"
+      ],
+      [
+       "Espectáculos",
+       "4.06",
+       "2.40",
+       "1.60"
+      ],
+      [
+       "Deportes",
+       "2.35",
+       "1.30",
+       "0.95"
+      ],
+      [
+       "Negocios",
+       "1.33",
+       "0.71",
+       "0.54"
+      ],
+      [
+       "Internacional",
+       "1.21",
+       "0.45",
+       "0.36"
+      ],
+      [
+       "Estados",
+       "0.50",
+       "0.26",
+       "0.20"
+      ],
+      [
+       "Nacional",
+       "0.50",
+       "0.24",
+       "0.18"
+      ],
+      [
+       "Sociedad",
+       "0.51",
+       "0.23",
+       "0.18"
+      ]
+     ],
+     "pie": "Densidad de préstamos por mil tokens con puntuación, en bruto y corregida por precisión."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Al corregir, la razón entre grupos no baja sino que sube, de 4.6 a 6.0. Esto se debe a que los falsos positivos se concentran en las secciones de baja expectativa: en la muestra, el 52% de los aciertos de alta son préstamos verdaderos contra el 26% de los de baja, donde abundan las citas en inglés y los nombres propios de la sección internacional. Por periódico, la densidad corregida queda así:"
+    },
+    {
+     "tipo": "imagen",
+     "ruta": "figuras/r05_densidad_por_medio.png",
+     "ancho_cm": 14,
+     "pie": "Densidad de préstamos por periódico, en bruto y corregida por precisión con los dos criterios."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "TV Azteca encabeza en los tres criterios, con 3.07 por mil tokens en bruto y 1.61 corregida, y Aristegui Noticias queda al final con 1.22 y 0.47. Al corregir, Aristegui cae por debajo de Proceso, porque una parte mayor de sus aciertos viene de citas e información internacional. La tabla siguiente reúne, para cada periódico, sus préstamos y la riqueza léxica de su vocabulario general:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Periódico",
+      "Aciertos",
+      "Formas",
+      "Bruta (mil palabras)",
+      "Corregida (mil tokens)",
+      "STTR",
+      "TTR",
+      "C de Herdan"
+     ],
+     "anchos": [
+      2.3,
+      1.2,
+      1.1,
+      1.3,
+      1.4,
+      0.9,
+      0.9,
+      1.0
+     ],
+     "filas": [
+      [
+       "TV Azteca",
+       "1,357",
+       "515",
+       "3.52",
+       "1.61",
+       "0.460",
+       "0.074",
+       "0.797"
+      ],
+      [
+       "La Crónica de Hoy",
+       "1,453",
+       "512",
+       "2.81",
+       "1.34",
+       "0.454",
+       "0.073",
+       "0.796"
+      ],
+      [
+       "SDP Noticias",
+       "1,006",
+       "323",
+       "2.69",
+       "1.36",
+       "0.423",
+       "0.067",
+       "0.790"
+      ],
+      [
+       "Milenio",
+       "1,206",
+       "451",
+       "2.39",
+       "1.12",
+       "0.459",
+       "0.072",
+       "0.795"
+      ],
+      [
+       "El Financiero",
+       "1,229",
+       "409",
+       "2.30",
+       "1.11",
+       "0.446",
+       "0.069",
+       "0.791"
+      ],
+      [
+       "El Heraldo de México",
+       "1,014",
+       "340",
+       "2.28",
+       "1.12",
+       "0.460",
+       "0.066",
+       "0.788"
+      ],
+      [
+       "Excélsior",
+       "1,144",
+       "382",
+       "2.24",
+       "1.11",
+       "0.465",
+       "0.073",
+       "0.796"
+      ],
+      [
+       "Publimetro",
+       "955",
+       "292",
+       "1.93",
+       "1.03",
+       "0.462",
+       "0.063",
+       "0.784"
+      ],
+      [
+       "La Razón",
+       "839",
+       "274",
+       "1.80",
+       "0.95",
+       "0.456",
+       "0.066",
+       "0.789"
+      ],
+      [
+       "24 Horas",
+       "691",
+       "272",
+       "1.66",
+       "0.82",
+       "0.467",
+       "0.072",
+       "0.796"
+      ],
+      [
+       "Proceso",
+       "824",
+       "359",
+       "1.42",
+       "0.63",
+       "0.464",
+       "0.074",
+       "0.797"
+      ],
+      [
+       "Aristegui Noticias",
+       "808",
+       "482",
+       "1.41",
+       "0.47",
+       "0.454",
+       "0.078",
+       "0.802"
+      ]
+     ],
+     "pie": "Préstamos y riqueza léxica por periódico. STTR es la TTR estandarizada por bloques de 1,000 palabras; la TTR y la C de Herdan se calculan sobre los primeros 380,000 tokens de cada periódico, para que todos tengan el mismo tamaño."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "La riqueza léxica casi no cambia entre periódicos: la STTR va de 0.423 en SDP Noticias a 0.467 en 24 Horas, y la $C$ de Herdan de 0.784 en Publimetro a 0.802 en Aristegui Noticias. Tampoco se relaciona con la densidad de préstamos: la correlación de Spearman entre la STTR y la densidad corregida es de −0.29, y entre la $C$ de Herdan y la densidad de −0.20, ninguna significativa con doce periódicos. Lo que sí acompaña a la densidad es la extensión de las notas, con una correlación de −0.54: los periódicos de notas largas, como Proceso y Aristegui Noticias, dedican más espacio a la política y a la información internacional, y son también los de menos préstamos. Aristegui Noticias es el caso extremo, el de vocabulario más rico y el de menor densidad, y su forma más frecuente, *with*, es un error del detector que viene de citas en inglés."
+    }
+   ]
+  },
+  {
+   "titulo": "Precisión del detector",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "La pregunta central del proyecto es si el detector identifica los anglicismos de forma certera. Para contestarla, las 300 etiquetas de la muestra quedan así:"
+    },
+    {
+     "tipo": "imagen",
+     "ruta": "figuras/r01_etiquetas_muestra.png",
+     "ancho_cm": 13.5,
+     "pie": "Etiquetas de los 300 aciertos de la muestra de precisión. En azul, lo que cuenta como acierto en la precisión principal."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "De los 300 aciertos, 117 son anglicismos no asimilados y 22 son asimilados, de modo que 139 cumplen la definición operativa. El error más común, por mucho, es el nombre propio con 110 casos, seguido del cambio de código con 28. Los demás errores son marginales: 5 adaptados, 5 fragmentos, 5 de otro idioma, 4 de frontera y 4 palabras españolas. Las precisiones que se obtienen son estas:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Precisión",
+      "Principal",
+      "IC 95%",
+      "Sin asimilados",
+      "Lázaro"
+     ],
+     "anchos": [
+      2.2,
+      1.1,
+      1.6,
+      1.4,
+      1
+     ],
+     "filas": [
+      [
+       "En bruto",
+       "0.463",
+       "[0.413, 0.513]",
+       "0.390",
+       "0.68"
+      ],
+      [
+       "Relajada (+ frontera)",
+       "0.477",
+       "",
+       "",
+       "0.82"
+      ],
+      [
+       "Ponderada por tokens",
+       "0.546",
+       "[0.479, 0.611]",
+       "0.391",
+       "0.87"
+      ],
+      [
+       "Ponderada por tipos",
+       "0.235",
+       "[0.176, 0.301]",
+       "0.219",
+       "0.59"
+      ]
+     ],
+     "pie": "Precisión del detector con los dos criterios, frente a la auditoría de Lázaro."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Cerca de la mitad de las apariciones que marca el detector son anglicismos según la definición operativa: 0.546 ponderada por tokens. Con el criterio sin asimilados baja a 0.391. Las dos quedan lejos de Lázaro, que con el mismo diseño reporta 0.87. La precisión por tipos, de 0.235, dice además que de cada cuatro formas distintas que encuentra el detector, solo una es un préstamo; el resto son sobre todo nombres propios y palabras sueltas que solo aparecen una vez. Desglosada por celda, la diferencia entre la lista y los patrones es muy marcada:"
+    },
+    {
+     "tipo": "imagen",
+     "ruta": "figuras/r02_precision_por_celda.png",
+     "ancho_cm": 15,
+     "pie": "Precisión por estrato de frecuencia y origen del acierto, con los dos criterios. La línea punteada es la precisión en bruto de Lázaro."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "La lista acierta entre 61% y 79% de las veces en todos los estratos, y los patrones entre 12% y 33%. Lo que hace caer el promedio es el estrato único de patrón: 1,671 formas que aparecen una sola vez, de las que solo 12% son préstamos. Cabe notar también que en el estrato alto la precisión principal es de 0.79 y la que excluye asimilados de 0.43, porque ahí viven *rock*, *pop*, *chip*, *set* y *chat*. Por patrón, la precisión en la muestra fue esta:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Origen",
+      "Apariciones en el corpus",
+      "En la muestra",
+      "Precisión"
+     ],
+     "anchos": [
+      2.6,
+      1.8,
+      1.3,
+      1.2
+     ],
+     "filas": [
+      [
+       "Lista de formas",
+       "9,114",
+       "175",
+       "0.65"
+      ],
+      [
+       "Terminación -ing",
+       "597",
+       "30",
+       "0.33"
+      ],
+      [
+       "Dígrafo ck",
+       "500",
+       "19",
+       "0.26"
+      ],
+      [
+       "Dígrafo sh",
+       "683",
+       "27",
+       "0.19"
+      ],
+      [
+       "W inicial",
+       "563",
+       "16",
+       "0.12"
+      ],
+      [
+       "Consonante doble tt",
+       "301",
+       "12",
+       "0.08"
+      ],
+      [
+       "Vocal doble oo",
+       "321",
+       "9",
+       "0.00"
+      ],
+      [
+       "Otros (w final, ff, ss, ght, kn)",
+       "447",
+       "12",
+       "0.17"
+      ]
+     ],
+     "pie": "Precisión en bruto por mecanismo del detector. Con menos de 30 casos por patrón, las cifras son orientativas."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "El mejor patrón es la terminación -ing, que encuentra préstamos como *nearshoring*, *fracking*, *scraping* o *aquaplaning*. Los peores son la vocal doble oo y la consonante doble tt, que casi solo traen apellidos y nombres de lugares. En cuanto al tipo de error, la lista se equivoca sobre todo con nombres propios (40 de 175) y por las formas asimiladas, mientras que los patrones fallan con nombres propios (70 de 125) y con citas en inglés (18 de 125)."
+    }
+   ]
+  },
+  {
+   "titulo": "Comparación con pylazaro",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Sobre las 300 oraciones de la muestra, pylazaro marca como inglés 110 de los aciertos del detector, como otra lengua 1 y deja fuera 189. Lo interesante es cómo se reparte su acuerdo según las etiquetas de la auditoría:"
+    },
+    {
+     "tipo": "imagen",
+     "ruta": "figuras/r03_pylazaro_por_etiqueta.png",
+     "ancho_cm": 13.5,
+     "pie": "Proporción de los aciertos de cada etiqueta que pylazaro también marca como inglés."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "pylazaro marca el 78.6% de los anglicismos no asimilados, el 31.8% de los asimilados, el 2.7% de los nombres propios y ninguno de los cambios de código. Es decir, el modelo de Lázaro coincide con la tipología de errores de la auditoría casi punto por punto, y eso es una validación independiente de las etiquetas. El acuerdo binario, préstamo o no préstamo, es de 0.830 con el criterio principal y de 0.857 con el criterio sin asimilados:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "",
+      "pylazaro: inglés",
+      "pylazaro: no"
+     ],
+     "anchos": [
+      2.6,
+      1.6,
+      1.6
+     ],
+     "filas": [
+      [
+       "Auditoría: TP o asimilado",
+       "99",
+       "40"
+      ],
+      [
+       "Auditoría: error",
+       "11",
+       "150"
+      ],
+      [
+       "Auditoría: solo TP",
+       "92",
+       "25"
+      ],
+      [
+       "Auditoría: error o asimilado",
+       "18",
+       "165"
+      ]
+     ],
+     "pie": "Acuerdo entre las etiquetas de la auditoría y pylazaro sobre los 300 aciertos, con los dos criterios."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Los 25 anglicismos que pylazaro no ve son de tres tipos: formas que el DLE probablemente ya registra, como *fans*, *blog*, *spa*, *show* o *videoclips*; vocabulario deportivo y técnico especializado, como *bogeys*, *touchdowns*, *quarterback*, *aquaplaning*, *antidumping* o *kilowatt*; y sustantivos comunes escritos con mayúscula por el formato, como *Startup*, *Draft* o *Skate*. Los 11 casos en que solo pylazaro marca inglés son sobre todo segmentos con guion, como *pick-up* o *tie-break*, que el modelo toma completos y el detector parte en dos."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Del lado de la exhaustividad, en las 2,000 oraciones al azar pylazaro encuentra 61 segmentos en inglés y el detector cubre 39, es decir 0.639: 0.667 de 51 en secciones de alta y 0.500 de 10 en secciones de baja. Lo que el detector no cubre revela huecos concretos de la lista: *token*, *hospitality*, *brandy*, *kill switch*, *stories*, *flag football*, *premium*, *bestsellers*, *carry trade*, *power bank*, *e-commerce* y *pinball*. Varios son préstamos de más de una palabra, que un detector que trabaja palabra por palabra no puede ver completos."
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "La muestra de 60,000 oraciones"
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "La muestra grande permite repetir la comparación con mucho más texto y, además, medir la densidad de préstamos con el propio modelo de Lázaro. Sobre las 60,000 oraciones, pylazaro marca 1,985 segmentos en inglés; 74 son direcciones web, cuentas o etiquetas, como pic.twitter.com, y se descartan, lo que deja 1,911, más 48 segmentos de otras lenguas. Eso da 1.18 préstamos por mil palabras, con intervalo *bootstrap* de 1.12 a 1.24, que equivalen a 1.00 por mil tokens de spaCy. Es justo la densidad que da el detector corregido por precisión, 1.18 por mil palabras, aunque los dos instrumentos no comparten nada. En las mismas oraciones el detector marca 3,518 apariciones, 2.17 por mil palabras, prácticamente lo mismo que en el corpus completo (2.16), lo cual indica que la muestra es representativa. Por grupo y sección, los resultados son estos:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Grupo o sección",
+      "Casos",
+      "pylazaro (mil palabras)",
+      "pylazaro (mil tokens)",
+      "Detector (mil palabras)",
+      "Cobertura del detector",
+      "Aciertos confirmados"
+     ],
+     "anchos": [
+      1.8,
+      1.4,
+      1.4,
+      1.3,
+      1.4,
+      1.4,
+      1.6
+     ],
+     "filas": [
+      [
+       "Total",
+       "1,911",
+       "1.18",
+       "1.00",
+       "2.17",
+       "0.719",
+       "0.414"
+      ],
+      [
+       "Alta expectativa",
+       "1,609",
+       "2.06",
+       "1.75",
+       "3.66",
+       "0.737",
+       "0.440"
+      ],
+      [
+       "Baja expectativa",
+       "302",
+       "0.36",
+       "0.31",
+       "0.79",
+       "0.623",
+       "0.304"
+      ],
+      [
+       "Tecnología",
+       "452",
+       "3.94",
+       "3.34",
+       "5.52",
+       "0.637",
+       "0.473"
+      ],
+      [
+       "Espectáculos",
+       "703",
+       "2.53",
+       "2.15",
+       "5.13",
+       "0.817",
+       "0.437"
+      ],
+      [
+       "Negocios",
+       "207",
+       "1.19",
+       "1.01",
+       "1.49",
+       "0.676",
+       "0.550"
+      ],
+      [
+       "Deportes",
+       "247",
+       "1.15",
+       "0.98",
+       "2.51",
+       "0.745",
+       "0.353"
+      ],
+      [
+       "Internacional",
+       "88",
+       "0.46",
+       "0.39",
+       "1.52",
+       "0.455",
+       "0.138"
+      ],
+      [
+       "Estados",
+       "88",
+       "0.40",
+       "0.34",
+       "0.58",
+       "0.693",
+       "0.523"
+      ],
+      [
+       "Sociedad",
+       "19",
+       "0.37",
+       "0.31",
+       "0.62",
+       "0.474",
+       "0.281"
+      ],
+      [
+       "Nacional",
+       "107",
+       "0.29",
+       "0.24",
+       "0.56",
+       "0.729",
+       "0.403"
+      ]
+     ],
+     "pie": "Densidad de préstamos según pylazaro en la muestra de 60,000 oraciones, frente al detector en las mismas oraciones. La cobertura es la exhaustividad relativa del detector, es decir, la parte de los segmentos de pylazaro que cubre, y los aciertos confirmados son la parte de los aciertos del detector que pylazaro también marca."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "H2 se confirma también con el modelo de Lázaro: 2.06 préstamos por mil palabras en las secciones de alta expectativa contra 0.36 en las de baja, una razón de 5.71 con intervalo de 5.05 a 6.53, que cae entre la razón en bruto del detector (4.63) y la corregida (6.0). El orden de las secciones según pylazaro es tecnología, espectáculos, negocios, deportes, internacional, estados, sociedad y nacional. A diferencia del detector, negocios queda por encima de deportes, que es el mismo orden de Lázaro, donde economía está arriba de deporte."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "La exhaustividad relativa del detector es de 0.719, más alta que el 0.639 de la muestra de 2,000 oraciones, y es mayor en alta expectativa (0.737) que en baja (0.623). Del otro lado, pylazaro confirma el 41.4% de los aciertos del detector: el 44.0% en alta, el 30.4% en baja y apenas el 13.8% en internacional, donde se concentran las citas en inglés y los apellidos. Esa proporción no es una precisión, porque pylazaro tampoco cuenta los asimilados como *rock* o *chat*, pero queda muy cerca de la precisión sin asimilados de la auditoría, 0.391, que se mide de una forma totalmente distinta. Por periódico, los resultados son estos:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Periódico",
+      "Casos",
+      "pylazaro (mil palabras)",
+      "pylazaro (mil tokens)",
+      "Detector corregido (mil tokens)",
+      "Cobertura del detector",
+      "Aciertos confirmados"
+     ],
+     "anchos": [
+      2.0,
+      1.4,
+      1.4,
+      1.3,
+      1.4,
+      1.4,
+      1.6
+     ],
+     "filas": [
+      [
+       "SDP Noticias",
+       "233",
+       "1.65",
+       "1.40",
+       "1.36",
+       "0.691",
+       "0.416"
+      ],
+      [
+       "Excélsior",
+       "187",
+       "1.48",
+       "1.26",
+       "1.11",
+       "0.786",
+       "0.527"
+      ],
+      [
+       "TV Azteca",
+       "184",
+       "1.44",
+       "1.22",
+       "1.61",
+       "0.755",
+       "0.336"
+      ],
+      [
+       "La Crónica de Hoy",
+       "197",
+       "1.43",
+       "1.21",
+       "1.34",
+       "0.599",
+       "0.357"
+      ],
+      [
+       "Milenio",
+       "184",
+       "1.38",
+       "1.17",
+       "1.12",
+       "0.772",
+       "0.488"
+      ],
+      [
+       "El Heraldo de México",
+       "166",
+       "1.25",
+       "1.06",
+       "1.12",
+       "0.819",
+       "0.455"
+      ],
+      [
+       "La Razón",
+       "172",
+       "1.23",
+       "1.04",
+       "0.95",
+       "0.709",
+       "0.489"
+      ],
+      [
+       "Publimetro",
+       "146",
+       "1.16",
+       "0.99",
+       "1.03",
+       "0.795",
+       "0.524"
+      ],
+      [
+       "El Financiero",
+       "141",
+       "1.14",
+       "0.96",
+       "1.11",
+       "0.702",
+       "0.429"
+      ],
+      [
+       "24 Horas",
+       "154",
+       "1.07",
+       "0.90",
+       "0.82",
+       "0.662",
+       "0.454"
+      ],
+      [
+       "Proceso",
+       "94",
+       "0.66",
+       "0.56",
+       "0.63",
+       "0.617",
+       "0.311"
+      ],
+      [
+       "Aristegui Noticias",
+       "53",
+       "0.37",
+       "0.32",
+       "0.47",
+       "0.642",
+       "0.164"
+      ]
+     ],
+     "pie": "Densidad de préstamos según pylazaro por periódico, con 5,000 oraciones de cada uno, frente a la densidad corregida del detector en todo el corpus."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Los dos instrumentos ordenan a los periódicos casi igual: la correlación de Spearman entre la densidad de pylazaro y la densidad corregida del detector es de 0.89. Arriba quedan SDP Noticias, Excélsior, TV Azteca y La Crónica de Hoy, y abajo, con mucha distancia, Proceso (0.66 por mil palabras) y Aristegui Noticias (0.37). TV Azteca baja del primer al tercer lugar porque pylazaro confirma solo el 33.6% de sus aciertos, y Aristegui confirma su último lugar con la proporción más baja de todas, 16.4%, que es la huella de sus citas en inglés."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "pylazaro encuentra en la muestra 627 segmentos distintos, de los cuales 399 aparecen una sola vez (63.6%), otra vez la cola larga de una clase abierta. Los más frecuentes son *influencer* (143), *streaming* (65), *show* (63), *reality* (62), *app* (37), *software* (37) y *marketing* (31), el mismo núcleo que encuentra el detector y siete de los 20 primeros lugares de Lázaro. El 13.6% de sus segmentos tiene más de una palabra, como *reality show* (28), *hip hop* (20), *stop motion*, *data centers*, *sold out*, *flag football*, *pole position*, *carry trade* y *power bank*. Entre lo que el detector no cubre, lo más frecuente es vocabulario de videojuegos y tecnología que falta en la lista, como *gameplay* (29), *premium* (17), *chance* (15), *chatbot* (10), *rpg*, *arcade*, *skins*, *esports*, *sandbox* y *token*, además de *dron*, que el detector no cuenta porque ya es una forma adaptada."
+    }
+   ]
+  },
+  {
+   "titulo": "Morfosintaxis",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "De las dos firmas morfológicas que plantea H1a, una se viene abajo y la otra se sostiene, aunque con números moderados:"
+    },
+    {
+     "tipo": "imagen",
+     "ruta": "figuras/p3_morfologia.png",
+     "ancho_cm": 16.5,
+     "pie": "Firmas morfológicas A y B de los préstamos, etiqueta asignada por spaCy y préstamos más frecuentes según su etiqueta."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "La firma A, que el préstamo sea un sustantivo con lema idéntico a la forma, no se sostiene: el 76.4% de los préstamos cumple esa condición, pero en el resto del corpus ese porcentaje ya es de 69.6%, una razón de apenas 1.10. La firma B, que el etiquetador lo mande a nombre propio, sí: el 42.5% de los préstamos recibe la etiqueta PROPN contra el 20.3% del resto, una razón de 2.09 con un $G^2$ de 2,177.3 y un intervalo de Wilson de 41.6% a 43.4%. La razón es moderada porque el detector ya filtra 18,913 nombres propios antes de este análisis. El resto de las etiquetas de los préstamos se reparte en NOUN (47.1%), VERB (6.2%) y ADJ (3.5%), y lo de VERB es casi todo *influencer*, que el etiquetador lee como un infinitivo terminado en -er."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "El Análisis morfosintáctico deja otros datos sobre el corpus en general. La lematización reduce el vocabulario 20.9%, de 96,128 formas a 76,032 lemas, y los verbos 61.0%. El tiempo presente domina en tecnología (68.1%) y sociedad (62.5%), y el pasado sube en deportes (46.7%) e internacional (46.3%), lo cual tiene sentido: se reseña un partido que ya se jugó y se describe un producto que existe hoy. La prueba de ji cuadrada sobre el perfil gramatical da diferencias significativas por periódico y por sección, pero con una V de Cramér de 0.020 y 0.032, es decir, efectos muy chicos."
+    }
+   ]
+  },
+  {
+   "titulo": "Sintaxis",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Las oraciones del corpus tienen en promedio 28.28 tokens, una profundidad de 5.49 niveles, una distancia media de dependencia de 2.525 y un índice de subordinación de 0.434. Entre grupos aparece una diferencia pequeña pero significativa:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Medida",
+      "Alta",
+      "Baja",
+      "Prueba"
+     ],
+     "anchos": [
+      2.4,
+      1.1,
+      1.1,
+      1.6
+     ],
+     "filas": [
+      [
+       "Longitud (tokens)",
+       "29.79",
+       "31.34",
+       "t = −9.63"
+      ],
+      [
+       "Profundidad del árbol",
+       "5.54",
+       "5.83",
+       "t = −18.41"
+      ],
+      [
+       "Distancia media de dependencia",
+       "2.579",
+       "2.595",
+       "p = 0.027"
+      ],
+      [
+       "Índice de subordinación",
+       "0.442",
+       "0.451",
+       ""
+      ]
+     ],
+     "pie": "Complejidad sintáctica por grupo de expectativa."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Las secciones de alta expectativa escriben oraciones algo más cortas y más planas. Por periódico, los más complejos son Proceso y 24 Horas, con 32.71 y 32.49 tokens por oración, y los más sencillos Publimetro con 27.86 y la sección de tecnología con 27.31. La comparación central de este análisis, que es la de H1b, enfrenta a los préstamos con los sustantivos de control:"
+    },
+    {
+     "tipo": "imagen",
+     "ruta": "figuras/p4_prestamos.png",
+     "ancho_cm": 16.5,
+     "pie": "Integración sintáctica de los préstamos frente a sustantivos españoles de control, con intervalo de Wilson al 95%, y su posición en el árbol de dependencias."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Tomando todos los aciertos, solo el 29.7% lleva determinante contra el 56.1% de los sustantivos de control, pero esa diferencia es casi toda de nombres propios. Al conservar solo los 5,315 préstamos etiquetados como sustantivo común y fuera de las relaciones `flat` y `appos`, la proporción sube a 49.0%, con intervalo de 47.6% a 50.3%, y sigue por debajo del control con un $G^2$ de 50.0. Con el adjetivo pasa lo mismo: 19.1% contra 24.8%, con un $G^2$ de 74.0. Además, los préstamos aparecen menos como objeto directo (11.8% contra 23.3%) y como complemento oblicuo (10.1% contra 17.6%). Con 11,880 apariciones todas estas diferencias son significativas, y van en la misma dirección: el préstamo se integra a la oración, pero un poco menos que un sustantivo español."
+    }
+   ]
+  },
+  {
+   "titulo": "Semántica",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Las tres variables de metadato se separan en el espacio vectorial de forma distinta, y el periódico también deja huella:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Variable",
+      "Clases",
+      "Exactitud",
+      "Azar",
+      "Ganancia"
+     ],
+     "anchos": [
+      2.6,
+      1,
+      1.2,
+      1,
+      1.2
+     ],
+     "filas": [
+      [
+       "Sección (Word2Vec)",
+       "8",
+       "0.719",
+       "0.222",
+       "+0.497"
+      ],
+      [
+       "Grupo de expectativa (Word2Vec)",
+       "2",
+       "0.881",
+       "0.500",
+       "+0.381"
+      ],
+      [
+       "Grupo de expectativa (Sentence Transformers)",
+       "2",
+       "0.884",
+       "0.500",
+       "+0.384"
+      ],
+      [
+       "Periódico (Word2Vec)",
+       "12",
+       "0.252",
+       "0.083",
+       "+0.169"
+      ],
+      [
+       "Periódico (Sentence Transformers)",
+       "12",
+       "0.286",
+       "0.083",
+       "+0.203"
+      ]
+     ],
+     "pie": "Separabilidad semántica de los documentos por variable de metadato, con regresión logística y validación cruzada de cinco particiones."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Con doce periódicos y la misma cuota para cada uno, la regresión acierta el periódico de una nota el 25.2% de las veces contra el 8.3% del azar, tres veces más. Para los pares de préstamo y equivalente, el resultado con el Word2Vec de este corpus es el siguiente:"
+    },
+    {
+     "tipo": "imagen",
+     "ruta": "figuras/p5_equivalente.png",
+     "ancho_cm": 16.5,
+     "pie": "Similitud coseno entre cada préstamo y su equivalente español y lugar del equivalente entre los vecinos del préstamo, con Word2Vec entrenado sobre el corpus."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Doce de los catorce pares medibles quedan arriba del percentil 99 de los pares al azar, cuya mediana es 0.167. Los que más se parecen son *app* con aplicación (0.720), *fans* con aficionados (0.698) y *show* con espectáculo (0.682). Como el lugar exacto del equivalente cambia con la semilla, se reporta por tramos: *app*, *ranking*, *show*, *fans*, *marketing* y *tour* tienen su equivalente entre sus 10 vecinos más cercanos; *fan*, *líder* y *podcast* entre los 10 y los 30; *smartphone* y *streaming* alrededor del lugar 70 a 80; *influencer* con famoso en el 160; y *look* y *software* más allá del 300. Los dos últimos son los casos en que el préstamo no significa lo mismo: *software* aparece en contextos de tecnología donde programa casi no se usa, y *look* en moda, donde imagen tiene otros sentidos. Con BETO el panorama cambia:"
+    },
+    {
+     "tipo": "imagen",
+     "ruta": "figuras/p5_bert.png",
+     "ancho_cm": 16.5,
+     "pie": "Préstamo frente a equivalente con vectores contextuales de BETO, y brecha entre la similitud dentro de una sección y entre secciones para préstamos y controles españoles."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Con BETO, *tour* con gira (0.942), *líder* con dirigente (0.924) y *fans* con aficionados (0.905) son los más cercanos, y *software* con programa sube al percentil 95.8, mientras que *streaming* con transmisión cae al percentil 58. Los dos modelos casi no coinciden: la correlación de Spearman entre sus cosenos es de apenas 0.15. La prueba de sustitución es la más reveladora: cuando se oculta el préstamo, BETO propone “aplicación” en el 60% de los contextos de *app* y “programa” en el 77.5% de los de *podcast*, pero propone “transmisión” solo en el 5% de los de *streaming* y nunca propone “famoso” para *influencer*; en su lugar sugiere cantante, joven o actriz. Por último, la brecha entre la similitud dentro de una sección y entre secciones es en promedio de 0.009 para los préstamos y de 0.019 para los controles españoles, con una excepción: *set*, con 0.102, porque en deportes es la manga de un partido de tenis y en tecnología un conjunto de cosas."
+    }
+   ]
+  },
+  {
+   "titulo": "Distribución de los préstamos frente a Lázaro",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Por último, estas son las medidas de distribución calculadas igual que en Lázaro, en bruto y con las dos correcciones:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Medida",
+      "Bruto",
+      "Corregido",
+      "Sin asimilados",
+      "Lázaro",
+      "Lázaro corr."
+     ],
+     "anchos": [
+      2.8,
+      1,
+      1.1,
+      1.2,
+      1,
+      1.1
+     ],
+     "filas": [
+      [
+       "Densidad por mil tokens de spaCy",
+       "1.83",
+       "1.00",
+       "0.72",
+       "2.02",
+       "1.76"
+      ],
+      [
+       "Densidad por mil palabras",
+       "2.16",
+       "1.18",
+       "0.84",
+       "",
+       ""
+      ],
+      [
+       "Top 10 lemas / apariciones",
+       "0.272",
+       "0.382",
+       "0.302",
+       "0.21",
+       ""
+      ],
+      [
+       "Top 100 lemas / apariciones",
+       "0.632",
+       "0.786",
+       "0.725",
+       "0.51",
+       ""
+      ],
+      [
+       "Hapax / tipos",
+       "0.734",
+       "0.523",
+       "0.545",
+       "0.587",
+       "0.536"
+      ],
+      [
+       "Pendiente de Zipf (rangos 10 a 5,000)",
+       "−0.949",
+       "−1.459",
+       "−1.406",
+       "−1.365",
+       ""
+      ],
+      [
+       "P de Baayen",
+       "0.139",
+       "0.040",
+       "0.054",
+       "0.020",
+       "0.012"
+      ],
+      [
+       "C de Herdan",
+       "0.824",
+       "0.708",
+       "0.728",
+       "0.767",
+       "0.738"
+      ],
+      [
+       "β de Heaps",
+       "0.838",
+       "0.733",
+       "0.761",
+       "0.655",
+       "0.611"
+      ],
+      [
+       "Tipos nuevos por mil tokens",
+       "0.347",
+       "0.076",
+       "0.071",
+       "0.069",
+       ""
+      ]
+     ],
+     "pie": "Medidas de distribución de los préstamos, comparables con las del Observatorio Lázaro."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "En bruto, la distribución del corpus mexicano tiene una cola de hapax demasiado larga (73.4% de los tipos) y una pendiente de Zipf de −0.949, más plana que la de Lázaro. Las dos cosas son efecto del ruido de los patrones, que aportan cientos de formas de una sola aparición que no son préstamos. Al corregir, la forma de la distribución se acerca mucho a la de Lázaro: 52.3% de hapax contra 53.6%, pendiente de −1.459 contra −1.365 y $C$ de Herdan de 0.708 contra 0.738. Lo que no se acerca es la concentración: los 100 lemas más frecuentes acumulan el 78.6% de las apariciones corregidas contra el 51% de Lázaro."
+    }
+   ]
+  }
+ ]
+}

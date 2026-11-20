@@ -1,0 +1,183 @@
+{
+ "titulo": "Conclusiones",
+ "bloques": [
+  {
+   "tipo": "parrafo",
+   "texto": "La hipótesis H1 se cumple solo en parte. Se esperaba una precisión cercana al 0.87 de Lázaro, suficiente para construir un conjunto de evaluación, y el detector alcanza 0.546 ponderada por tokens, con intervalo de 0.479 a 0.611, y 0.391 si los asimilados cuentan como error. El resultado se parte en dos según el mecanismo. La lista acierta entre 61% y 79% de las veces, así que sus aciertos, revisados a mano, sí sirven como base de un conjunto de evaluación. Los patrones ortográficos aciertan entre 12% y 33%, y por sí solos no sirven para eso, aunque son los únicos que encuentran préstamos nuevos como *nearshoring* o *smishing*."
+  },
+  {
+   "tipo": "parrafo",
+   "texto": "La hipótesis H2 sí se cumple, y con margen. Pide una razón de al menos dos a uno entre las secciones de alta y baja expectativa, y la razón es de 4.63 en bruto, con intervalo *bootstrap* de 4.22 a 5.06 y un $G^2$ de 5,600.6; 6.0 ya corregida por precisión y 5.3 sin asimilados. El modelo de Lázaro, que no comparte nada con el detector, da una razón de 5.71 en una muestra de 60,000 oraciones. Es decir, la hipótesis se sostiene con cualquiera de los tres criterios. Esto se debe a que el préstamo llega con el tema: tecnología, espectáculos y deportes tienen vocabulario propio en inglés, y nacional, estados y sociedad casi no."
+  },
+  {
+   "tipo": "parrafo",
+   "texto": "La comparación con la prensa española tiene una respuesta más clara de lo que se esperaba. Con el mismo instrumento, el modelo de Lázaro marca 1.00 préstamos por mil tokens en la prensa mexicana y 2.02 en la española, y la diferencia se repite en cada sección comparable, entre 0.41 y 0.66 veces el valor español. Es decir, la prensa mexicana usa alrededor de la mitad de anglicismos no asimilados que la española, con la reserva de que el modelo está entrenado con prensa de España."
+  },
+  {
+   "tipo": "parrafo",
+   "texto": "De las tres subhipótesis de H1, dos se sostienen y una se cae. El resultado de cada hipótesis es el siguiente:"
+  },
+  {
+   "tipo": "tabla",
+   "encabezados": [
+    "Hipótesis",
+    "Resultado",
+    "Dato"
+   ],
+   "anchos": [
+    2.6,
+    1.3,
+    4.4
+   ],
+   "alineacion": "izquierda",
+   "filas": [
+    [
+     "H1: los préstamos son identificables con un detector de precisión cercana a 0.87",
+     "Parcial",
+     "0.546 por tokens contra 0.87 de Lázaro; lista 0.61 a 0.79, patrones 0.12 a 0.33"
+    ],
+    [
+     "H1a: firma morfológica propia",
+     "Se cumple en parte",
+     "PROPN 2.09 veces más que el resto; el lema idéntico no distingue (1.10×)"
+    ],
+    [
+     "H1b: integración sintáctica igual a la de un sustantivo español",
+     "Se refuta",
+     "Determinante 49.0% contra 56.1%; adjetivo 19.1% contra 24.8%"
+    ],
+    [
+     "H1c: el préstamo está cerca de su equivalente",
+     "Se cumple",
+     "12 de 14 pares sobre el percentil 99 del azar; fallan *look* y *software*"
+    ],
+    [
+     "H2: densidad al menos dos veces mayor en alta expectativa",
+     "Se cumple",
+     "4.63× en bruto, 6.0× corregida, 5.3× sin asimilados y 5.71× según pylazaro"
+    ]
+   ],
+   "pie": "Resultado de cada hipótesis del proyecto."
+  },
+  {
+   "tipo": "parrafo",
+   "texto": "H1b merece una explicación, porque es la única que se refuta. Con 11,880 apariciones la diferencia entre préstamos y sustantivos de control es significativa y va siempre hacia el mismo lado: el préstamo lleva menos determinante, menos adjetivo y aparece menos como objeto. No es que el préstamo no se integre, porque casi la mitad lleva artículo y concuerda en género y número, sino que se integra un poco menos que una palabra española. Es lo que se espera de una palabra que todavía está entrando al idioma."
+  }
+ ],
+ "subsecciones": [
+  {
+   "titulo": "¿Se identifican los anglicismos de forma certera?",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "La respuesta corta es que el detector acierta la mitad de las veces. La larga depende de lo que aporta cada análisis a la identificación. La Limpieza del corpus construye el filtro que más trabaja, el de nombres propios, que descarta el 56.2% de los candidatos en bruto y aun así deja pasar el error más común de la auditoría. La Estadística del lenguaje es la que detecta y la que mide: ahí está toda la precisión de 0.546. El Análisis morfosintáctico y el sintáctico no identifican préstamos, pero explican por qué el detector falla: la señal PROPN capta sobre todo nombres propios, y por eso se invierte entre grupos, y el control de las relaciones `flat` y `appos` muestra cuántos aciertos son en realidad pedazos de un nombre compuesto. El Análisis semántico tampoco detecta, pero confirma con BETO que los préstamos frecuentes tienen un equivalente español que el modelo reconoce, como aplicación para *app*, y que otros como *influencer* o *streaming* no lo tienen."
+    }
+   ]
+  },
+  {
+   "titulo": "Cumplimiento de los objetivos",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Retomando los seis objetivos específicos, el balance es el siguiente:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Objetivo específico",
+      "¿Se cumple?",
+      "Evidencia"
+     ],
+     "anchos": [
+      2.8,
+      1.2,
+      4.6
+     ],
+     "alineacion": "izquierda",
+     "filas": [
+      [
+       "1. Recolectar un corpus por medios automáticos respetando las condiciones de cada sitio",
+       "Sí",
+       "12,000 notas de 12 periódicos en tres meses, con cuotas iguales; cinco medios quedan fuera por su robots.txt o por bloqueos"
+      ],
+      [
+       "2. Limpiar y normalizar conservando la evidencia ortográfica",
+       "Sí",
+       "La normalización quita el 0.88% de los caracteres sin descartar ninguna nota y conserva mayúsculas y tildes, que son la base de dos filtros del detector"
+      ],
+      [
+       "3. Elaborar un detector por reglas y medir el efecto de cada filtro",
+       "Sí",
+       "Lista de 1,052 formas y 11 patrones; de 41,463 candidatos, los filtros dejan 12,526, y el de nombres propios descarta por sí solo el 56.2%"
+      ],
+      [
+       "4. Describir el corpus estadísticamente y contrastar la densidad entre secciones",
+       "Sí",
+       "Zipf −1.060, Heaps 0.491; densidad de 2.16 por mil palabras y razón de 4.63 entre grupos"
+      ],
+      [
+       "5. Determinar si los préstamos tienen firma morfológica y sintáctica propia",
+       "En parte",
+       "La morfológica sí, con PROPN 2.09×; la sintáctica existe pero es pequeña y va contra lo esperado"
+      ],
+      [
+       "6. Evaluar la separación semántica y la cercanía préstamo-equivalente",
+       "Sí",
+       "Sección +0.497, grupo +0.381 y periódico +0.169 sobre el azar; 12 de 14 pares cerca de su equivalente"
+      ]
+     ],
+     "pie": "Cumplimiento de los objetivos específicos del proyecto."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "El objetivo general, construir el corpus y caracterizar los préstamos en los cuatro niveles para sentar la base de un detector, también se cumple. El proyecto deja un corpus balanceado de 12,000 notas, 300 aciertos validados a mano, 2,000 oraciones al azar comparadas con pylazaro, 60,000 oraciones procesadas con el modelo de Lázaro y una tipología de errores que coincide con la de Lázaro. Eso es, hasta donde se sabe, el primer material de evaluación de anglicismos para la prensa mexicana."
+    }
+   ]
+  },
+  {
+   "titulo": "Reflexión personal",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Este proyecto tuvo más desafíos de los que esperaba al empezar, y casi ninguno era de lingüística. El primero fue conseguir el corpus. Cinco de los periódicos que tenía pensados quedaron fuera: El Universal prohíbe a los robots en su robots.txt, La Jornada y Sin Embargo tienen una verificación que solo pasa un navegador, y El Sol de México y La Prensa me devolvían error en todas las peticiones. Tuve que buscar reemplazos y, además, traducir las secciones de doce sitios distintos a ocho secciones comunes, sabiendo que TV Azteca ni siquiera tiene negocios. Después vinieron los problemas del entorno: un archivo pickle que dejó de abrir, un pip que se rompió y que tuve que reparar con un script, y pylazaro, que exige versiones de torch y transformers que chocan con las de BETO y me obligó a mantener un segundo entorno virtual."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Otros desafíos fueron más sutiles, y fueron los que más me enseñaron. Word2Vec daba resultados distintos en cada corrida con cuatro hilos, y el lugar de *podcast* brincaba de 20 a 75 hasta que lo entrené con uno solo. En `es_core_news_md`, *marketing* y mercadotecnia compartían el mismo vector y daban un coseno de 1.000, un resultado perfecto que en realidad no medía nada. Durante la validación, Excel convirtió en `#NAME?` seis oraciones que empezaban con guion. Y anotar a mano 300 oraciones me obligó a decidir qué hacer con *chat*, *rock* o *software*, que para mí ya son palabras del español porque no tienen una traducción directa; de ahí salió la etiqueta de asimilado. A eso se suma el tiempo de cómputo: etiquetar y analizar 6.8 millones de tokens tarda unos seis minutos cada vez, y el modelo de Lázaro procesa apenas unas 16 oraciones por segundo, así que cada corrida había que planearla."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Con todo eso, estoy satisfecho con los resultados. No son los mejores posibles: la precisión del detector, de 0.546, queda lejos del 0.87 de Lázaro, y la auditoría me hizo ver que casi la mitad de lo que contaba era ruido. Pero el proyecto resuelve varias de las hipótesis y de las preguntas que me planteé. H2 se confirma con margen bajo los tres criterios, y lo que más me sorprendió es que corregir el ruido la hizo más fuerte y no más débil. La tipología de errores que construí a mano coincide casi punto por punto con lo que marca el modelo de Lázaro, y la forma de la distribución corregida se parece mucho a la de su base de datos, lo cual me dice que el método, con todas sus limitaciones, mide lo que tiene que medir. Lo que más me convenció fue correr el modelo de Lázaro sobre 60,000 oraciones: su densidad global, 1.18 por mil palabras, es la misma que da mi detector corregido, y ordena a los periódicos casi igual. Y queda un material que no existía: el primer conjunto de evaluación de anglicismos para la prensa mexicana."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "También me quedó claro el límite de las reglas. La lista funciona casi tan bien como el modelo de Lázaro con los préstamos que ya conoce, pero frente a un BiLSTM-CRF entrenado sobre un corpus anotado de 372,701 tokens, la diferencia en exhaustividad y en manejo de nombres propios es enorme. Un detector por reglas sirve para empezar y para entender el fenómeno, que es lo que hice en el semestre; para un observatorio hace falta un modelo que vea el contexto."
+    }
+   ]
+  },
+  {
+   "titulo": "Mejoras y trabajo futuro",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "La mejora con más efecto sería un filtro de nombres propios con reconocimiento de entidades, porque los nombres propios son 110 de los 300 aciertos de la muestra. Si se quitaran todos, la precisión en bruto pasaría de 139 / 300 = 0.463 a 139 / (300 − 110) = 139 / 190 = 0.732, ya por encima del 0.68 de Lázaro. Ningún filtro es perfecto, así que la cifra real quedaría por debajo, pero da una idea del margen. Además de eso, conviene hacer estos cambios:"
+    },
+    {
+     "tipo": "lista",
+     "numerada": true,
+     "items": [
+      "Recolectar el HTML con sus marcas de cursiva y comillas, que son la señal que usa el propio periodista para marcar un extranjerismo.",
+      "Agregar a la lista préstamos de varias palabras como *prime time*, *power bank*, *kill switch*, *flag football* o *carry trade*, que pylazaro encuentra y el detector no.",
+      "Decidir la asimilación con el Diccionario del español de México y no solo con un criterio propio, para tener una frontera propia de la variedad mexicana.",
+      "Anotar a mano las 2,000 oraciones al azar ya extraídas, para medir la exhaustividad directamente y no a través de pylazaro.",
+      "Combinar la lista con pylazaro, ya que coinciden en el 83% de los casos y cada uno encuentra préstamos que el otro no ve."
+     ]
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Con esos cambios, el siguiente paso sería un observatorio mexicano parecido a Lázaro. La escala importa: con 890 notas al día, como Lázaro, en un año serían 890 × 365 = 324,850 notas, y con la precisión actual casi la mitad de lo que guardara la base de datos sería ruido. Por eso la base no puede ser solo el detector de este proyecto, pero sí puede usar lo que deja: el corpus, la muestra validada y la tipología de errores. Con eso se podría confirmar con anotación humana lo que sugiere la muestra de 60,000 oraciones: que la prensa mexicana usa alrededor de la mitad de anglicismos no asimilados que la española."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,301 @@
+﻿id_muestra,estrato,origen,razon,forma,token,frec_forma,medio,seccion,grupo,doc_id,pistas,etiqueta_sugerida,etiqueta_claude,nota,etiqueta_arturo,peso_tokens,peso_tipos,inicio_en_oracion
+P000,unico,lista,lista,'hat,'hat,1,aristegui,deportes,alta,f7241a4d941cc9f7,,TP,TP,hat trick; parte de un prestamo multipalabra,,2.938775510204082,2.938775510204082,174
+P001,unico,patron,patron:digrafo sh,kikosho,Kikosho,1,sdpnoticias,tecnologia,alta,c41c771a82246c60,mayuscula_interior,nombre_propio,nombre_propio,nombre de tecnica del videojuego,,34.10204081632653,34.10204081632653,56
+P002,medio,lista,lista,shock,shock,28,tvazteca,espectaculos,alta,884970344ceaa387,,TP,TP,,,90.59183673469387,2.7755102040816326,54
+P003,alto,lista,lista,fans,fans,522,larazon,espectaculos,alta,4f361e943abf4ebf,,TP,TP,DLE? posible asimilado en redonda (criterio COALAS: no contaria),,126.75,0.5,80
+P004,unico,lista,lista,gays,gays,1,aristegui,internacional,baja,c773429640bafade,,TP,TP,DLE? posible asimilado en redonda (criterio COALAS: no contaria),asimilado,2.938775510204082,2.938775510204082,263
+P005,unico,lista,lista,trick',trick',1,aristegui,deportes,alta,f7241a4d941cc9f7,,TP,TP,hat trick; parte de un prestamo multipalabra,,2.938775510204082,2.938775510204082,179
+P006,medio,patron,patron:terminacion -ing,antidoping,Antidoping,12,proceso,espectaculos,alta,c8b5360e66ea37a1,mayuscula_interior,nombre_propio,nombre_propio,banda,,23.25925925925926,1.0,100
+P007,bajo,patron,patron:digrafo sh,eshop,eShop,3,excelsior,tecnologia,alta,f0ec5e7df08e985e,,TP,nombre_propio,Nintendo eShop,,22.714285714285715,6.714285714285714,40
+P008,alto,lista,lista,influencer,influencer,446,milenio,sociedad,baja,6a12002754a69f33,,TP,TP,,,126.75,0.5,17
+P009,medio,patron,patron:doble s final,across,Across,24,sdpnoticias,espectaculos,alta,5b4ad5877472d736,,TP,nombre_propio,titulo de obra,nombre_propio,23.25925925925926,1.0,168
+P010,unico,lista,lista,snack,Snack,1,heraldo,internacional,baja,9c1e9fd9ac75015f,mayuscula_interior,nombre_propio,nombre_propio,empresa,,2.938775510204082,2.938775510204082,122
+P011,bajo,lista,lista,bogeys,bogeys,5,cronica,deportes,alta,c7b688762001bf78,,TP,TP,,,20.040816326530614,4.183673469387755,194
+P012,unico,lista,lista,ceos,Ceos,1,aristegui,espectaculos,alta,d22fabf51177e730,mayuscula_interior,nombre_propio,nombre_propio,Simonides de Ceos,,2.938775510204082,2.938775510204082,147
+P013,bajo,lista,lista,fairways,fairways,2,cronica,deportes,alta,ec8a1d55174e79a2,,TP,TP,,,20.040816326530614,4.183673469387755,31
+P014,medio,patron,patron:w inicial,with,with,92,tvazteca,nacional,baja,8f29bcfe5a66d618,contexto_ingles,cambio_codigo,cambio_codigo,tuit en ingles,,23.25925925925926,1.0,79
+P015,unico,lista,lista,country',Country',1,cronica,espectaculos,alta,556b0b9ea5d34117,mayuscula_interior,nombre_propio,TP,genero dentro de un apodo,TP,2.938775510204082,2.938775510204082,49
+P016,unico,patron,patron:terminacion -ing,offloading,Offloading,1,publimetro,nacional,baja,ddac692f8b1256dc,mayuscula_interior,nombre_propio,cambio_codigo,desarrollo en ingles de la sigla FPSO,TP,34.10204081632653,34.10204081632653,146
+P017,unico,lista,lista,coaches,coaches,1,excelsior,deportes,alta,8cb94363db94e291,,TP,TP,,,2.938775510204082,2.938775510204082,40
+P018,medio,lista,lista,chat,chat,83,proceso,tecnologia,alta,6ad159d99e2bfd23,,TP,TP,DLE? posible asimilado en redonda (criterio COALAS: no contaria),asimilado,90.59183673469387,2.7755102040816326,72
+P019,medio,lista,lista,sets,sets,25,24horas,deportes,alta,b772a00992f3b143,,TP,TP,DLE? posible asimilado en redonda (criterio COALAS: no contaria),asimilado,90.59183673469387,2.7755102040816326,161
+P020,bajo,patron,patron:digrafo sh,crush,crush,2,milenio,espectaculos,alta,c6ad3d68d4a097b4,entre_comillas,TP,TP,,,22.714285714285715,6.714285714285714,39
+P021,bajo,patron,patron:w inicial,word,Word,9,sdpnoticias,tecnologia,alta,45234bfee0f04719,mayuscula_interior,nombre_propio,nombre_propio,Microsoft Word,,22.714285714285715,6.714285714285714,195
+P022,unico,lista,lista,'gamers','gamers',1,cronica,tecnologia,alta,471779d0f64f2f06,,TP,TP,,,2.938775510204082,2.938775510204082,117
+P023,unico,lista,lista,tribute,Tribute,1,sdpnoticias,espectaculos,alta,5ecd41d86c9eeefc,mayuscula_interior;contexto_ingles,cambio_codigo,nombre_propio,titulo de obra,nombre_propio,2.938775510204082,2.938775510204082,728
+P024,bajo,patron,patron:terminacion -ing,smishing,smishing,2,larazon,negocios,alta,ca01173e55f49e01,,TP,TP,,,22.714285714285715,6.714285714285714,232
+P025,bajo,lista,lista,outs,outs,7,milenio,deportes,alta,8f9d238d7ed10ff5,,TP,TP,,,20.040816326530614,4.183673469387755,143
+P026,unico,patron,patron:digrafo sh,shirel,Shirel,1,aristegui,nacional,baja,947bbcf0a49a88da,mayuscula_interior,nombre_propio,nombre_propio,persona,,34.10204081632653,34.10204081632653,25
+P027,unico,patron,patron:digrafo sh,dashiell,Dashiell,1,aristegui,espectaculos,alta,999328977dc62b24,mayuscula_interior,nombre_propio,nombre_propio,Dashiell Hammett,,34.10204081632653,34.10204081632653,73
+P028,medio,lista,lista,after,after,25,aristegui,deportes,alta,8045c0e0d0158e1e,contexto_ingles,cambio_codigo,cambio_codigo,texto en ingles,,90.59183673469387,2.7755102040816326,131
+P029,unico,lista,lista,'ranking','ranking',1,aristegui,deportes,alta,8414ebf0e1924e06,,TP,TP,,,2.938775510204082,2.938775510204082,97
+P030,alto,lista,lista,show,Show,443,excelsior,estados,baja,e9db33a53e8f64a9,mayuscula_interior,nombre_propio,nombre_propio,nombre del evento,,126.75,0.5,67
+P031,medio,lista,lista,full,Full,28,aristegui,deportes,alta,194154614e8db851,mayuscula_interior,nombre_propio,nombre_propio,Full Play,,90.59183673469387,2.7755102040816326,63
+P032,bajo,lista,lista,rating,rating,6,publimetro,espectaculos,alta,8d1c5261ca13d9cd,,TP,TP,,,20.040816326530614,4.183673469387755,16
+P033,alto,lista,lista,ring,ring,187,heraldo,deportes,alta,f9f205dd5153340a,,TP,TP,DLE? posible asimilado en redonda (criterio COALAS: no contaria),,126.75,0.5,82
+P034,unico,lista,lista,username,username,1,tvazteca,tecnologia,alta,01a09c3124eb2038,,TP,TP,,,2.938775510204082,2.938775510204082,93
+P035,bajo,patron,patron:w inicial,want,want,3,aristegui,internacional,baja,fa602d7e17dfb827,contexto_ingles,cambio_codigo,cambio_codigo,cita en ingles,,22.714285714285715,6.714285714285714,3
+P036,alto,lista,lista,streaming,streaming,214,tvazteca,espectaculos,alta,ab056c6f28ee7454,,TP,TP,,,126.75,0.5,347
+P037,bajo,patron,patron:terminacion -ing,during,during,8,cronica,espectaculos,alta,369835cd2958bd12,contexto_ingles,cambio_codigo,cambio_codigo,cita en ingles,,22.714285714285715,6.714285714285714,56
+P038,bajo,lista,lista,laptops,laptops,10,proceso,espectaculos,alta,2e4c4023c51cf6e9,,TP,TP,,,20.040816326530614,4.183673469387755,241
+P039,bajo,lista,lista,celebrity,Celebrity,6,elfinanciero,espectaculos,alta,8aad012511ea7643,mayuscula_interior,nombre_propio,nombre_propio,MasterChef Celebrity,,20.040816326530614,4.183673469387755,47
+P040,bajo,patron,patron:consonante doble tt,kilowatt,kilowatt,3,elfinanciero,negocios,alta,431bcc777daa2cee,fragmento,fragmento,TP,kilowatt; forma espanola kilovatio,,22.714285714285715,6.714285714285714,59
+P041,bajo,lista,lista,videoclips,videoclips,3,cronica,espectaculos,alta,36d3d2b19b1743e4,,TP,TP,DLE? posible asimilado en redonda (criterio COALAS: no contaria),,20.040816326530614,4.183673469387755,271
+P042,unico,patron,patron:digrafo ck,resnick,Resnick,1,heraldo,internacional,baja,9cecb6082d7515de,mayuscula_interior,nombre_propio,nombre_propio,persona,,34.10204081632653,34.10204081632653,54
+P043,bajo,lista,lista,standards,standards,3,cronica,internacional,baja,8b677757861ce2aa,contexto_ingles,cambio_codigo,cambio_codigo,cita en ingles,,20.040816326530614,4.183673469387755,25
+P044,bajo,patron,patron:w inicial,within,Within,2,excelsior,sociedad,baja,06aa71498ee45450,mayuscula_interior,nombre_propio,nombre_propio,organizacion,,22.714285714285715,6.714285714285714,12
+P045,bajo,lista,lista,feed,feed,9,milenio,tecnologia,alta,efe3cf1ad31461c5,,TP,TP,,,20.040816326530614,4.183673469387755,158
+P046,unico,lista,lista,startups,STARTUPS,1,larazon,tecnologia,alta,af85c0c7f90058f6,mayuscula_interior;todo_mayusculas,nombre_propio,TP,sustantivo comun en mayusculas de formato,TP,2.938775510204082,2.938775510204082,15
+P047,unico,lista,lista,off',off',1,aristegui,deportes,alta,0a40ffedfe690aa3,fragmento,fragmento,frontera,kick-off,,2.938775510204082,2.938775510204082,176
+P048,bajo,patron,patron:terminacion -ing,aquaplaning,aquaplaning,2,elfinanciero,deportes,alta,ff1dac315f6a26ce,,TP,TP,,,22.714285714285715,6.714285714285714,42
+P049,unico,lista,lista,trolls,trolls,1,tvazteca,nacional,baja,505231fdecd8d5dc,entre_comillas,TP,TP,,,2.938775510204082,2.938775510204082,54
+P050,medio,patron,patron:terminacion -ing,fracking,fracking,20,proceso,nacional,baja,cef9ee2b376dd172,,TP,TP,,,23.25925925925926,1.0,16
+P051,medio,lista,lista,demo,demo,12,proceso,espectaculos,alta,3ab77e45cf63e871,fragmento,fragmento,adaptado,demo en DLE; ademas juego-demo,,90.59183673469387,2.7755102040816326,37
+P052,unico,lista,lista,musicals,Musicals,1,milenio,espectaculos,alta,94629d050f1807ff,mayuscula_interior,nombre_propio,nombre_propio,titulo de obra,,2.938775510204082,2.938775510204082,33
+P053,bajo,lista,lista,'meme','meme',2,aristegui,deportes,alta,db9ba38b7f213d41,,TP,TP,,asimilado,20.040816326530614,4.183673469387755,88
+P054,unico,patron,patron:vocal doble oo,klipvoor,Klipvoor,1,excelsior,nacional,baja,13765916df6b8ad5,mayuscula_interior,nombre_propio,nombre_propio,lugar,,34.10204081632653,34.10204081632653,133
+P055,unico,patron,patron:terminacion -ing,axifyclipping,axifyclipping,1,tvazteca,nacional,baja,e12b82c511b658de,fragmento,fragmento,fragmento,usuario de X,nombre_propio,34.10204081632653,34.10204081632653,107
+P056,bajo,patron,patron:digrafo ck,rickettsiosis,rickettsiosis,6,proceso,tecnologia,alta,ee4e8d2bf4b65233,,TP,palabra_espanola,termino medico espanol,palabra_espanola,22.714285714285715,6.714285714285714,124
+P057,bajo,patron,patron:w inicial,well,Well,6,24horas,nacional,baja,624ed62c72cc3417,fragmento;mayuscula_interior;contexto_ingles,fragmento,nombre_propio,titulo de obra,nombre_propio,22.714285714285715,6.714285714285714,267
+P058,medio,patron,patron:digrafo sh,cashback,cashback,16,publimetro,nacional,baja,107f5f55517f2124,,TP,TP,,,23.25925925925926,1.0,24
+P059,alto,lista,lista,ring,Ring,187,cronica,tecnologia,alta,6f5243a3cce5979d,mayuscula_interior,nombre_propio,nombre_propio,marca Ring,,126.75,0.5,163
+P060,unico,lista,lista,'home,'home,1,tvazteca,nacional,baja,268d3854c3c5b68a,,TP,TP,home office; parte de un prestamo multipalabra,,2.938775510204082,2.938775510204082,116
+P061,bajo,lista,lista,covers,covers,5,tvazteca,tecnologia,alta,afea111d56ceb075,contexto_ingles,cambio_codigo,cambio_codigo,texto promocional en ingles,,20.040816326530614,4.183673469387755,158
+P062,alto,lista,lista,streaming,streaming,214,milenio,tecnologia,alta,06917864b1320f8c,contexto_ingles,cambio_codigo,cambio_codigo,tuit en ingles,,126.75,0.5,238
+P063,medio,patron,patron:terminacion -ing,boxing,Boxing,13,excelsior,deportes,alta,b65364bd455ad9ba,mayuscula_interior,nombre_propio,nombre_propio,Supernova Boxing,,23.25925925925926,1.0,44
+P064,medio,lista,lista,hardware,hardware,44,milenio,tecnologia,alta,990c9e741bde26f1,,TP,TP,,asimilado,90.59183673469387,2.7755102040816326,165
+P065,bajo,lista,lista,board,Board,7,aristegui,deportes,alta,b0c86be25e90e81b,mayuscula_interior,nombre_propio,nombre_propio,International Football Association Board,,20.040816326530614,4.183673469387755,432
+P066,alto,lista,lista,rock,rock,282,excelsior,espectaculos,alta,65a2f7c3014b0085,,TP,TP,DLE? posible asimilado en redonda (criterio COALAS: no contaria),asimilado,126.75,0.5,58
+P067,unico,patron,patron:terminacion -ing,scraping,scraping,1,proceso,espectaculos,alta,67cfa9ebea590118,,TP,TP,data scraping; parte de un prestamo multipalabra,,34.10204081632653,34.10204081632653,47
+P068,bajo,lista,lista,overol,overol,3,tvazteca,nacional,baja,b865b568ea8a1d2e,,TP,adaptado,overol < overall,adaptado,20.040816326530614,4.183673469387755,99
+P069,medio,patron,patron:terminacion -ing,karting,karting,12,publimetro,deportes,alta,c1d94d3c7cc08728,,TP,TP,,,23.25925925925926,1.0,3
+P070,bajo,patron,patron:vocal doble oo,loop,Loop,8,24horas,espectaculos,alta,a07a4382bb039ea1,mayuscula_interior,nombre_propio,nombre_propio,nombre de gira,,22.714285714285715,6.714285714285714,106
+P071,medio,lista,lista,trend,trend,29,tvazteca,tecnologia,alta,4b8611e202ce33a3,,TP,TP,,,90.59183673469387,2.7755102040816326,26
+P072,unico,lista,lista,trainers,trainers,1,proceso,internacional,baja,1632bf492b8383b2,,TP,nombre_propio,nombre de programa,,2.938775510204082,2.938775510204082,84
+P073,medio,patron,patron:digrafo ck,stickers,stickers,23,heraldo,tecnologia,alta,bb1dc9c7d088332d,,TP,TP,,,23.25925925925926,1.0,27
+P074,medio,lista,lista,bugs,bugs,13,sdpnoticias,tecnologia,alta,c40670a9e80bdf68,,TP,TP,,,90.59183673469387,2.7755102040816326,107
+P075,unico,patron,patron:digrafo sh,shav,SHAV,1,heraldo,internacional,baja,83ff54a42877e2ff,mayuscula_interior;todo_mayusculas,nombre_propio,nombre_propio,sigla,,34.10204081632653,34.10204081632653,130
+P076,bajo,patron,patron:terminacion -ing,ching,Ching,4,proceso,tecnologia,alta,63cd827b02e0f239,fragmento;mayuscula_interior,fragmento,nombre_propio,Ching-Lung Cheung,nombre_propio,22.714285714285715,6.714285714285714,51
+P077,bajo,patron,patron:terminacion -ing,upcoming,upcoming,2,aristegui,internacional,baja,df506e2e82843ca5,contexto_ingles,cambio_codigo,cambio_codigo,cita en ingles,,22.714285714285715,6.714285714285714,149
+P078,bajo,lista,lista,default,default,6,proceso,estados,baja,d48fa7e7343bdae8,fragmento,fragmento,fragmento,URL,,20.040816326530614,4.183673469387755,169
+P079,unico,patron,patron:digrafo sh,kosher,kosher,1,aristegui,espectaculos,alta,6011b07fc72923de,,TP,TP,sal kosher,,34.10204081632653,34.10204081632653,201
+P080,medio,lista,lista,look,Look,54,tvazteca,tecnologia,alta,4893304f702f4483,mayuscula_interior,nombre_propio,nombre_propio,titulo de evento,,90.59183673469387,2.7755102040816326,109
+P081,medio,lista,lista,streamer,streamer,50,excelsior,deportes,alta,8e6fca5c293810fa,,TP,TP,,,90.59183673469387,2.7755102040816326,222
+P082,alto,lista,lista,set,set,109,excelsior,espectaculos,alta,88f344bc20d5681f,,TP,TP,DLE? posible asimilado en redonda (criterio COALAS: no contaria),asimilado,126.75,0.5,34
+P083,bajo,patron,patron:digrafo sh,shown,shown,2,cronica,internacional,baja,8b677757861ce2aa,contexto_ingles,cambio_codigo,cambio_codigo,cita en ingles,,22.714285714285715,6.714285714285714,30
+P084,bajo,patron,patron:digrafo ck,cka,cka,2,excelsior,espectaculos,alta,1960e8b69668e938,,TP,fragmento,tokenizacion parte Łęcka (la ę no entra en RE_TOKEN),nombre_propio,22.714285714285715,6.714285714285714,50
+P085,bajo,patron,patron:terminacion -ing,being,being,6,milenio,tecnologia,alta,85f44da3189dabf5,fragmento,fragmento,fragmento,URL,,22.714285714285715,6.714285714285714,111
+P086,bajo,patron,patron:digrafo ck,quick,Quick,3,heraldo,deportes,alta,5c3a672ddd22f8f3,entre_comillas,TP,nombre_propio,apodo,nombre_propio,22.714285714285715,6.714285714285714,283
+P087,bajo,lista,lista,drag,drag,7,elfinanciero,espectaculos,alta,0fee2596436d8fa4,,TP,TP,,,20.040816326530614,4.183673469387755,57
+P088,alto,lista,lista,software,software,145,excelsior,deportes,alta,95d34c04f1d6af2a,,TP,TP,,asimilado,126.75,0.5,87
+P089,alto,lista,lista,pop,pop,299,sdpnoticias,espectaculos,alta,e660817da5b45e0a,,TP,TP,DLE? posible asimilado en redonda (criterio COALAS: no contaria),asimilado,126.75,0.5,166
+P090,medio,patron,patron:digrafo ck,paddock,Paddock,23,elfinanciero,deportes,alta,26fa2bd77c1550ea,mayuscula_interior,nombre_propio,nombre_propio,Paddock Club,,23.25925925925926,1.0,123
+P091,bajo,patron,patron:w inicial,went,went,3,sdpnoticias,tecnologia,alta,5ee069b4eb0c7302,,TP,cambio_codigo,mensaje de error citado en ingles,cambio_codigo,22.714285714285715,6.714285714285714,112
+P092,bajo,lista,lista,outfits,outfits,5,heraldo,espectaculos,alta,4a7d63e42f73ac23,,TP,TP,,,20.040816326530614,4.183673469387755,169
+P093,unico,lista,lista,'show','show',1,elfinanciero,nacional,baja,b5c8540655790279,,TP,TP,,,2.938775510204082,2.938775510204082,20
+P094,bajo,lista,lista,jeans,Jeans,5,cronica,negocios,alta,2922287d8e793b25,mayuscula_interior,nombre_propio,nombre_propio,Cimarron Jeans,,20.040816326530614,4.183673469387755,35
+P095,alto,lista,lista,show,Show,443,larazon,deportes,alta,13142925c1f67919,mayuscula_interior,nombre_propio,TP,show run como sustantivo comun; parte de un prestamo multipalabra,TP,126.75,0.5,11
+P096,medio,patron,patron:vocal doble oo,good,Good,23,publimetro,espectaculos,alta,56500cb30fe7556b,mayuscula_interior,nombre_propio,nombre_propio,titulo de obra,nombre_propio,23.25925925925926,1.0,45
+P097,medio,lista,lista,punk,punk,53,sdpnoticias,espectaculos,alta,048ffaaad4da33ba,fragmento,fragmento,frontera,pop-punk,frontera,90.59183673469387,2.7755102040816326,152
+P098,unico,patron,patron:digrafo sh,kaushamni,Kaushamni,1,cronica,internacional,baja,ea042fa98cc79d8a,mayuscula_interior,nombre_propio,nombre_propio,lugar,,34.10204081632653,34.10204081632653,159
+P099,bajo,lista,lista,spoiler,Spoiler,5,tvazteca,tecnologia,alta,2f752b65e58708d5,mayuscula_interior,nombre_propio,TP,lista de palabras clave,TP,20.040816326530614,4.183673469387755,324
+P100,unico,lista,lista,punks,punks,1,milenio,espectaculos,alta,c690776cb8ebb7c8,,TP,TP,DLE? posible asimilado en redonda (criterio COALAS: no contaria),asimilado,2.938775510204082,2.938775510204082,48
+P101,bajo,lista,lista,merchandising,merchandising,4,excelsior,deportes,alta,d0c6efa9ab9bdfbb,,TP,TP,,,20.040816326530614,4.183673469387755,153
+P102,bajo,lista,lista,holding,Holding,4,elfinanciero,espectaculos,alta,d00255ac0dd3e5cb,mayuscula_interior,nombre_propio,nombre_propio,Ueno Holding,,20.040816326530614,4.183673469387755,58
+P103,medio,patron,patron:digrafo ck,pick,pick,30,proceso,nacional,baja,5862c1259c440a35,fragmento,fragmento,frontera,pick-up,frontera,23.25925925925926,1.0,43
+P104,unico,patron,patron:w final,brumlow,Brumlow,1,cronica,deportes,alta,187bf8f8d46767d3,mayuscula_interior,nombre_propio,nombre_propio,persona,,34.10204081632653,34.10204081632653,181
+P105,unico,lista,lista,broker,Broker,1,larazon,estados,baja,743644d899a61816,mayuscula_interior,nombre_propio,nombre_propio,Broker Mexico,,2.938775510204082,2.938775510204082,173
+P106,medio,lista,lista,rally,Rally,32,larazon,deportes,alta,59725c8fd39162b3,mayuscula_interior,nombre_propio,nombre_propio,Rally Dakar,,90.59183673469387,2.7755102040816326,73
+P107,alto,lista,lista,set,set,109,cronica,espectaculos,alta,fa1c351ca359ad43,,TP,TP,DLE? posible asimilado en redonda (criterio COALAS: no contaria),asimilado,126.75,0.5,88
+P108,medio,patron,patron:w inicial,wave,wave,15,cronica,espectaculos,alta,0790f6b606637ee3,,TP,TP,dark wave; parte de un prestamo multipalabra,,23.25925925925926,1.0,44
+P109,bajo,patron,patron:digrafo sh,ship,ship,2,publimetro,espectaculos,alta,372db1dd0101dd24,,TP,TP,,,22.714285714285715,6.714285714285714,48
+P110,medio,lista,lista,hackers,hackers,20,heraldo,tecnologia,alta,59c9990f7d9492f3,,TP,TP,,,90.59183673469387,2.7755102040816326,361
+P111,unico,patron,patron:consonante doble tt,burdett,Burdett,1,sdpnoticias,estados,baja,532d718da997a8d8,mayuscula_interior,nombre_propio,nombre_propio,persona,,34.10204081632653,34.10204081632653,177
+P112,bajo,patron,patron:w inicial,woodbine,Woodbine,2,elfinanciero,espectaculos,alta,75826fe8f617d688,,TP,nombre_propio,persona,nombre_propio,22.714285714285715,6.714285714285714,0
+P113,unico,lista,lista,bunkers,Bunkers,1,heraldo,espectaculos,alta,6c6b62b8b9a745a3,mayuscula_interior,nombre_propio,nombre_propio,Los Bunkers,,2.938775510204082,2.938775510204082,68
+P114,unico,lista,lista,setter,setter,1,24horas,estados,baja,5ce55a5b81551f5e,,TP,TP,,,2.938775510204082,2.938775510204082,68
+P115,bajo,patron,patron:consonante doble tt,ittihad,Ittihad,4,tvazteca,deportes,alta,78dcd16f2c140ed2,fragmento;mayuscula_interior,fragmento,nombre_propio,Al-Ittihad,nombre_propio,22.714285714285715,6.714285714285714,91
+P116,medio,lista,lista,gamer,gamer,31,tvazteca,tecnologia,alta,61138f8670561ff7,,TP,TP,,,90.59183673469387,2.7755102040816326,57
+P117,unico,patron,patron:vocal doble oo,o'toole,O'Toole,1,proceso,espectaculos,alta,18168dcd069b7304,mayuscula_interior,nombre_propio,nombre_propio,persona,,34.10204081632653,34.10204081632653,43
+P118,medio,patron,patron:grupo ght,rights,Rights,15,milenio,internacional,baja,9bf926aa75b30cd0,mayuscula_interior,nombre_propio,nombre_propio,Human Rights Watch,,23.25925925925926,1.0,26
+P119,unico,lista,lista,'youtuber','youtuber',1,proceso,tecnologia,alta,0a914a7a99365146,,TP,TP,,,2.938775510204082,2.938775510204082,25
+P120,bajo,lista,lista,offline,offline,5,tvazteca,tecnologia,alta,33145a0a70572ef9,,TP,TP,,,20.040816326530614,4.183673469387755,42
+P121,medio,lista,lista,blog,blog,21,elfinanciero,sociedad,baja,00cb8e82579abe13,,TP,TP,DLE? posible asimilado en redonda (criterio COALAS: no contaria),,90.59183673469387,2.7755102040816326,202
+P122,medio,patron,patron:digrafo ck,blockchain,blockchain,13,24horas,estados,baja,2cc4535714d611b8,,TP,TP,,,23.25925925925926,1.0,179
+P123,medio,lista,lista,prompts,prompts,17,milenio,tecnologia,alta,5a55a5df9cab570f,,TP,TP,,,90.59183673469387,2.7755102040816326,139
+P124,medio,lista,lista,off,Off,28,aristegui,espectaculos,alta,d22fabf51177e730,mayuscula_interior;contexto_ingles,cambio_codigo,nombre_propio,titulo de obra,nombre_propio,90.59183673469387,2.7755102040816326,217
+P125,unico,patron,patron:consonante doble tt,lewitt,LeWitt,1,aristegui,espectaculos,alta,a118cbc456f2d82c,mayuscula_interior,nombre_propio,nombre_propio,persona,,34.10204081632653,34.10204081632653,244
+P126,bajo,lista,lista,display,display,7,excelsior,tecnologia,alta,be9309fbbfa3dafd,,TP,TP,head-up display; parte de un prestamo multipalabra,,20.040816326530614,4.183673469387755,185
+P127,bajo,patron,patron:terminacion -ing,sting,Sting,2,sdpnoticias,espectaculos,alta,5ecd41d86c9eeefc,,TP,nombre_propio,artista,nombre_propio,22.714285714285715,6.714285714285714,0
+P128,medio,patron,patron:digrafo ck,rick,Rick,14,sdpnoticias,espectaculos,alta,bef772fb216347be,mayuscula_interior,nombre_propio,nombre_propio,personaje,,23.25925925925926,1.0,77
+P129,unico,patron,patron:terminacion -ing,sparring,sparring,1,larazon,deportes,alta,c23c6c179344a7c0,,TP,TP,,,34.10204081632653,34.10204081632653,153
+P130,medio,lista,lista,sprint,sprint,25,excelsior,espectaculos,alta,78451bc3f79d943d,,TP,TP,,,90.59183673469387,2.7755102040816326,144
+P131,bajo,patron,patron:terminacion -ing,representing,representing,2,aristegui,deportes,alta,0ba94d946fa906e3,contexto_ingles,cambio_codigo,cambio_codigo,tuit en ingles,,22.714285714285715,6.714285714285714,179
+P132,medio,lista,lista,casual,casual,22,excelsior,espectaculos,alta,e63878d41b7c789d,,TP,palabra_espanola,casual espanol; el sentido de relacion informal puede ser calco,palabra_espanola,90.59183673469387,2.7755102040816326,63
+P133,bajo,patron,patron:digrafo ck,tracks,tracks,5,cronica,espectaculos,alta,36d3d2b19b1743e4,,TP,TP,,,22.714285714285715,6.714285714285714,81
+P134,unico,patron,patron:terminacion -ing,laundering,Laundering,1,aristegui,nacional,baja,1abdb8c0a15ca9a7,mayuscula_interior,nombre_propio,nombre_propio,titulo de obra,,34.10204081632653,34.10204081632653,29
+P135,unico,patron,patron:consonante doble tt,mattia,Mattia,1,tvazteca,deportes,alta,63f75b0f49037eda,mayuscula_interior,nombre_propio,nombre_propio,persona,,34.10204081632653,34.10204081632653,39
+P136,medio,lista,lista,suite,Suite,16,cronica,negocios,alta,32827786bb521964,mayuscula_interior,nombre_propio,nombre_propio,producto CHESS Suite,,90.59183673469387,2.7755102040816326,27
+P137,medio,patron,patron:digrafo sh,deshacer,deshacer,12,proceso,nacional,baja,2aaf13a2511a4cd9,,TP,palabra_espanola,des-hacer: el patron sh cruza la frontera de prefijo,palabra_espanola,23.25925925925926,1.0,83
+P138,medio,patron,patron:terminacion -ing,antidumping,antidumping,11,aristegui,negocios,alta,ab053e5d20d6cddf,,TP,TP,,,23.25925925925926,1.0,180
+P139,alto,lista,lista,top,top,145,aristegui,deportes,alta,8414ebf0e1924e06,,TP,TP,DLE? posible asimilado en redonda (criterio COALAS: no contaria),,126.75,0.5,93
+P140,bajo,patron,patron:terminacion -ing,featuring,featuring,4,sdpnoticias,espectaculos,alta,5ecd41d86c9eeefc,,TP,TP,featuring en creditos musicales,,22.714285714285715,6.714285714285714,175
+P141,medio,lista,lista,touchdowns,touchdowns,22,24horas,deportes,alta,fa0c466407ca59f5,,TP,TP,,,90.59183673469387,2.7755102040816326,54
+P142,medio,patron,patron:digrafo ck,hackeo,hackeo,30,proceso,tecnologia,alta,15b6ce213ce30a95,entre_comillas,TP,adaptado,morfologia espanola,adaptado,23.25925925925926,1.0,136
+P143,bajo,patron,patron:terminacion -ing,starting,Starting,3,proceso,espectaculos,alta,26d030980204bc0a,mayuscula_interior,nombre_propio,nombre_propio,banda,,22.714285714285715,6.714285714285714,12
+P144,unico,lista,lista,blazer,blazer,1,publimetro,espectaculos,alta,7b70c61e9faa07ef,,TP,TP,,,2.938775510204082,2.938775510204082,52
+P145,unico,patron,patron:terminacion -ing,flattering,flattering,1,tvazteca,espectaculos,alta,925a182c815ea86e,,TP,nombre_propio,titulo de cancion,nombre_propio,34.10204081632653,34.10204081632653,179
+P146,medio,lista,lista,jet,jet,37,heraldo,deportes,alta,8dd24a85f3b565b0,,TP,TP,,asimilado,90.59183673469387,2.7755102040816326,89
+P147,bajo,lista,lista,spam,spam,4,cronica,tecnologia,alta,bc89b31cf5b5c416,,TP,TP,,,20.040816326530614,4.183673469387755,179
+P148,bajo,lista,lista,setlists,setlists,3,larazon,espectaculos,alta,f5c27144812dc434,,TP,TP,,,20.040816326530614,4.183673469387755,114
+P149,bajo,patron,patron:w inicial,waw,waw,3,aristegui,espectaculos,alta,99d33c5edcd8309b,,TP,fragmento,tokenizacion parte palabra hawaiana,nombre_propio,22.714285714285715,6.714285714285714,104
+P150,unico,patron,patron:terminacion -ing,returning,returning,1,aristegui,internacional,baja,df506e2e82843ca5,contexto_ingles,cambio_codigo,cambio_codigo,cita en ingles,,34.10204081632653,34.10204081632653,25
+P151,bajo,patron,patron:grupo ght,'tight,'tight,3,aristegui,deportes,alta,61009e2212c20a66,,TP,TP,tight end; parte de un prestamo multipalabra,,22.714285714285715,6.714285714285714,238
+P152,unico,lista,lista,'deepfake','deepfake',1,proceso,tecnologia,alta,4eb9b07ea0e75e2b,,TP,TP,,,2.938775510204082,2.938775510204082,176
+P153,medio,lista,lista,boutique,boutique,14,cronica,negocios,alta,9323c021180be3e1,,TP,otro_idioma,galicismo,otro_idioma,90.59183673469387,2.7755102040816326,59
+P154,unico,patron,patron:digrafo ck,rockabilly,rockabilly,1,proceso,espectaculos,alta,ccfe5480516c3663,,TP,TP,,,34.10204081632653,34.10204081632653,32
+P155,unico,lista,lista,knockout',Knockout',1,aristegui,deportes,alta,9054a4bea909b03e,,TP,nombre_propio,titulo de obra,nombre_propio,2.938775510204082,2.938775510204082,0
+P156,unico,lista,lista,performances,performances,1,aristegui,espectaculos,alta,4fcb17a1271d2f5a,,TP,TP,,,2.938775510204082,2.938775510204082,4
+P157,bajo,lista,lista,tackle,tackle,5,tvazteca,deportes,alta,a2a7e8bdb7169c8d,,TP,TP,,,20.040816326530614,4.183673469387755,42
+P158,medio,patron,patron:consonante doble ff,saffir,Saffir,47,aristegui,nacional,baja,746f949b040db6f3,fragmento;mayuscula_interior,fragmento,nombre_propio,escala Saffir-Simpson,nombre_propio,23.25925925925926,1.0,233
+P159,bajo,patron,patron:digrafo sh,sha,sha,5,24horas,nacional,baja,38d72233aef79271,fragmento,fragmento,nombre_propio,marca A-Sha,nombre_propio,22.714285714285715,6.714285714285714,115
+P160,unico,lista,lista,privacy,Privacy,1,proceso,tecnologia,alta,6877405ff520e918,mayuscula_interior,nombre_propio,nombre_propio,nombre de ley,,2.938775510204082,2.938775510204082,155
+P161,medio,lista,lista,know,know,18,milenio,tecnologia,alta,90dcc678d344cef2,contexto_ingles,cambio_codigo,cambio_codigo,cita en ingles,,90.59183673469387,2.7755102040816326,3
+P162,alto,lista,lista,post,Post,120,proceso,internacional,baja,57d101b42546e6b7,mayuscula_interior,nombre_propio,nombre_propio,The Washington Post,,126.75,0.5,46
+P163,bajo,lista,lista,links,links,4,heraldo,tecnologia,alta,b75e306941ebc6d9,,TP,TP,,,20.040816326530614,4.183673469387755,10
+P164,bajo,lista,lista,ping,ping,6,aristegui,espectaculos,alta,a118cbc456f2d82c,,TP,TP,ping pong; parte de un prestamo multipalabra,,20.040816326530614,4.183673469387755,78
+P165,medio,lista,lista,looks,looks,12,publimetro,espectaculos,alta,5831075d4111787e,,TP,TP,,,90.59183673469387,2.7755102040816326,71
+P166,unico,patron,patron:terminacion -ing,havering,Havering,1,sdpnoticias,internacional,baja,6f663528e2479b14,mayuscula_interior,nombre_propio,nombre_propio,lugar,,34.10204081632653,34.10204081632653,817
+P167,unico,patron,patron:terminacion -ing,throwing,throwing,1,aristegui,internacional,baja,37f810867307e083,,TP,cambio_codigo,cita en ingles,cambio_codigo,34.10204081632653,34.10204081632653,45
+P168,medio,lista,lista,coach,coach,49,sdpnoticias,deportes,alta,0e9ee6da24cc12d7,,TP,TP,,asimilado,90.59183673469387,2.7755102040816326,95
+P169,bajo,lista,lista,lobby,Lobby,8,publimetro,deportes,alta,d7423f7c5e10e34c,mayuscula_interior,nombre_propio,nombre_propio,titulo de cancion,,20.040816326530614,4.183673469387755,209
+P170,bajo,patron,patron:vocal doble oo,door,door,2,aristegui,internacional,baja,989e125e438f8c3c,contexto_ingles,cambio_codigo,cambio_codigo,tuit en ingles,,22.714285714285715,6.714285714285714,57
+P171,unico,lista,lista,'quarterbacks','quarterbacks',1,aristegui,deportes,alta,cc0af3a6f110fecb,,TP,TP,,,2.938775510204082,2.938775510204082,176
+P172,unico,lista,lista,camping,Camping,1,cronica,negocios,alta,d590653d8978ab51,mayuscula_interior,nombre_propio,nombre_propio,nombre de modo del vehiculo,,2.938775510204082,2.938775510204082,57
+P173,bajo,lista,lista,clown,clown,6,elfinanciero,espectaculos,alta,a4a5cef32fee0ef1,,TP,TP,,,20.040816326530614,4.183673469387755,897
+P174,bajo,patron,patron:digrafo ck,backend,backend,7,publimetro,tecnologia,alta,89227835c8e6f772,,TP,TP,,,22.714285714285715,6.714285714285714,91
+P175,unico,lista,lista,'nudes','nudes',1,cronica,espectaculos,alta,973a6048933d17a1,,TP,TP,,,2.938775510204082,2.938775510204082,200
+P176,medio,lista,lista,chip,chip,93,proceso,tecnologia,alta,04cd8123ed6a9884,,TP,TP,DLE? posible asimilado en redonda (criterio COALAS: no contaria),asimilado,90.59183673469387,2.7755102040816326,29
+P177,alto,lista,lista,app,app,156,proceso,tecnologia,alta,9a5f432e69b6be04,,TP,TP,,,126.75,0.5,226
+P178,unico,patron,patron:vocal doble oo,ooahgfhj,oOaHgfHJ,1,tvazteca,nacional,baja,b9bd14b4fb37f666,,TP,fragmento,URL,fragmento,34.10204081632653,34.10204081632653,15
+P179,medio,lista,lista,amateur,amateur,45,sdpnoticias,deportes,alta,a95ab0e223f4e445,,TP,otro_idioma,galicismo; llega al deporte via ingles,otro_idioma,90.59183673469387,2.7755102040816326,92
+P180,medio,patron,patron:terminacion -ing,nearshoring,nearshoring,52,proceso,negocios,alta,c9d02b557aaed99d,,TP,TP,,,23.25925925925926,1.0,191
+P181,alto,lista,lista,reality,reality,365,milenio,espectaculos,alta,ff791fcf1ea946e0,,TP,TP,,,126.75,0.5,144
+P182,unico,patron,patron:w inicial,weaponization,weaponization,1,aristegui,internacional,baja,0400239d3f239139,contexto_ingles,cambio_codigo,cambio_codigo,cita en ingles,,34.10204081632653,34.10204081632653,19
+P183,unico,patron,patron:terminacion -ing,dancing,Dancing,1,heraldo,espectaculos,alta,44865f4177fbb4e8,entre_comillas;contexto_ingles,cambio_codigo,nombre_propio,titulo de obra,nombre_propio,34.10204081632653,34.10204081632653,159
+P184,bajo,patron,patron:consonante doble tt,matter,Matter,8,excelsior,tecnologia,alta,f31f43c3b3c20524,mayuscula_interior,nombre_propio,nombre_propio,estandar Matter,,22.714285714285715,6.714285714285714,188
+P185,unico,patron,patron:digrafo sh,bersheeva,Bersheeva,1,proceso,internacional,baja,a03b93a587b1cadf,mayuscula_interior,nombre_propio,nombre_propio,lugar,,34.10204081632653,34.10204081632653,19
+P186,unico,patron,patron:digrafo ck,reckell,Reckell,1,cronica,espectaculos,alta,e3743fdc72ef2aea,mayuscula_interior,nombre_propio,nombre_propio,persona,,34.10204081632653,34.10204081632653,27
+P187,medio,lista,lista,ticket,Ticket,17,larazon,espectaculos,alta,a794d635b33180fa,fragmento;mayuscula_interior,fragmento,nombre_propio,empresa e-Ticket,,90.59183673469387,2.7755102040816326,155
+P188,bajo,patron,patron:w inicial,woofer,woofer,7,heraldo,negocios,alta,e1ab7a16d3cd2dc0,,TP,TP,,,22.714285714285715,6.714285714285714,174
+P189,bajo,lista,lista,glam,Glam,6,cronica,tecnologia,alta,b3db841345b42e33,mayuscula_interior,nombre_propio,nombre_propio,producto Shark Glam,,20.040816326530614,4.183673469387755,6
+P190,bajo,lista,lista,whisky,whisky,4,24horas,negocios,alta,3aa83c8e7faf72d3,,TP,TP,,asimilado,20.040816326530614,4.183673469387755,102
+P191,medio,lista,lista,spot,Spot,12,elfinanciero,negocios,alta,e1dc1f02b642e70c,mayuscula_interior,nombre_propio,nombre_propio,empresa Spot2,,90.59183673469387,2.7755102040816326,372
+P192,unico,lista,lista,shampoos,shampoos,1,tvazteca,nacional,baja,845419edfc013d27,,TP,TP,forma espanola champu,,2.938775510204082,2.938775510204082,122
+P193,unico,lista,lista,'boom','boom',1,elfinanciero,tecnologia,alta,1629718b5fe2185f,,TP,TP,,,2.938775510204082,2.938775510204082,84
+P194,unico,lista,lista,biopic,biopic,1,24horas,espectaculos,alta,023b089925c78529,,TP,TP,,,2.938775510204082,2.938775510204082,162
+P195,alto,lista,lista,pop,Pop,299,sdpnoticias,espectaculos,alta,5ecd41d86c9eeefc,fragmento;mayuscula_interior,fragmento,TP,genero en nombre de categoria; DLE? posible asimilado en redonda (criterio COALAS: no contaria),asimilado,126.75,0.5,340
+P196,unico,patron,patron:digrafo sh,sharja,Sharja,1,cronica,internacional,baja,63e925f5ef661278,mayuscula_interior,nombre_propio,nombre_propio,lugar,,34.10204081632653,34.10204081632653,24
+P197,unico,patron,patron:digrafo sh,rushville,Rushville,1,elfinanciero,espectaculos,alta,1b1caed8b600a9e7,mayuscula_interior,nombre_propio,nombre_propio,lugar ficticio,,34.10204081632653,34.10204081632653,63
+P198,alto,lista,lista,app,app,156,cronica,tecnologia,alta,113438ea19a715e1,,TP,TP,,,126.75,0.5,121
+P199,unico,lista,lista,sneakers,sneakers,1,publimetro,espectaculos,alta,69750cd19ce06a97,,TP,TP,,,2.938775510204082,2.938775510204082,49
+P200,alto,lista,lista,influencer,influencer,446,heraldo,espectaculos,alta,5b41133b2ffe89ce,,TP,TP,,,126.75,0.5,97
+P201,bajo,patron,patron:w inicial,wobbly,Wobbly,2,heraldo,tecnologia,alta,3fe5740c6e194ee5,,TP,nombre_propio,videojuego,nombre_propio,22.714285714285715,6.714285714285714,0
+P202,bajo,lista,lista,tips,tips,7,excelsior,tecnologia,alta,353253db3bd82637,,TP,TP,,,20.040816326530614,4.183673469387755,232
+P203,unico,lista,lista,playlists,playlists,1,excelsior,tecnologia,alta,5bd026b1e1e5a483,,TP,TP,,,2.938775510204082,2.938775510204082,124
+P204,medio,lista,lista,performance,performance,24,aristegui,espectaculos,alta,4fcb17a1271d2f5a,,TP,TP,,,90.59183673469387,2.7755102040816326,20
+P205,unico,lista,lista,skates,skates,1,larazon,estados,baja,f27a4f12cd446c78,,TP,TP,skates = patinadores,,2.938775510204082,2.938775510204082,48
+P206,unico,patron,patron:digrafo sh,lutsharel,Lutsharel,1,aristegui,deportes,alta,12d0cbd9704741e8,mayuscula_interior,nombre_propio,nombre_propio,persona,,34.10204081632653,34.10204081632653,346
+P207,medio,lista,lista,partners,Partners,25,cronica,deportes,alta,bc2a06e3af4d6b67,mayuscula_interior,nombre_propio,nombre_propio,BC Partners,,90.59183673469387,2.7755102040816326,231
+P208,bajo,lista,lista,'click','click',2,milenio,tecnologia,alta,03eb090cd91318af,,TP,TP,,,20.040816326530614,4.183673469387755,83
+P209,medio,lista,lista,ace,Ace,34,sdpnoticias,tecnologia,alta,aea369b7043662ad,,TP,nombre_propio,videojuego Ace Combat,nombre_propio,90.59183673469387,2.7755102040816326,0
+P210,medio,lista,lista,quarterback,Quarterback,28,heraldo,deportes,alta,343cbb0d0fde9662,mayuscula_interior,nombre_propio,TP,sustantivo comun con mayuscula,TP,90.59183673469387,2.7755102040816326,264
+P211,unico,patron,patron:consonante doble tt,abdusattorov,Abdusattorov,1,cronica,deportes,alta,9a193ec74bf38cde,mayuscula_interior,nombre_propio,nombre_propio,persona,,34.10204081632653,34.10204081632653,223
+P212,alto,lista,lista,fans,fans,522,publimetro,espectaculos,alta,b0bb885d9351faf0,,TP,TP,DLE? posible asimilado en redonda (criterio COALAS: no contaria),,126.75,0.5,11
+P213,bajo,lista,lista,roaming,roaming,6,milenio,tecnologia,alta,a5c47d872c417048,,TP,TP,,,20.040816326530614,4.183673469387755,49
+P214,unico,patron,patron:consonante doble ff,uff,UFF,1,larazon,espectaculos,alta,5eaf609295bcdc4b,mayuscula_interior;todo_mayusculas,nombre_propio,nombre_propio,banda,,34.10204081632653,34.10204081632653,184
+P215,bajo,lista,lista,deal,deal,4,aristegui,negocios,alta,458cf217a237b599,contexto_ingles,cambio_codigo,cambio_codigo,tuit en ingles,,20.040816326530614,4.183673469387755,31
+P216,bajo,lista,lista,amateurs,amateurs,5,cronica,deportes,alta,3c3e5ca1361f749f,,TP,otro_idioma,galicismo; llega al golf via ingles,otro_idioma,20.040816326530614,4.183673469387755,37
+P217,unico,patron,patron:digrafo sh,poroshenko,Poroshenko,1,excelsior,internacional,baja,afccb86fd33903c9,mayuscula_interior,nombre_propio,nombre_propio,persona,,34.10204081632653,34.10204081632653,202
+P218,medio,lista,lista,malware,malware,18,elfinanciero,tecnologia,alta,73e6521eb631f2c1,,TP,TP,,,90.59183673469387,2.7755102040816326,34
+P219,bajo,lista,lista,router,router,7,larazon,internacional,baja,c72913338fabaccc,,TP,TP,,,20.040816326530614,4.183673469387755,66
+P220,bajo,patron,patron:vocal doble oo,booz,Booz,2,cronica,espectaculos,alta,280564d4c12cc464,,TP,nombre_propio,persona,nombre_propio,22.714285714285715,6.714285714285714,0
+P221,unico,patron,patron:w inicial,weeks,Weeks,1,publimetro,espectaculos,alta,783364f014391ca8,mayuscula_interior,nombre_propio,nombre_propio,titulo de obra,,34.10204081632653,34.10204081632653,32
+P222,unico,lista,lista,teens,Teens,1,sdpnoticias,espectaculos,alta,f5895e77c64e0356,mayuscula_interior,nombre_propio,nombre_propio,artista,,2.938775510204082,2.938775510204082,988
+P223,medio,lista,lista,marketplace,Marketplace,13,milenio,tecnologia,alta,b3b7c435ecd4fb07,mayuscula_interior,nombre_propio,nombre_propio,Facebook Marketplace,,90.59183673469387,2.7755102040816326,212
+P224,alto,lista,lista,rock,rock,282,cronica,espectaculos,alta,92a607641481969c,,TP,TP,DLE? posible asimilado en redonda (criterio COALAS: no contaria),asimilado,126.75,0.5,67
+P225,unico,patron,patron:digrafo ck,mckinley,McKinley,1,cronica,espectaculos,alta,19f931c63a824c0b,mayuscula_interior,nombre_propio,nombre_propio,lugar ficticio,,34.10204081632653,34.10204081632653,159
+P226,bajo,patron,patron:terminacion -ing,sharing,Sharing,2,cronica,tecnologia,alta,4d0c2937ed08cc7c,mayuscula_interior,nombre_propio,nombre_propio,nombre de funcion,,22.714285714285715,6.714285714285714,32
+P227,bajo,patron,patron:consonante doble tt,bottle,bottle,2,milenio,deportes,alta,b94d5332c9000930,contexto_ingles,cambio_codigo,cambio_codigo,cita en ingles,,22.714285714285715,6.714285714285714,20
+P228,unico,lista,lista,'playlist','Playlist',1,proceso,espectaculos,alta,2b0155662e16c1c4,,TP,nombre_propio,titulo de obra de ballet,nombre_propio,2.938775510204082,2.938775510204082,141
+P229,unico,lista,lista,cookie,cookie,1,proceso,tecnologia,alta,69f155882216af52,,TP,TP,cookie stuffing; parte de un prestamo multipalabra,,2.938775510204082,2.938775510204082,95
+P230,bajo,lista,lista,player,player,10,aristegui,deportes,alta,650a656905604939,contexto_ingles,cambio_codigo,cambio_codigo,tuit en ingles,,20.040816326530614,4.183673469387755,110
+P231,unico,lista,lista,briefing,Briefing,1,24horas,internacional,baja,7509ffb7c7e40315,fragmento;mayuscula_interior,fragmento,nombre_propio,Briefing.com,nombre_propio,2.938775510204082,2.938775510204082,296
+P232,unico,patron,patron:digrafo sh,deshidratadores,deshidratadores,1,excelsior,internacional,baja,4ad4f9b8f1685645,,TP,palabra_espanola,des-hidratadores: patron sh,palabra_espanola,34.10204081632653,34.10204081632653,31
+P233,unico,patron,patron:doble s final,daviss,Daviss,1,excelsior,espectaculos,alta,3f2038e9a46fbe03,mayuscula_interior,nombre_propio,nombre_propio,persona,,34.10204081632653,34.10204081632653,45
+P234,medio,patron,patron:consonante doble tt,vedette,vedette,14,milenio,espectaculos,alta,a6d1c054110ecaf1,,TP,otro_idioma,galicismo,otro_idioma,23.25925925925926,1.0,179
+P235,alto,lista,lista,software,software,145,proceso,negocios,alta,8dfcd13b90cea597,,TP,TP,,asimilado,126.75,0.5,282
+P236,bajo,lista,lista,feeds,feeds,3,proceso,tecnologia,alta,29a712c4055625b6,,TP,TP,,,20.040816326530614,4.183673469387755,340
+P237,bajo,patron,patron:vocal doble oo,tools,tools,2,milenio,tecnologia,alta,85f44da3189dabf5,fragmento,fragmento,fragmento,URL,,22.714285714285715,6.714285714285714,89
+P238,unico,patron,patron:digrafo sh,shuki,Shuki,1,elfinanciero,deportes,alta,ff9d3b32f20d23f8,mayuscula_interior,nombre_propio,nombre_propio,persona,,34.10204081632653,34.10204081632653,209
+P239,unico,lista,lista,nominees,nominees,1,milenio,tecnologia,alta,06917864b1320f8c,contexto_ingles,cambio_codigo,cambio_codigo,tuit en ingles,,2.938775510204082,2.938775510204082,193
+P240,unico,patron,patron:consonante doble ff,officially,officially,1,aristegui,internacional,baja,989e125e438f8c3c,contexto_ingles,cambio_codigo,cambio_codigo,tuit en ingles,,34.10204081632653,34.10204081632653,167
+P241,medio,patron,patron:w inicial,win,Win,16,heraldo,espectaculos,alta,7eaf97b203a7bf1b,mayuscula_interior;entre_comillas;contexto_ingles,cambio_codigo,nombre_propio,titulo de gira; Win es nombre de persona,nombre_propio,23.25925925925926,1.0,166
+P242,medio,lista,lista,rap,rap,41,publimetro,espectaculos,alta,6f692839bdc7506f,,TP,TP,DLE? posible asimilado en redonda (criterio COALAS: no contaria),asimilado,90.59183673469387,2.7755102040816326,55
+P243,bajo,lista,lista,resorts,Resorts,7,milenio,negocios,alta,d03fc60b8863b549,mayuscula_interior,nombre_propio,nombre_propio,Velas Resorts,,20.040816326530614,4.183673469387755,26
+P244,unico,lista,lista,break',break',1,aristegui,deportes,alta,d933242b20b8035b,fragmento,fragmento,frontera,tie-break,frontera,2.938775510204082,2.938775510204082,131
+P245,medio,lista,lista,draft,Draft,12,publimetro,deportes,alta,ae102d2502332dbf,mayuscula_interior,nombre_propio,TP,"draft como evento, con mayuscula",TP,90.59183673469387,2.7755102040816326,53
+P246,medio,patron,patron:w inicial,was,was,27,aristegui,internacional,baja,ce7898c25376a193,contexto_ingles,cambio_codigo,cambio_codigo,cita en ingles,,23.25925925925926,1.0,56
+P247,unico,lista,lista,businesses,businesses,1,milenio,internacional,baja,dacb67f44b4df194,,TP,cambio_codigo,cita en ingles,cambio_codigo,2.938775510204082,2.938775510204082,292
+P248,unico,patron,patron:w final,vow,Vow,1,elfinanciero,espectaculos,alta,ad659cf6fabb630c,mayuscula_interior,nombre_propio,nombre_propio,titulo de cancion,,34.10204081632653,34.10204081632653,111
+P249,alto,lista,lista,top,TOP,145,tvazteca,espectaculos,alta,a0dd620809cc3cc2,todo_mayusculas;entre_comillas,nombre_propio,nombre_propio,titulo de cancion,,126.75,0.5,1482
+P250,bajo,patron,patron:digrafo ck,dock,Dock,5,24horas,nacional,baja,13793a8c83ae3071,mayuscula_interior,nombre_propio,nombre_propio,Dock School,,22.714285714285715,6.714285714285714,12
+P251,bajo,lista,lista,body,Body,4,sdpnoticias,espectaculos,alta,7e6398bac42c63e6,mayuscula_interior,nombre_propio,nombre_propio,titulo de obra,,20.040816326530614,4.183673469387755,366
+P252,medio,lista,lista,traders,traders,12,excelsior,tecnologia,alta,4c22e04d446e21da,,TP,TP,,,90.59183673469387,2.7755102040816326,4
+P253,alto,lista,lista,reality,reality,365,elfinanciero,espectaculos,alta,cb27dec24e928514,,TP,TP,,,126.75,0.5,156
+P254,medio,lista,lista,click,click,17,aristegui,negocios,alta,6cdee8ff622443e0,,TP,TP,,,90.59183673469387,2.7755102040816326,45
+P255,bajo,patron,patron:terminacion -ing,landing,Landing,6,heraldo,espectaculos,alta,e66169640b74bd7f,mayuscula_interior;contexto_ingles,cambio_codigo,nombre_propio,titulo de obra,nombre_propio,22.714285714285715,6.714285714285714,8
+P256,bajo,lista,lista,offshore,offshore,6,cronica,tecnologia,alta,5262cab3d231cf89,,TP,TP,,,20.040816326530614,4.183673469387755,231
+P257,bajo,patron,patron:digrafo ck,hackeos,hackeos,6,heraldo,tecnologia,alta,59c9990f7d9492f3,,TP,adaptado,morfologia espanola,adaptado,22.714285714285715,6.714285714285714,54
+P258,unico,lista,lista,'soundtrack,'soundtrack,1,proceso,espectaculos,alta,db06fe2b9fd29744,,TP,TP,,,2.938775510204082,2.938775510204082,33
+P259,bajo,lista,lista,making,Making,6,excelsior,espectaculos,alta,79cd1e15482e195e,mayuscula_interior,nombre_propio,nombre_propio,titulo de obra,,20.040816326530614,4.183673469387755,344
+P260,bajo,patron,patron:digrafo ck,hackear,hackear,6,milenio,tecnologia,alta,7d19ed6118e175f8,,TP,adaptado,morfologia espanola -ear,adaptado,22.714285714285715,6.714285714285714,13
+P261,bajo,lista,lista,skate,Skate,8,heraldo,negocios,alta,a80bc86ca58acdb2,mayuscula_interior,nombre_propio,TP,"tenis para skate, con mayuscula de titulo de producto",TP,20.040816326530614,4.183673469387755,34
+P262,unico,lista,lista,raps,raps,1,24horas,espectaculos,alta,a189c35579f9aa9d,,TP,TP,DLE? posible asimilado en redonda (criterio COALAS: no contaria),asimilado,2.938775510204082,2.938775510204082,30
+P263,alto,lista,lista,post,Post,120,proceso,espectaculos,alta,26d030980204bc0a,mayuscula_interior;contexto_ingles,cambio_codigo,nombre_propio,titulo de obra,nombre_propio,126.75,0.5,148
+P264,bajo,patron,patron:terminacion -ing,anything,anything,2,aristegui,deportes,alta,650a656905604939,,TP,cambio_codigo,cita en ingles,cambio_codigo,22.714285714285715,6.714285714285714,56
+P265,medio,lista,lista,tweet,tweet,16,proceso,negocios,alta,40112a0cdc6c8afa,,TP,TP,texto de inserto 'Cargando tweet',,90.59183673469387,2.7755102040816326,9
+P266,unico,patron,patron:vocal doble oo,goodie,goodie,1,milenio,tecnologia,alta,368e6f6b060aea70,,TP,nombre_propio,artista,nombre_propio,34.10204081632653,34.10204081632653,258
+P267,medio,lista,lista,manager,Manager,44,larazon,deportes,alta,5bf0af1b8f2ecc1b,mayuscula_interior,nombre_propio,nombre_propio,Football Manager,,90.59183673469387,2.7755102040816326,9
+P268,unico,patron,patron:doble s final,less,Less,1,tvazteca,espectaculos,alta,a0dd620809cc3cc2,entre_comillas,TP,nombre_propio,titulo de cancion,nombre_propio,34.10204081632653,34.10204081632653,574
+P269,unico,lista,lista,lifting,lifting,1,excelsior,sociedad,baja,f5aeaf00812146c8,,TP,TP,,,2.938775510204082,2.938775510204082,45
+P270,bajo,lista,lista,mouse,mouse,7,cronica,tecnologia,alta,d61c3635acc642f3,,TP,TP,,,20.040816326530614,4.183673469387755,380
+P271,bajo,lista,lista,ballets,ballets,3,larazon,estados,baja,e0fd35193bea09d5,,TP,otro_idioma,galicismo; en DLE,otro_idioma,20.040816326530614,4.183673469387755,48
+P272,medio,lista,lista,stand,stand,20,aristegui,espectaculos,alta,e8f23c7302e313fe,,TP,TP,stand up; parte de un prestamo multipalabra,,90.59183673469387,2.7755102040816326,327
+P273,medio,patron,patron:w final,how,HOW,21,tvazteca,espectaculos,alta,6baeda56a7fdf97c,mayuscula_interior;todo_mayusculas;contexto_ingles,cambio_codigo,cambio_codigo,tuit en ingles,,23.25925925925926,1.0,46
+P274,unico,patron,patron:digrafo sh,governorshapiro,GovernorShapiro,1,tvazteca,nacional,baja,bd68eb514a70f1fb,fragmento;mayuscula_interior,fragmento,fragmento,usuario de X,nombre_propio,34.10204081632653,34.10204081632653,26
+P275,medio,patron,patron:digrafo sh,ksh,ksh,16,milenio,estados,baja,e0f5e908c9e7daf1,,TP,fragmento,cadena suelta,fragmento,23.25925925925926,1.0,0
+P276,medio,lista,lista,staff,staff,20,publimetro,espectaculos,alta,503211ffdb304694,,TP,TP,,,90.59183673469387,2.7755102040816326,105
+P277,bajo,lista,lista,share,share,4,cronica,internacional,baja,4e5dcdd7c5fdf0ca,contexto_ingles,cambio_codigo,cambio_codigo,cita en ingles,,20.040816326530614,4.183673469387755,5
+P278,bajo,lista,lista,geek,GEEK,9,heraldo,tecnologia,alta,73f6627d4bb52109,mayuscula_interior;todo_mayusculas,nombre_propio,nombre_propio,nombre de gesto del videojuego,,20.040816326530614,4.183673469387755,98
+P279,unico,lista,lista,'deals','deals',1,publimetro,espectaculos,alta,5fb073f5e4ab92b0,,TP,TP,,,2.938775510204082,2.938775510204082,17
+P280,unico,patron,patron:w inicial,wilmot,Wilmot,1,elfinanciero,espectaculos,alta,35738994ba2808d6,mayuscula_interior,nombre_propio,nombre_propio,persona,,34.10204081632653,34.10204081632653,7
+P281,alto,lista,lista,chips,chips,116,proceso,internacional,baja,99eda30ae3b1b895,,TP,TP,DLE? posible asimilado en redonda (criterio COALAS: no contaria),asimilado,126.75,0.5,60
+P282,medio,lista,lista,bypass,bypass,12,milenio,espectaculos,alta,66aae4547050f769,,TP,TP,,,90.59183673469387,2.7755102040816326,57
+P283,unico,patron,patron:digrafo sh,shamaka,Shamaka,1,elfinanciero,deportes,alta,8777b67d06975bd6,mayuscula_interior,nombre_propio,nombre_propio,persona,,34.10204081632653,34.10204081632653,3
+P284,medio,patron,patron:digrafo sh,sheriff,sheriff,26,cronica,espectaculos,alta,abc2e9d290044ecb,,TP,TP,,,23.25925925925926,1.0,106
+P285,unico,patron,patron:digrafo sh,shoukai,Shoukai,1,publimetro,espectaculos,alta,91bbf39f2e02359c,mayuscula_interior,nombre_propio,nombre_propio,"titulo de taller, en japones",,34.10204081632653,34.10204081632653,95
+P286,medio,lista,lista,startup,Startup,11,elfinanciero,nacional,baja,2ac09b234d705fa1,mayuscula_interior,nombre_propio,nombre_propio,empresa,TP,90.59183673469387,2.7755102040816326,84
+P287,medio,lista,lista,spa,spa,35,excelsior,espectaculos,alta,741e6039f7da6be8,,TP,TP,DLE? posible asimilado en redonda (criterio COALAS: no contaria),,90.59183673469387,2.7755102040816326,13
+P288,medio,lista,lista,fair,Fair,18,publimetro,espectaculos,alta,77368107d49aedcb,mayuscula_interior,nombre_propio,nombre_propio,Vanity Fair,,90.59183673469387,2.7755102040816326,158
+P289,bajo,patron,patron:terminacion -ing,morning,Morning,8,larazon,espectaculos,alta,a51d0e540ffc3642,mayuscula_interior,nombre_propio,nombre_propio,titulo de obra,,22.714285714285715,6.714285714285714,81
+P290,bajo,patron,patron:consonante doble tt,bittersweet,bittersweet,3,milenio,tecnologia,alta,81c9d01a79dd36b6,,TP,nombre_propio,titulo de cancion,nombre_propio,22.714285714285715,6.714285714285714,71
+P291,unico,lista,lista,'apps','apps',1,heraldo,negocios,alta,9aa883ddec0ab24b,,TP,TP,,,2.938775510204082,2.938775510204082,39
+P292,bajo,patron,patron:consonante doble tt,button,Button,3,elfinanciero,deportes,alta,87cab8b3bd590f0e,mayuscula_interior,nombre_propio,nombre_propio,Jenson Button,,22.714285714285715,6.714285714285714,265
+P293,unico,patron,patron:digrafo sh,iceshield,IceShield,1,cronica,tecnologia,alta,d05fb98c40abd3df,mayuscula_interior,nombre_propio,nombre_propio,marca,,34.10204081632653,34.10204081632653,228
+P294,alto,lista,lista,chips,chips,116,excelsior,tecnologia,alta,08a50f6961d3b341,,TP,TP,DLE? posible asimilado en redonda (criterio COALAS: no contaria),asimilado,126.75,0.5,71
+P295,medio,patron,patron:consonante doble tt,mette,Mette,11,aristegui,internacional,baja,5ca07bc92a978996,fragmento;mayuscula_interior,fragmento,nombre_propio,Mette-Marit,nombre_propio,23.25925925925926,1.0,114
+P296,bajo,lista,lista,wearables,wearables,3,larazon,tecnologia,alta,043a6731c7c8218e,,TP,TP,,,20.040816326530614,4.183673469387755,270
+P297,bajo,patron,patron:digrafo sh,citizenship,citizenship,2,aristegui,internacional,baja,fa602d7e17dfb827,contexto_ingles,cambio_codigo,cambio_codigo,cita en ingles,,22.714285714285715,6.714285714285714,20
+P298,unico,patron,patron:w final,unfollow,Unfollow,1,sdpnoticias,espectaculos,alta,1f96f32afb963adc,entre_comillas,TP,TP,dentro de una cita en espanol,,34.10204081632653,34.10204081632653,50
+P299,bajo,patron,patron:digrafo ck,truck,truck,2,tvazteca,nacional,baja,64cfa9209657af29,contexto_ingles,cambio_codigo,cambio_codigo,tuit en ingles,,22.714285714285715,6.714285714285714,61

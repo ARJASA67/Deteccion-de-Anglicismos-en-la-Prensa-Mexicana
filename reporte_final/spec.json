@@ -1,0 +1,3849 @@
+{
+ "config": {
+  "estilo_referencias": "IEEE",
+  "numeracion": "desde_uno",
+  "indice": true,
+  "numerar_secciones": true,
+  "secciones_en_pagina_nueva": true
+ },
+ "portada": {
+  "titulo": "Detección de anglicismos no asimilados en la prensa digital mexicana",
+  "subtitulo": "Proyecto semestral",
+  "materia": "Procesamiento del Lenguaje Natural",
+  "fecha": "20 de noviembre de 2026",
+  "autores": [
+   "Arturo Jaramillo Salmerón"
+  ],
+  "profesor": "Fernando Soto",
+  "carrera": "Licenciatura en Ciencia de Datos",
+  "lugar": "Naucalpan de Juárez, Estado de México"
+ },
+ "secciones": [
+  {
+   "titulo": "Resumen / Abstract",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Este documento presenta un proyecto de detección de anglicismos no asimilados en la prensa digital mexicana. El punto de partida es que los recursos computacionales que existen para este fenómeno en español, el corpus COALAS y el Observatorio Lázaro, se construyen sobre prensa de España, y no hay un recurso equivalente para el español de México. Para atender ese vacío se construye un corpus propio de 12,000 notas de 12 periódicos nacionales, con 1,000 notas por periódico y la mitad de ellas en secciones donde se espera una alta frecuencia de préstamos. Sobre ese material se aplican un detector léxico por reglas de 1,052 formas y 11 patrones ortográficos y cinco análisis: limpieza del corpus, estadística del lenguaje, análisis morfosintáctico, análisis sintáctico y análisis semántico, este último con Word2Vec y con BETO."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "El detector encuentra 12,526 apariciones de 2,526 formas, una densidad de 2.16 por mil palabras. Para medir su precisión se anota a mano una muestra estratificada de 300 aciertos con el mismo diseño que usa Lázaro: la precisión ponderada por tokens es de 0.546, con intervalo de 0.479 a 0.611, por debajo del 0.87 de Lázaro. La lista de formas acierta entre 61% y 79% de las veces y los patrones ortográficos entre 12% y 33%. Corregida por esa precisión, la densidad baja a 1.18 por mil palabras. Las secciones de alta expectativa la multiplican por 4.6 en bruto y por 6.0 ya corregida, de modo que la hipótesis de la distribución desigual se sostiene con cualquier criterio. Además, el orden de las secciones es casi el mismo que en la prensa española, y 10 de los 20 lemas más frecuentes coinciden con los de Lázaro. Aplicado a una muestra de 60,000 oraciones, el modelo de Lázaro marca 1.18 préstamos por mil palabras, la misma densidad que da el detector corregido, y unos 1.00 por mil tokens, la mitad de lo que el mismo modelo marca en la prensa española."
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Abstract"
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "This document presents a project on the detection of unassimilated English borrowings in the Mexican digital press. The existing computational resources for this phenomenon in Spanish, the COALAS corpus and the Lázaro Observatory, are built on newspapers from Spain, and no equivalent resource exists for Mexican Spanish. To address that gap, a corpus of 12,000 articles from 12 national newspapers is built, with 1,000 articles per outlet, half of them from sections where borrowings are expected to be frequent. A rule-based lexical detector of 1,052 forms and 11 orthographic patterns is applied to that material, together with five analyses: corpus cleaning, language statistics, morphosyntactic analysis, syntactic analysis and semantic analysis, the latter with Word2Vec and BETO."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "The detector finds 12,526 occurrences of 2,526 forms, a density of 2.16 per thousand words. To measure its precision, a stratified sample of 300 hits is manually annotated following the same design used by Lázaro: token-weighted precision is 0.546, with a confidence interval from 0.479 to 0.611, below the 0.87 reported by Lázaro. The word list is right between 61% and 79% of the time and the orthographic patterns between 12% and 33%. Corrected for precision, density drops to 1.18 per thousand words. High-expectation sections multiply it by 4.6 in raw counts and by 6.0 after correction, so the uneven distribution hypothesis holds under every criterion. The ranking of newspaper sections is nearly the same as in the Spanish press, and 10 of the 20 most frequent lemmas are also in the Lázaro top 20. Applied to a sample of 60,000 sentences, the Lázaro model finds 1.18 borrowings per thousand words, the same density given by the corrected detector, and about 1.00 per thousand tokens, half of what the same model finds in the Spanish press."
+    }
+   ]
+  },
+  {
+   "titulo": "Introducción",
+   "limite_palabras": 650,
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Cuando alguien cuenta que vio una serie en *streaming*, que escucha un *podcast* camino a la escuela o que tal marca contrató a un *influencer*, nadie se detiene a pensar que acaba de usar tres palabras inglesas que el español todavía no adapta. Son préstamos léxicos no asimilados: palabras que entran al discurso conservando la grafía original, sin pasar por el filtro ortográfico que en su momento convirtió *football* en futbol o *leader* en líder. No son un fenómeno marginal. En la prensa española aparecen unos dos anglicismos no asimilados por cada mil tokens, es decir, uno cada 500 [1], y en la prensa francesa se estima que el lector encuentra un préstamo nuevo aproximadamente cada mil palabras, según el mismo trabajo. La prensa es el lugar donde el fenómeno se ve primero, porque el periodista escribe rápido, escribe sobre tecnología, deporte y espectáculo, y no siempre tiene a la mano un equivalente en español que diga exactamente lo mismo."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "El estudio computacional de los anglicismos en español ya tiene recursos sólidos. Álvarez-Mellado publica en 2020 un corpus anotado de titulares de prensa construido para este fenómeno [2]. En 2022, junto con Lignos, lo amplía hasta COALAS, un corpus de 372,701 tokens con anotación de préstamos a nivel de segmento [3], y en 2021 coordina ADoBo, la tarea compartida dedicada a la detección automática de préstamos no asimilados en la prensa [4]. De esa línea de trabajo sale el Observatorio Lázaro, que desde 2020 extrae todos los días los anglicismos de la prensa española y que a mediados de 2026 ya acumula 2,007,647 apariciones en casi 1.9 millones de artículos [5]."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "El problema es que todos esos recursos se construyen sobre prensa peninsular. COALAS toma sus textos de diarios españoles, Lázaro vigila 26 medios de España, y los dos deciden si una palabra ya está asimilada consultando el diccionario de la Real Academia, que los propios autores reconocen como centrado en España [3]. No existe hoy un recurso equivalente para el español de México, y eso importa porque la cercanía geográfica, comercial y cultural con los Estados Unidos hace razonable esperar que el contacto con el inglés sea distinto en intensidad y en vocabulario."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Este trabajo parte de un corpus propio de prensa mexicana: 12,000 notas de 12 periódicos nacionales, publicadas entre el 18 de agosto y el 17 de noviembre de 2026, con casi 6 millones de palabras. Cada periódico aporta exactamente 1,000 notas, la mitad de secciones donde se espera encontrar muchos préstamos, como tecnología o espectáculos, y la otra mitad de secciones donde se esperan pocos, como nacional o estados. Las notas se recolectan de forma automática a partir de los canales RSS, los mapas de sitio y las portadas de cada medio, respetando las condiciones de acceso de cada sitio."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Con ese material se busca responder cuatro preguntas. La primera es qué se entiende por anglicismo no asimilado y cómo se puede reconocer en texto escrito. La segunda es si un detector basado en reglas los identifica con suficiente certeza, para lo cual se anota a mano una muestra de sus aciertos. La tercera es cómo se compara la prensa mexicana con la española, tomando como referencia las cifras y el modelo del Observatorio Lázaro. La cuarta es qué préstamos aparecen, en qué secciones y periódicos se concentran y cómo se comportan dentro de la oración y en el espacio semántico."
+    }
+   ]
+  },
+  {
+   "titulo": "Objetivos",
+   "bloques": [
+    {
+     "tipo": "subtitulo",
+     "texto": "Objetivo general"
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Construir un corpus de prensa digital mexicana y caracterizar en él los préstamos léxicos no asimilados del inglés en los niveles léxico, morfosintáctico, sintáctico y semántico, con el fin de sentar la base empírica de un detector automático de anglicismos para el español de México."
+    },
+    {
+     "tipo": "subtitulo",
+     "texto": "Objetivos específicos"
+    },
+    {
+     "tipo": "lista",
+     "numerada": true,
+     "items": [
+      "Recolectar un corpus de notas periodísticas mexicanas por medios automáticos, respetando las condiciones de uso de cada sitio.",
+      "Diseñar un flujo de limpieza y normalización que conserve la evidencia ortográfica necesaria para identificar préstamos.",
+      "Elaborar un detector léxico por reglas y medir el efecto de cada uno de sus filtros sobre la cantidad de tokens marcados.",
+      "Describir el corpus con las medidas clásicas de estadística del lenguaje y contrastar la densidad de préstamos entre secciones temáticas.",
+      "Determinar si los préstamos tienen una firma morfológica y sintáctica propia frente al resto del vocabulario.",
+      "Evaluar si el espacio semántico distribucional separa los documentos por grupo temático, por medio y por sección, y si cada préstamo ocupa la misma región que su equivalente en español."
+     ]
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "En las conclusiones se retoma cada uno de los seis objetivos para indicar si se cumple y con qué dato."
+    }
+   ]
+  },
+  {
+   "titulo": "Hipótesis",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "**H1.** Los préstamos no asimilados del inglés son identificables de manera automática en la prensa mexicana a partir de su evidencia ortográfica y de un léxico documentado. Se espera que un detector construido con esos dos recursos alcance una precisión ponderada por tokens cercana a 0.87, suficiente para construir con sus aciertos un conjunto de evaluación."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "**H1a.** Los préstamos tienen una firma morfológica reconocible: al no formar parte del vocabulario con el que se entrena el etiquetador gramatical, este les asigna una categoría distinta a la que recibe el vocabulario general, en particular la de nombre propio."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "**H1b.** Los préstamos se integran a la oración igual que un sustantivo español: reciben determinante y adjetivo en proporciones parecidas a las de sustantivos españoles de frecuencia comparable, porque el hablante los trata como cualquier otro sustantivo de su lengua."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "**H1c.** Cada préstamo ocupa en el espacio semántico una posición cercana a la de su equivalente en español, más cercana de lo que estaría un par de palabras tomado al azar, porque los dos aparecen en contextos parecidos."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "**H2.** La densidad de préstamos no es uniforme en el corpus. Las secciones de alta expectativa, que son tecnología, espectáculos, deportes y negocios, presentan una densidad significativamente mayor que las de baja expectativa, que son nacional, internacional, estados y sociedad, con una razón de al menos dos a uno, porque el préstamo llega junto con los temas, productos y prácticas que nombra."
+    }
+   ]
+  },
+  {
+   "titulo": "Marco teórico",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Esta sección reúne la teoría con la que se decide qué cuenta como anglicismo no asimilado y cómo se mide. Va de lo general a lo particular: primero qué es un préstamo, después cómo se distingue un préstamo integrado de uno que no lo está y del cambio de código, luego cómo se aborda su detección automática y, por último, las medidas cuantitativas que describen su distribución."
+    }
+   ],
+   "subsecciones": [
+    {
+     "titulo": "El préstamo léxico",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El trabajo que fija los términos del estudio moderno del préstamo es el de Einar Haugen, quien en 1950 propone entenderlo como un proceso y no como un estado: la reproducción, en una lengua, de patrones que aparecieron antes en otra [6]. A partir de datos del noruego hablado por inmigrantes en Estados Unidos, Haugen clasifica los préstamos según cuánto material de la lengua de origen se importa y cuánto se sustituye por material propio. En los *loanwords* se importa la palabra completa, sin sustitución morfémica; en los *loanblends* se combina una parte importada con otra nativa; y en los *loanshifts* no se importa ninguna forma, solo el significado, que es el caso de los calcos y los préstamos semánticos."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Haspelmath retoma esa tradición y define el *loanword* como una palabra que en algún momento de la historia de una lengua entra a su léxico como resultado de la transferencia desde otra lengua [7]. Distingue además entre préstamos culturales, que llegan junto con un objeto o un concepto nuevo, como *software* o *streaming*, y préstamos nucleares, que duplican una palabra que la lengua ya tenía, como *look* frente a imagen o *fan* frente a aficionado. Esta distinción no decide si una palabra es préstamo, pero sí explica por qué algunos préstamos tardan tanto en desaparecer y otros conviven por décadas con su equivalente."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Para este proyecto la consecuencia es directa: el objeto de estudio son los *loanwords* de Haugen, las palabras importadas completas. Los calcos, como rascacielos o baloncesto, y los préstamos semánticos, como aplicación en el sentido de programa para teléfono, quedan fuera, porque no dejan ninguna huella ortográfica que un detector por reglas pueda ver."
+      }
+     ]
+    },
+    {
+     "titulo": "Grados de integración",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Un préstamo no llega integrado: se va acomodando a la lengua receptora en varios niveles a la vez. Poplack, Sankoff y Miller estudian los anglicismos del francés hablado en Ottawa-Hull con un corpus grande y miden esa integración por cuatro vías distintas: fonológica, morfológica, sintáctica y de aceptación en el diccionario [8]. Su conclusión es que esas vías no avanzan juntas. Una palabra puede tomar la morfología y la sintaxis del francés y seguir pronunciándose en inglés, y para ver los patrones hace falta que la palabra aparezca con frecuencia suficiente. Esta idea justifica que en el análisis morfosintáctico y en el análisis sintáctico la integración de los préstamos se mida por separado de su forma escrita."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "En la tradición hispánica, Gómez Capuz ordena los préstamos según su grado de adaptación en tres tipos [9]. El extranjerismo, o préstamo crudo, conserva la grafía de la lengua de origen, como *show* o *rock*. El préstamo adaptado ya pasó por la ortografía y la morfología del español, como líder, futbol o hackear. Y el calco reproduce la estructura de la palabra extranjera con material español. La misma literatura distingue, por la motivación del préstamo y no por su forma, entre préstamos necesarios, que nombran algo para lo que el español no tenía palabra, y préstamos de lujo, que conviven con un equivalente establecido. Esta distinción reaparece en la auditoría de precisión, porque es el criterio con el que se separa una parte de las formas de la muestra."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La norma académica recoge la misma frontera desde la escritura. La *Ortografía de la lengua española* llama extranjerismos crudos a las voces que se usan con su grafía y su pronunciación originales, y pide que se marquen con cursiva o, en segundo término, con comillas; en los titulares de prensa admite comillas simples [10]. Los extranjerismos adaptados, en cambio, se escriben sin ninguna marca, en letra redonda. Es decir, la propia norma le pide al periodista que señale gráficamente el préstamo no asimilado, y esa marca es una pista que un detector puede aprovechar."
+      }
+     ]
+    },
+    {
+     "titulo": "Préstamo y cambio de código",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "No toda palabra inglesa dentro de un texto en español es un préstamo. Cuando un hablante bilingüe pasa de una lengua a otra dentro del mismo discurso, lo que hace es un cambio de código, y Poplack y Dion sostienen que son fenómenos distintos [11]. Su argumento es empírico: los préstamos esporádicos, que llaman *nonce borrowings*, se integran a la gramática de la lengua receptora desde su primera aparición, y no son una etapa previa del cambio de código ni este lo es del préstamo. De todos los préstamos que aparecen alguna vez, muy pocos llegan a hacerse frecuentes y a entrar al diccionario."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "En la prensa la diferencia se ve con claridad. En “los *fans* esperaban afuera del estadio”, *fans* es un préstamo: lleva artículo español, concuerda en plural y la oración es española. En una cita textual como “*We know the trust*…”, o en un tuit en inglés insertado en la nota, las palabras inglesas pertenecen a otro discurso. COALAS adopta este mismo criterio y anota como préstamo solo lo primero [3]. Este trabajo también, y por eso en la auditoría las palabras de citas y tuits en inglés cuentan como error del detector con la etiqueta de cambio de código."
+      }
+     ]
+    },
+    {
+     "titulo": "El diccionario como criterio de asimilación",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Para decidir si un extranjerismo ya está asimilado, COALAS y Lázaro consultan el *Diccionario de la lengua española* (DLE) de la Real Academia [12], [3]. El DLE escribe en cursiva las voces extranjeras que no se han adaptado y en letra redonda, es decir, en letra normal, las que ya considera parte del español. Por eso, cuando se dice que el DLE registra una forma “en redonda”, quiere decir que la trata como palabra española: esa forma se considera asimilada y no se anota como préstamo. El criterio tiene la ventaja de ser externo y reproducible, pero sus propios autores reconocen que el DLE refleja sobre todo el uso de España [3]. Para el español de México existe una alternativa: el *Diccionario del español de México* (DEM), dirigido por Luis Fernando Lara en El Colegio de México y construido sobre un corpus de uso mexicano [13]."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Para los anglicismos en particular, la obra lexicográfica de referencia en español es el *Nuevo diccionario de anglicismos* de Rodríguez González y Lillo Buades [14], que sirve para confirmar el origen inglés de una forma dudosa. Ninguno de estos diccionarios resuelve el problema por completo: un diccionario siempre llega tarde a las palabras nuevas, que son justamente las que más interesan a un observatorio."
+      }
+     ]
+    },
+    {
+     "titulo": "Detección automática de préstamos",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El primer trabajo computacional sistemático sobre anglicismos en prensa española es el de Álvarez-Mellado, que anota titulares de prensa y entrena con ellos un modelo de campos aleatorios condicionales, CRF por sus siglas en inglés, que etiqueta cada token según si inicia, continúa o no pertenece a un préstamo [2]. El paso siguiente es COALAS, que significa por sus siglas en inglés *Corpus of Anglicisms in the Spanish Press*: 372,701 tokens de prensa, 3,161 préstamos anotados y particiones de prueba construidas a propósito con muchos préstamos que no aparecen en el entrenamiento [3]. Sobre ese corpus el CRF de referencia obtiene una medida F1 de 55.44, y el mejor modelo, una red BiLSTM-CRF con vectores de BETO, BERT, subpalabras y caracteres, llega a 83.63."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La medida F1 combina la precisión $P$, que es la proporción de lo detectado que sí es préstamo, con la exhaustividad $R$, que es la proporción de los préstamos reales que el sistema encuentra:"
+      },
+      {
+       "tipo": "ecuacion",
+       "latex": "F_1 = \\frac{2 P R}{P + R}"
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Básicamente, lo que dice es que un sistema solo obtiene un F1 alto si es bueno en las dos cosas a la vez: si marca todo, la exhaustividad sube pero la precisión se hunde, y si marca poco pasa lo contrario. Con esta medida se evalúa ADoBo 2021, cuyo nombre viene de *Automatic Detection of Borrowings*: una tarea compartida del foro IberLEF en la que los equipos participantes reciben un corpus de prensa española anotado con préstamos y compiten por detectarlos. Se evalúa a nivel de segmento, con coincidencia exacta, y el mejor equipo obtiene un F1 de 85.03 [4]."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "El Observatorio Lázaro usa desde agosto de 2022 un modelo BiLSTM-CRF entrenado sobre COALAS, con F1 de 0.86, precisión de 0.90 y exhaustividad de 0.82 a nivel de segmento, y lo distribuye como la biblioteca pylazaro [1], [15]. Según el mismo trabajo, buscar las palabras en un diccionario de inglés obtiene F1 de apenas 0.26 a 0.47, porque palabras como *social media* o *prime time* están hechas de formas que también existen en español. Ese número fija la expectativa para un detector por reglas: la lista sola no basta, y los patrones ortográficos solo ayudan si se acompañan de filtros."
+      }
+     ]
+    },
+    {
+     "titulo": "Medidas de distribución léxica",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Para describir el corpus y comparar la distribución de los préstamos con la de Lázaro se usan las medidas clásicas de la estadística léxica. La primera es la ley de Zipf, que relaciona la frecuencia de una palabra con el lugar que ocupa en la lista ordenada de frecuencias [16]:"
+      },
+      {
+       "tipo": "ecuacion",
+       "latex": "f(r) = \\frac{C}{r^{\\alpha}}"
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Donde $f(r)$ es la frecuencia de la palabra que está en la posición $r$, y $C$ y $\\alpha$ son constantes del corpus. Básicamente, lo que dice es que la palabra más frecuente aparece más o menos el doble de veces que la segunda y el triple que la tercera. En escala logarítmica la relación es una recta, y su pendiente, cercana a $-1$ en texto natural, indica qué tan concentrado está el uso en pocas palabras."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La ley de Heaps describe cómo crece el vocabulario conforme se lee más texto [17]:"
+      },
+      {
+       "tipo": "ecuacion",
+       "latex": "V(N) = K N^{\\beta}"
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Donde $V(N)$ es el número de formas distintas después de leer $N$ tokens, y $K$ y $\\beta$ se ajustan con una regresión en escala logarítmica. Es decir, el vocabulario nunca deja de crecer, pero crece cada vez más despacio, y el exponente $\\beta$ indica qué tan rápido. Aplicada solo a los préstamos, con $N$ igual al número de apariciones de préstamo y $V$ igual al número de lemas distintos, mide qué tan abierta es la clase: un $\\beta$ alto quiere decir que siguen entrando préstamos nuevos."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Lázaro complementa estas dos leyes con dos índices de riqueza léxica. La productividad potencial de Baayen es la proporción de hapax, las formas que aparecen una sola vez, sobre el total de apariciones [18]:"
+      },
+      {
+       "tipo": "ecuacion",
+       "latex": "P = \\frac{V_1}{N}"
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Donde $V_1$ es el número de hapax y $N$ el número de apariciones. Lo que indica es qué tan probable es que la siguiente aparición sea una palabra que no se había visto. Por su parte, el índice de Herdan relaciona el vocabulario con el tamaño del texto en escala logarítmica [19]:"
+      },
+      {
+       "tipo": "ecuacion",
+       "latex": "C = \\frac{\\log V}{\\log N}"
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Es decir, $C$ vale 1 si cada aparición es una palabra distinta y se acerca a 0 si todo el uso se concentra en una sola forma. Cabe mencionar que $P$ y la proporción de hapax dependen mucho del tamaño de la muestra y bajan conforme crece $N$, mientras que $C$ y $\\beta$ son más estables; por eso, al comparar 12,526 apariciones con los dos millones de Lázaro, son $C$ y $\\beta$ las medidas que más pesan. Por la misma razón, para comparar la riqueza léxica de periódicos que aportan distinta cantidad de texto se usa la razón tipo/token estandarizada: la proporción de formas distintas en bloques consecutivos de 1,000 palabras, promediada sobre todos los bloques, que no depende del tamaño total del texto."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Para contrastar la densidad de préstamos entre dos grupos de secciones se usa la razón de verosimilitud de Dunning, que es la prueba recomendada para frecuencias bajas en corpus [20]:"
+      },
+      {
+       "tipo": "ecuacion",
+       "latex": "G^2 = 2 \\sum_{i} O_i \\ln \\frac{O_i}{E_i}"
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Donde $O_i$ son las frecuencias observadas y $E_i$ las esperadas si no hubiera diferencia entre los grupos. Básicamente mide qué tan sorprendente es lo observado si la hipótesis nula fuera cierta. Con corpus de millones de palabras casi cualquier diferencia sale significativa, así que el dato que sostiene el argumento es el tamaño del efecto, la razón entre densidades, y no el valor de $G^2$."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Por último, todas las proporciones del análisis morfosintáctico y del análisis sintáctico van con el intervalo de confianza de Wilson al 95% [21], que nunca se sale del intervalo de cero a uno, y los intervalos de la precisión se obtienen por *bootstrap* estratificado [22]: se remuestrea con reemplazo dentro de cada estrato de la muestra 5,000 veces y se toman los percentiles 2.5 y 97.5 de la precisión resultante."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Definición operativa del anglicismo no asimilado",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Con la teoría anterior se puede contestar la primera pregunta del proyecto: qué es un anglicismo no asimilado y cómo se define. En este trabajo es una palabra de origen inglés que se usa dentro de un discurso en español y que conserva su grafía original. La definición tiene tres partes, y cada una descarta un tipo de error distinto. “De origen inglés” deja fuera los galicismos como *boutique*, *ballet* o *vedette*, que también conservan su grafía pero vienen del francés. “Dentro de un discurso en español” deja fuera el cambio de código, es decir, las citas, tuits y títulos completos en inglés, siguiendo a Poplack y Dion [11]. Y “conserva su grafía original” deja fuera los préstamos adaptados, como hackear, overol o futbol, que son los préstamos adaptados de Gómez Capuz [9]."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "El criterio es ortográfico a propósito. Es el que mejor se ajusta a un detector que trabaja sobre texto escrito, coincide con la noción de extranjerismo crudo de la *Ortografía* [10] y no depende de un diccionario hecho en España. Su costo es que cuenta como anglicismo no asimilado a palabras como *rock*, *chat* o *set*, que conservan la grafía inglesa pero que cualquier hablante mexicano siente como propias. COALAS y Lázaro, en cambio, las descartan si el DLE las registra en redonda, es decir, como palabras españolas [3]."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Para no perder esa diferencia, en la auditoría de precisión se agrega la etiqueta “asimilado” para las formas de grafía inglesa que se consideran ya integradas al español: *chat*, *set*, *rock*, *pop*, *rap*, *punk*, *chip*, *gay*, *meme*, *hardware*, *software*, *jet*, *coach* y *whisky*. El criterio para separarlas es que no tienen una traducción directa al español, que es la noción de préstamo necesario. Con esa etiqueta se reportan dos precisiones: la principal, que cuenta los asimilados como aciertos porque cumplen la definición, y una versión sin asimilados que se acerca al criterio de COALAS. La tabla siguiente resume qué entra y qué no:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Caso",
+      "¿Cuenta?",
+      "Ejemplos del corpus",
+      "Etiqueta en la auditoría"
+     ],
+     "anchos": [
+      3,
+      1.3,
+      3.4,
+      2.2
+     ],
+     "alineacion": "izquierda",
+     "filas": [
+      [
+       "Palabra inglesa con grafía original en una oración española",
+       "Sí",
+       "*influencer*, *streaming*, *spoiler*, *malware*, *quarterback*",
+       "TP"
+      ],
+      [
+       "Grafía inglesa, pero ya integrada al español",
+       "Sí (principal) / No (sin asimilados)",
+       "*chat*, *rock*, *set*, *chip*, *software*",
+       "asimilado"
+      ],
+      [
+       "Préstamo adaptado a la ortografía o morfología española",
+       "No",
+       "hackear, hackeo, overol, demo",
+       "adaptado"
+      ],
+      [
+       "Palabra de un pasaje en inglés (cita, tuit)",
+       "No",
+       "“Something *went* wrong”",
+       "cambio_codigo"
+      ],
+      [
+       "Nombre propio, marca, título o sigla",
+       "No",
+       "*The Good Wife*, *Woodbine* Chance, *Ace* Combat",
+       "nombre_propio"
+      ],
+      [
+       "Préstamo de otra lengua",
+       "No",
+       "*boutique*, *amateur*, *ballet*, *vedette*",
+       "otro_idioma"
+      ],
+      [
+       "Palabra española que activa un patrón",
+       "No",
+       "deshacer, deshidratadores, rickettsiosis",
+       "palabra_espanola"
+      ],
+      [
+       "Pedazo de un préstamo con guion",
+       "No (relajada: sí)",
+       "pop-*punk*, *pick*-up, tie-*break*",
+       "frontera"
+      ],
+      [
+       "Pedazo de URL, usuario o error de tokenización",
+       "No",
+       "@*axifyclipping*, Łę*cka*",
+       "fragmento"
+      ]
+     ],
+     "pie": "Definición operativa y etiquetas de la auditoría de precisión."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "La definición se aplica a mano sobre una muestra de aciertos del detector, lo que permite medir qué tanto se acerca el detector a ella."
+    }
+   ]
+  },
+  {
+   "titulo": "Materiales",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Esta sección describe el corpus de prensa mexicana sobre el que se trabaja, los recursos externos que sirven como punto de comparación y el software con el que se procesa todo."
+    }
+   ],
+   "subsecciones": [
+    {
+     "titulo": "El corpus de prensa mexicana",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El corpus es un material propio, recolectado para este proyecto entre el 18 de agosto y el 17 de noviembre de 2026. Su diseño sigue dos reglas. La primera es que todos los periódicos pesen lo mismo: se toman exactamente 1,000 notas de cada uno. La segunda es que, dentro de cada periódico, la mitad de las notas venga de secciones de alta expectativa de préstamos (tecnología, espectáculos, deportes y negocios) y la otra mitad de secciones de baja expectativa (nacional, internacional, estados y sociedad). Así, ni el tamaño de un medio ni su tema dominante se pueden colar como variables escondidas en las comparaciones. Las cifras generales son estas:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Característica",
+        "Valor"
+       ],
+       "anchos": [
+        3,
+        2
+       ],
+       "filas": [
+        [
+         "Notas periodísticas",
+         "12,000"
+        ],
+        [
+         "Periódicos",
+         "12 (1,000 notas cada uno)"
+        ],
+        [
+         "Secciones canónicas",
+         "8 (4 de alta y 4 de baja expectativa)"
+        ],
+        [
+         "Tokens de palabra (NLTK, sin puntuación)",
+         "5,928,859"
+        ],
+        [
+         "Palabras usadas para la densidad de préstamos",
+         "5,801,495"
+        ],
+        [
+         "Tokens etiquetados por spaCy (con puntuación)",
+         "6,838,620"
+        ],
+        [
+         "Vocabulario (formas distintas)",
+         "103,899"
+        ],
+        [
+         "Hapax legomena",
+         "39,632 (38.1% del vocabulario)"
+        ],
+        [
+         "Oraciones (NLTK / spaCy)",
+         "224,809 / 220,542"
+        ],
+        [
+         "Tokens para entrenar los vectores",
+         "5,431,977"
+        ]
+       ],
+       "pie": "Composición del corpus. Los conteos difieren según la herramienta porque spaCy segmenta además la puntuación y separa distinto los guiones y apóstrofos."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Los doce periódicos son diarios o portales nacionales de información general, unos de registro formal y otros de corte popular. Su aporte al corpus es el siguiente:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Periódico",
+        "Tokens",
+        "Oraciones",
+        "Palabras por nota",
+        "Vocabulario"
+       ],
+       "anchos": [
+        2.4,
+        1.3,
+        1.2,
+        1.4,
+        1.3
+       ],
+       "filas": [
+        [
+         "Proceso",
+         "591,874",
+         "21,075",
+         "591.9",
+         "35,094"
+        ],
+        [
+         "Aristegui Noticias",
+         "584,583",
+         "21,572",
+         "584.6",
+         "36,935"
+        ],
+        [
+         "El Financiero",
+         "546,689",
+         "22,211",
+         "546.7",
+         "31,125"
+        ],
+        [
+         "La Crónica de Hoy",
+         "528,720",
+         "19,333",
+         "528.7",
+         "33,369"
+        ],
+        [
+         "Excélsior",
+         "519,591",
+         "20,775",
+         "519.6",
+         "32,933"
+        ],
+        [
+         "Milenio",
+         "514,305",
+         "20,656",
+         "514.3",
+         "32,024"
+        ],
+        [
+         "Publimetro",
+         "504,533",
+         "20,238",
+         "504.5",
+         "28,133"
+        ],
+        [
+         "La Razón",
+         "477,599",
+         "17,472",
+         "477.6",
+         "28,665"
+        ],
+        [
+         "El Heraldo de México",
+         "454,328",
+         "17,401",
+         "454.3",
+         "28,210"
+        ],
+        [
+         "24 Horas",
+         "428,314",
+         "14,957",
+         "428.3",
+         "29,891"
+        ],
+        [
+         "TV Azteca",
+         "395,304",
+         "15,734",
+         "395.3",
+         "28,727"
+        ],
+        [
+         "SDP Noticias",
+         "383,019",
+         "13,385",
+         "383.0",
+         "26,130"
+        ]
+       ],
+       "pie": "Composición del corpus por periódico. Todos aportan 1,000 notas, pero no la misma cantidad de texto."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Igualar el número de notas no iguala el número de palabras: una nota de Proceso tiene en promedio 592 palabras y una de SDP Noticias 383. Por eso todas las comparaciones de este reporte se hacen con densidades por mil palabras o por mil tokens, nunca con conteos absolutos. Por sección, nacional es la más grande con 2,667 notas y 1,325,794 palabras, y sociedad la más chica con 309 notas y 192,405 palabras, porque no todos los periódicos tienen esa sección y la cuota de la mitad baja se completa con las demás."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La lista de periódicos no es la que se planeó al principio. Cinco medios quedan fuera porque no se pueden recolectar de forma automática y respetuosa: El Universal prohíbe en su archivo robots.txt el acceso de cualquier programa, La Jornada y Sin Embargo tienen una verificación contra robots que no se puede pasar sin un navegador, y El Sol de México y La Prensa, de la misma organización editorial, devuelven error de acceso a todas las peticiones. En su lugar entran La Crónica de Hoy, 24 Horas, Aristegui Noticias y TV Azteca. TV Azteca no tiene sección de negocios, por lo que toda su mitad baja cae en nacional."
+      },
+      {
+       "tipo": "nota",
+       "etiqueta": "Condiciones de uso:",
+       "texto": "La recolección respeta el archivo robots.txt de cada sitio, se identifica con un agente de usuario propio con correo de contacto y deja una pausa entre peticiones. El texto completo de las notas no se redistribuye: lo que el proyecto puede publicar son las direcciones, los metadatos y las anotaciones propias."
+      }
+     ]
+    },
+    {
+     "titulo": "Recursos externos de referencia",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Tres recursos externos sirven como punto de comparación. COALAS es el corpus anotado de préstamos más cercano a este trabajo: 372,701 tokens de prensa española con 3,161 segmentos marcados como préstamo, divididos en entrenamiento (231,126 tokens), desarrollo (82,578) y prueba (58,997) [3]. ADoBo define la forma estándar de evaluar a un detector, con medida F1 a nivel de segmento [4]. Y el Observatorio Lázaro aporta dos cosas: las cifras publicadas de su base de datos, contra las que se comparan la densidad, la distribución y el vocabulario [1], y su modelo entrenado, que se corre sobre el corpus mexicano a través de pylazaro [15]."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La base de Lázaro empieza en abril de 2020 con 8 medios generalistas y, desde septiembre de 2022, revisa todos los días 26 medios españoles. Hasta julio de 2026 acumula 1,880,377 artículos y 993.4 millones de tokens [1]. Sus fuentes actuales, agrupadas por tipo de publicación, son las siguientes:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Tipo de publicación",
+        "Medios"
+       ],
+       "anchos": [
+        2.2,
+        5
+       ],
+       "alineacion": "izquierda",
+       "filas": [
+        [
+         "Diarios generalistas",
+         "El País, El Mundo, La Vanguardia, elDiario.es, ABC, 20minutos, El Confidencial y Público"
+        ],
+        [
+         "Agencia de noticias",
+         "EFE"
+        ],
+        [
+         "Deportes",
+         "Marca"
+        ],
+        [
+         "Economía y negocios",
+         "El Economista, Cinco Días y Expansión"
+        ],
+        [
+         "Revistas de moda, estilo, cine y divulgación",
+         "Elle, Fotogramas, Rolling Stone, Men's Health, Muy Interesante y Diez Minutos"
+        ],
+        [
+         "Medios independientes y de opinión",
+         "El Salto, La Marea, Jot Down y Pikara"
+        ],
+        [
+         "Ciencia y clima",
+         "SINC y Climática"
+        ],
+        [
+         "Humor",
+         "El Mundo Today"
+        ]
+       ],
+       "pie": "Los 26 medios que revisa el Observatorio Lázaro desde septiembre de 2022."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La diferencia de diseño importa para cualquier comparación. Lázaro mezcla diarios con revistas de moda, música y estilo de vida, que son justo las secciones con más préstamos, mientras que el corpus mexicano solo tiene periódicos de información general con cuotas iguales por medio y por grupo de secciones. Por eso las comparaciones de densidad se hacen sección por sección siempre que es posible, y no solo con la cifra global."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "El modelo de Lázaro se aplica a tres materiales del corpus mexicano: los 300 aciertos de la auditoría de precisión, una muestra de 2,000 oraciones para estimar la exhaustividad relativa del detector y una muestra grande de 60,000 oraciones, con 2,500 por cada combinación de periódico y grupo de expectativa, que suma 1,618,342 palabras. Cómo se saca cada muestra se describe en Métodos."
+      }
+     ]
+    },
+    {
+     "titulo": "Software y bibliotecas",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Todo el proyecto corre en Python 3.12 sobre cuadernos de Jupyter, en un entorno virtual propio. Las bibliotecas y la función de cada una se resumen enseguida:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Biblioteca",
+        "Versión",
+        "Función en el proyecto"
+       ],
+       "anchos": [
+        2.2,
+        1,
+        4.2
+       ],
+       "alineacion": "izquierda",
+       "filas": [
+        [
+         "trafilatura",
+         "2.2.0",
+         "Extraer el texto de la nota y descartar menús, anuncios y pies de página [23]"
+        ],
+        [
+         "feedparser, requests, BeautifulSoup",
+         "6.0 / 2.34 / 4.15",
+         "Leer canales RSS, descargar páginas y recorrer sitemaps y portadas"
+        ],
+        [
+         "pandas, NumPy",
+         "3.0 / 2.5",
+         "Estructurar el corpus en tablas, contar y calcular razones"
+        ],
+        [
+         "matplotlib",
+         "3.11",
+         "Todas las gráficas del proyecto"
+        ],
+        [
+         "NLTK",
+         "3.10",
+         "Tokenización, palabras vacías, stemming Snowball y etiquetador sobre cess_esp [24]"
+        ],
+        [
+         "spaCy con es_core_news_sm y _md",
+         "3.8",
+         "Lemas, etiquetas UPOS, dependencias y vectores preentrenados [25]"
+        ],
+        [
+         "gensim",
+         "4.4",
+         "Entrenar Word2Vec y FastText sobre el corpus [26]"
+        ],
+        [
+         "sentence-transformers",
+         "6.3",
+         "Vectores de oración con paraphrase-multilingual-MiniLM-L12-v2 [27]"
+        ],
+        [
+         "transformers con BETO",
+         "5.23",
+         "Vectores contextuales y prueba de sustitución con [MASK] [28]"
+        ],
+        [
+         "scikit-learn",
+         "1.9",
+         "Regresión logística, validación cruzada y reducción de dimensión"
+        ],
+        [
+         "pylazaro (entorno aparte)",
+         "1.2.0",
+         "Modelo BiLSTM-CRF de Lázaro, sobre flair 0.13.1 y torch 2.5.1 [29]"
+        ]
+       ],
+       "pie": "Bibliotecas utilizadas y su función dentro del proyecto."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Todas son de código abierto y de uso gratuito, con licencias de tipo MIT, BSD o Apache 2.0, salvo gensim, que se distribuye bajo LGPL 2.1. La única complicación es pylazaro: exige versiones de torch y transformers anteriores a las que usa BETO en el Análisis semántico, así que se instala en un segundo entorno virtual, `.venv_lazaro`, para no romper el principal."
+      },
+      {
+       "tipo": "nota",
+       "etiqueta": "Instalación:",
+       "texto": "En el entorno principal, `pip install -r requirements.txt` y `python -m spacy download es_core_news_md`. Para pylazaro, un entorno aparte con `pip install torch==2.5.1 flair==0.13.1 transformers==4.45.2 pylazaro==1.2.0`."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Métodos",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Esta sección contesta otra de las preguntas del proyecto: qué métodos y estrategias se usan y por qué. El trabajo está organizado en cinco cuadernos que se corren en orden, porque cada uno lee el archivo que deja el anterior, y en varios programas complementarios que miden la precisión del detector y lo comparan con Lázaro."
+    }
+   ],
+   "subsecciones": [
+    {
+     "titulo": "Recolección del corpus",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Los medios no exponen su contenido de la misma forma, así que una sola estrategia de recolección dejaría fuera a la mitad de ellos. Por eso el recolector, `recolector_v2.py`, combina tres vías y cada periódico entra por la que le funciona. La primera son los canales RSS, que dan la lista de notas recientes con sus metadatos ya separados. La segunda son los *sitemaps* de noticias, que listan direcciones con su fecha y permiten filtrar por periodo. La tercera es recorrer la portada y las páginas de cada sección para extraer los enlaces a notas."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "El recolector trabaja con cuotas. Primero clasifica la sección original de cada dirección en una de las ocho secciones canónicas y en su grupo de expectativa. Después descarga notas hasta llenar 500 de alta y 500 de baja por periódico, dentro de la ventana del 18 de agosto al 17 de noviembre, y descarta duplicados por dirección y por texto. De cada nota extrae el cuerpo con trafilatura en modo de precisión [23] y la guarda en JSON por líneas junto con su medio, sección original, sección canónica, grupo y fecha."
+      }
+     ]
+    },
+    {
+     "titulo": "Limpieza y normalización",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "La decisión más importante de la Limpieza del corpus es no producir un solo texto limpio sino tres versiones de cada nota: `texto_crudo`, tal como lo devuelve el extractor; `texto_norm`, con espacios y comillas normalizados pero con mayúsculas y acentos intactos; y `texto_limpio`, en minúsculas y sin puntuación, para los conteos de frecuencia. El detector trabaja sobre `texto_norm`, porque el objeto de estudio vive en la ortografía: bajar todo a minúsculas borra la distinción entre nombre propio y préstamo, y quitar los acentos elimina el rasgo más barato para descartar una palabra, ya que ningún préstamo no asimilado lleva tilde ni eñe."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La normalización quita apenas el 0.88% de los caracteres, de 37,464,227 a 37,133,757, y ninguna de las 12,000 notas se descarta. Quitar las palabras vacías de la lista de NLTK reduce los tokens de 5,928,859 a 3,289,965, un 44.5% menos. En este mismo cuaderno se aprenden los nombres propios del corpus: un token que aparece con mayúscula inicial al menos en el 80% de sus apariciones, sin contar el inicio de oración, se toma como nombre propio. Con ese criterio el detector aprende 18,913 nombres propios."
+      }
+     ]
+    },
+    {
+     "titulo": "El detector léxico por reglas",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El detector, en `lexico_anglicismos.py`, es una cascada de tres etapas, y el orden importa porque cada etapa descarta candidatos antes de que la siguiente los vea. Primero se descartan las palabras de menos de tres letras, las que llevan tilde o eñe, una lista de 63 préstamos ya adaptados, los 18,913 nombres propios aprendidos, los fragmentos de direcciones web, 38 marcas comerciales y las palabras que empiezan con un prefijo culto del español. Después se busca la palabra en una lista de 1,052 formas documentadas, repartidas en seis dominios, que se reproduce completa en el Anexo. Por último, si no está en la lista, se prueban 11 patrones ortográficos que el español no produce por sí mismo. La función que decide es la siguiente:"
+      },
+      {
+       "tipo": "codigo",
+       "lenguaje": "python",
+       "titulo": "lexico_anglicismos.py",
+       "codigo": "def clasificar(palabra):\n    w = palabra.lower().strip(\"'-\")\n    if len(w) < 3 or any(c in w for c in \"áéíóúüñ\"):\n        return False, None\n    if w in FALSOS_AMIGOS or w in NOMBRES_PROPIOS:\n        return False, None\n    if w in FRAGMENTOS_URL or w in MARCAS:\n        return False, None\n    if any(w.startswith(p) and len(w) > len(p) + 3 for p in PREFIJOS_ES):\n        if w not in FORMAS:\n            return False, None\n    if w in FORMAS:\n        return True, \"lista\"\n    for rx, nombre in REGEX_PATRONES:\n        if rx.search(w):\n            return True, f\"patron:{nombre}\"\n    return False, None"
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Cada filtro existe para eliminar un tipo concreto de falso positivo. La tabla siguiente muestra la condición de cada uno, ejemplos reales del corpus de lo que descarta y de lo que deja pasar a la siguiente etapa:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Filtro",
+        "Condición",
+        "Descarta (ejemplos)",
+        "Deja pasar (ejemplos)"
+       ],
+       "anchos": [
+        1.8,
+        2.6,
+        2.6,
+        2.4
+       ],
+       "alineacion": "izquierda",
+       "filas": [
+        [
+         "Longitud",
+         "menos de 3 letras",
+         "dj, pc, we, de, la",
+         "app, fan, pop"
+        ],
+        [
+         "Tilde o eñe",
+         "contiene á, é, í, ó, ú, ü o ñ",
+         "deshidratación, zoológico, Shanghái, acción, niño",
+         "show, deshacer"
+        ],
+        [
+         "Préstamos adaptados",
+         "está en la lista de 63 formas",
+         "club, internet, futbol, boxeo, taxi, chef",
+         "fans, reality, rock"
+        ],
+        [
+         "Nombres propios aprendidos",
+         "mayúscula inicial en al menos el 80% de sus apariciones",
+         "Sheinbaum, Washington, IMSS, Google, Liverpool",
+         "influencer, streaming"
+        ],
+        [
+         "Fragmentos de URL",
+         "http, https, www, com, mx, html o php",
+         "www, https",
+         "todas las demás palabras"
+        ],
+        [
+         "Marcas",
+         "está en la lista de 38 marcas y unidades",
+         "twitter, megawatts, will",
+         "trading, software"
+        ],
+        [
+         "Prefijo culto",
+         "empieza con co-, micro-, macro-, bio-, zoo-, proto-, neo- o pro- y no está en la lista",
+         "zoonosis, zoosanitaria, coming, process, biohacking",
+         "country, cosplay, coworking, coaching (están en la lista)"
+        ]
+       ],
+       "pie": "Filtros del detector, en el orden en que se aplican, con ejemplos del corpus."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Los ejemplos muestran también el costo de cada filtro. El de nombres propios elimina a Sheinbaum y a Washington, pero se lleva préstamos reales que aparecen casi siempre en nombres de eventos o empresas: *vip* (398 apariciones), *tour* (363) y *ceo* (210) quedan fuera porque se escriben casi siempre con mayúscula. El de prefijo culto descarta con acierto *zoonosis*, pero también *biohacking*. Las palabras que superan los filtros pasan a la lista y, si no están en ella, a los patrones:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Patrón",
+        "Expresión regular",
+        "Acepta (préstamos)",
+        "Falsos positivos",
+        "Apariciones"
+       ],
+       "anchos": [
+        1.6,
+        2.2,
+        2.4,
+        1.9,
+        1.4
+       ],
+       "alineacion": "izquierda",
+       "filas": [
+        [
+         "Terminación -ing",
+         "`\\w+ing$`",
+         "nearshoring, fracking, grooming, karting",
+         "during, being, morning",
+         "597"
+        ],
+        [
+         "Dígrafo sh",
+         "`sh`",
+         "cashback, crush, push, leadership",
+         "deshacer, deshacerse, ksh",
+         "683"
+        ],
+        [
+         "Dígrafo ck",
+         "`ck`",
+         "stickers, blockchain, paddock, backend",
+         "rick, istock",
+         "500"
+        ],
+        [
+         "w inicial",
+         "`^w[aeiou]`",
+         "wave, wallet, work, witch",
+         "with, was, without",
+         "563"
+        ],
+        [
+         "Doble tt",
+         "`tt`",
+         "kilowatt, glitter, button",
+         "mette, vedette, spaghetti",
+         "301"
+        ],
+        [
+         "Doble ff",
+         "`ff`",
+         "riffs, affair, offer",
+         "saffir, hoffmann, rakoff",
+         "159"
+        ],
+        [
+         "Doble s final",
+         "`ss$`",
+         "class, motocross, supercross",
+         "across, avaloss, kreiss",
+         "105"
+        ],
+        [
+         "Grupo kn",
+         "`^kn`",
+         "known, knees",
+         "knox, knsuj",
+         "11"
+        ],
+        [
+         "Grupo ght",
+         "`ght`",
+         "fight, highlights, flightradar",
+         "rights, right, might",
+         "88"
+        ],
+        [
+         "Vocal doble oo",
+         "`(?<!c)(?<!cr)(?<!r)oo`",
+         "woofer, pool, loop, sportsbook",
+         "good, soon, joong",
+         "321"
+        ],
+        [
+         "w final",
+         "`^\\w*[aeiou]w$`",
+         "unfollow, dembow, interview",
+         "how, below, somehow",
+         "84"
+        ]
+       ],
+       "pie": "Patrones ortográficos del detector, con ejemplos de aciertos y de falsos positivos tomados del corpus. La última columna cuenta las apariciones que entran por cada patrón."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Los falsos positivos tienen dos orígenes. Unos son palabras españolas en las que la secuencia aparece por la unión de un prefijo, como *deshacer*, donde la s del prefijo des- queda junto a la h de *hacer*. Los otros, la mayoría, son palabras inglesas que sí son inglesas pero no son préstamos, como *with*, *during* o *right*, que vienen de citas y títulos completos en inglés, y apellidos que no se escriben siempre con mayúscula, como Saffir en la escala Saffir-Simpson. El patrón de la vocal doble oo lleva tres restricciones hacia atrás para no capturar cooperar, coordinar ni microondas. Tres patrones más se prueban y se descartan porque destruyen la precisión: la terminación -y captura hay, muy, hoy, ley y rey; el dígrafo ee captura leer, creer y proveedores; y ph solo trae nombres propios."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Para saber cuánto pesa cada filtro, el programa `efecto_filtros.py` cuenta en todo el corpus las palabras que cumplirían la lista o algún patrón y registra en qué etapa se descartan:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Etapa",
+        "Apariciones",
+        "Porcentaje"
+       ],
+       "anchos": [
+        3.4,
+        1.4,
+        1.4
+       ],
+       "filas": [
+        [
+         "Candidatos en bruto (lista o patrón)",
+         "41,463",
+         "100.0%"
+        ],
+        [
+         "Descartados por nombre propio aprendido",
+         "23,315",
+         "56.2%"
+        ],
+        [
+         "Descartados por préstamo adaptado",
+         "4,006",
+         "9.7%"
+        ],
+        [
+         "Descartados por marca",
+         "621",
+         "1.5%"
+        ],
+        [
+         "Descartados por fragmento de URL",
+         "407",
+         "1.0%"
+        ],
+        [
+         "Descartados por tener menos de 3 letras",
+         "318",
+         "0.8%"
+        ],
+        [
+         "Descartados por tilde o eñe",
+         "176",
+         "0.4%"
+        ],
+        [
+         "Descartados por prefijo culto",
+         "94",
+         "0.2%"
+        ],
+        [
+         "Aciertos finales",
+         "12,526",
+         "30.2%"
+        ],
+        [
+         "    por la lista",
+         "9,114",
+         "22.0%"
+        ],
+        [
+         "    por los patrones",
+         "3,412",
+         "8.2%"
+        ]
+       ],
+       "pie": "Efecto de cada filtro del detector sobre los candidatos del corpus."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "El filtro de nombres propios hace más de la mitad del trabajo: sin él, más de dos de cada tres candidatos serían nombres de personas, lugares, instituciones y empresas. Los demás filtros juntos descartan menos del 14%. Cada acierto queda etiquetado con la razón por la que entra, lista o patrón, y eso es lo que permite medir la precisión de cada mecanismo por separado en la auditoría."
+      }
+     ]
+    },
+    {
+     "titulo": "Estadística del lenguaje",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El cuaderno de Estadística del lenguaje describe el corpus con las medidas del marco teórico: la ley de Zipf, la ley de Heaps, la entropía de la distribución de palabras y la entropía condicionada a la palabra anterior, que dice cuánta incertidumbre elimina el contexto inmediato. Para los préstamos calcula la densidad por mil palabras en cada grupo, sección y periódico, y contrasta los dos grupos con el $G^2$ de Dunning. Como control del diseño compara el rango de densidades entre periódicos contra el rango entre grupos: si el periódico separara más que el tema, H2 quedaría en entredicho."
+      }
+     ]
+    },
+    {
+     "titulo": "Análisis morfosintáctico",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El Análisis morfosintáctico etiqueta el corpus con `es_core_news_sm` de spaCy, que asigna a cada token su categoría gramatical universal, su lema y sus rasgos morfológicos [25]. El etiquetado de los 6,838,620 tokens tarda 394.8 segundos. Con esas etiquetas se pone a prueba H1a desde dos lados: si un préstamo se comporta como un sustantivo cuyo lema coincide con la forma, y si el etiquetador, al no reconocer la palabra, la manda a nombre propio (PROPN). spaCy tokeniza distinto que el detector, sobre todo con guiones y apóstrofos, así que en este análisis y en el siguiente se trabaja con 11,880 apariciones de 2,269 formas, un poco menos que las 12,526 de la Estadística del lenguaje."
+      }
+     ]
+    },
+    {
+     "titulo": "Análisis sintáctico",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El Análisis sintáctico usa el analizador de dependencias de spaCy, que sigue el esquema de Universal Dependencies [30], para medir en cada una de las 220,542 oraciones su longitud, la profundidad del árbol, la distancia media de dependencia (MDD) y un índice de subordinación. La MDD se calcula así:"
+      },
+      {
+       "tipo": "ecuacion",
+       "latex": "\\bar{d} = \\frac{1}{n-1} \\sum_{i=1}^{n-1} \\left| i - h(i) \\right|"
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Donde $h(i)$ es la posición de la palabra de la que depende la palabra $i$. Es decir, mide qué tan lejos quedan en la oración las palabras que están relacionadas gramaticalmente, y entre más grande, más esfuerzo de memoria pide la oración."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Para la integración sintáctica de los préstamos, que es lo que plantea H1b, se compara qué proporción recibe determinante y adjetivo contra un conjunto de control de sustantivos comunes del mismo corpus con frecuencia comparable. Solo cuentan los préstamos que spaCy etiqueta como sustantivo común y que no están unidos a otra palabra por las relaciones `flat` o `appos`, que son las que arman los nombres propios compuestos. Sin ese filtro, la comparación mediría en realidad cuántos nombres propios se le escapan al detector."
+      }
+     ]
+    },
+    {
+     "titulo": "Análisis semántico",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El Análisis semántico representa cada palabra como un vector. Sobre 5,431,977 tokens se entrenan dos modelos propios con gensim, Word2Vec skip-gram y FastText, ambos con ventana de 5, 100 dimensiones y frecuencia mínima de 5, lo cual deja un vocabulario de 35,894 formas [26]. El entrenamiento usa un solo hilo, porque con cuatro hilos los resultados cambian de una corrida a otra: el rango de *podcast* entre los vecinos de su equivalente brinca de 20 a 75. Como referencia se usan los vectores preentrenados de `es_core_news_md`, las representaciones de oración de paraphrase-multilingual-MiniLM-L12-v2 [27] y BETO, un modelo BERT entrenado sobre español [28]. La cercanía entre dos vectores se mide con la similitud coseno:"
+      },
+      {
+       "tipo": "ecuacion",
+       "latex": "\\cos(\\vec{u}, \\vec{v}) = \\frac{\\vec{u} \\cdot \\vec{v}}{\\lVert \\vec{u} \\rVert \\, \\lVert \\vec{v} \\rVert}"
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Lo que dice es qué tan alineados apuntan los dos vectores, sin importar su magnitud. Vale 1 si apuntan en la misma dirección y 0 si son perpendiculares, de modo que dos palabras que aparecen en los mismos contextos terminan con un coseno alto."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Con estos vectores se hacen tres pruebas. En la primera, una regresión logística con validación cruzada de cinco particiones predice el grupo, el periódico y la sección de cada nota a partir del promedio de sus vectores, y se reporta la ganancia sobre el azar, no la exactitud bruta. En la segunda, que es la de H1c, se comparan 15 pares de préstamo y equivalente, como *app* y aplicación, contra una referencia de pares tomados al azar del mismo vocabulario, y cada par se sitúa en un percentil. En `es_core_news_md` varias palabras comparten la misma fila de vectores, y *marketing* y mercadotecnia dan un coseno de 1.000 que no mide nada, así que esas filas se marcan como no medibles. En la tercera, con BETO, el vector de cada aparición se obtiene promediando sus últimas cuatro capas, se compara el centroide del préstamo con el de su equivalente y el préstamo se pone como `[MASK]` en 40 contextos para ver si el modelo propone el equivalente español. En esta prueba se descartan las apariciones dentro de nombres propios, porque *post* sale casi siempre de “Washington Post” y *tour* de “PGA Tour”."
+      }
+     ]
+    },
+    {
+     "titulo": "Entrenamiento de los modelos",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El detector por reglas no se entrena: su conocimiento está escrito a mano en la lista, los filtros y los patrones, y lo único que aprende del corpus son los nombres propios. Los modelos que sí aprenden de datos son de dos tipos. Word2Vec y FastText se entrenan sin etiquetas sobre el propio corpus mexicano: cada palabra aprende su vector tratando de predecir las palabras que la rodean en una ventana de cinco a cada lado, y FastText suma además los vectores de sus fragmentos de tres a seis letras, por lo que puede dar un vector aun a palabras que no vio. Ninguno de los dos sabe qué es un préstamo; lo que se mide con ellos es dónde quedan los préstamos en un espacio aprendido solo de la prensa mexicana."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "El modelo de Lázaro, en cambio, es supervisado. Es una red BiLSTM-CRF que recibe cada token representado con vectores bilingües de español e inglés, fragmentos BPE y caracteres, y aprende a asignarle una etiqueta BIO: inicio de préstamo en inglés, continuación, préstamo de otro idioma o nada. Se entrena con la partición de entrenamiento de COALAS, 231,126 tokens anotados a mano, se ajusta con la de desarrollo, de 82,578, y se evalúa con la de prueba, de 58,997. Sus autores reportan una F1 de 0.86 a nivel de segmento, con precisión de 0.90 y exhaustividad de 0.82 [3], [1]. En este proyecto el modelo no se vuelve a entrenar: se usa tal como lo distribuye pylazaro, lo cual permite medir qué tanto se sostiene un modelo entrenado con prensa española cuando se aplica a prensa mexicana."
+      }
+     ]
+    },
+    {
+     "titulo": "Auditoría de precisión del detector",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "La auditoría es la parte central de la evaluación, porque es la que permite contrastar H1. Primero se vuelve a correr el detector sobre el corpus con el programa `muestra_precision.py`, esta vez guardando la oración de cada acierto, y se comprueba que el total coincida con el de la Estadística del lenguaje: 12,526 apariciones de 2,526 formas, todas ubicadas en su oración. Después se saca una muestra estratificada que copia el diseño de la auditoría de Lázaro [1]. Cada forma cae en un estrato según su frecuencia en el corpus, único (1 aparición), bajo (2 a 10), medio (11 a 100) o alto (más de 100), y el estrato se cruza con el origen del acierto, lista o patrón. De cada celda se toma al azar, con semilla fija, una aparición por forma, salvo en el estrato alto, que tiene solo 14 formas y del que se toman dos de cada una. La muestra queda así:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Estrato",
+        "Origen",
+        "Formas",
+        "Apariciones",
+        "En la muestra"
+       ],
+       "anchos": [
+        1.6,
+        1.2,
+        1.2,
+        1.4,
+        1.4
+       ],
+       "filas": [
+        [
+         "alto (>100)",
+         "lista",
+         "14",
+         "3,549",
+         "28"
+        ],
+        [
+         "medio (11–100)",
+         "lista",
+         "136",
+         "4,439",
+         "49"
+        ],
+        [
+         "medio (11–100)",
+         "patrón",
+         "27",
+         "628",
+         "27"
+        ],
+        [
+         "bajo (2–10)",
+         "lista",
+         "205",
+         "982",
+         "49"
+        ],
+        [
+         "bajo (2–10)",
+         "patrón",
+         "329",
+         "1,113",
+         "49"
+        ],
+        [
+         "único (1)",
+         "lista",
+         "144",
+         "144",
+         "49"
+        ],
+        [
+         "único (1)",
+         "patrón",
+         "1,671",
+         "1,671",
+         "49"
+        ],
+        [
+         "Total",
+         "",
+         "2,526",
+         "12,526",
+         "300"
+        ]
+       ],
+       "pie": "Diseño de la muestra de precisión. No hay formas de patrón con más de 100 apariciones."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Cada uno de los 300 aciertos se etiqueta leyendo su oración, con las nueve etiquetas de la definición operativa. El procedimiento tiene dos pasos: una primera etiqueta con su justificación escrita y, encima de ella, una revisión completa de las 300 filas en la que cambia la etiqueta de 28, 22 de ellas a la etiqueta nueva “asimilado”. Para cada fila se contestan tres preguntas en orden: si la palabra marcada es una palabra completa y real, si nombra a alguien o algo concreto, y si está dentro de un texto en español o de un pasaje en inglés. Durante la revisión se unifican también casos resueltos de manera distinta, por ejemplo todos los galicismos como otro idioma y todos los pedazos de préstamo con guion como frontera."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Como la muestra no es proporcional, la precisión en bruto, que es la proporción de aciertos verdaderos entre los 300, sobrerrepresenta las formas raras. Para estimar la precisión sobre las 12,526 apariciones reales, cada celda se pondera por su tamaño, igual que en Lázaro:"
+      },
+      {
+       "tipo": "ecuacion",
+       "latex": "P_{tok} = \\sum_{c} \\frac{T_c}{T} \\, p_c"
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Donde $p_c$ es la precisión medida en la celda $c$, $T_c$ el número de apariciones del corpus que caen en esa celda y $T$ = 12,526 el total. Es decir, cada celda pesa lo que pesa en el corpus. La precisión ponderada por tipos es la misma fórmula con el número de formas en lugar de apariciones, y responde a otra pregunta: qué proporción de las formas distintas que encuentra el detector son préstamos. Los intervalos salen de 5,000 remuestras *bootstrap* dentro de cada celda."
+      }
+     ]
+    },
+    {
+     "titulo": "Comparación con pylazaro",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Para tener una segunda opinión independiente, el modelo de Lázaro se corre sobre el corpus mexicano con el programa `correr_pylazaro.py`. Se usa el modelo BiLSTM-CRF que pylazaro trae por defecto, el mismo que alimenta al observatorio desde 2022 [15], [29]. La comparación tiene dos lados. Del lado de la precisión, pylazaro recibe las 300 oraciones de la muestra y se registra si marca como inglés el mismo token que marca el detector. Del lado de la exhaustividad, se toman 2,000 oraciones al azar, 1,000 de cada grupo y con al menos cinco palabras, y se cuenta cuántos de los segmentos que pylazaro marca en inglés cubre el detector. Esa exhaustividad es relativa a pylazaro y no a una anotación humana: dice qué tanto encuentra el detector de lo que encuentra el modelo de referencia, no qué tanto encuentra de lo que hay."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Correr pylazaro sobre las 220,542 oraciones del corpus tomaría entre cuatro y cinco horas en el equipo disponible, porque el modelo procesa unas 16 oraciones por segundo. En su lugar se saca una muestra grande con `muestra_pylazaro_grande.py`: de las oraciones con al menos cinco palabras se toman al azar, con semilla 2026, 2,500 de cada una de las 24 combinaciones de periódico y grupo de expectativa. Son 60,000 oraciones y 1,618,342 palabras, el 28% del texto del corpus, y la cuota igual por celda da a cada periódico y a cada grupo una estimación con el mismo número de oraciones. Para cada oración se guardan también los aciertos del detector, de modo que sobre el mismo texto se pueden comparar las dos herramientas. El programa `correr_pylazaro_grande.py` procesa la muestra en bloques de 1,000 oraciones y guarda cada bloque al terminarlo, así que una interrupción no obliga a empezar de nuevo, y `analizar_pylazaro_grande.py` calcula la densidad según pylazaro por grupo, sección y periódico, la exhaustividad relativa del detector y la proporción de sus aciertos que pylazaro confirma."
+      }
+     ]
+    },
+    {
+     "titulo": "Métricas comparables con Lázaro",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Por último, el programa `metricas_lazaro.py` calcula sobre los 12,526 aciertos todas las medidas de distribución que publica Lázaro: la parte de las apariciones que acumulan los 10 y los 100 lemas más frecuentes, la proporción de hapax, la pendiente de Zipf entre los rangos 10 y 5,000, la $P$ de Baayen, la $C$ de Herdan y la $\\beta$ de Heaps, esta última con los aciertos ordenados por fecha de publicación. Para pasar de forma a lema se juntan los plurales ingleses con su singular cuando el singular también aparece, por ejemplo *fans* con *fan* y *coaches* con *coach*, lo que deja 2,374 lemas."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Cada medida se calcula tres veces: en bruto, corregida por la precisión principal y corregida por la precisión sin asimilados. La corrección consiste en que cada aparición deja de valer 1 y pasa a valer la precisión de su celda, que es el mismo descuento que aplica Lázaro a sus cifras. Para que las densidades se puedan comparar con las de Lázaro, que cuenta tokens de spaCy con puntuación, se reportan por mil palabras y por mil tokens de spaCy."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Resultados",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Los resultados se presentan en el orden de los análisis y después los de la auditoría de precisión y la comparación con Lázaro. Antes del detalle, este es el panorama:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Análisis",
+      "Hallazgo principal"
+     ],
+     "anchos": [
+      2.2,
+      5.2
+     ],
+     "alineacion": "izquierda",
+     "filas": [
+      [
+       "Limpieza del corpus",
+       "12,000 notas y 5.9 millones de palabras; 18,913 nombres propios aprendidos"
+      ],
+      [
+       "Estadística del lenguaje",
+       "2.16 préstamos por mil palabras; 4.63 veces más en secciones de alta expectativa"
+      ],
+      [
+       "Análisis morfosintáctico",
+       "Los préstamos van a PROPN 2.09 veces más que el resto"
+      ],
+      [
+       "Análisis sintáctico",
+       "Los préstamos llevan menos determinante (49.0% contra 56.1%) y menos adjetivo (19.1% contra 24.8%)"
+      ],
+      [
+       "Análisis semántico",
+       "La sección separa mejor (+0.497) y el periódico también deja huella (+0.169)"
+      ],
+      [
+       "Auditoría",
+       "Precisión de 0.546 ponderada por tokens; lista entre 0.61 y 0.79, patrones entre 0.12 y 0.33"
+      ],
+      [
+       "Contra Lázaro",
+       "Densidad corregida de 1.00 por mil tokens contra 1.76; mismo orden de secciones"
+      ],
+      [
+       "Modelo de Lázaro (60,000 oraciones)",
+       "1.18 préstamos por mil palabras, la mitad que en la prensa española; razón alta/baja de 5.71"
+      ]
+     ],
+     "pie": "Resumen de los resultados del proyecto."
+    }
+   ],
+   "subsecciones": [
+    {
+     "titulo": "Estadística del lenguaje",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El corpus se comporta como texto natural en las dos leyes clásicas. Los valores son estos:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Medida",
+        "Valor",
+        "Lectura"
+       ],
+       "anchos": [
+        2.2,
+        1.2,
+        3.6
+       ],
+       "alineacion": "izquierda",
+       "filas": [
+        [
+         "Pendiente de Zipf",
+         "−1.060",
+         "Prácticamente la pendiente teórica de −1"
+        ],
+        [
+         "Exponente de Heaps (β)",
+         "0.491",
+         "Dentro del rango típico de la prensa, 0.4 a 0.6"
+        ],
+        [
+         "Hapax legomena",
+         "39,632 (38.1%)",
+         "Algo más de un tercio del vocabulario aparece una sola vez"
+        ],
+        [
+         "Cobertura del 50% del texto",
+         "171 formas",
+         "El 0.2% del vocabulario cubre la mitad de los tokens"
+        ],
+        [
+         "Entropía H(X)",
+         "10.594 bits",
+         "Incertidumbre sobre la siguiente palabra sin contexto (perplejidad 1,546)"
+        ],
+        [
+         "Entropía condicional",
+         "6.691 bits",
+         "Incertidumbre una vez vista la palabra anterior (perplejidad 103)"
+        ],
+        [
+         "Información mutua",
+         "3.903 bits",
+         "Lo que aporta conocer la palabra previa"
+        ]
+       ],
+       "pie": "Medidas estadísticas del corpus completo."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "El exponente de Heaps de 0.491 indica que, con casi 6 millones de palabras, el vocabulario ya empieza a saturarse: cada forma nueva requiere cada vez más texto para aparecer. Así se ve la relación entre rango y frecuencia:"
+      },
+      {
+       "tipo": "imagen",
+       "ruta": "figuras/p2_zipf.png",
+       "ancho_cm": 15,
+       "pie": "Ley de Zipf en el corpus, en escala logarítmica. La pendiente ajustada es de −1.060."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Por periódico, la entropía va de 10.30 bits en La Razón a 10.48 en Excélsior, y la similitud de vocabulario entre medios, medida con el índice de Jaccard, va de 0.338 entre Aristegui y TV Azteca a 0.429 entre El Financiero y Publimetro. Es decir, los doce periódicos comparten entre un tercio y cuatro décimos de su vocabulario, y los dos extremos son justamente el medio de análisis político y el portal de televisión."
+      }
+     ]
+    },
+    {
+     "titulo": "Densidad de préstamos y la hipótesis H2",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "El detector marca 12,526 apariciones de 2,526 formas distintas sobre 5,801,495 palabras, una densidad global de 2.16 por mil. De esas apariciones, 9,114 entran por la lista (72.8%) y 3,412 por algún patrón ortográfico. Los patrones que más aportan son el dígrafo sh con 683 apariciones, la terminación -ing con 597, la w inicial con 563 y el dígrafo ck con 500. La diferencia entre grupos, que es la hipótesis H2, queda así:"
+      },
+      {
+       "tipo": "imagen",
+       "ruta": "figuras/p2_h2.png",
+       "ancho_cm": 16.5,
+       "pie": "Formas más frecuentes, densidad por sección y contraste de H2. Las secciones de alta expectativa van en dorado y las de baja en azul."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Como se observa en la Figura 2, las secciones de alta expectativa llegan a 3.53 préstamos por mil palabras y las de baja a 0.76, sobre 2,925,456 y 2,876,039 palabras respectivamente. La razón es de 4.63, con un intervalo *bootstrap* de 4.22 a 5.06 y un $G^2$ de 5,600.6. El orden por sección es tecnología (5.35), espectáculos (4.67), deportes (2.70), negocios (1.53), internacional (1.39), sociedad (0.58), nacional (0.58) y estados (0.57)."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La Estadística del lenguaje incluye también el control del diseño. Entre periódicos, la densidad va de 1.41 en Aristegui a 3.52 en TV Azteca, un rango de 2.11 por mil; entre grupos el rango es de 2.77. El tema separa más que el periódico, que es lo que H2 predice. Ahora bien, esas cifras son en bruto, y la auditoría muestra que los errores del detector no se reparten igual entre grupos. Corregidas por la precisión de cada celda quedan así:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Grupo o sección",
+        "Bruta",
+        "Corregida",
+        "Sin asimilados"
+       ],
+       "anchos": [
+        2.4,
+        1.2,
+        1.2,
+        1.4
+       ],
+       "filas": [
+        [
+         "Alta expectativa",
+         "3.07",
+         "1.75",
+         "1.23"
+        ],
+        [
+         "Baja expectativa",
+         "0.67",
+         "0.29",
+         "0.23"
+        ],
+        [
+         "Razón alta / baja",
+         "4.6×",
+         "6.0×",
+         "5.3×"
+        ],
+        [
+         "Tecnología",
+         "4.70",
+         "2.60",
+         "1.94"
+        ],
+        [
+         "Espectáculos",
+         "4.06",
+         "2.40",
+         "1.60"
+        ],
+        [
+         "Deportes",
+         "2.35",
+         "1.30",
+         "0.95"
+        ],
+        [
+         "Negocios",
+         "1.33",
+         "0.71",
+         "0.54"
+        ],
+        [
+         "Internacional",
+         "1.21",
+         "0.45",
+         "0.36"
+        ],
+        [
+         "Estados",
+         "0.50",
+         "0.26",
+         "0.20"
+        ],
+        [
+         "Nacional",
+         "0.50",
+         "0.24",
+         "0.18"
+        ],
+        [
+         "Sociedad",
+         "0.51",
+         "0.23",
+         "0.18"
+        ]
+       ],
+       "pie": "Densidad de préstamos por mil tokens con puntuación, en bruto y corregida por precisión."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Al corregir, la razón entre grupos no baja sino que sube, de 4.6 a 6.0. Esto se debe a que los falsos positivos se concentran en las secciones de baja expectativa: en la muestra, el 52% de los aciertos de alta son préstamos verdaderos contra el 26% de los de baja, donde abundan las citas en inglés y los nombres propios de la sección internacional. Por periódico, la densidad corregida queda así:"
+      },
+      {
+       "tipo": "imagen",
+       "ruta": "figuras/r05_densidad_por_medio.png",
+       "ancho_cm": 14,
+       "pie": "Densidad de préstamos por periódico, en bruto y corregida por precisión con los dos criterios."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "TV Azteca encabeza en los tres criterios, con 3.07 por mil tokens en bruto y 1.61 corregida, y Aristegui Noticias queda al final con 1.22 y 0.47. Al corregir, Aristegui cae por debajo de Proceso, porque una parte mayor de sus aciertos viene de citas e información internacional. La tabla siguiente reúne, para cada periódico, sus préstamos y la riqueza léxica de su vocabulario general:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Periódico",
+        "Aciertos",
+        "Formas",
+        "Bruta (mil palabras)",
+        "Corregida (mil tokens)",
+        "STTR",
+        "TTR",
+        "C de Herdan"
+       ],
+       "anchos": [
+        2.3,
+        1.2,
+        1.1,
+        1.3,
+        1.4,
+        0.9,
+        0.9,
+        1.0
+       ],
+       "filas": [
+        [
+         "TV Azteca",
+         "1,357",
+         "515",
+         "3.52",
+         "1.61",
+         "0.460",
+         "0.074",
+         "0.797"
+        ],
+        [
+         "La Crónica de Hoy",
+         "1,453",
+         "512",
+         "2.81",
+         "1.34",
+         "0.454",
+         "0.073",
+         "0.796"
+        ],
+        [
+         "SDP Noticias",
+         "1,006",
+         "323",
+         "2.69",
+         "1.36",
+         "0.423",
+         "0.067",
+         "0.790"
+        ],
+        [
+         "Milenio",
+         "1,206",
+         "451",
+         "2.39",
+         "1.12",
+         "0.459",
+         "0.072",
+         "0.795"
+        ],
+        [
+         "El Financiero",
+         "1,229",
+         "409",
+         "2.30",
+         "1.11",
+         "0.446",
+         "0.069",
+         "0.791"
+        ],
+        [
+         "El Heraldo de México",
+         "1,014",
+         "340",
+         "2.28",
+         "1.12",
+         "0.460",
+         "0.066",
+         "0.788"
+        ],
+        [
+         "Excélsior",
+         "1,144",
+         "382",
+         "2.24",
+         "1.11",
+         "0.465",
+         "0.073",
+         "0.796"
+        ],
+        [
+         "Publimetro",
+         "955",
+         "292",
+         "1.93",
+         "1.03",
+         "0.462",
+         "0.063",
+         "0.784"
+        ],
+        [
+         "La Razón",
+         "839",
+         "274",
+         "1.80",
+         "0.95",
+         "0.456",
+         "0.066",
+         "0.789"
+        ],
+        [
+         "24 Horas",
+         "691",
+         "272",
+         "1.66",
+         "0.82",
+         "0.467",
+         "0.072",
+         "0.796"
+        ],
+        [
+         "Proceso",
+         "824",
+         "359",
+         "1.42",
+         "0.63",
+         "0.464",
+         "0.074",
+         "0.797"
+        ],
+        [
+         "Aristegui Noticias",
+         "808",
+         "482",
+         "1.41",
+         "0.47",
+         "0.454",
+         "0.078",
+         "0.802"
+        ]
+       ],
+       "pie": "Préstamos y riqueza léxica por periódico. STTR es la TTR estandarizada por bloques de 1,000 palabras; la TTR y la C de Herdan se calculan sobre los primeros 380,000 tokens de cada periódico, para que todos tengan el mismo tamaño."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La riqueza léxica casi no cambia entre periódicos: la STTR va de 0.423 en SDP Noticias a 0.467 en 24 Horas, y la $C$ de Herdan de 0.784 en Publimetro a 0.802 en Aristegui Noticias. Tampoco se relaciona con la densidad de préstamos: la correlación de Spearman entre la STTR y la densidad corregida es de −0.29, y entre la $C$ de Herdan y la densidad de −0.20, ninguna significativa con doce periódicos. Lo que sí acompaña a la densidad es la extensión de las notas, con una correlación de −0.54: los periódicos de notas largas, como Proceso y Aristegui Noticias, dedican más espacio a la política y a la información internacional, y son también los de menos préstamos. Aristegui Noticias es el caso extremo, el de vocabulario más rico y el de menor densidad, y su forma más frecuente, *with*, es un error del detector que viene de citas en inglés."
+      }
+     ]
+    },
+    {
+     "titulo": "Precisión del detector",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "La pregunta central del proyecto es si el detector identifica los anglicismos de forma certera. Para contestarla, las 300 etiquetas de la muestra quedan así:"
+      },
+      {
+       "tipo": "imagen",
+       "ruta": "figuras/r01_etiquetas_muestra.png",
+       "ancho_cm": 13.5,
+       "pie": "Etiquetas de los 300 aciertos de la muestra de precisión. En azul, lo que cuenta como acierto en la precisión principal."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "De los 300 aciertos, 117 son anglicismos no asimilados y 22 son asimilados, de modo que 139 cumplen la definición operativa. El error más común, por mucho, es el nombre propio con 110 casos, seguido del cambio de código con 28. Los demás errores son marginales: 5 adaptados, 5 fragmentos, 5 de otro idioma, 4 de frontera y 4 palabras españolas. Las precisiones que se obtienen son estas:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Precisión",
+        "Principal",
+        "IC 95%",
+        "Sin asimilados",
+        "Lázaro"
+       ],
+       "anchos": [
+        2.2,
+        1.1,
+        1.6,
+        1.4,
+        1
+       ],
+       "filas": [
+        [
+         "En bruto",
+         "0.463",
+         "[0.413, 0.513]",
+         "0.390",
+         "0.68"
+        ],
+        [
+         "Relajada (+ frontera)",
+         "0.477",
+         "",
+         "",
+         "0.82"
+        ],
+        [
+         "Ponderada por tokens",
+         "0.546",
+         "[0.479, 0.611]",
+         "0.391",
+         "0.87"
+        ],
+        [
+         "Ponderada por tipos",
+         "0.235",
+         "[0.176, 0.301]",
+         "0.219",
+         "0.59"
+        ]
+       ],
+       "pie": "Precisión del detector con los dos criterios, frente a la auditoría de Lázaro."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Cerca de la mitad de las apariciones que marca el detector son anglicismos según la definición operativa: 0.546 ponderada por tokens. Con el criterio sin asimilados baja a 0.391. Las dos quedan lejos de Lázaro, que con el mismo diseño reporta 0.87. La precisión por tipos, de 0.235, dice además que de cada cuatro formas distintas que encuentra el detector, solo una es un préstamo; el resto son sobre todo nombres propios y palabras sueltas que solo aparecen una vez. Desglosada por celda, la diferencia entre la lista y los patrones es muy marcada:"
+      },
+      {
+       "tipo": "imagen",
+       "ruta": "figuras/r02_precision_por_celda.png",
+       "ancho_cm": 15,
+       "pie": "Precisión por estrato de frecuencia y origen del acierto, con los dos criterios. La línea punteada es la precisión en bruto de Lázaro."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La lista acierta entre 61% y 79% de las veces en todos los estratos, y los patrones entre 12% y 33%. Lo que hace caer el promedio es el estrato único de patrón: 1,671 formas que aparecen una sola vez, de las que solo 12% son préstamos. Cabe notar también que en el estrato alto la precisión principal es de 0.79 y la que excluye asimilados de 0.43, porque ahí viven *rock*, *pop*, *chip*, *set* y *chat*. Por patrón, la precisión en la muestra fue esta:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Origen",
+        "Apariciones en el corpus",
+        "En la muestra",
+        "Precisión"
+       ],
+       "anchos": [
+        2.6,
+        1.8,
+        1.3,
+        1.2
+       ],
+       "filas": [
+        [
+         "Lista de formas",
+         "9,114",
+         "175",
+         "0.65"
+        ],
+        [
+         "Terminación -ing",
+         "597",
+         "30",
+         "0.33"
+        ],
+        [
+         "Dígrafo ck",
+         "500",
+         "19",
+         "0.26"
+        ],
+        [
+         "Dígrafo sh",
+         "683",
+         "27",
+         "0.19"
+        ],
+        [
+         "W inicial",
+         "563",
+         "16",
+         "0.12"
+        ],
+        [
+         "Consonante doble tt",
+         "301",
+         "12",
+         "0.08"
+        ],
+        [
+         "Vocal doble oo",
+         "321",
+         "9",
+         "0.00"
+        ],
+        [
+         "Otros (w final, ff, ss, ght, kn)",
+         "447",
+         "12",
+         "0.17"
+        ]
+       ],
+       "pie": "Precisión en bruto por mecanismo del detector. Con menos de 30 casos por patrón, las cifras son orientativas."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "El mejor patrón es la terminación -ing, que encuentra préstamos como *nearshoring*, *fracking*, *scraping* o *aquaplaning*. Los peores son la vocal doble oo y la consonante doble tt, que casi solo traen apellidos y nombres de lugares. En cuanto al tipo de error, la lista se equivoca sobre todo con nombres propios (40 de 175) y por las formas asimiladas, mientras que los patrones fallan con nombres propios (70 de 125) y con citas en inglés (18 de 125)."
+      }
+     ]
+    },
+    {
+     "titulo": "Comparación con pylazaro",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Sobre las 300 oraciones de la muestra, pylazaro marca como inglés 110 de los aciertos del detector, como otra lengua 1 y deja fuera 189. Lo interesante es cómo se reparte su acuerdo según las etiquetas de la auditoría:"
+      },
+      {
+       "tipo": "imagen",
+       "ruta": "figuras/r03_pylazaro_por_etiqueta.png",
+       "ancho_cm": 13.5,
+       "pie": "Proporción de los aciertos de cada etiqueta que pylazaro también marca como inglés."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "pylazaro marca el 78.6% de los anglicismos no asimilados, el 31.8% de los asimilados, el 2.7% de los nombres propios y ninguno de los cambios de código. Es decir, el modelo de Lázaro coincide con la tipología de errores de la auditoría casi punto por punto, y eso es una validación independiente de las etiquetas. El acuerdo binario, préstamo o no préstamo, es de 0.830 con el criterio principal y de 0.857 con el criterio sin asimilados:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "",
+        "pylazaro: inglés",
+        "pylazaro: no"
+       ],
+       "anchos": [
+        2.6,
+        1.6,
+        1.6
+       ],
+       "filas": [
+        [
+         "Auditoría: TP o asimilado",
+         "99",
+         "40"
+        ],
+        [
+         "Auditoría: error",
+         "11",
+         "150"
+        ],
+        [
+         "Auditoría: solo TP",
+         "92",
+         "25"
+        ],
+        [
+         "Auditoría: error o asimilado",
+         "18",
+         "165"
+        ]
+       ],
+       "pie": "Acuerdo entre las etiquetas de la auditoría y pylazaro sobre los 300 aciertos, con los dos criterios."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Los 25 anglicismos que pylazaro no ve son de tres tipos: formas que el DLE probablemente ya registra, como *fans*, *blog*, *spa*, *show* o *videoclips*; vocabulario deportivo y técnico especializado, como *bogeys*, *touchdowns*, *quarterback*, *aquaplaning*, *antidumping* o *kilowatt*; y sustantivos comunes escritos con mayúscula por el formato, como *Startup*, *Draft* o *Skate*. Los 11 casos en que solo pylazaro marca inglés son sobre todo segmentos con guion, como *pick-up* o *tie-break*, que el modelo toma completos y el detector parte en dos."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Del lado de la exhaustividad, en las 2,000 oraciones al azar pylazaro encuentra 61 segmentos en inglés y el detector cubre 39, es decir 0.639: 0.667 de 51 en secciones de alta y 0.500 de 10 en secciones de baja. Lo que el detector no cubre revela huecos concretos de la lista: *token*, *hospitality*, *brandy*, *kill switch*, *stories*, *flag football*, *premium*, *bestsellers*, *carry trade*, *power bank*, *e-commerce* y *pinball*. Varios son préstamos de más de una palabra, que un detector que trabaja palabra por palabra no puede ver completos."
+      },
+      {
+       "tipo": "subtitulo",
+       "texto": "La muestra de 60,000 oraciones"
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La muestra grande permite repetir la comparación con mucho más texto y, además, medir la densidad de préstamos con el propio modelo de Lázaro. Sobre las 60,000 oraciones, pylazaro marca 1,985 segmentos en inglés; 74 son direcciones web, cuentas o etiquetas, como pic.twitter.com, y se descartan, lo que deja 1,911, más 48 segmentos de otras lenguas. Eso da 1.18 préstamos por mil palabras, con intervalo *bootstrap* de 1.12 a 1.24, que equivalen a 1.00 por mil tokens de spaCy. Es justo la densidad que da el detector corregido por precisión, 1.18 por mil palabras, aunque los dos instrumentos no comparten nada. En las mismas oraciones el detector marca 3,518 apariciones, 2.17 por mil palabras, prácticamente lo mismo que en el corpus completo (2.16), lo cual indica que la muestra es representativa. Por grupo y sección, los resultados son estos:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Grupo o sección",
+        "Casos",
+        "pylazaro (mil palabras)",
+        "pylazaro (mil tokens)",
+        "Detector (mil palabras)",
+        "Cobertura del detector",
+        "Aciertos confirmados"
+       ],
+       "anchos": [
+        1.8,
+        1.4,
+        1.4,
+        1.3,
+        1.4,
+        1.4,
+        1.6
+       ],
+       "filas": [
+        [
+         "Total",
+         "1,911",
+         "1.18",
+         "1.00",
+         "2.17",
+         "0.719",
+         "0.414"
+        ],
+        [
+         "Alta expectativa",
+         "1,609",
+         "2.06",
+         "1.75",
+         "3.66",
+         "0.737",
+         "0.440"
+        ],
+        [
+         "Baja expectativa",
+         "302",
+         "0.36",
+         "0.31",
+         "0.79",
+         "0.623",
+         "0.304"
+        ],
+        [
+         "Tecnología",
+         "452",
+         "3.94",
+         "3.34",
+         "5.52",
+         "0.637",
+         "0.473"
+        ],
+        [
+         "Espectáculos",
+         "703",
+         "2.53",
+         "2.15",
+         "5.13",
+         "0.817",
+         "0.437"
+        ],
+        [
+         "Negocios",
+         "207",
+         "1.19",
+         "1.01",
+         "1.49",
+         "0.676",
+         "0.550"
+        ],
+        [
+         "Deportes",
+         "247",
+         "1.15",
+         "0.98",
+         "2.51",
+         "0.745",
+         "0.353"
+        ],
+        [
+         "Internacional",
+         "88",
+         "0.46",
+         "0.39",
+         "1.52",
+         "0.455",
+         "0.138"
+        ],
+        [
+         "Estados",
+         "88",
+         "0.40",
+         "0.34",
+         "0.58",
+         "0.693",
+         "0.523"
+        ],
+        [
+         "Sociedad",
+         "19",
+         "0.37",
+         "0.31",
+         "0.62",
+         "0.474",
+         "0.281"
+        ],
+        [
+         "Nacional",
+         "107",
+         "0.29",
+         "0.24",
+         "0.56",
+         "0.729",
+         "0.403"
+        ]
+       ],
+       "pie": "Densidad de préstamos según pylazaro en la muestra de 60,000 oraciones, frente al detector en las mismas oraciones. La cobertura es la exhaustividad relativa del detector, es decir, la parte de los segmentos de pylazaro que cubre, y los aciertos confirmados son la parte de los aciertos del detector que pylazaro también marca."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "H2 se confirma también con el modelo de Lázaro: 2.06 préstamos por mil palabras en las secciones de alta expectativa contra 0.36 en las de baja, una razón de 5.71 con intervalo de 5.05 a 6.53, que cae entre la razón en bruto del detector (4.63) y la corregida (6.0). El orden de las secciones según pylazaro es tecnología, espectáculos, negocios, deportes, internacional, estados, sociedad y nacional. A diferencia del detector, negocios queda por encima de deportes, que es el mismo orden de Lázaro, donde economía está arriba de deporte."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La exhaustividad relativa del detector es de 0.719, más alta que el 0.639 de la muestra de 2,000 oraciones, y es mayor en alta expectativa (0.737) que en baja (0.623). Del otro lado, pylazaro confirma el 41.4% de los aciertos del detector: el 44.0% en alta, el 30.4% en baja y apenas el 13.8% en internacional, donde se concentran las citas en inglés y los apellidos. Esa proporción no es una precisión, porque pylazaro tampoco cuenta los asimilados como *rock* o *chat*, pero queda muy cerca de la precisión sin asimilados de la auditoría, 0.391, que se mide de una forma totalmente distinta. Por periódico, los resultados son estos:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Periódico",
+        "Casos",
+        "pylazaro (mil palabras)",
+        "pylazaro (mil tokens)",
+        "Detector corregido (mil tokens)",
+        "Cobertura del detector",
+        "Aciertos confirmados"
+       ],
+       "anchos": [
+        2.0,
+        1.4,
+        1.4,
+        1.3,
+        1.4,
+        1.4,
+        1.6
+       ],
+       "filas": [
+        [
+         "SDP Noticias",
+         "233",
+         "1.65",
+         "1.40",
+         "1.36",
+         "0.691",
+         "0.416"
+        ],
+        [
+         "Excélsior",
+         "187",
+         "1.48",
+         "1.26",
+         "1.11",
+         "0.786",
+         "0.527"
+        ],
+        [
+         "TV Azteca",
+         "184",
+         "1.44",
+         "1.22",
+         "1.61",
+         "0.755",
+         "0.336"
+        ],
+        [
+         "La Crónica de Hoy",
+         "197",
+         "1.43",
+         "1.21",
+         "1.34",
+         "0.599",
+         "0.357"
+        ],
+        [
+         "Milenio",
+         "184",
+         "1.38",
+         "1.17",
+         "1.12",
+         "0.772",
+         "0.488"
+        ],
+        [
+         "El Heraldo de México",
+         "166",
+         "1.25",
+         "1.06",
+         "1.12",
+         "0.819",
+         "0.455"
+        ],
+        [
+         "La Razón",
+         "172",
+         "1.23",
+         "1.04",
+         "0.95",
+         "0.709",
+         "0.489"
+        ],
+        [
+         "Publimetro",
+         "146",
+         "1.16",
+         "0.99",
+         "1.03",
+         "0.795",
+         "0.524"
+        ],
+        [
+         "El Financiero",
+         "141",
+         "1.14",
+         "0.96",
+         "1.11",
+         "0.702",
+         "0.429"
+        ],
+        [
+         "24 Horas",
+         "154",
+         "1.07",
+         "0.90",
+         "0.82",
+         "0.662",
+         "0.454"
+        ],
+        [
+         "Proceso",
+         "94",
+         "0.66",
+         "0.56",
+         "0.63",
+         "0.617",
+         "0.311"
+        ],
+        [
+         "Aristegui Noticias",
+         "53",
+         "0.37",
+         "0.32",
+         "0.47",
+         "0.642",
+         "0.164"
+        ]
+       ],
+       "pie": "Densidad de préstamos según pylazaro por periódico, con 5,000 oraciones de cada uno, frente a la densidad corregida del detector en todo el corpus."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Los dos instrumentos ordenan a los periódicos casi igual: la correlación de Spearman entre la densidad de pylazaro y la densidad corregida del detector es de 0.89. Arriba quedan SDP Noticias, Excélsior, TV Azteca y La Crónica de Hoy, y abajo, con mucha distancia, Proceso (0.66 por mil palabras) y Aristegui Noticias (0.37). TV Azteca baja del primer al tercer lugar porque pylazaro confirma solo el 33.6% de sus aciertos, y Aristegui confirma su último lugar con la proporción más baja de todas, 16.4%, que es la huella de sus citas en inglés."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "pylazaro encuentra en la muestra 627 segmentos distintos, de los cuales 399 aparecen una sola vez (63.6%), otra vez la cola larga de una clase abierta. Los más frecuentes son *influencer* (143), *streaming* (65), *show* (63), *reality* (62), *app* (37), *software* (37) y *marketing* (31), el mismo núcleo que encuentra el detector y siete de los 20 primeros lugares de Lázaro. El 13.6% de sus segmentos tiene más de una palabra, como *reality show* (28), *hip hop* (20), *stop motion*, *data centers*, *sold out*, *flag football*, *pole position*, *carry trade* y *power bank*. Entre lo que el detector no cubre, lo más frecuente es vocabulario de videojuegos y tecnología que falta en la lista, como *gameplay* (29), *premium* (17), *chance* (15), *chatbot* (10), *rpg*, *arcade*, *skins*, *esports*, *sandbox* y *token*, además de *dron*, que el detector no cuenta porque ya es una forma adaptada."
+      }
+     ]
+    },
+    {
+     "titulo": "Morfosintaxis",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "De las dos firmas morfológicas que plantea H1a, una se viene abajo y la otra se sostiene, aunque con números moderados:"
+      },
+      {
+       "tipo": "imagen",
+       "ruta": "figuras/p3_morfologia.png",
+       "ancho_cm": 16.5,
+       "pie": "Firmas morfológicas A y B de los préstamos, etiqueta asignada por spaCy y préstamos más frecuentes según su etiqueta."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La firma A, que el préstamo sea un sustantivo con lema idéntico a la forma, no se sostiene: el 76.4% de los préstamos cumple esa condición, pero en el resto del corpus ese porcentaje ya es de 69.6%, una razón de apenas 1.10. La firma B, que el etiquetador lo mande a nombre propio, sí: el 42.5% de los préstamos recibe la etiqueta PROPN contra el 20.3% del resto, una razón de 2.09 con un $G^2$ de 2,177.3 y un intervalo de Wilson de 41.6% a 43.4%. La razón es moderada porque el detector ya filtra 18,913 nombres propios antes de este análisis. El resto de las etiquetas de los préstamos se reparte en NOUN (47.1%), VERB (6.2%) y ADJ (3.5%), y lo de VERB es casi todo *influencer*, que el etiquetador lee como un infinitivo terminado en -er."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "El Análisis morfosintáctico deja otros datos sobre el corpus en general. La lematización reduce el vocabulario 20.9%, de 96,128 formas a 76,032 lemas, y los verbos 61.0%. El tiempo presente domina en tecnología (68.1%) y sociedad (62.5%), y el pasado sube en deportes (46.7%) e internacional (46.3%), lo cual tiene sentido: se reseña un partido que ya se jugó y se describe un producto que existe hoy. La prueba de ji cuadrada sobre el perfil gramatical da diferencias significativas por periódico y por sección, pero con una V de Cramér de 0.020 y 0.032, es decir, efectos muy chicos."
+      }
+     ]
+    },
+    {
+     "titulo": "Sintaxis",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Las oraciones del corpus tienen en promedio 28.28 tokens, una profundidad de 5.49 niveles, una distancia media de dependencia de 2.525 y un índice de subordinación de 0.434. Entre grupos aparece una diferencia pequeña pero significativa:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Medida",
+        "Alta",
+        "Baja",
+        "Prueba"
+       ],
+       "anchos": [
+        2.4,
+        1.1,
+        1.1,
+        1.6
+       ],
+       "filas": [
+        [
+         "Longitud (tokens)",
+         "29.79",
+         "31.34",
+         "t = −9.63"
+        ],
+        [
+         "Profundidad del árbol",
+         "5.54",
+         "5.83",
+         "t = −18.41"
+        ],
+        [
+         "Distancia media de dependencia",
+         "2.579",
+         "2.595",
+         "p = 0.027"
+        ],
+        [
+         "Índice de subordinación",
+         "0.442",
+         "0.451",
+         ""
+        ]
+       ],
+       "pie": "Complejidad sintáctica por grupo de expectativa."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Las secciones de alta expectativa escriben oraciones algo más cortas y más planas. Por periódico, los más complejos son Proceso y 24 Horas, con 32.71 y 32.49 tokens por oración, y los más sencillos Publimetro con 27.86 y la sección de tecnología con 27.31. La comparación central de este análisis, que es la de H1b, enfrenta a los préstamos con los sustantivos de control:"
+      },
+      {
+       "tipo": "imagen",
+       "ruta": "figuras/p4_prestamos.png",
+       "ancho_cm": 16.5,
+       "pie": "Integración sintáctica de los préstamos frente a sustantivos españoles de control, con intervalo de Wilson al 95%, y su posición en el árbol de dependencias."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Tomando todos los aciertos, solo el 29.7% lleva determinante contra el 56.1% de los sustantivos de control, pero esa diferencia es casi toda de nombres propios. Al conservar solo los 5,315 préstamos etiquetados como sustantivo común y fuera de las relaciones `flat` y `appos`, la proporción sube a 49.0%, con intervalo de 47.6% a 50.3%, y sigue por debajo del control con un $G^2$ de 50.0. Con el adjetivo pasa lo mismo: 19.1% contra 24.8%, con un $G^2$ de 74.0. Además, los préstamos aparecen menos como objeto directo (11.8% contra 23.3%) y como complemento oblicuo (10.1% contra 17.6%). Con 11,880 apariciones todas estas diferencias son significativas, y van en la misma dirección: el préstamo se integra a la oración, pero un poco menos que un sustantivo español."
+      }
+     ]
+    },
+    {
+     "titulo": "Semántica",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Las tres variables de metadato se separan en el espacio vectorial de forma distinta, y el periódico también deja huella:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Variable",
+        "Clases",
+        "Exactitud",
+        "Azar",
+        "Ganancia"
+       ],
+       "anchos": [
+        2.6,
+        1,
+        1.2,
+        1,
+        1.2
+       ],
+       "filas": [
+        [
+         "Sección (Word2Vec)",
+         "8",
+         "0.719",
+         "0.222",
+         "+0.497"
+        ],
+        [
+         "Grupo de expectativa (Word2Vec)",
+         "2",
+         "0.881",
+         "0.500",
+         "+0.381"
+        ],
+        [
+         "Grupo de expectativa (Sentence Transformers)",
+         "2",
+         "0.884",
+         "0.500",
+         "+0.384"
+        ],
+        [
+         "Periódico (Word2Vec)",
+         "12",
+         "0.252",
+         "0.083",
+         "+0.169"
+        ],
+        [
+         "Periódico (Sentence Transformers)",
+         "12",
+         "0.286",
+         "0.083",
+         "+0.203"
+        ]
+       ],
+       "pie": "Separabilidad semántica de los documentos por variable de metadato, con regresión logística y validación cruzada de cinco particiones."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Con doce periódicos y la misma cuota para cada uno, la regresión acierta el periódico de una nota el 25.2% de las veces contra el 8.3% del azar, tres veces más. Para los pares de préstamo y equivalente, el resultado con el Word2Vec de este corpus es el siguiente:"
+      },
+      {
+       "tipo": "imagen",
+       "ruta": "figuras/p5_equivalente.png",
+       "ancho_cm": 16.5,
+       "pie": "Similitud coseno entre cada préstamo y su equivalente español y lugar del equivalente entre los vecinos del préstamo, con Word2Vec entrenado sobre el corpus."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Doce de los catorce pares medibles quedan arriba del percentil 99 de los pares al azar, cuya mediana es 0.167. Los que más se parecen son *app* con aplicación (0.720), *fans* con aficionados (0.698) y *show* con espectáculo (0.682). Como el lugar exacto del equivalente cambia con la semilla, se reporta por tramos: *app*, *ranking*, *show*, *fans*, *marketing* y *tour* tienen su equivalente entre sus 10 vecinos más cercanos; *fan*, *líder* y *podcast* entre los 10 y los 30; *smartphone* y *streaming* alrededor del lugar 70 a 80; *influencer* con famoso en el 160; y *look* y *software* más allá del 300. Los dos últimos son los casos en que el préstamo no significa lo mismo: *software* aparece en contextos de tecnología donde programa casi no se usa, y *look* en moda, donde imagen tiene otros sentidos. Con BETO el panorama cambia:"
+      },
+      {
+       "tipo": "imagen",
+       "ruta": "figuras/p5_bert.png",
+       "ancho_cm": 16.5,
+       "pie": "Préstamo frente a equivalente con vectores contextuales de BETO, y brecha entre la similitud dentro de una sección y entre secciones para préstamos y controles españoles."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Con BETO, *tour* con gira (0.942), *líder* con dirigente (0.924) y *fans* con aficionados (0.905) son los más cercanos, y *software* con programa sube al percentil 95.8, mientras que *streaming* con transmisión cae al percentil 58. Los dos modelos casi no coinciden: la correlación de Spearman entre sus cosenos es de apenas 0.15. La prueba de sustitución es la más reveladora: cuando se oculta el préstamo, BETO propone “aplicación” en el 60% de los contextos de *app* y “programa” en el 77.5% de los de *podcast*, pero propone “transmisión” solo en el 5% de los de *streaming* y nunca propone “famoso” para *influencer*; en su lugar sugiere cantante, joven o actriz. Por último, la brecha entre la similitud dentro de una sección y entre secciones es en promedio de 0.009 para los préstamos y de 0.019 para los controles españoles, con una excepción: *set*, con 0.102, porque en deportes es la manga de un partido de tenis y en tecnología un conjunto de cosas."
+      }
+     ]
+    },
+    {
+     "titulo": "Distribución de los préstamos frente a Lázaro",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Por último, estas son las medidas de distribución calculadas igual que en Lázaro, en bruto y con las dos correcciones:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Medida",
+        "Bruto",
+        "Corregido",
+        "Sin asimilados",
+        "Lázaro",
+        "Lázaro corr."
+       ],
+       "anchos": [
+        2.8,
+        1,
+        1.1,
+        1.2,
+        1,
+        1.1
+       ],
+       "filas": [
+        [
+         "Densidad por mil tokens de spaCy",
+         "1.83",
+         "1.00",
+         "0.72",
+         "2.02",
+         "1.76"
+        ],
+        [
+         "Densidad por mil palabras",
+         "2.16",
+         "1.18",
+         "0.84",
+         "",
+         ""
+        ],
+        [
+         "Top 10 lemas / apariciones",
+         "0.272",
+         "0.382",
+         "0.302",
+         "0.21",
+         ""
+        ],
+        [
+         "Top 100 lemas / apariciones",
+         "0.632",
+         "0.786",
+         "0.725",
+         "0.51",
+         ""
+        ],
+        [
+         "Hapax / tipos",
+         "0.734",
+         "0.523",
+         "0.545",
+         "0.587",
+         "0.536"
+        ],
+        [
+         "Pendiente de Zipf (rangos 10 a 5,000)",
+         "−0.949",
+         "−1.459",
+         "−1.406",
+         "−1.365",
+         ""
+        ],
+        [
+         "P de Baayen",
+         "0.139",
+         "0.040",
+         "0.054",
+         "0.020",
+         "0.012"
+        ],
+        [
+         "C de Herdan",
+         "0.824",
+         "0.708",
+         "0.728",
+         "0.767",
+         "0.738"
+        ],
+        [
+         "β de Heaps",
+         "0.838",
+         "0.733",
+         "0.761",
+         "0.655",
+         "0.611"
+        ],
+        [
+         "Tipos nuevos por mil tokens",
+         "0.347",
+         "0.076",
+         "0.071",
+         "0.069",
+         ""
+        ]
+       ],
+       "pie": "Medidas de distribución de los préstamos, comparables con las del Observatorio Lázaro."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "En bruto, la distribución del corpus mexicano tiene una cola de hapax demasiado larga (73.4% de los tipos) y una pendiente de Zipf de −0.949, más plana que la de Lázaro. Las dos cosas son efecto del ruido de los patrones, que aportan cientos de formas de una sola aparición que no son préstamos. Al corregir, la forma de la distribución se acerca mucho a la de Lázaro: 52.3% de hapax contra 53.6%, pendiente de −1.459 contra −1.365 y $C$ de Herdan de 0.708 contra 0.738. Lo que no se acerca es la concentración: los 100 lemas más frecuentes acumulan el 78.6% de las apariciones corregidas contra el 51% de Lázaro."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Préstamos encontrados y resultados no esperados",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Los resultados anteriores dicen cuántos préstamos hay y dónde se concentran. Esta sección muestra cuáles son: primero una selección de ejemplos reales del corpus por dominio, después las formas más frecuentes por sección y por periódico, los préstamos nuevos que solo encuentran los patrones y ejemplos de lo que deja ver cada análisis, y al final los resultados que no se esperaban. Los ejemplos por dominio salen de la muestra de 300 aciertos validada a mano, así que cada uno está confirmado como anglicismo no asimilado según la definición operativa."
+    }
+   ],
+   "subsecciones": [
+    {
+     "titulo": "Ejemplos por dominio",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Los ejemplos se escogen para cubrir los cinco dominios donde más aparecen préstamos y para mostrar formas de frecuencia muy distinta, desde *reality*, con cientos de apariciones, hasta *aquaplaning*, que aparece una sola vez. Los fragmentos están recortados para que quepan en la tabla, pero no modificados:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Dominio",
+        "Préstamo",
+        "Fragmento de la oración",
+        "Periódico"
+       ],
+       "anchos": [
+        1.5,
+        1.5,
+        5.2,
+        1.6
+       ],
+       "alineacion": "izquierda",
+       "filas": [
+        [
+         "Tecnología",
+         "*malware*",
+         "al instalar un *malware* se pueden bloquear tus dispositivos",
+         "El Financiero"
+        ],
+        [
+         "Tecnología",
+         "*roaming*",
+         "el tipo de *roaming* que esté utilizando tu línea",
+         "Milenio"
+        ],
+        [
+         "Tecnología",
+         "*offline*",
+         "Garantizar la preservación de los modos *offline*",
+         "TV Azteca"
+        ],
+        [
+         "Tecnología",
+         "*trend*",
+         "¿En qué consiste el nuevo *trend* de ChatGPT…?",
+         "TV Azteca"
+        ],
+        [
+         "Tecnología",
+         "*click*",
+         "puedes consultarlo dando *click* aquí",
+         "Aristegui"
+        ],
+        [
+         "Tecnología",
+         "*backend*",
+         "herramientas de edición visual, infraestructura *backend*, comercio electrónico…",
+         "Publimetro"
+        ],
+        [
+         "Espectáculos",
+         "*reality*",
+         "el ambiente dentro del *reality* ya estaba mucho más tenso",
+         "Milenio"
+        ],
+        [
+         "Espectáculos",
+         "*crush*",
+         "¿Qué dijo La Bebeshita sobre tener un “*crush*”…?",
+         "Milenio"
+        ],
+        [
+         "Espectáculos",
+         "*looks*",
+         "uno de sus *looks* más recordados de Hollywood",
+         "Publimetro"
+        ],
+        [
+         "Espectáculos",
+         "*sneakers*",
+         "una camisa Dolce & Gabbana y *sneakers* blancos",
+         "Publimetro"
+        ],
+        [
+         "Espectáculos",
+         "*blazer*",
+         "camisa, sudadera, *blazer* oversize, gorra y lentes de sol",
+         "Publimetro"
+        ],
+        [
+         "Espectáculos",
+         "*performance*",
+         "la *performance* y la acción persisten como prácticas de resistencia",
+         "Aristegui"
+        ],
+        [
+         "Deportes",
+         "*outs*",
+         "a pesar de tener dos *outs* en el episodio",
+         "Milenio"
+        ],
+        [
+         "Deportes",
+         "*tackle*",
+         "el *tackle* se perdería los compromisos contra Arizona Cardinals",
+         "TV Azteca"
+        ],
+        [
+         "Deportes",
+         "*top*",
+         "Sinner, Zverev y Alcaraz inamovibles en el *top* 3",
+         "Aristegui"
+        ],
+        [
+         "Deportes",
+         "*quarterback*",
+         "de la mano de su entonces novato *Quarterback* Jayden Daniels",
+         "El Heraldo"
+        ],
+        [
+         "Deportes",
+         "*ring*",
+         "ambos pugilistas entreguen todo sobre el *ring*",
+         "El Heraldo"
+        ],
+        [
+         "Deportes",
+         "*aquaplaning*",
+         "los pilotos informan que aún hay *aquaplaning*",
+         "El Financiero"
+        ],
+        [
+         "Negocios",
+         "*nearshoring*",
+         "aprovechar las oportunidades del *nearshoring*, la relocalización de empresas…",
+         "Proceso"
+        ],
+        [
+         "Negocios",
+         "*traders*",
+         "Los *traders* no necesitan descargar software",
+         "Excélsior"
+        ],
+        [
+         "Negocios",
+         "*cashback*",
+         "Gastar más para recibir *cashback* puede terminar anulando el supuesto ahorro",
+         "Publimetro"
+        ],
+        [
+         "Negocios",
+         "*kilowatt*",
+         "7.131 pesos por *kilowatt*-hora (kWh) en Baja California Sur",
+         "El Financiero"
+        ],
+        [
+         "Sociedad",
+         "*lifting*",
+         "un efecto de rejuvenecimiento y sutil *lifting* en 7 días",
+         "Excélsior"
+        ],
+        [
+         "Sociedad",
+         "*spa*",
+         "Estaba en un *spa* y al parecer tomaron esas fotos",
+         "Excélsior"
+        ],
+        [
+         "Sociedad",
+         "*fracking*",
+         "En relación al *fracking*, yo quisiera decirles…",
+         "Proceso"
+        ]
+       ],
+       "pie": "Anglicismos no asimilados del corpus, validados en la auditoría de precisión, con un fragmento de la oración donde aparecen."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Más allá de la lista, los ejemplos enseñan cómo se acomoda el préstamo dentro de la oración española. Casi todos llevan artículo español y reciben un género: *el reality*, *un crush*, *la performance*, y en otras notas del corpus *un influencer* o *la influencer* según de quién se hable. El plural, en cambio, se queda en inglés con -s (*looks*, *sneakers*, *outs*, *traders*), pero los adjetivos que lo acompañan concuerdan como en español, como en *sneakers* blancos. También hay préstamos que funcionan como adjetivo pospuesto e invariable, como en modos *offline* e infraestructura *backend*, y préstamos que entran a una locución verbal española, como dar *click*."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Otro patrón que se repite es la glosa: cuando el préstamo es reciente o técnico, el periodista lo explica en la misma oración. Así pasa con *nearshoring*, que Proceso acompaña de “la relocalización de empresas que buscan acercar su producción al mercado estadounidense”, y con *scraping*, que aparece como “raspado de datos (data *scraping*)”. En cambio, los préstamos ya establecidos como *reality* o *ring* nunca llevan explicación, porque el medio da por hecho que el lector los entiende."
+      }
+     ]
+    },
+    {
+     "titulo": "Los préstamos más frecuentes",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Los 20 lemas más frecuentes del detector, con su conteo en bruto y corregido por precisión, quedan así:"
+      },
+      {
+       "tipo": "imagen",
+       "ruta": "figuras/r06_top20_lemas.png",
+       "ancho_cm": 15,
+       "pie": "Los 20 lemas más frecuentes del detector, en bruto y corregidos por la precisión de su estrato. Se marcan los que también están en el top 20 de Lázaro."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Como se observa en la Figura 11, el primer lugar es *fan*, con 613 apariciones, seguido de *influencer* con 535, *show* con 510 y *reality* con 368. Diez de los 20 lemas están también en el top 20 de Lázaro: *influencer*, *app*, *reality*, *streaming*, *ranking*, *top*, *podcast*, *show*, *software* y *post*. De los diez que no comparten, seis son formas marcadas como asimiladas en la auditoría (*pop*, *rock*, *chip*, *chat*, *set* y *meme*), que Lázaro no cuenta porque el DLE probablemente ya las registra. Los otros cuatro son *fan*, *ring*, *country* y *with*, y este último es un error: sale de citas y tuits en inglés. Eso sí, el conteo corregido de cada lema es una estimación por estrato y no por forma; *post*, por ejemplo, sale casi siempre de “Washington Post” y su conteo real como préstamo es mucho menor."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Del lado de Lázaro, los que no aparecen en el top 20 mexicano son *look*, *online*, *marketing*, *newsletter*, *thriller*, *shock*, *startup*, *smartphone*, *casting* y *prime time*. El caso más llamativo es *look*, que es el primer lugar de Lázaro con 108,915 apariciones. Esto se debe a que Lázaro incluye revistas de moda como Elle y una sección de moda con 10.47 préstamos por mil tokens, mientras que en el corpus mexicano la moda solo aparece dentro de espectáculos. *Prime time* tampoco podría aparecer, porque el detector trabaja palabra por palabra. Por sección, las formas más frecuentes son estas:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Sección",
+        "Formas más frecuentes (apariciones)"
+       ],
+       "anchos": [
+        1.6,
+        6
+       ],
+       "alineacion": "izquierda",
+       "filas": [
+        [
+         "Espectáculos",
+         "*fans* 366, *influencer* 358, *reality* 322, *show* 312, *pop* 249, *rock* 229, *streaming* 106, *setlist* 51"
+        ],
+        [
+         "Tecnología",
+         "*software* 89, *fans* 86, *chip* 75, *gaming* 73, *app* 59, *chat* 54, *streaming* 49, *trading* 39, *online* 37"
+        ],
+        [
+         "Deportes",
+         "*ring* 124, *show* 81, *fans* 60, *playoffs* 58, *top* 53, *ranking* 48, *podcast* 44, *set* 41, *coach* 37"
+        ],
+        [
+         "Negocios",
+         "*chips* 56, *online* 34, *nearshoring* 33, *app* 30, *streaming* 29, *top* 26, *software* 22, *trading* 21"
+        ],
+        [
+         "Internacional",
+         "*post* 46, *influencer* 27, *chips* 26, *with* 24, *sheriff* 14"
+        ],
+        [
+         "Nacional",
+         "*saffir* 31, *app* 31, *memes* 20, *ranking* 19, *cashback* 12"
+        ],
+        [
+         "Estados",
+         "*data* 17, *rock* 17, *scooters* 14"
+        ],
+        [
+         "Sociedad",
+         "*spa* 10, *kits* 5, *brackets* 4"
+        ]
+       ],
+       "pie": "Formas más frecuentes que marca el detector en cada sección, en bruto. En las secciones de baja expectativa varias son errores."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La tabla deja ver la diferencia entre los dos grupos de secciones mejor que cualquier promedio. En las secciones de alta expectativa, cada una tiene su vocabulario propio: espectáculos vive de *fans*, *influencer* y *reality*; tecnología de *software*, *chip* y *gaming*; deportes de *ring*, *playoffs* y *ranking*; y negocios de *chips*, *nearshoring* y *trading*. En las de baja expectativa los conteos son de decenas y aparecen errores entre los primeros lugares: *post* de “Washington Post”, *with* de citas en inglés, *saffir* de la escala de huracanes Saffir-Simpson y *data* del verbo datar. La variedad también es muy distinta, ya que las secciones de alta tienen 1,952 formas distintas y las de baja 885, menos de la mitad."
+      }
+     ]
+    },
+    {
+     "titulo": "Los préstamos de cada periódico",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Como cada periódico aporta la misma cantidad de notas de cada grupo, sus formas más frecuentes se pueden comparar directamente. Son estas:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Periódico",
+        "Formas más frecuentes (apariciones)"
+       ],
+       "anchos": [
+        2.2,
+        5.4
+       ],
+       "alineacion": "izquierda",
+       "filas": [
+        [
+         "TV Azteca",
+         "*fans* 124, *influencer* 56, *pop* 46, *rock* 40, *streaming* 30, *show* 30"
+        ],
+        [
+         "La Crónica de Hoy",
+         "*rock* 75, *streaming* 44, *fans* 43, *pop* 35, *top* 31, *show* 27"
+        ],
+        [
+         "SDP Noticias",
+         "*fans* 103, *influencer* 33, *pop* 32, *show* 31, *setlist* 26, *streaming* 23"
+        ],
+        [
+         "Milenio",
+         "*reality* 66, *influencer* 55, *chips* 32, *app* 26, *chip* 23, *show* 23"
+        ],
+        [
+         "El Financiero",
+         "*reality* 64, *show* 64, *influencer* 47, *ring* 40, *fans* 39, *app* 30"
+        ],
+        [
+         "El Heraldo de México",
+         "*reality* 53, *show* 53, *influencer* 52, *chat* 34, *pop* 25, *ring* 24"
+        ],
+        [
+         "Excélsior",
+         "*trading* 48, *fans* 47, *software* 31, *pop* 28, *rock* 24, *show* 23"
+        ],
+        [
+         "Publimetro",
+         "*reality* 88, *show* 64, *influencer* 62, *pop* 51, *fans* 24, *streamer* 18"
+        ],
+        [
+         "La Razón",
+         "*influencer* 86, *fans* 66, *show* 55, *reality* 43, *streaming* 15, *crack* 14"
+        ],
+        [
+         "24 Horas",
+         "*show* 45, *rock* 35, *fans* 24, *pop* 18, *data* 17, *top* 14"
+        ],
+        [
+         "Proceso",
+         "*post* 28, *show* 23, *pop* 23, *rock* 21, *chip* 17, *influencer* 16"
+        ],
+        [
+         "Aristegui Noticias",
+         "*with* 28, *chips* 14, *gay* 14, *thriller* 13, *pop* 11, *mette* 11"
+        ]
+       ],
+       "pie": "Las seis formas más frecuentes que marca el detector en cada periódico, en bruto, ordenados de mayor a menor densidad."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Los doce periódicos comparten un núcleo de cinco formas, *show*, *fans*, *influencer*, *pop* y *reality*, que aparecen entre los primeros lugares de casi todos y vienen de espectáculos. Lo que distingue a cada medio está en la orilla de ese núcleo. Excélsior es el único donde gana *trading*, por una serie de notas de tecnología sobre plataformas de inversión; La Crónica de Hoy tiene a *rock* en primer lugar por su cobertura musical, con 66 apariciones en espectáculos; SDP Noticias destaca por *setlist*, y La Razón por *crack*, el jugador sobresaliente en el futbol, aunque sus 14 apariciones vienen de un mismo titular repetido en los enlaces a notas relacionadas. En los dos periódicos con menos préstamos, Proceso y Aristegui Noticias, los primeros lugares son errores: *post* de “Washington Post” y *with* y *mette* de citas y nombres en otros idiomas. Es decir, cuanto menos préstamos tiene un medio, más pesan los errores del detector en su conteo, que es lo mismo que pasa con las secciones de baja expectativa."
+      }
+     ]
+    },
+    {
+     "titulo": "Patrones productivos",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Los patrones ortográficos tienen una precisión baja, entre 12% y 33%, pero cumplen una función que la lista no puede cumplir: encontrar préstamos que nadie había documentado. Las apariciones que aporta cada patrón en todo el corpus son estas: el dígrafo sh 683, la terminación -ing 597, la w inicial 563, el dígrafo ck 500, la vocal doble oo 321, la doble tt 301, la doble ff 159, la doble s final 105, el grupo ght 88, la w final 84 y el grupo kn 11. Entre los aciertos de patrón de la muestra, los validados como anglicismos no asimilados son estos 24:"
+      },
+      {
+       "tipo": "lista",
+       "numerada": false,
+       "items": [
+        "Con -ing: *offloading*, *aquaplaning*, *fracking*, *scraping*, *karting*, *sparring*, *featuring*, *nearshoring*, *smishing* y *antidumping*.",
+        "Con sh: *crush*, *cashback*, *ship*, *kosher* y *sheriff*.",
+        "Con ck: *stickers*, *blockchain*, *tracks*, *backend* y *rockabilly*.",
+        "Con w, tt u oo: *wave*, *kilowatt*, *woofer* y *unfollow*."
+       ]
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Casi todos son vocabulario técnico o especializado: industria petrolera (*offloading*, *fracking*), automovilismo (*aquaplaning*, *karting*), seguridad informática (*smishing*, *scraping*), comercio (*nearshoring*, *antidumping*, *cashback*) y redes sociales (*unfollow*). Es decir, la lista cubre los préstamos que ya circulan y los patrones encuentran la orilla del vocabulario, las palabras que entran a la prensa por un tema del momento. La terminación -ing es la más productiva porque forma sustantivos de proceso que el español no tiene en una sola palabra; *nearshoring* aparece 33 veces en negocios y no estaba en la lista original. Esto coincide con lo que reporta Lázaro, que describe el préstamo como una clase abierta [1]."
+      }
+     ]
+    },
+    {
+     "titulo": "Ejemplos en cada análisis",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Cada análisis del proyecto mira a los préstamos desde un nivel distinto de la lengua. La tabla siguiente reúne, para cada uno, lo que se observa y un ejemplo concreto del corpus:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Análisis",
+        "Qué se observa",
+        "Ejemplos del corpus"
+       ],
+       "anchos": [
+        2,
+        2.8,
+        4.8
+       ],
+       "alineacion": "izquierda",
+       "filas": [
+        [
+         "Limpieza del corpus",
+         "Los filtros descartan nombres propios y préstamos adaptados antes de buscar anglicismos",
+         "Nombres propios: Sheinbaum (2,370), IMSS (943), Google (707), Washington (606). Adaptados: club, futbol, boxeo, internet"
+        ],
+        [
+         "Estadística del lenguaje",
+         "Las formas más frecuentes y la diferencia de densidad entre secciones",
+         "*fans*, *influencer*, *show* y *reality*; tecnología con 5.35 por mil palabras contra 0.57 en estados"
+        ],
+        [
+         "Análisis morfosintáctico",
+         "El etiquetador no reconoce el préstamo y le asigna una categoría equivocada",
+         "*app* como PROPN el 97.4% de sus 155 apariciones y *hardware* el 79.5%; *influencer* como VERB; *gamer* como ADJ"
+        ],
+        [
+         "Análisis sintáctico",
+         "El préstamo ocupa las funciones de un sustantivo español, con determinante y concordancia",
+         "“los *fans* de los videojuegos han sufrido” (sujeto); “tras participar en un *reality*” (complemento); “La *influencer* señaló” (sujeto con artículo femenino). Error: “una edificación que *data* de 1953”"
+        ],
+        [
+         "Análisis semántico",
+         "El préstamo y su equivalente quedan cerca en el espacio vectorial, pero el modelo rara vez propone el equivalente",
+         "Word2Vec: *app*–aplicación 0.720, *fans*–aficionados 0.698, *show*–espectáculo 0.682. BETO: *tour*–gira 0.942; propone “transmisión” solo en el 5% de los contextos de *streaming*"
+        ],
+        [
+         "Comparación con pylazaro",
+         "Segmentos que marca el modelo de Lázaro y que el detector no cubre",
+         "*gameplay* (29), *premium* (17), *chance* (15), *chatbot* (10); de varias palabras, *reality show*, *hip hop*, *data centers* y *carry trade*"
+        ]
+       ],
+       "pie": "Ejemplos de lo que muestra cada análisis sobre los préstamos del corpus."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Los ejemplos muestran que cada nivel ve una cara distinta del mismo fenómeno. En la morfología el préstamo se delata porque el etiquetador no lo conoce, en la sintaxis se comporta casi como cualquier sustantivo y en la semántica ocupa el lugar de su equivalente sin llegar a sustituirlo. El caso de *data* aparece en dos análisis y sirve de recordatorio: la misma cadena puede ser un préstamo en *data centers* y una forma del verbo datar en una nota sobre un edificio, y solo el contexto los separa."
+      }
+     ]
+    },
+    {
+     "titulo": "Resultados no esperados",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Varios resultados son distintos a lo que se esperaba al plantear el proyecto. Se separan en tres grupos: los que tienen que ver con el detector, los que salen de los análisis del corpus y los que aparecen al corregir por precisión."
+      },
+      {
+       "tipo": "subtitulo",
+       "texto": "En el detector"
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Se esperaba que los errores del detector fueran palabras españolas raras, y casi no las hay: solo 4 de 300. Los errores que sí aparecen son de otro tipo. *With*, con 92 apariciones, llega al lugar 20 de todo el corpus por tuits citados en inglés, como uno de TV Azteca sobre sismos que dice “The Ring of Fire has been rattling… *with* at least 187 earthquakes”. *Saffir* es la forma más frecuente de la sección nacional con 31 apariciones, y viene de la escala Saffir-Simpson, porque la ventana de recolección cae en temporada de huracanes. *Data* aparece 17 veces en estados como forma del verbo datar, y *deshacer* cae en el patrón sh porque el dígrafo se forma entre el prefijo des- y hacer. Por último, *rapero* está en la lista aunque ya es un préstamo adaptado con sufijo español."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "El hallazgo más útil de este grupo sale al medir cuánto descarta cada filtro, que es parte del tercer objetivo. Como muestra la tabla del efecto de los filtros en Métodos, el de nombres propios descarta el 56.2% de los candidatos en bruto, más que todos los demás juntos, y aun así es el que más falla en la auditoría, porque se le escapan los apellidos y títulos que aparecen pocas veces. Lo inesperado es que también se come préstamos verdaderos: *vip* (398), *tour* (363) y *ceo* (210) quedan fuera porque casi siempre se escriben con mayúscula o dentro de un nombre, como “PGA Tour”."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Con los asimilados pasa algo que no se anticipaba. pylazaro no los trata como grupo: marca como inglés *meme*, *hardware*, *software*, *punks*, *jet* y *whisky*, y deja sin marcar *chat*, *set*, *rock*, *pop*, *chip*, *rap*, *gay* y *coach*. Es decir, el modelo de Lázaro traza la frontera de la asimilación por otro lado que la auditoría, probablemente siguiendo lo que el DLE ya registra en redonda, y eso confirma que la frontera entre préstamo no asimilado y asimilado no es una propiedad de la palabra sino una decisión de quien anota."
+      },
+      {
+       "tipo": "subtitulo",
+       "texto": "En los análisis del corpus"
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "H1b no se cumple. Se esperaba que los préstamos se integraran a la oración igual que un sustantivo español, y con 11,880 apariciones la diferencia es significativa: llevan determinante el 49.0% de las veces contra el 56.1% del control y adjetivo el 19.1% contra el 24.8%. En el Análisis morfosintáctico, la señal PROPN sin léxico, que mide cuántas palabras etiqueta spaCy como nombre propio sin consultar la lista, se invierte entre grupos: 38.56 por mil en alta contra 46.17 en baja. Esto se debe a que esa señal capta sobre todo nombres propios, que abundan en internacional y nacional, y no préstamos."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "En el Análisis semántico, el periódico deja huella en el espacio vectorial, con una ganancia de +0.169 sobre el azar, aunque los doce son diarios de información general y tienen la misma cuota de secciones. Tampoco se esperaba que spaCy etiquetara *influencer* como verbo: lo lee como un infinitivo terminado en -er, y eso explica casi todo el 6.2% de préstamos con etiqueta VERB. Y en la prueba de sustitución, BETO nunca propone “famoso” para *influencer*, sino cantante, joven o actriz, lo cual dice que para el modelo *influencer* no es sinónimo de famoso sino una profesión."
+      },
+      {
+       "tipo": "subtitulo",
+       "texto": "Al corregir por precisión"
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Se esperaba que corregir por precisión debilitara la hipótesis H2, porque al quitar errores las densidades bajan en todas las secciones. Pasa lo contrario: la razón entre grupos sube de 4.6 a 6.0, porque los errores se concentran en las secciones de baja expectativa, donde solo el 26% de los aciertos son préstamos contra el 52% en las de alta. El otro resultado que no se anticipaba es el peso de los asimilados en las formas frecuentes: en el estrato alto la precisión pasa de 0.79 a 0.43 cuando los asimilados cuentan como error. Por lo que la diferencia entre el criterio de este trabajo y el de Lázaro casi no importa en las formas raras, pero cambia por completo la lectura de las más usadas."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Discusión",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Esta sección pone los resultados junto a los de otros trabajos. Primero se hace la comparación con el Observatorio Lázaro punto por punto, porque es el trabajo más cercano a este y el que sirve de referencia desde la hipótesis H1. Después se compara con los demás trabajos sobre el español y el francés, se interpreta la diferencia de densidad, se revisan los patrones por periódico y se cierra con las limitaciones."
+    }
+   ],
+   "subsecciones": [
+    {
+     "titulo": "Comparación con el Observatorio Lázaro",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Lázaro y este proyecto estudian el mismo fenómeno, el anglicismo no asimilado en prensa, pero con escalas y métodos muy distintos [1]. La tabla siguiente reúne todo lo que se puede comparar, desde el diseño del corpus hasta la forma de la distribución:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Aspecto",
+        "Este proyecto",
+        "Lázaro"
+       ],
+       "anchos": [
+        2.2,
+        3.4,
+        3.4
+       ],
+       "alineacion": "izquierda",
+       "filas": [
+        [
+         "País",
+         "México",
+         "España"
+        ],
+        [
+         "Medios",
+         "12 periódicos nacionales generalistas",
+         "26 medios: diarios, una agencia y revistas como Elle o Rolling Stone (lista completa en Materiales)"
+        ],
+        [
+         "Periodo",
+         "18 de agosto a 17 de noviembre de 2026",
+         "Desde abril de 2020"
+        ],
+        [
+         "Tamaño",
+         "12,000 notas; 6.8 millones de tokens de spaCy",
+         "1,880,377 artículos; 993.4 millones de tokens"
+        ],
+        [
+         "Diseño",
+         "1,000 notas por medio, mitad de alta y mitad de baja expectativa",
+         "Todo lo que publican los feeds de cada medio"
+        ],
+        [
+         "Método",
+         "Lista de 1,052 formas y 11 patrones ortográficos",
+         "BiLSTM-CRF entrenado en COALAS"
+        ],
+        [
+         "Unidad",
+         "Palabra",
+         "Segmento, incluidos los de varias palabras"
+        ],
+        [
+         "Criterio de asimilación",
+         "Ortográfico; los asimilados se reportan aparte",
+         "Lo que el DLE registra en redonda no cuenta"
+        ],
+        [
+         "Auditoría",
+         "300 aciertos, un anotador",
+         "1,000 segmentos; acuerdo κ de 0.91 entre anotadores"
+        ],
+        [
+         "Precisión en bruto",
+         "0.463",
+         "0.68"
+        ],
+        [
+         "Precisión por tokens",
+         "0.546 (0.391 sin asimilados)",
+         "0.87"
+        ],
+        [
+         "Precisión por tipos",
+         "0.235",
+         "0.59"
+        ],
+        [
+         "Error principal",
+         "Nombre propio, 110 de 300",
+         "Idioma equivocado, 79 de 1,000"
+        ],
+        [
+         "Exhaustividad",
+         "≈ 0.59 estimada (0.719 relativa a pylazaro)",
+         "0.82 en el conjunto de prueba"
+        ],
+        [
+         "Densidad según el modelo de Lázaro",
+         "1.00 por mil tokens (muestra de 60,000 oraciones)",
+         "2.02 por mil tokens"
+        ],
+        [
+         "Densidad corregida",
+         "1.00 por mil tokens",
+         "1.76 por mil tokens"
+        ],
+        [
+         "Hapax corregido",
+         "52.3% de los tipos",
+         "53.6% de los tipos"
+        ],
+        [
+         "Top 100 / apariciones",
+         "78.6%",
+         "51%"
+        ],
+        [
+         "Orden de secciones",
+         "Tecnología, espectáculos, deportes, negocios, internacional, nacional",
+         "Tecnología, espectáculos, economía, deporte, internacional, nacional"
+        ],
+        [
+         "Top 20",
+         "10 lemas en común",
+         "10 lemas en común"
+        ]
+       ],
+       "pie": "Comparación punto por punto entre este proyecto y el Observatorio Lázaro."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "La diferencia más grande está en la precisión: 0.546 contra 0.87 ponderada por tokens. Esto se debe sobre todo a los nombres propios, que son el 36.7% de la muestra mexicana (110 de 300) y solo el 5% de la de Lázaro (50 de 1,000). Un modelo secuencial como el de Lázaro ve el contexto de cada palabra y puede saber que un apellido inglés es un apellido; el detector por reglas solo ve la palabra y depende de que el filtro de mayúsculas la haya aprendido antes. La lista sola, en cambio, tiene una precisión en bruto de 0.65, muy cerca del 0.68 de Lázaro. Es decir, el método por reglas no está tan lejos cuando busca préstamos conocidos; lo que hunde la precisión son los patrones ortográficos, que son justo la parte que encuentra los préstamos nuevos."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "De las conclusiones de Lázaro, los datos mexicanos confirman tres. La primera es que el préstamo se comporta como una clase abierta: después de corregir, el 52.3% de los tipos aparece una sola vez, casi lo mismo que el 53.6% de Lázaro. La segunda es que hay préstamos de registro general que aparecen en todas las secciones; en el corpus mexicano *top* está entre las formas frecuentes de deportes y de negocios, y *streaming* en espectáculos, tecnología y negocios. La tercera es que la densidad varía en alrededor de un orden de magnitud entre secciones: la corregida va de 2.60 en tecnología a 0.23 en sociedad, 11.3 veces. La que no se puede comprobar es la estabilidad en el tiempo, que Lázaro reporta en 1.82 por mil entre 2023 y 2025, porque el corpus cubre solo tres meses."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Donde los resultados se separan es en la concentración. Los 100 lemas más frecuentes acumulan el 78.6% de las apariciones corregidas contra el 51% de Lázaro. Hay dos razones probables: un corpus de tres meses no alcanza a juntar la cola larga de préstamos raros que Lázaro acumula en seis años, y un detector basado en lista encuentra con más facilidad las formas que ya conoce. Por sección, las densidades frente a las de Lázaro se ven así:"
+      },
+      {
+       "tipo": "imagen",
+       "ruta": "figuras/r04_secciones_vs_lazaro.png",
+       "ancho_cm": 15,
+       "pie": "Densidad de préstamos por sección, en bruto y corregida, frente a la sección equivalente de Lázaro. Cuando Lázaro tiene varias secciones equivalentes se muestra el rango."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Como se observa en la Figura 12, en bruto las densidades por sección son muy parecidas: tecnología 4.70 contra 5.04, nacional 0.50 contra 0.59 a 0.66, y espectáculos 4.06 dentro del rango de 2.48 a 4.31 de las secciones de televisión, cine, música y famosos. Deportes (2.35) e internacional (1.21) quedan arriba de Lázaro, y negocios (1.33) abajo de su economía (1.98), que es la única inversión en el orden. Ya corregidas, las densidades mexicanas quedan por debajo de las de Lázaro en todas las secciones, desde 0.36 veces su valor en negocios hasta 0.81 en deportes, porque la corrección de este trabajo le quita al conteo casi la mitad y la de Lázaro solo el 13%."
+      }
+     ]
+    },
+    {
+     "titulo": "Comparación con otros trabajos sobre el español",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Hay pocos trabajos con métricas que se puedan poner junto a las de este proyecto, y casi todos son sobre España. Los antecedentes de Rodríguez González, Gerding y colaboradores, Chesley y Serigos, y el F1 de búsqueda en diccionario de Álvarez-Mellado, se reportan según los cita Lázaro [1]; el de McClelland, según lo cita COALAS [3]. Los datos se resumen así:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Trabajo",
+        "Material",
+        "Medida",
+        "Valor",
+        "Dato comparable de este trabajo"
+       ],
+       "anchos": [
+        2.2,
+        2,
+        2.2,
+        1.4,
+        2.4
+       ],
+       "alineacion": "izquierda",
+       "filas": [
+        [
+         "Rodríguez González (2002)",
+         "El País, 1991",
+         "Anglicismos en el vocabulario",
+         "≈ 2%",
+         "2.4% en bruto (2,526 de 103,899 formas); ≈ 0.5% corregido"
+        ],
+        [
+         "Gerding et al. (2014)",
+         "Prensa chilena",
+         "Préstamos entre los neologismos",
+         "30%, y 80% de ellos anglicismos",
+         "No se miden neologismos"
+        ],
+        [
+         "Chesley (2010)",
+         "Prensa francesa",
+         "Préstamos nuevos",
+         "1 cada mil palabras",
+         "1.18 préstamos por mil palabras, corregido"
+        ],
+        [
+         "Serigos (2017); Álvarez-Mellado (2020)",
+         "Prensa española",
+         "F1 de la búsqueda en diccionario",
+         "0.47 y 0.26",
+         "F1 ≈ 0.57 estimado"
+        ],
+        [
+         "COALAS, CRF de referencia",
+         "Prensa española",
+         "F1 (P, R)",
+         "55.44 (77.89, 43.04)",
+         "P 54.6, R ≈ 59"
+        ],
+        [
+         "COALAS, BiLSTM-CRF",
+         "Prensa española",
+         "F1",
+         "83.63",
+         ""
+        ],
+        [
+         "ADoBo, mejor equipo",
+         "Prensa española",
+         "F1 (P, R)",
+         "85.03 (88.81, 81.56)",
+         ""
+        ],
+        [
+         "Lázaro, modelo desplegado",
+         "Prensa española",
+         "F1 (P, R)",
+         "86 (90, 82)",
+         ""
+        ],
+        [
+         "McClelland (2021)",
+         "Variedades del español",
+         "Uso de anglicismos",
+         "España usaría más",
+         "1.00 contra 2.02 por mil tokens con el mismo modelo"
+        ]
+       ],
+       "pie": "Métricas de trabajos sobre anglicismos en prensa frente a las de este proyecto. Los F1 están en escala de 0 a 100 salvo los de búsqueda en diccionario."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Para poner el detector en la misma escala que los demás, su F1 se estima con la precisión por tokens y la exhaustividad estimada, que se explica en el siguiente apartado:"
+      },
+      {
+       "tipo": "ecuacion",
+       "latex": "F_1 = \\frac{2PR}{P + R} = \\frac{2 (0.546)(0.590)}{0.546 + 0.590} = \\frac{0.644}{1.136} \\approx 0.57"
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Es decir, el detector queda arriba de la búsqueda en diccionario, que según Lázaro da F1 de 0.47 y 0.26, y un poco arriba del CRF de referencia de COALAS [3], con 55.44. Muy lejos quedan los modelos neuronales: 83.63 en COALAS, 85.03 en la competencia ADoBo [4] y 86 en el modelo desplegado de Lázaro. El CRF de referencia es un buen espejo del detector, porque tiene una precisión alta (77.89) y una exhaustividad baja (43.04), mientras que el detector tiene las dos a media altura. De todos modos, este F1 es una estimación que combina dos mediciones distintas y no una evaluación sobre un conjunto anotado, así que solo sirve como orden de magnitud."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Con los trabajos de densidad la comparación es más débil, porque cada uno mide una cosa distinta. El 2% de Rodríguez González cae entre el 2.4% en bruto y el 0.5% que queda al corregir, y el préstamo nuevo cada mil palabras de Chesley es del mismo orden que la densidad corregida de 1.18 por mil palabras. El 30% de Gerding y colaboradores no se puede contrastar, porque aquí no se separan los neologismos del resto del vocabulario."
+      }
+     ]
+    },
+    {
+     "titulo": "¿Se usan menos anglicismos en México?",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "La lectura directa de la tabla de Lázaro diría que sí: 1.00 préstamos por mil tokens en la prensa mexicana contra 1.76 en la española, poco más de la mitad, lo cual iría con lo que reporta McClelland según COALAS [3]. Pero esa comparación mezcla dos cosas. Lázaro corrige por precisión y por exhaustividad, y la cifra mexicana solo por precisión; además, el criterio principal de este trabajo cuenta los asimilados como *rock* o *chat*, que Lázaro no cuenta. Para separar esos efectos, la comparación se puede hacer de cinco maneras."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Para corregir por exhaustividad hace falta una estimación de la del detector. No hay una medición directa, pero sí una aproximación: en la muestra de 60,000 oraciones el detector cubre el 71.9% de lo que encuentra pylazaro, y pylazaro encuentra el 82% de los préstamos reales según su evaluación, así que:"
+      },
+      {
+       "tipo": "ecuacion",
+       "latex": "R \\approx 0.719 \\times 0.82 = 0.590"
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Con esa estimación, las cinco comparaciones quedan así:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Comparación",
+        "México",
+        "España",
+        "México / España"
+       ],
+       "anchos": [
+        4.2,
+        1.2,
+        1.2,
+        1.4
+       ],
+       "alineacion": "izquierda",
+       "filas": [
+        [
+         "Detector corregido por precisión, criterio principal",
+         "1.00",
+         "1.76",
+         "0.57"
+        ],
+        [
+         "Detector corregido por precisión, sin asimilados",
+         "0.72",
+         "1.76",
+         "0.41"
+        ],
+        [
+         "Detector corregido por precisión y exhaustividad, criterio principal",
+         "1.69",
+         "2.14",
+         "0.79"
+        ],
+        [
+         "Detector corregido por precisión y exhaustividad, sin asimilados",
+         "1.22",
+         "2.14",
+         "0.57"
+        ],
+        [
+         "Modelo de Lázaro en bruto, mismo instrumento en los dos países",
+         "1.00",
+         "2.02",
+         "0.50"
+        ]
+       ],
+       "pie": "Densidad de préstamos por mil tokens en la prensa mexicana y en la española, con cinco formas de comparar."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Las cinco comparaciones apuntan al mismo lado: la prensa mexicana tiene entre 0.41 y 0.79 veces la densidad de la española. La más confiable es la última, porque las dos cifras salen del mismo modelo, con el mismo criterio de asimilación, y no depende de estimar la exhaustividad del detector. El modelo de Lázaro marca 2.02 préstamos por mil tokens en la prensa española y 1.00 en la mexicana, con intervalo de 0.95 a 1.05: la mitad. Además, la diferencia no se explica porque Lázaro incluya revistas de moda y estilo de vida, ya que aparece sección por sección. Según pylazaro, tecnología tiene 3.34 por mil tokens contra 5.04 en Lázaro; negocios 1.01 contra 1.98 de economía; deportes 0.98 contra 1.61; internacional 0.39 contra 0.70; y nacional 0.24 contra 0.59. Es decir, en cada sección comparable la prensa mexicana queda entre 0.41 y 0.66 veces el valor español, y espectáculos, con 2.14, apenas llega al extremo inferior del rango de 2.48 a 4.31 de las secciones españolas de televisión, cine, música y famosos."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Por lo que, con la evidencia disponible, la prensa mexicana usa menos anglicismos no asimilados que la española, alrededor de la mitad. La reserva es que la comparación supone que el modelo de Lázaro funciona en la prensa mexicana tan bien como en la española. Si pierde exhaustividad con préstamos propios del español de México, que no aparecen en la prensa española con la que se entrena, parte de la diferencia sería del modelo y no de la prensa. Los segmentos que encuentra en el corpus mexicano no dan señales de ese problema, porque son el mismo vocabulario general de la prensa española, pero solo una anotación manual de prensa mexicana lo puede confirmar."
+      }
+     ]
+    },
+    {
+     "titulo": "Patrones por periódico",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Como cada periódico aporta la misma cantidad de notas y la misma mitad de alta expectativa, las diferencias entre medios no vienen de la mezcla de secciones sino de la manera de escribir de cada redacción. Corregida por precisión, la densidad forma tres bloques. Arriba están TV Azteca (1.61), SDP Noticias (1.36) y La Crónica (1.34), medios con mucha cobertura de televisión, redes sociales y espectáculos. En medio, con densidades entre 0.95 y 1.12, quedan Milenio, El Heraldo, El Financiero, Excélsior, Publimetro y La Razón. Abajo, Proceso (0.63) y Aristegui Noticias (0.47), los dos medios de análisis político."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Dos detalles matizan este orden. TV Azteca no tiene sección de negocios, que es la de alta expectativa con menos préstamos, así que una parte de su primer lugar es de composición. Y Aristegui cae por debajo de Proceso solo al corregir, porque una mayor parte de sus aciertos son citas en inglés e información internacional. Aun así, la distancia entre el primer y el último periódico es de 1.61 / 0.47 = 3.4 veces, mientras que entre grupos de secciones es de 6.0. El tema pesa más que el medio, como predice H2, pero el medio no es neutral: en el Análisis semántico el periódico de una nota se puede adivinar tres veces mejor que al azar. El modelo de Lázaro confirma el orden de forma independiente, con una correlación de Spearman de 0.89 con la densidad corregida y los mismos dos periódicos en los últimos lugares. La riqueza léxica, en cambio, no explica las diferencias, porque la STTR y la $C$ de Herdan casi no cambian entre periódicos y no se relacionan con la densidad."
+      }
+     ]
+    },
+    {
+     "titulo": "Limitaciones",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Los resultados tienen límites que hay que tener presentes al leerlos:"
+      },
+      {
+       "tipo": "lista",
+       "numerada": true,
+       "items": [
+        "La exhaustividad no se mide contra una anotación humana. La cifra de 0.59 depende de suponer que pylazaro funciona igual en México que en España.",
+        "La comparación con la prensa española usa el modelo de Lázaro sobre una muestra de 60,000 oraciones y no sobre todo el corpus, y supone que el modelo no pierde exhaustividad con el vocabulario mexicano.",
+        "La auditoría la hace un solo anotador, así que no hay acuerdo entre anotadores que medir; Lázaro reporta un κ de 0.91.",
+        "El detector trabaja palabra por palabra y no ve los préstamos de varias palabras, como *prime time*, *kill switch* o *power bank*.",
+        "El texto limpio no conserva la cursiva ni distingue las comillas del resto, y son las dos marcas que el periodista usa para señalar un extranjerismo.",
+        "La etiqueta de asimilado se decide por criterio propio y no se verifica forma por forma contra el DLE ni contra el Diccionario del español de México [13].",
+        "El corpus cubre tres meses. Temas de temporada, como los huracanes que traen *saffir* o las series de béisbol que traen *outs* y *playoffs*, pesan más de lo que pesarían en un año completo.",
+        "spaCy y el tokenizador del detector parten distinto las palabras con guion y apóstrofo, por eso el Análisis morfosintáctico y el sintáctico trabajan con 11,880 aciertos y la Estadística del lenguaje con 12,526."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Conclusiones",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "La hipótesis H1 se cumple solo en parte. Se esperaba una precisión cercana al 0.87 de Lázaro, suficiente para construir un conjunto de evaluación, y el detector alcanza 0.546 ponderada por tokens, con intervalo de 0.479 a 0.611, y 0.391 si los asimilados cuentan como error. El resultado se parte en dos según el mecanismo. La lista acierta entre 61% y 79% de las veces, así que sus aciertos, revisados a mano, sí sirven como base de un conjunto de evaluación. Los patrones ortográficos aciertan entre 12% y 33%, y por sí solos no sirven para eso, aunque son los únicos que encuentran préstamos nuevos como *nearshoring* o *smishing*."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "La hipótesis H2 sí se cumple, y con margen. Pide una razón de al menos dos a uno entre las secciones de alta y baja expectativa, y la razón es de 4.63 en bruto, con intervalo *bootstrap* de 4.22 a 5.06 y un $G^2$ de 5,600.6; 6.0 ya corregida por precisión y 5.3 sin asimilados. El modelo de Lázaro, que no comparte nada con el detector, da una razón de 5.71 en una muestra de 60,000 oraciones. Es decir, la hipótesis se sostiene con cualquiera de los tres criterios. Esto se debe a que el préstamo llega con el tema: tecnología, espectáculos y deportes tienen vocabulario propio en inglés, y nacional, estados y sociedad casi no."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "La comparación con la prensa española tiene una respuesta más clara de lo que se esperaba. Con el mismo instrumento, el modelo de Lázaro marca 1.00 préstamos por mil tokens en la prensa mexicana y 2.02 en la española, y la diferencia se repite en cada sección comparable, entre 0.41 y 0.66 veces el valor español. Es decir, la prensa mexicana usa alrededor de la mitad de anglicismos no asimilados que la española, con la reserva de que el modelo está entrenado con prensa de España."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "De las tres subhipótesis de H1, dos se sostienen y una se cae. El resultado de cada hipótesis es el siguiente:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Hipótesis",
+      "Resultado",
+      "Dato"
+     ],
+     "anchos": [
+      2.6,
+      1.3,
+      4.4
+     ],
+     "alineacion": "izquierda",
+     "filas": [
+      [
+       "H1: los préstamos son identificables con un detector de precisión cercana a 0.87",
+       "Parcial",
+       "0.546 por tokens contra 0.87 de Lázaro; lista 0.61 a 0.79, patrones 0.12 a 0.33"
+      ],
+      [
+       "H1a: firma morfológica propia",
+       "Se cumple en parte",
+       "PROPN 2.09 veces más que el resto; el lema idéntico no distingue (1.10×)"
+      ],
+      [
+       "H1b: integración sintáctica igual a la de un sustantivo español",
+       "Se refuta",
+       "Determinante 49.0% contra 56.1%; adjetivo 19.1% contra 24.8%"
+      ],
+      [
+       "H1c: el préstamo está cerca de su equivalente",
+       "Se cumple",
+       "12 de 14 pares sobre el percentil 99 del azar; fallan *look* y *software*"
+      ],
+      [
+       "H2: densidad al menos dos veces mayor en alta expectativa",
+       "Se cumple",
+       "4.63× en bruto, 6.0× corregida, 5.3× sin asimilados y 5.71× según pylazaro"
+      ]
+     ],
+     "pie": "Resultado de cada hipótesis del proyecto."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "H1b merece una explicación, porque es la única que se refuta. Con 11,880 apariciones la diferencia entre préstamos y sustantivos de control es significativa y va siempre hacia el mismo lado: el préstamo lleva menos determinante, menos adjetivo y aparece menos como objeto. No es que el préstamo no se integre, porque casi la mitad lleva artículo y concuerda en género y número, sino que se integra un poco menos que una palabra española. Es lo que se espera de una palabra que todavía está entrando al idioma."
+    }
+   ],
+   "subsecciones": [
+    {
+     "titulo": "¿Se identifican los anglicismos de forma certera?",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "La respuesta corta es que el detector acierta la mitad de las veces. La larga depende de lo que aporta cada análisis a la identificación. La Limpieza del corpus construye el filtro que más trabaja, el de nombres propios, que descarta el 56.2% de los candidatos en bruto y aun así deja pasar el error más común de la auditoría. La Estadística del lenguaje es la que detecta y la que mide: ahí está toda la precisión de 0.546. El Análisis morfosintáctico y el sintáctico no identifican préstamos, pero explican por qué el detector falla: la señal PROPN capta sobre todo nombres propios, y por eso se invierte entre grupos, y el control de las relaciones `flat` y `appos` muestra cuántos aciertos son en realidad pedazos de un nombre compuesto. El Análisis semántico tampoco detecta, pero confirma con BETO que los préstamos frecuentes tienen un equivalente español que el modelo reconoce, como aplicación para *app*, y que otros como *influencer* o *streaming* no lo tienen."
+      }
+     ]
+    },
+    {
+     "titulo": "Cumplimiento de los objetivos",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Retomando los seis objetivos específicos, el balance es el siguiente:"
+      },
+      {
+       "tipo": "tabla",
+       "encabezados": [
+        "Objetivo específico",
+        "¿Se cumple?",
+        "Evidencia"
+       ],
+       "anchos": [
+        2.8,
+        1.2,
+        4.6
+       ],
+       "alineacion": "izquierda",
+       "filas": [
+        [
+         "1. Recolectar un corpus por medios automáticos respetando las condiciones de cada sitio",
+         "Sí",
+         "12,000 notas de 12 periódicos en tres meses, con cuotas iguales; cinco medios quedan fuera por su robots.txt o por bloqueos"
+        ],
+        [
+         "2. Limpiar y normalizar conservando la evidencia ortográfica",
+         "Sí",
+         "La normalización quita el 0.88% de los caracteres sin descartar ninguna nota y conserva mayúsculas y tildes, que son la base de dos filtros del detector"
+        ],
+        [
+         "3. Elaborar un detector por reglas y medir el efecto de cada filtro",
+         "Sí",
+         "Lista de 1,052 formas y 11 patrones; de 41,463 candidatos, los filtros dejan 12,526, y el de nombres propios descarta por sí solo el 56.2%"
+        ],
+        [
+         "4. Describir el corpus estadísticamente y contrastar la densidad entre secciones",
+         "Sí",
+         "Zipf −1.060, Heaps 0.491; densidad de 2.16 por mil palabras y razón de 4.63 entre grupos"
+        ],
+        [
+         "5. Determinar si los préstamos tienen firma morfológica y sintáctica propia",
+         "En parte",
+         "La morfológica sí, con PROPN 2.09×; la sintáctica existe pero es pequeña y va contra lo esperado"
+        ],
+        [
+         "6. Evaluar la separación semántica y la cercanía préstamo-equivalente",
+         "Sí",
+         "Sección +0.497, grupo +0.381 y periódico +0.169 sobre el azar; 12 de 14 pares cerca de su equivalente"
+        ]
+       ],
+       "pie": "Cumplimiento de los objetivos específicos del proyecto."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "El objetivo general, construir el corpus y caracterizar los préstamos en los cuatro niveles para sentar la base de un detector, también se cumple. El proyecto deja un corpus balanceado de 12,000 notas, 300 aciertos validados a mano, 2,000 oraciones al azar comparadas con pylazaro, 60,000 oraciones procesadas con el modelo de Lázaro y una tipología de errores que coincide con la de Lázaro. Eso es, hasta donde se sabe, el primer material de evaluación de anglicismos para la prensa mexicana."
+      }
+     ]
+    },
+    {
+     "titulo": "Reflexión personal",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "Este proyecto tuvo más desafíos de los que esperaba al empezar, y casi ninguno era de lingüística. El primero fue conseguir el corpus. Cinco de los periódicos que tenía pensados quedaron fuera: El Universal prohíbe a los robots en su robots.txt, La Jornada y Sin Embargo tienen una verificación que solo pasa un navegador, y El Sol de México y La Prensa me devolvían error en todas las peticiones. Tuve que buscar reemplazos y, además, traducir las secciones de doce sitios distintos a ocho secciones comunes, sabiendo que TV Azteca ni siquiera tiene negocios. Después vinieron los problemas del entorno: un archivo pickle que dejó de abrir, un pip que se rompió y que tuve que reparar con un script, y pylazaro, que exige versiones de torch y transformers que chocan con las de BETO y me obligó a mantener un segundo entorno virtual."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Otros desafíos fueron más sutiles, y fueron los que más me enseñaron. Word2Vec daba resultados distintos en cada corrida con cuatro hilos, y el lugar de *podcast* brincaba de 20 a 75 hasta que lo entrené con uno solo. En `es_core_news_md`, *marketing* y mercadotecnia compartían el mismo vector y daban un coseno de 1.000, un resultado perfecto que en realidad no medía nada. Durante la validación, Excel convirtió en `#NAME?` seis oraciones que empezaban con guion. Y anotar a mano 300 oraciones me obligó a decidir qué hacer con *chat*, *rock* o *software*, que para mí ya son palabras del español porque no tienen una traducción directa; de ahí salió la etiqueta de asimilado. A eso se suma el tiempo de cómputo: etiquetar y analizar 6.8 millones de tokens tarda unos seis minutos cada vez, y el modelo de Lázaro procesa apenas unas 16 oraciones por segundo, así que cada corrida había que planearla."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Con todo eso, estoy satisfecho con los resultados. No son los mejores posibles: la precisión del detector, de 0.546, queda lejos del 0.87 de Lázaro, y la auditoría me hizo ver que casi la mitad de lo que contaba era ruido. Pero el proyecto resuelve varias de las hipótesis y de las preguntas que me planteé. H2 se confirma con margen bajo los tres criterios, y lo que más me sorprendió es que corregir el ruido la hizo más fuerte y no más débil. La tipología de errores que construí a mano coincide casi punto por punto con lo que marca el modelo de Lázaro, y la forma de la distribución corregida se parece mucho a la de su base de datos, lo cual me dice que el método, con todas sus limitaciones, mide lo que tiene que medir. Lo que más me convenció fue correr el modelo de Lázaro sobre 60,000 oraciones: su densidad global, 1.18 por mil palabras, es la misma que da mi detector corregido, y ordena a los periódicos casi igual. Y queda un material que no existía: el primer conjunto de evaluación de anglicismos para la prensa mexicana."
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "También me quedó claro el límite de las reglas. La lista funciona casi tan bien como el modelo de Lázaro con los préstamos que ya conoce, pero frente a un BiLSTM-CRF entrenado sobre un corpus anotado de 372,701 tokens, la diferencia en exhaustividad y en manejo de nombres propios es enorme. Un detector por reglas sirve para empezar y para entender el fenómeno, que es lo que hice en el semestre; para un observatorio hace falta un modelo que vea el contexto."
+      }
+     ]
+    },
+    {
+     "titulo": "Mejoras y trabajo futuro",
+     "bloques": [
+      {
+       "tipo": "parrafo",
+       "texto": "La mejora con más efecto sería un filtro de nombres propios con reconocimiento de entidades, porque los nombres propios son 110 de los 300 aciertos de la muestra. Si se quitaran todos, la precisión en bruto pasaría de 139 / 300 = 0.463 a 139 / (300 − 110) = 139 / 190 = 0.732, ya por encima del 0.68 de Lázaro. Ningún filtro es perfecto, así que la cifra real quedaría por debajo, pero da una idea del margen. Además de eso, conviene hacer estos cambios:"
+      },
+      {
+       "tipo": "lista",
+       "numerada": true,
+       "items": [
+        "Recolectar el HTML con sus marcas de cursiva y comillas, que son la señal que usa el propio periodista para marcar un extranjerismo.",
+        "Agregar a la lista préstamos de varias palabras como *prime time*, *power bank*, *kill switch*, *flag football* o *carry trade*, que pylazaro encuentra y el detector no.",
+        "Decidir la asimilación con el Diccionario del español de México y no solo con un criterio propio, para tener una frontera propia de la variedad mexicana.",
+        "Anotar a mano las 2,000 oraciones al azar ya extraídas, para medir la exhaustividad directamente y no a través de pylazaro.",
+        "Combinar la lista con pylazaro, ya que coinciden en el 83% de los casos y cada uno encuentra préstamos que el otro no ve."
+       ]
+      },
+      {
+       "tipo": "parrafo",
+       "texto": "Con esos cambios, el siguiente paso sería un observatorio mexicano parecido a Lázaro. La escala importa: con 890 notas al día, como Lázaro, en un año serían 890 × 365 = 324,850 notas, y con la precisión actual casi la mitad de lo que guardara la base de datos sería ruido. Por eso la base no puede ser solo el detector de este proyecto, pero sí puede usar lo que deja: el corpus, la muestra validada y la tipología de errores. Con eso se podría confirmar con anotación humana lo que sugiere la muestra de 60,000 oraciones: que la prensa mexicana usa alrededor de la mitad de anglicismos no asimilados que la española."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Anexo: léxico completo del detector",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Este anexo reproduce el léxico del detector tal como está en `lexico_anglicismos.py`. La lista se escribe en 531 formas base repartidas en seis dominios; a cada una el programa le agrega su plural inglés con -s o -es, lo que da las 1,052 formas que consulta el detector. Una misma forma puede aparecer en más de un dominio, como *set* en deportes, espectáculos y sociedad. Las formas base por dominio son las siguientes:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Dominio",
+      "Formas",
+      "Formas base"
+     ],
+     "anchos": [
+      1.4,
+      0.8,
+      7.2
+     ],
+     "alineacion": "izquierda",
+     "filas": [
+      [
+       "Tecnología",
+       "116",
+       "*app*, *application*, *backup*, *banner*, *blog*, *blogger*, *bluetooth*, *bot*, *browser*, *bug*, *chat*, *chip*, *click*, *cloud*, *cookie*, *cracker*, *dashboard*, *data*, *deepfake*, *deepfakes*, *default*, *desktop*, *display*, *download*, *driver*, *ebook*, *email*, *feed*, *firewall*, *firmware*, *flash*, *gadget*, *gamer*, *gamers*, *gaming*, *geek*, *hacker*, *hardware*, *hashtag*, *hosting*, *hotspot*, *influencer*, *influencers*, *input*, *interfaz*, *internet*, *joystick*, *kit*, *laptop*, *link*, *login*, *logout*, *mail*, *malware*, *meme*, *modem*, *mouse*, *netbook*, *newsletter*, *notebook*, *offline*, *online*, *password*, *pc*, *phishing*, *pixel*, *player*, *plugin*, *podcast*, *post*, *printer*, *prompt*, *prompts*, *ransomware*, *reset*, *roaming*, *router*, *scanner*, *screenshot*, *scroll*, *server*, *setup*, *share*, *site*, *smartphone*, *smartwatch*, *software*, *spam*, *stalker*, *startup*, *stream*, *streamer*, *streamers*, *streaming*, *tablet*, *tech*, *template*, *thread*, *troll*, *tweet*, *twittear*, *upgrade*, *upload*, *user*, *username*, *viral*, *wearable*, *wearables*, *web*, *webcam*, *webinar*, *widget*, *wifi*, *wireless*, *youtuber*, *youtubers*"
+      ],
+      [
+       "Negocios",
+       "70",
+       "*benchmark*, *board*, *boom*, *branding*, *briefing*, *broker*, *business*, *cash*, *ceo*, *cfo*, *coach*, *coaching*, *commodity*, *compliance*, *consulting*, *core*, *coworking*, *crowdfunding*, *deadline*, *deal*, *default*, *delivery*, *dumping*, *ecommerce*, *equity*, *feedback*, *franchising*, *freelance*, *freelancer*, *holding*, *input*, *insight*, *joint*, *lobby*, *lobbying*, *management*, *manager*, *marketing*, *marketplace*, *meeting*, *merchandising*, *networking*, *offshore*, *onboarding*, *outlet*, *outsourcing*, *partner*, *performance*, *pitch*, *portfolio*, *pricing*, *ranking*, *rating*, *retail*, *roadmap*, *roadshow*, *sponsor*, *sponsoring*, *stakeholder*, *startup*, *stock*, *target*, *ticket*, *timing*, *trader*, *trading*, *unicorn*, *unicornio*, *venture*, *workshop*"
+      ],
+      [
+       "Deportes",
+       "132",
+       "*ace*, *amateur*, *back*, *ball*, *basket*, *beisbol*, *bicampeon*, *birdie*, *bodyboard*, *bogey*, *boxeo*, *break*, *bullpen*, *bunker*, *caddie*, *catcher*, *clinch*, *closer*, *club*, *coach*, *corner*, *crack*, *crawl*, *cross*, *derby*, *doping*, *draft*, *dribbling*, *drive*, *dunk*, *eagle*, *fair*, *fairway*, *fan*, *fitness*, *football*, *forward*, *foul*, *free*, *fullback*, *fumble*, *game*, *green*, *hat*, *hattrick*, *hit*, *hobby*, *hockey*, *home*, *homerun*, *inning*, *jab*, *jersey*, *jogging*, *jonron*, *juggling*, *kick*, *kickboxing*, *knockout*, *linebacker*, *lob*, *maratonista*, *match*, *mitin*, *nocaut*, *offside*, *out*, *paddle*, *passing*, *penalty*, *pitcheo*, *pitcher*, *play*, *playoff*, *playoffs*, *press*, *pressing*, *punch*, *putt*, *quarterback*, *racket*, *rally*, *referee*, *ring*, *round*, *rugby*, *runner*, *running*, *score*, *scouting*, *scrum*, *set*, *setter*, *shoot*, *short*, *shorts*, *skate*, *skateboard*, *ski*, *slam*, *smash*, *snowboard*, *soccer*, *spike*, *sponsor*, *sprint*, *squash*, *staff*, *stop*, *strike*, *surf*, *surfing*, *sweeper*, *swing*, *tackle*, *team*, *tenis*, *tie*, *time*, *touchdown*, *trainer*, *trekking*, *trial*, *try*, *umpire*, *uppercut*, *volley*, *wedge*, *wildcard*, *windsurf*, *workout*, *yoga*"
+      ],
+      [
+       "Espectáculos",
+       "91",
+       "*backstage*, *ballet*, *band*, *biopic*, *blockbuster*, *box*, *boy*, *boyband*, *cameo*, *cast*, *casting*, *celebrity*, *charts*, *clip*, *club*, *comeback*, *comic*, *cosplay*, *cover*, *crooner*, *crossover*, *demo*, *disc*, *dj*, *documental*, *drag*, *dubstep*, *electro*, *fandom*, *fanzine*, *film*, *flashback*, *funk*, *gag*, *glam*, *groupie*, *grunge*, *hip*, *hit*, *hop*, *indie*, *jam*, *jazz*, *jingle*, *look*, *making*, *mix*, *musical*, *new*, *noise*, *nominee*, *off*, *opening*, *performance*, *playback*, *playlist*, *pop*, *premiere*, *prime*, *punk*, *rap*, *rapero*, *reality*, *remake*, *remix*, *rock*, *rocker*, *set*, *setlist*, *show*, *showman*, *sitcom*, *sketch*, *soul*, *soundtrack*, *spin*, *spoiler*, *spoilers*, *stand*, *standup*, *star*, *streaming*, *thriller*, *top*, *tour*, *tracklist*, *trailer*, *tribute*, *underground*, *videoclip*, *western*"
+      ],
+      [
+       "Moda y estilo",
+       "76",
+       "*after*, *afterwork*, *beauty*, *blazer*, *body*, *boots*, *boutique*, *brunch*, *burger*, *cardigan*, *casual*, *catering*, *chef*, *chic*, *cocktail*, *coffee*, *cool*, *cupcake*, *denim*, *detox*, *diet*, *eyeliner*, *fashion*, *fit*, *fitness*, *food*, *foodie*, *glam*, *gloss*, *gourmet*, *grill*, *gym*, *jeans*, *jet*, *legging*, *lifestyle*, *lifting*, *light*, *lounge*, *lunch*, *makeup*, *nude*, *outfit*, *overol*, *panty*, *piercing*, *pub*, *relax*, *resort*, *runway*, *scooter*, *shampoo*, *shopping*, *short*, *showroom*, *slim*, *smoking*, *snack*, *sneaker*, *sommelier*, *spa*, *sport*, *stand*, *street*, *stress*, *suite*, *sweater*, *tattoo*, *tip*, *top*, *trend*, *trendy*, *tupper*, *vintage*, *waffle*, *wellness*"
+      ],
+      [
+       "Sociedad y uso general",
+       "100",
+       "*baby*, *backup*, *bebe*, *best*, *boom*, *brother*, *bullying*, *bypass*, *camping*, *caravan*, *check*, *clown*, *copyright*, *country*, *crack*, *crash*, *default*, *escort*, *establishment*, *feeling*, *flyer*, *full*, *gap*, *gay*, *gender*, *ghosting*, *hall*, *handicap*, *hobby*, *impasse*, *jet*, *kit*, *know*, *lifting*, *lobby*, *lunch*, *mall*, *marketing*, *mobbing*, *nickname*, *nominee*, *off*, *okay*, *parking*, *penthouse*, *performance*, *picnic*, *ping*, *pink*, *planning*, *poster*, *privacy*, *rally*, *reality*, *record*, *relax*, *resort*, *revival*, *rock*, *role*, *selfie*, *set*, *sexy*, *shock*, *show*, *single*, *sketch*, *slogan*, *snob*, *spot*, *spray*, *staff*, *stand*, *standard*, *star*, *stop*, *stress*, *suite*, *summit*, *sweater*, *swinger*, *target*, *team*, *teen*, *test*, *thriller*, *ticket*, *tip*, *tour*, *trailer*, *trending*, *trick*, *underground*, *vip*, *walkman*, *whisky*, *wifi*, *workshop*, *zapping*, *zoom*"
+      ]
+     ],
+     "pie": "Lista de formas base del detector por dominio."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Antes de consultar la lista, el detector descarta las palabras de dos filtros fijos. El primero es la lista de 63 préstamos ya adaptados a la ortografía española o palabras españolas que la lista o los patrones capturarían mal: aguacate, ballet, bar, bares, basquetbol, bebe, bebés, beisbol, bicampeon, bicampeón, boxeo, buffet, béisbol, carnet, chalet, chef, chefs, chocolate, club, clubes, clubs, correo, coyote, documental, documentales, email, emails, escanear, escaner, escáner, estandar, estres, estrés, estándar, futbol, futbolista, futbolistas, fútbol, goles, gourmet, interfaz, internet, jitomate, jonron, jonrón, lider, lideres, líder, líderes, maratonista, mitin, mitines, musical, musicales, nocaut, taxi, taxis, tenis, viral, virales, voleibol, web, webs. Algunas de ellas, como boxeo, tenis, club, web, internet, mitin, también aparecen en la lista de formas, y como el filtro va primero nunca se marcan. El segundo es la lista de 38 marcas, plataformas y apellidos comunes: airbnb, amazon, android, apple, didi, disney, facebook, gigawatts, google, hbo, instagram, ipad, iphone, jackson, jones, kilowatts, king, linux, megawatts, microsoft, netflix, paramount, prime, queen, rappi, smith, spotify, telegram, tiktok, twitch, twitter, uber, watts, whatsapp, will, windows, won, youtube."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "El tercer filtro, el de nombres propios, no se escribe a mano: se aprende del corpus con la regla descrita en la sección de métodos y contiene 18,913 formas, por lo que no se reproduce aquí."
+    }
+   ]
+  }
+ ],
+ "referencias": [
+  {
+   "tipo": "articulo",
+   "autores": [
+    "Álvarez-Mellado, Elena"
+   ],
+   "titulo": "Observatorio Lázaro: A self-populating database of anglicism usage in the Spanish press",
+   "revista": "arXiv preprint arXiv:2608.00713v2",
+   "anio": 2026,
+   "doi": "10.48550/arXiv.2608.00713"
+  },
+  {
+   "tipo": "articulo",
+   "autores": [
+    "Álvarez-Mellado, Elena"
+   ],
+   "titulo": "An Annotated Corpus of Emerging Anglicisms in Spanish Newspaper Headlines",
+   "revista": "Proceedings of the 4th Workshop on Computational Approaches to Code Switching",
+   "paginas": "1–8",
+   "anio": 2020
+  },
+  {
+   "tipo": "articulo",
+   "autores": [
+    "Álvarez-Mellado, Elena",
+    "Lignos, Constantine"
+   ],
+   "titulo": "Detecting Unassimilated Borrowings in Spanish: An Annotated Corpus and Approaches to Modeling",
+   "revista": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+   "paginas": "3868–3888",
+   "anio": 2022,
+   "doi": "10.18653/v1/2022.acl-long.268"
+  },
+  {
+   "tipo": "articulo",
+   "autores": [
+    "Álvarez-Mellado, Elena",
+    "Espinosa-Anke, Luis",
+    "Gonzalo Arroyo, Julio",
+    "Lignos, Constantine",
+    "Porta Zamorano, Jordi"
+   ],
+   "titulo": "Overview of ADoBo 2021: Automatic Detection of Unassimilated Borrowings in the Spanish Press",
+   "revista": "Procesamiento del Lenguaje Natural",
+   "volumen": 67,
+   "paginas": "277–285",
+   "anio": 2021
+  },
+  {
+   "tipo": "web",
+   "autores": [
+    "Álvarez-Mellado, Elena"
+   ],
+   "titulo": "Lázaro: observatorio del uso de anglicismos en la prensa",
+   "sitio": "observatoriolazaro.es",
+   "url": "https://observatoriolazaro.es/",
+   "fecha_consulta": "18 de noviembre de 2026"
+  },
+  {
+   "tipo": "articulo",
+   "autores": [
+    "Haugen, Einar"
+   ],
+   "titulo": "The analysis of linguistic borrowing",
+   "revista": "Language",
+   "volumen": 26,
+   "numero": 2,
+   "paginas": "210–231",
+   "anio": 1950
+  },
+  {
+   "texto": "M. Haspelmath, “Lexical borrowing: Concepts and issues,” en *Loanwords in the World's Languages: A Comparative Handbook*, M. Haspelmath y U. Tadmor, Eds. Berlín: De Gruyter Mouton, 2009, pp. 35–54."
+  },
+  {
+   "tipo": "articulo",
+   "autores": [
+    "Poplack, Shana",
+    "Sankoff, David",
+    "Miller, Christopher"
+   ],
+   "titulo": "The social correlates and linguistic processes of lexical borrowing and assimilation",
+   "revista": "Linguistics",
+   "volumen": 26,
+   "numero": 1,
+   "paginas": "47–104",
+   "anio": 1988
+  },
+  {
+   "tipo": "libro",
+   "autores": [
+    "Gómez Capuz, Juan"
+   ],
+   "titulo": "Préstamos del español: lengua y sociedad",
+   "editorial": "Arco/Libros",
+   "lugar": "Madrid",
+   "anio": 2005
+  },
+  {
+   "tipo": "libro",
+   "autores": [],
+   "organizacion": "Real Academia Española y Asociación de Academias de la Lengua Española",
+   "titulo": "Ortografía de la lengua española",
+   "editorial": "Espasa",
+   "lugar": "Madrid",
+   "anio": 2010
+  },
+  {
+   "tipo": "articulo",
+   "autores": [
+    "Poplack, Shana",
+    "Dion, Nathalie"
+   ],
+   "titulo": "Myths and facts about loanword development",
+   "revista": "Language Variation and Change",
+   "volumen": 24,
+   "numero": 3,
+   "paginas": "279–315",
+   "anio": 2012
+  },
+  {
+   "tipo": "web",
+   "autores": [],
+   "organizacion": "Real Academia Española y Asociación de Academias de la Lengua Española",
+   "titulo": "Diccionario de la lengua española, 23.ª ed. [versión en línea]",
+   "sitio": "dle.rae.es",
+   "url": "https://dle.rae.es",
+   "fecha_consulta": "18 de noviembre de 2026"
+  },
+  {
+   "tipo": "web",
+   "autores": [
+    "Lara, Luis Fernando"
+   ],
+   "titulo": "Diccionario del español de México (DEM), 2.ª ed. en línea",
+   "sitio": "El Colegio de México",
+   "url": "https://dem.colmex.mx",
+   "anio": 2019,
+   "fecha_consulta": "18 de noviembre de 2026"
+  },
+  {
+   "tipo": "libro",
+   "autores": [
+    "Rodríguez González, Félix",
+    "Lillo Buades, Antonio"
+   ],
+   "titulo": "Nuevo diccionario de anglicismos",
+   "editorial": "Gredos",
+   "lugar": "Madrid",
+   "anio": 1997
+  },
+  {
+   "tipo": "software",
+   "organizacion": "Elena Álvarez-Mellado",
+   "titulo": "pylazaro: Python library for the detection of lexical borrowings",
+   "version": "1.2.0",
+   "url": "https://pypi.org/project/pylazaro/"
+  },
+  {
+   "tipo": "libro",
+   "autores": [
+    "Zipf, George Kingsley"
+   ],
+   "titulo": "Human Behavior and the Principle of Least Effort",
+   "editorial": "Addison-Wesley",
+   "lugar": "Cambridge, MA",
+   "anio": 1949
+  },
+  {
+   "tipo": "libro",
+   "autores": [
+    "Heaps, Harold Stanley"
+   ],
+   "titulo": "Information Retrieval: Computational and Theoretical Aspects",
+   "editorial": "Academic Press",
+   "lugar": "New York, NY",
+   "anio": 1978
+  },
+  {
+   "tipo": "libro",
+   "autores": [
+    "Baayen, R. Harald"
+   ],
+   "titulo": "Word Frequency Distributions",
+   "editorial": "Kluwer Academic Publishers",
+   "lugar": "Dordrecht",
+   "anio": 2001
+  },
+  {
+   "tipo": "libro",
+   "autores": [
+    "Herdan, Gustav"
+   ],
+   "titulo": "Type-Token Mathematics: A Textbook of Mathematical Linguistics",
+   "editorial": "Mouton",
+   "lugar": "La Haya",
+   "anio": 1960
+  },
+  {
+   "tipo": "articulo",
+   "autores": [
+    "Dunning, Ted"
+   ],
+   "titulo": "Accurate Methods for the Statistics of Surprise and Coincidence",
+   "revista": "Computational Linguistics",
+   "volumen": 19,
+   "numero": 1,
+   "paginas": "61–74",
+   "anio": 1993
+  },
+  {
+   "tipo": "articulo",
+   "autores": [
+    "Wilson, Edwin Bidwell"
+   ],
+   "titulo": "Probable inference, the law of succession, and statistical inference",
+   "revista": "Journal of the American Statistical Association",
+   "volumen": 22,
+   "numero": 158,
+   "paginas": "209–212",
+   "anio": 1927
+  },
+  {
+   "tipo": "libro",
+   "autores": [
+    "Efron, Bradley",
+    "Tibshirani, Robert J."
+   ],
+   "titulo": "An Introduction to the Bootstrap",
+   "editorial": "Chapman & Hall",
+   "lugar": "New York, NY",
+   "anio": 1993
+  },
+  {
+   "tipo": "articulo",
+   "autores": [
+    "Barbaresi, Adrien"
+   ],
+   "titulo": "Trafilatura: A Web Scraping Library and Command-Line Tool for Text Discovery and Extraction",
+   "revista": "Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing: System Demonstrations",
+   "paginas": "122–131",
+   "anio": 2021,
+   "doi": "10.18653/v1/2021.acl-demo.15"
+  },
+  {
+   "tipo": "libro",
+   "autores": [
+    "Bird, Steven",
+    "Klein, Ewan",
+    "Loper, Edward"
+   ],
+   "titulo": "Natural Language Processing with Python: Analyzing Text with the Natural Language Toolkit",
+   "editorial": "O'Reilly Media",
+   "lugar": "Sebastopol, CA",
+   "anio": 2009
+  },
+  {
+   "tipo": "documentacion",
+   "organizacion": "Explosion AI",
+   "titulo": "spaCy: Spanish trained pipelines",
+   "url": "https://spacy.io/models/es",
+   "fecha_consulta": "18 de noviembre de 2026"
+  },
+  {
+   "tipo": "documentacion",
+   "organizacion": "Radim Řehůřek",
+   "titulo": "gensim: models.word2vec",
+   "url": "https://radimrehurek.com/gensim/models/word2vec.html",
+   "fecha_consulta": "18 de noviembre de 2026"
+  },
+  {
+   "tipo": "articulo",
+   "autores": [
+    "Reimers, Nils",
+    "Gurevych, Iryna"
+   ],
+   "titulo": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+   "revista": "Proceedings of the 2019 Conference on Empirical Methods in Natural Language Processing and the 9th International Joint Conference on Natural Language Processing (EMNLP-IJCNLP)",
+   "paginas": "3982–3992",
+   "anio": 2019,
+   "doi": "10.18653/v1/D19-1410"
+  },
+  {
+   "tipo": "articulo",
+   "autores": [
+    "Cañete, José",
+    "Chaperon, Gabriel",
+    "Fuentes, Rodrigo",
+    "Ho, Jou-Hui",
+    "Kang, Hojin",
+    "Pérez, Jorge"
+   ],
+   "titulo": "Spanish Pre-Trained BERT Model and Evaluation Data",
+   "revista": "PML4DC Workshop at ICLR 2020",
+   "anio": 2020
+  },
+  {
+   "tipo": "articulo",
+   "autores": [
+    "Akbik, Alan",
+    "Blythe, Duncan",
+    "Vollgraf, Roland"
+   ],
+   "titulo": "Contextual String Embeddings for Sequence Labeling",
+   "revista": "Proceedings of the 27th International Conference on Computational Linguistics (COLING 2018)",
+   "paginas": "1638–1649",
+   "anio": 2018
+  },
+  {
+   "tipo": "documentacion",
+   "organizacion": "Universal Dependencies",
+   "titulo": "Universal Dependency Relations",
+   "url": "https://universaldependencies.org/u/dep/",
+   "fecha_consulta": "18 de noviembre de 2026"
+  }
+ ]
+}

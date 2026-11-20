@@ -1,0 +1,125 @@
+﻿id_oracion,grupo,seccion,medio,fuente,span,lengua,detector_lo_tiene
+R0074,alta,deportes,publimetro,solo_detector,show,,True
+R0085,alta,espectaculos,publimetro,pylazaro,shot,ENG,True
+R0100,alta,espectaculos,24horas,pylazaro,show,ENG,True
+R0111,alta,deportes,cronica,pylazaro,ring,ENG,True
+R0113,alta,deportes,tvazteca,solo_detector,following,,True
+R0113,alta,deportes,tvazteca,solo_detector,attacking,,True
+R0136,alta,tecnologia,cronica,pylazaro,hardware,ENG,True
+R0139,alta,negocios,sdpnoticias,pylazaro,startup,ENG,True
+R0162,alta,deportes,aristegui,solo_detector,interview,,True
+R0162,alta,deportes,aristegui,solo_detector,with,,True
+R0162,alta,deportes,aristegui,solo_detector,player,,True
+R0162,alta,deportes,aristegui,solo_detector,samueletoo,,True
+R0162,alta,deportes,aristegui,solo_detector,shares,,True
+R0166,alta,tecnologia,cronica,solo_detector,featuring,,True
+R0166,alta,tecnologia,cronica,solo_detector,tracks,,True
+R0166,alta,tecnologia,cronica,solo_detector,defying,,True
+R0173,alta,espectaculos,proceso,solo_detector,rock,,True
+R0210,alta,espectaculos,aristegui,pylazaro,soul,ENG,True
+R0224,alta,tecnologia,tvazteca,pylazaro,token,ENG,False
+R0224,alta,tecnologia,tvazteca,solo_detector,fans,,True
+R0253,alta,deportes,elfinanciero,pylazaro,hospitality,ENG,False
+R0254,alta,deportes,milenio,pylazaro,ring,ENG,True
+R0254,alta,deportes,milenio,pylazaro,ring,ENG,True
+R0258,alta,espectaculos,cronica,solo_detector,dembow,,True
+R0268,alta,deportes,aristegui,solo_detector,anything,,True
+R0276,alta,deportes,elfinanciero,pylazaro,bracket,ENG,True
+R0283,alta,espectaculos,aristegui,solo_detector,ahss,,True
+R0300,alta,deportes,aristegui,solo_detector,player,,True
+R0321,alta,espectaculos,larazon,pylazaro,influencer,ENG,True
+R0321,alta,espectaculos,larazon,pylazaro,reality show,ENG,True
+R0328,alta,espectaculos,proceso,solo_detector,joo,,True
+R0370,alta,deportes,publimetro,solo_detector,draft,,True
+R0396,alta,espectaculos,tvazteca,pylazaro,tickets,ENG,True
+R0403,alta,negocios,cronica,pylazaro,brandy,ENG,False
+R0407,alta,tecnologia,excelsior,solo_detector,shearman,,True
+R0423,alta,tecnologia,elfinanciero,pylazaro,kill switch,ENG,False
+R0423,alta,tecnologia,elfinanciero,pylazaro,kill switch,ENG,False
+R0444,alta,espectaculos,cronica,pylazaro,shows,ENG,True
+R0444,alta,espectaculos,cronica,solo_detector,rock,,True
+R0462,alta,espectaculos,heraldo,pylazaro,stories,ENG,False
+R0466,alta,espectaculos,elfinanciero,pylazaro,influencer,ENG,True
+R0472,alta,espectaculos,24horas,solo_detector,pop,,True
+R0473,alta,deportes,proceso,pylazaro,flag football,ENG,False
+R0474,alta,espectaculos,excelsior,pylazaro,overol,ENG,True
+R0505,alta,tecnologia,tvazteca,solo_detector,fans,,True
+R0523,alta,tecnologia,elfinanciero,pylazaro,tips,ENG,True
+R0523,alta,tecnologia,elfinanciero,pylazaro,prompts,ENG,True
+R0523,alta,tecnologia,elfinanciero,solo_detector,alpacka,,True
+R0558,alta,espectaculos,24horas,pylazaro,queer,ENG,False
+R0565,alta,deportes,publimetro,solo_detector,surf,,True
+R0570,alta,tecnologia,heraldo,pylazaro,hate,ENG,False
+R0576,alta,espectaculos,tvazteca,pylazaro,streaming,ENG,True
+R0583,alta,negocios,24horas,pylazaro,premium,ENG,False
+R0584,alta,deportes,tvazteca,solo_detector,baffles,,True
+R0584,alta,deportes,tvazteca,solo_detector,stakefootball,,True
+R0606,alta,espectaculos,publimetro,solo_detector,fans,,True
+R0608,alta,negocios,24horas,pylazaro,premium,ENG,False
+R0621,alta,espectaculos,milenio,pylazaro,reality,ENG,True
+R0630,alta,espectaculos,publimetro,pylazaro,reality,ENG,True
+R0631,alta,tecnologia,milenio,solo_detector,hilbertspaess,,True
+R0632,alta,negocios,cronica,solo_detector,gottfried,,True
+R0634,alta,negocios,larazon,solo_detector,trading,,True
+R0649,alta,espectaculos,publimetro,pylazaro,bestsellers,ENG,False
+R0651,alta,espectaculos,24horas,solo_detector,pop,,True
+R0651,alta,espectaculos,24horas,solo_detector,swing,,True
+R0651,alta,espectaculos,24horas,solo_detector,jazz,,True
+R0652,alta,negocios,excelsior,pylazaro,carry trade,ENG,False
+R0675,alta,deportes,milenio,pylazaro,passed ball,ENG,False
+R0682,alta,tecnologia,excelsior,pylazaro,power bank,ENG,False
+R0682,alta,tecnologia,excelsior,solo_detector,tips,,True
+R0692,alta,espectaculos,cronica,pylazaro,tour,OTHER,False
+R0709,alta,deportes,heraldo,solo_detector,podcast,,True
+R0737,alta,negocios,milenio,pylazaro,marketing,ENG,True
+R0746,alta,tecnologia,milenio,pylazaro,software,ENG,True
+R0770,alta,deportes,tvazteca,pylazaro,pic.twitter.com,ENG,False
+R0776,alta,deportes,publimetro,solo_detector,set,,True
+R0783,alta,espectaculos,tvazteca,solo_detector,talking,,True
+R0791,alta,espectaculos,milenio,solo_detector,country,,True
+R0794,alta,negocios,elfinanciero,solo_detector,work,,True
+R0806,alta,tecnologia,milenio,solo_detector,online,,True
+R0814,alta,negocios,elfinanciero,pylazaro,fracking,ENG,True
+R0848,alta,tecnologia,publimetro,pylazaro,discovery e-commerce,ENG,False
+R0852,alta,deportes,excelsior,pylazaro,streaming,ENG,True
+R0858,alta,espectaculos,sdpnoticias,pylazaro,influencer,ENG,True
+R0864,alta,tecnologia,heraldo,solo_detector,smash,,True
+R0874,alta,espectaculos,elfinanciero,pylazaro,reality show,ENG,True
+R0881,alta,espectaculos,excelsior,pylazaro,indie pop,ENG,True
+R0881,alta,espectaculos,excelsior,solo_detector,rock,,True
+R0901,alta,espectaculos,excelsior,solo_detector,rapero,,True
+R0907,alta,deportes,cronica,pylazaro,birdie,ENG,True
+R0926,alta,espectaculos,sdpnoticias,solo_detector,pop,,True
+R0926,alta,espectaculos,sdpnoticias,solo_detector,pop,,True
+R0935,alta,deportes,excelsior,solo_detector,umpire,,True
+R0939,alta,deportes,larazon,solo_detector,crack,,True
+R0939,alta,deportes,larazon,solo_detector,staff,,True
+R0944,alta,tecnologia,cronica,pylazaro,smartphone,ENG,True
+R0956,alta,espectaculos,larazon,pylazaro,reality show,ENG,True
+R0958,alta,deportes,proceso,pylazaro,staff,ENG,True
+R0970,alta,espectaculos,publimetro,pylazaro,influencer,ENG,True
+R0970,alta,espectaculos,publimetro,pylazaro,reality,ENG,True
+R0993,alta,espectaculos,elfinanciero,pylazaro,trend,ENG,True
+R1151,baja,internacional,heraldo,pylazaro,selfie,ENG,True
+R1178,baja,internacional,heraldo,solo_detector,sheriff,,True
+R1206,baja,nacional,heraldo,pylazaro,bullying,ENG,True
+R1253,baja,internacional,proceso,pylazaro,tweet,ENG,True
+R1253,baja,internacional,proceso,solo_detector,deshabilitado,,True
+R1256,baja,nacional,larazon,pylazaro,chance,ENG,False
+R1317,baja,nacional,24horas,solo_detector,dock,,True
+R1330,baja,nacional,tvazteca,solo_detector,partners,,True
+R1376,baja,nacional,publimetro,pylazaro,goggles,ENG,False
+R1437,baja,internacional,sdpnoticias,solo_detector,'wing',,True
+R1453,baja,estados,excelsior,solo_detector,jazz,,True
+R1504,baja,nacional,publimetro,solo_detector,app,,True
+R1544,baja,internacional,cronica,solo_detector,irishman',,True
+R1546,baja,sociedad,milenio,pylazaro,pinball,ENG,False
+R1551,baja,internacional,cronica,solo_detector,block,,True
+R1597,baja,nacional,aristegui,pylazaro,bitcoins,ENG,False
+R1647,baja,nacional,tvazteca,solo_detector,crash,,True
+R1647,baja,nacional,tvazteca,solo_detector,truck,,True
+R1747,baja,internacional,proceso,pylazaro,ranking,ENG,True
+R1790,baja,nacional,publimetro,pylazaro,carry trade,ENG,False
+R1850,baja,internacional,aristegui,solo_detector,free,,True
+R1877,baja,internacional,heraldo,pylazaro,shock,ENG,True
+R1994,baja,internacional,aristegui,solo_detector,mecklemburgo,,True

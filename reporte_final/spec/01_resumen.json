@@ -1,0 +1,25 @@
+{
+ "titulo": "Resumen / Abstract",
+ "bloques": [
+  {
+   "tipo": "parrafo",
+   "texto": "Este documento presenta un proyecto de detección de anglicismos no asimilados en la prensa digital mexicana. El punto de partida es que los recursos computacionales que existen para este fenómeno en español, el corpus COALAS y el Observatorio Lázaro, se construyen sobre prensa de España, y no hay un recurso equivalente para el español de México. Para atender ese vacío se construye un corpus propio de 12,000 notas de 12 periódicos nacionales, con 1,000 notas por periódico y la mitad de ellas en secciones donde se espera una alta frecuencia de préstamos. Sobre ese material se aplican un detector léxico por reglas de 1,052 formas y 11 patrones ortográficos y cinco análisis: limpieza del corpus, estadística del lenguaje, análisis morfosintáctico, análisis sintáctico y análisis semántico, este último con Word2Vec y con BETO."
+  },
+  {
+   "tipo": "parrafo",
+   "texto": "El detector encuentra 12,526 apariciones de 2,526 formas, una densidad de 2.16 por mil palabras. Para medir su precisión se anota a mano una muestra estratificada de 300 aciertos con el mismo diseño que usa Lázaro: la precisión ponderada por tokens es de 0.546, con intervalo de 0.479 a 0.611, por debajo del 0.87 de Lázaro. La lista de formas acierta entre 61% y 79% de las veces y los patrones ortográficos entre 12% y 33%. Corregida por esa precisión, la densidad baja a 1.18 por mil palabras. Las secciones de alta expectativa la multiplican por 4.6 en bruto y por 6.0 ya corregida, de modo que la hipótesis de la distribución desigual se sostiene con cualquier criterio. Además, el orden de las secciones es casi el mismo que en la prensa española, y 10 de los 20 lemas más frecuentes coinciden con los de Lázaro. Aplicado a una muestra de 60,000 oraciones, el modelo de Lázaro marca 1.18 préstamos por mil palabras, la misma densidad que da el detector corregido, y unos 1.00 por mil tokens, la mitad de lo que el mismo modelo marca en la prensa española."
+  },
+  {
+   "tipo": "subtitulo",
+   "texto": "Abstract"
+  },
+  {
+   "tipo": "parrafo",
+   "texto": "This document presents a project on the detection of unassimilated English borrowings in the Mexican digital press. The existing computational resources for this phenomenon in Spanish, the COALAS corpus and the Lázaro Observatory, are built on newspapers from Spain, and no equivalent resource exists for Mexican Spanish. To address that gap, a corpus of 12,000 articles from 12 national newspapers is built, with 1,000 articles per outlet, half of them from sections where borrowings are expected to be frequent. A rule-based lexical detector of 1,052 forms and 11 orthographic patterns is applied to that material, together with five analyses: corpus cleaning, language statistics, morphosyntactic analysis, syntactic analysis and semantic analysis, the latter with Word2Vec and BETO."
+  },
+  {
+   "tipo": "parrafo",
+   "texto": "The detector finds 12,526 occurrences of 2,526 forms, a density of 2.16 per thousand words. To measure its precision, a stratified sample of 300 hits is manually annotated following the same design used by Lázaro: token-weighted precision is 0.546, with a confidence interval from 0.479 to 0.611, below the 0.87 reported by Lázaro. The word list is right between 61% and 79% of the time and the orthographic patterns between 12% and 33%. Corrected for precision, density drops to 1.18 per thousand words. High-expectation sections multiply it by 4.6 in raw counts and by 6.0 after correction, so the uneven distribution hypothesis holds under every criterion. The ranking of newspaper sections is nearly the same as in the Spanish press, and 10 of the 20 most frequent lemmas are also in the Lázaro top 20. Applied to a sample of 60,000 sentences, the Lázaro model finds 1.18 borrowings per thousand words, the same density given by the corrected detector, and about 1.00 per thousand tokens, half of what the same model finds in the Spanish press."
+  }
+ ]
+}

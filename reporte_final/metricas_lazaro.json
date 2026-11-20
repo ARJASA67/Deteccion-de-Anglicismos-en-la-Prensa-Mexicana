@@ -1,0 +1,538 @@
+{
+ "precision_por_celda": {
+  "alto|lista": 0.786,
+  "bajo|lista": 0.612,
+  "bajo|patron": 0.204,
+  "medio|lista": 0.612,
+  "medio|patron": 0.333,
+  "unico|lista": 0.653,
+  "unico|patron": 0.122
+ },
+ "precision_por_celda_coalas": {
+  "alto|lista": 0.429,
+  "bajo|lista": 0.571,
+  "bajo|patron": 0.204,
+  "medio|lista": 0.469,
+  "medio|patron": 0.333,
+  "unico|lista": 0.592,
+  "unico|patron": 0.122
+ },
+ "etiquetas_de_arturo": 84,
+ "tokens": {
+  "palabras": 5801495,
+  "con_puntuacion": 6653739,
+  "spacy_p3": 6838620
+ },
+ "todos": {
+  "bruto": {
+   "N": 12526.0,
+   "V": 2374.0,
+   "V1": 1743.0,
+   "top10": 0.27215391984671883,
+   "top100": 0.6324445154079514,
+   "hapax_tipos": 0.7342038753159225,
+   "hapax_aporte_tokens": 0.1391505668210123,
+   "zipf": -0.9494556992256115,
+   "zipf_rangos": 2365,
+   "P": 0.1391505668210123,
+   "C": 0.8237274865368609,
+   "beta": 0.8384980823757864,
+   "heaps_k": 0.9966094551767839,
+   "heaps_r2": 0.9882912999825214,
+   "lemas_crudos": 2374,
+   "por_mil_palabras": 2.159098646124835,
+   "por_mil_tokens_punt": 1.8825505478949505,
+   "por_mil_tokens_spacy": 1.8316560943582183,
+   "nuevos_por_mil_tokens_spacy": 0.34714606163231765
+  },
+  "corregido": {
+   "N": 6842.608843537415,
+   "V": 517.7705362537102,
+   "V1": 270.73469387755097,
+   "top10": 0.38183610400417156,
+   "top100": 0.7864173419156774,
+   "hapax_tipos": 0.5228854771003995,
+   "hapax_aporte_tokens": 0.03956600473125826,
+   "zipf": -1.459386331316805,
+   "zipf_rangos": 2365,
+   "P": 0.03956600473125826,
+   "C": 0.707687204396235,
+   "beta": 0.7326315148019159,
+   "heaps_k": 1.0794506838510363,
+   "heaps_r2": 0.9716966638637793,
+   "lemas_crudos": 2374,
+   "por_mil_palabras": 1.179456130452136,
+   "por_mil_tokens_punt": 1.028385520312326,
+   "por_mil_tokens_spacy": 1.0005832819395455,
+   "nuevos_por_mil_tokens_spacy": 0.07571272219449396
+  },
+  "corregido_coalas": {
+   "N": 4892.068027210884,
+   "V": 484.3705186764394,
+   "V1": 264.1224489795918,
+   "top10": 0.3019131344088863,
+   "top100": 0.7248662975189603,
+   "hapax_tipos": 0.5452901008536116,
+   "hapax_aporte_tokens": 0.05398993789752675,
+   "zipf": -1.4063638609435156,
+   "zipf_rangos": 2365,
+   "P": 0.05398993789752675,
+   "C": 0.727790532413686,
+   "beta": 0.760974976858284,
+   "heaps_k": 0.9996857178876325,
+   "heaps_r2": 0.9786570253949218,
+   "lemas_crudos": 2374,
+   "por_mil_palabras": 0.8432426516287412,
+   "por_mil_tokens_punt": 0.7352359368485725,
+   "por_mil_tokens_spacy": 0.7153589506670767,
+   "nuevos_por_mil_tokens_spacy": 0.07082869331479734
+  }
+ },
+ "solo_lista": {
+  "bruto": {
+   "N": 9114.0,
+   "V": 386.0,
+   "V1": 108.0,
+   "top10": 0.3740399385560676,
+   "top100": 0.8489137590520079,
+   "hapax_tipos": 0.27979274611398963,
+   "hapax_aporte_tokens": 0.01184990125082291,
+   "zipf": -1.7369087412399247,
+   "zipf_rangos": 377,
+   "P": 0.01184990125082291,
+   "C": 0.6532266105497504,
+   "beta": 0.6468531661000803,
+   "heaps_k": 1.6932091321442024,
+   "heaps_r2": 0.9490027143556666,
+   "lemas_crudos": 386,
+   "por_mil_palabras": 1.5709743781559753,
+   "por_mil_tokens_punt": 1.3697561626628276,
+   "por_mil_tokens_spacy": 1.3327250234696473,
+   "nuevos_por_mil_tokens_spacy": 0.0564441363900904
+  },
+  "corregido": {
+   "N": 6201.5204081632655,
+   "V": 243.19068371144283,
+   "V1": 70.53061224489792,
+   "top10": 0.421308796888189,
+   "top100": 0.8631737773324184,
+   "hapax_tipos": 0.2900218510368013,
+   "hapax_aporte_tokens": 0.011373116204222461,
+   "zipf": -1.7271010596860874,
+   "zipf_rangos": 377,
+   "P": 0.011373116204222461,
+   "C": 0.6291227634709992,
+   "beta": 0.6380777583067784,
+   "heaps_k": 1.459402492248196,
+   "heaps_r2": 0.9454101900774207,
+   "lemas_crudos": 386,
+   "por_mil_palabras": 1.068952124954562,
+   "por_mil_tokens_punt": 0.932035417704732,
+   "por_mil_tokens_spacy": 0.9068379889748612,
+   "nuevos_por_mil_tokens_spacy": 0.0355613681870674
+  },
+  "corregido_coalas": {
+   "N": 4250.9795918367345,
+   "V": 209.7906661341719,
+   "V1": 63.918367346938794,
+   "top10": 0.34744452659171,
+   "top100": 0.8254760007297238,
+   "hapax_tipos": 0.30467688827519007,
+   "hapax_aporte_tokens": 0.015036150131062234,
+   "zipf": -1.6308379980998395,
+   "zipf_rangos": 377,
+   "P": 0.015036150131062234,
+   "C": 0.6398768603535434,
+   "beta": 0.6664631964728052,
+   "heaps_k": 1.2623927856012247,
+   "heaps_r2": 0.9557025006241398,
+   "lemas_crudos": 386,
+   "por_mil_palabras": 0.7327386461311669,
+   "por_mil_tokens_punt": 0.6388858342409786,
+   "por_mil_tokens_spacy": 0.6216136577023924,
+   "nuevos_por_mil_tokens_spacy": 0.030677339307370766
+  }
+ },
+ "densidad_por_seccion": [
+  {
+   "seccion": "tecnologia",
+   "aciertos": 2215,
+   "por_mil_palabras": 5.347,
+   "por_mil_tokens_punt": 4.7,
+   "corr_por_mil_tokens_punt": 2.6,
+   "coalas_por_mil_tokens_punt": 1.94,
+   "lazaro_seccion": "Technology",
+   "lazaro_por_mil": "5.04"
+  },
+  {
+   "seccion": "espectaculos",
+   "aciertos": 4945,
+   "por_mil_palabras": 4.667,
+   "por_mil_tokens_punt": 4.059,
+   "corr_por_mil_tokens_punt": 2.397,
+   "coalas_por_mil_tokens_punt": 1.597,
+   "lazaro_seccion": "Television / Cinema / Music / Celebrity",
+   "lazaro_por_mil": "2.48-4.31"
+  },
+  {
+   "seccion": "deportes",
+   "aciertos": 2185,
+   "por_mil_palabras": 2.702,
+   "por_mil_tokens_punt": 2.352,
+   "corr_por_mil_tokens_punt": 1.297,
+   "coalas_por_mil_tokens_punt": 0.952,
+   "lazaro_seccion": "Sport",
+   "lazaro_por_mil": "1.61"
+  },
+  {
+   "seccion": "negocios",
+   "aciertos": 986,
+   "por_mil_palabras": 1.534,
+   "por_mil_tokens_punt": 1.329,
+   "corr_por_mil_tokens_punt": 0.712,
+   "coalas_por_mil_tokens_punt": 0.536,
+   "lazaro_seccion": "Economy",
+   "lazaro_por_mil": "1.98"
+  },
+  {
+   "seccion": "internacional",
+   "aciertos": 921,
+   "por_mil_palabras": 1.385,
+   "por_mil_tokens_punt": 1.214,
+   "corr_por_mil_tokens_punt": 0.453,
+   "coalas_por_mil_tokens_punt": 0.36,
+   "lazaro_seccion": "International",
+   "lazaro_por_mil": "0.70"
+  },
+  {
+   "seccion": "sociedad",
+   "aciertos": 110,
+   "por_mil_palabras": 0.581,
+   "por_mil_tokens_punt": 0.514,
+   "corr_por_mil_tokens_punt": 0.232,
+   "coalas_por_mil_tokens_punt": 0.183,
+   "lazaro_seccion": "Health / Science",
+   "lazaro_por_mil": "0.88-1.30"
+  },
+  {
+   "seccion": "nacional",
+   "aciertos": 741,
+   "por_mil_palabras": 0.578,
+   "por_mil_tokens_punt": 0.503,
+   "corr_por_mil_tokens_punt": 0.237,
+   "coalas_por_mil_tokens_punt": 0.184,
+   "lazaro_seccion": "National / Politics",
+   "lazaro_por_mil": "0.59-0.66"
+  },
+  {
+   "seccion": "estados",
+   "aciertos": 423,
+   "por_mil_palabras": 0.572,
+   "por_mil_tokens_punt": 0.499,
+   "corr_por_mil_tokens_punt": 0.261,
+   "coalas_por_mil_tokens_punt": 0.196,
+   "lazaro_seccion": "-",
+   "lazaro_por_mil": ""
+  }
+ ],
+ "densidad_por_medio": [
+  {
+   "medio": "tvazteca",
+   "aciertos": 1357,
+   "por_mil_palabras": 3.517,
+   "por_mil_tokens_punt": 3.065,
+   "corr_por_mil_tokens_punt": 1.608,
+   "coalas_por_mil_tokens_punt": 1.134
+  },
+  {
+   "medio": "cronica",
+   "aciertos": 1453,
+   "por_mil_palabras": 2.811,
+   "por_mil_tokens_punt": 2.463,
+   "corr_por_mil_tokens_punt": 1.342,
+   "coalas_por_mil_tokens_punt": 0.975
+  },
+  {
+   "medio": "sdpnoticias",
+   "aciertos": 1006,
+   "por_mil_palabras": 2.694,
+   "por_mil_tokens_punt": 2.353,
+   "corr_por_mil_tokens_punt": 1.357,
+   "coalas_por_mil_tokens_punt": 0.941
+  },
+  {
+   "medio": "milenio",
+   "aciertos": 1206,
+   "por_mil_palabras": 2.388,
+   "por_mil_tokens_punt": 2.09,
+   "corr_por_mil_tokens_punt": 1.123,
+   "coalas_por_mil_tokens_punt": 0.808
+  },
+  {
+   "medio": "elfinanciero",
+   "aciertos": 1229,
+   "por_mil_palabras": 2.299,
+   "por_mil_tokens_punt": 1.99,
+   "corr_por_mil_tokens_punt": 1.105,
+   "coalas_por_mil_tokens_punt": 0.779
+  },
+  {
+   "medio": "heraldo",
+   "aciertos": 1014,
+   "por_mil_palabras": 2.281,
+   "por_mil_tokens_punt": 1.994,
+   "corr_por_mil_tokens_punt": 1.122,
+   "coalas_por_mil_tokens_punt": 0.79
+  },
+  {
+   "medio": "excelsior",
+   "aciertos": 1144,
+   "por_mil_palabras": 2.242,
+   "por_mil_tokens_punt": 1.975,
+   "corr_por_mil_tokens_punt": 1.111,
+   "coalas_por_mil_tokens_punt": 0.81
+  },
+  {
+   "medio": "publimetro",
+   "aciertos": 955,
+   "por_mil_palabras": 1.932,
+   "por_mil_tokens_punt": 1.7,
+   "corr_por_mil_tokens_punt": 1.03,
+   "coalas_por_mil_tokens_punt": 0.709
+  },
+  {
+   "medio": "larazon",
+   "aciertos": 839,
+   "por_mil_palabras": 1.803,
+   "por_mil_tokens_punt": 1.567,
+   "corr_por_mil_tokens_punt": 0.953,
+   "coalas_por_mil_tokens_punt": 0.645
+  },
+  {
+   "medio": "24horas",
+   "aciertos": 691,
+   "por_mil_palabras": 1.655,
+   "por_mil_tokens_punt": 1.434,
+   "corr_por_mil_tokens_punt": 0.815,
+   "coalas_por_mil_tokens_punt": 0.581
+  },
+  {
+   "medio": "proceso",
+   "aciertos": 824,
+   "por_mil_palabras": 1.422,
+   "por_mil_tokens_punt": 1.227,
+   "corr_por_mil_tokens_punt": 0.627,
+   "coalas_por_mil_tokens_punt": 0.466
+  },
+  {
+   "medio": "aristegui",
+   "aciertos": 808,
+   "por_mil_palabras": 1.407,
+   "por_mil_tokens_punt": 1.223,
+   "corr_por_mil_tokens_punt": 0.47,
+   "coalas_por_mil_tokens_punt": 0.39
+  }
+ ],
+ "densidad_por_grupo": [
+  {
+   "grupo": "alta",
+   "aciertos": 10331,
+   "por_mil_palabras": 3.531,
+   "por_mil_tokens_punt": 3.074,
+   "corr_por_mil_tokens_punt": 1.749,
+   "coalas_por_mil_tokens_punt": 1.233
+  },
+  {
+   "grupo": "baja",
+   "aciertos": 2195,
+   "por_mil_palabras": 0.763,
+   "por_mil_tokens_punt": 0.666,
+   "corr_por_mil_tokens_punt": 0.293,
+   "coalas_por_mil_tokens_punt": 0.228
+  }
+ ],
+ "top20": [
+  {
+   "lema": "fan",
+   "n": 613,
+   "corr": 465.9,
+   "origen": "lista",
+   "rango_lazaro": "",
+   "por_millon_spacy": 89.6
+  },
+  {
+   "lema": "influencer",
+   "n": 535,
+   "corr": 404.9,
+   "origen": "lista",
+   "rango_lazaro": 3,
+   "por_millon_spacy": 78.2
+  },
+  {
+   "lema": "show",
+   "n": 510,
+   "corr": 389.1,
+   "origen": "lista",
+   "rango_lazaro": 10,
+   "por_millon_spacy": 74.6
+  },
+  {
+   "lema": "reality",
+   "n": 368,
+   "corr": 288.6,
+   "origen": "lista",
+   "rango_lazaro": 5,
+   "por_millon_spacy": 53.8
+  },
+  {
+   "lema": "pop",
+   "n": 299,
+   "corr": 234.9,
+   "origen": "lista",
+   "rango_lazaro": "",
+   "por_millon_spacy": 43.7
+  },
+  {
+   "lema": "rock",
+   "n": 282,
+   "corr": 221.6,
+   "origen": "lista",
+   "rango_lazaro": "",
+   "por_millon_spacy": 41.2
+  },
+  {
+   "lema": "streaming",
+   "n": 214,
+   "corr": 168.1,
+   "origen": "lista",
+   "rango_lazaro": 6,
+   "por_millon_spacy": 31.3
+  },
+  {
+   "lema": "chip",
+   "n": 209,
+   "corr": 148.1,
+   "origen": "lista",
+   "rango_lazaro": "",
+   "por_millon_spacy": 30.6
+  },
+  {
+   "lema": "app",
+   "n": 190,
+   "corr": 143.4,
+   "origen": "lista",
+   "rango_lazaro": 4,
+   "por_millon_spacy": 27.8
+  },
+  {
+   "lema": "ring",
+   "n": 189,
+   "corr": 148.2,
+   "origen": "lista",
+   "rango_lazaro": "",
+   "por_millon_spacy": 27.6
+  },
+  {
+   "lema": "software",
+   "n": 149,
+   "corr": 116.4,
+   "origen": "lista",
+   "rango_lazaro": 11,
+   "por_millon_spacy": 21.8
+  },
+  {
+   "lema": "top",
+   "n": 145,
+   "corr": 113.9,
+   "origen": "lista",
+   "rango_lazaro": 8,
+   "por_millon_spacy": 21.2
+  },
+  {
+   "lema": "chat",
+   "n": 141,
+   "corr": 86.3,
+   "origen": "lista",
+   "rango_lazaro": "",
+   "por_millon_spacy": 20.6
+  },
+  {
+   "lema": "set",
+   "n": 134,
+   "corr": 100.9,
+   "origen": "lista",
+   "rango_lazaro": "",
+   "por_millon_spacy": 19.6
+  },
+  {
+   "lema": "post",
+   "n": 125,
+   "corr": 97.3,
+   "origen": "lista",
+   "rango_lazaro": 19,
+   "por_millon_spacy": 18.3
+  },
+  {
+   "lema": "meme",
+   "n": 102,
+   "corr": 62.4,
+   "origen": "lista",
+   "rango_lazaro": "",
+   "por_millon_spacy": 14.9
+  },
+  {
+   "lema": "podcast",
+   "n": 101,
+   "corr": 61.8,
+   "origen": "lista",
+   "rango_lazaro": 9,
+   "por_millon_spacy": 14.8
+  },
+  {
+   "lema": "ranking",
+   "n": 98,
+   "corr": 60.0,
+   "origen": "lista",
+   "rango_lazaro": 7,
+   "por_millon_spacy": 14.3
+  },
+  {
+   "lema": "country",
+   "n": 92,
+   "corr": 56.3,
+   "origen": "lista",
+   "rango_lazaro": "",
+   "por_millon_spacy": 13.5
+  },
+  {
+   "lema": "with",
+   "n": 92,
+   "corr": 30.7,
+   "origen": "patron",
+   "rango_lazaro": "",
+   "por_millon_spacy": 13.5
+  }
+ ],
+ "top20_lazaro_en_nuestro_rango": {
+  "look": 29,
+  "online": 21,
+  "influencer": 2,
+  "app": 9,
+  "reality": 4,
+  "streaming": 7,
+  "ranking": 18,
+  "top": 12,
+  "podcast": 17,
+  "show": 3,
+  "software": 11,
+  "marketing": 23,
+  "newsletter": null,
+  "thriller": 58,
+  "shock": 75,
+  "startup": 158,
+  "smartphone": 25,
+  "casting": 106,
+  "post": 15,
+  "prime time": null
+ }
+}

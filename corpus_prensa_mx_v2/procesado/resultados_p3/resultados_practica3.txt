@@ -1,0 +1,331 @@
+==========================================================================
+  REPORTE — ANÁLISIS MORFOSINTÁCTICO
+  Corpus de prensa mexicana / Proyecto de anglicismos
+  Generado: 2026-11-20 02:56
+==========================================================================
+
+==========================================================================
+  0. MODELO Y COBERTURA
+==========================================================================
+  Modelo              core_news_sm v3.8.0
+  Componentes         tok2vec, morphologizer, parser, attribute_ruler, lemmatizer
+  Documentos          12,000
+  Tokens etiquetados  6,838,620
+  Tiempo              317.2 s (21,559 tok/s)
+
+==========================================================================
+  1. DISTRIBUCIÓN DE CATEGORÍAS GRAMATICALES
+==========================================================================
+ UPOS               descripción  frecuencia  porcentaje
+ NOUN                      noun     1288060       18.84
+  ADP                adposition     1074999       15.72
+  DET                determiner      852380       12.46
+PUNCT               punctuation      732615       10.71
+PROPN               proper noun      649715        9.50
+ VERB                      verb      581123        8.50
+  ADJ                 adjective      431523        6.31
+ PRON                   pronoun      246621        3.61
+CCONJ  coordinating conjunction      185323        2.71
+SPACE                     space      182149        2.66
+  ADV                    adverb      181852        2.66
+  AUX                 auxiliary      140843        2.06
+  NUM                   numeral      139266        2.04
+SCONJ subordinating conjunction      134606        1.97
+  SYM                    symbol       13954        0.20
+ INTJ              interjection        1931        0.03
+ PART                  particle        1653        0.02
+    X                     other           7        0.00
+
+  Las seis categorías que pide la práctica:
+    categoría etiquetas UPOS  frecuencia  % del corpus
+  Sustantivos    NOUN, PROPN     1937775         28.34
+Preposiciones            ADP     1074999         15.72
+       Verbos      VERB, AUX      721966         10.56
+    Adjetivos            ADJ      431523          6.31
+   Pronombres           PRON      246621          3.61
+    Adverbios            ADV      181852          2.66
+
+==========================================================================
+  2. LEMATIZACIÓN
+==========================================================================
+  Vocabulario de formas     96,128
+  Vocabulario de lemas      76,032
+  Reducción                 20,096  (20.9%)
+
+  Reducción por categoría:
+ UPOS  formas  lemas  reducción_%
+ VERB   27859  10862         61.0
+  ADJ   20340  13025         36.0
+ PRON     283    194         31.4
+  AUX     357    255         28.6
+  DET     250    184         26.4
+ NOUN   26937  21064         21.8
+  NUM     165    160          3.0
+  ADV    1193   1191          0.2
+  ADP     119    119          0.0
+PROPN   44629  44629          0.0
+SCONJ      29     29          0.0
+CCONJ      40     40          0.0
+ INTJ     108    108          0.0
+
+  Cambios token -> lema más frecuentes:
+forma original      lema  frecuencia
+            la        el      244815
+           los        el       84472
+           las        el       69760
+           una       uno       57632
+            se        él       55489
+            un       uno       55056
+            es       ser       24339
+            lo        él       20671
+           sus        su       17315
+           fue       ser       11647
+            ha     haber       10795
+          años       año        9278
+          esta      este        8930
+      personas   persona        7352
+          está     estar        6370
+            le        él        6018
+      millones    millón        5846
+           han     haber        5465
+         puede     poder        5381
+           son       ser        5166
+         tiene     tener        4990
+   autoridades autoridad        4900
+        señaló   señalar        4165
+         horas      hora        3903
+         otros      otro        3824
+
+==========================================================================
+  3. PERFIL GRAMATICAL
+==========================================================================
+NOUN     0.1882
+ADP      0.1599
+DET      0.1249
+PROPN    0.0986
+VERB     0.0838
+ADJ      0.0625
+PRON     0.0354
+CCONJ    0.0264
+ADV      0.0255
+NUM      0.0210
+AUX      0.0199
+SCONJ    0.0192
+
+  Métricas derivadas (medias):
+    densidad_lexica        0.4586
+    ratio_sust_verbo       3.1498
+    subordinacion          0.0192
+
+==========================================================================
+  4. COMPARACIÓN ENTRE MEDIOS
+==========================================================================
+              documentos  tokens    NOUN    VERB     ADJ     ADV    PRON  densidad_lexica  ratio_sust_verbo  subordinacion
+medio                                                                                                                     
+24horas             1000  494253  0.1895  0.0801  0.0634  0.0236  0.0334           0.4582            3.4840         0.0174
+aristegui           1000  676266  0.1840  0.0792  0.0635  0.0232  0.0321           0.4570            3.2825         0.0190
+cronica             1000  604707  0.1957  0.0820  0.0662  0.0245  0.0342           0.4609            3.1823         0.0176
+elfinanciero        1000  636559  0.1821  0.0830  0.0568  0.0253  0.0356           0.4499            3.0860         0.0202
+excelsior           1000  594415  0.1993  0.0871  0.0677  0.0261  0.0332           0.4636            2.9691         0.0185
+heraldo             1000  522307  0.1983  0.0863  0.0704  0.0260  0.0371           0.4615            2.8964         0.0189
+larazon             1000  551198  0.1824  0.0828  0.0603  0.0245  0.0384           0.4534            3.0344         0.0192
+milenio             1000  594358  0.1874  0.0896  0.0598  0.0270  0.0390           0.4525            2.8019         0.0205
+proceso             1000  685178  0.1882  0.0798  0.0605  0.0247  0.0336           0.4549            3.6502         0.0193
+publimetro          1000  577738  0.1920  0.0927  0.0656  0.0320  0.0348           0.4669            2.7126         0.0213
+sdpnoticias         1000  444929  0.1743  0.0789  0.0559  0.0233  0.0327           0.4671            3.7148         0.0202
+tvazteca            1000  456712  0.1849  0.0842  0.0599  0.0262  0.0407           0.4571            2.9833         0.0190
+
+--------------------------------------------------------------------------
+  4.1 Comparación entre secciones
+--------------------------------------------------------------------------
+               documentos    NOUN    VERB     ADJ     ADV    PRON  densidad_lexica  ratio_sust_verbo  subordinacion
+seccion                                                                                                            
+tecnologia            776  0.1986  0.0904  0.0708  0.0297  0.0361           0.4705            2.7078         0.0195
+sociedad              309  0.2079  0.0882  0.0710  0.0266  0.0338           0.4607            2.7724         0.0190
+deportes             1869  0.1676  0.0850  0.0546  0.0287  0.0366           0.4598            3.3330         0.0170
+nacional             2667  0.1919  0.0823  0.0642  0.0227  0.0321           0.4597            3.2228         0.0202
+internacional        1360  0.1910  0.0834  0.0665  0.0245  0.0336           0.4588            2.8960         0.0193
+estados              1664  0.1944  0.0804  0.0614  0.0214  0.0326           0.4573            3.4286         0.0188
+negocios             1352  0.2031  0.0797  0.0694  0.0237  0.0301           0.4557            3.2415         0.0188
+espectaculos         2003  0.1781  0.0874  0.0568  0.0299  0.0457           0.4538            2.9900         0.0208
+
+--------------------------------------------------------------------------
+  4.2 Pruebas de significancia
+--------------------------------------------------------------------------
+  medios: chi2 = 26,707.6, gl = 121, p = 0, V de Cramér = 0.0203
+  secciones: chi2 = 41,821.5, gl = 77, p = 0, V de Cramér = 0.0318
+
+--------------------------------------------------------------------------
+  4.3 Cambios a lo largo del documento
+--------------------------------------------------------------------------
+          NOUN   PROPN    VERB     ADJ     ADV     NUM   SCONJ  densidad
+tercio                                                                  
+T1      0.1877  0.1115  0.0797  0.0623  0.0226  0.0220  0.0175    0.4637
+T2      0.1881  0.0916  0.0863  0.0617  0.0270  0.0207  0.0203    0.4547
+T3      0.1887  0.0926  0.0854  0.0635  0.0270  0.0204  0.0199    0.4573
+
+--------------------------------------------------------------------------
+  4.4 Tiempos verbales por sección
+--------------------------------------------------------------------------
+                Past   Pres    Fut    Imp
+espectaculos   0.414  0.454  0.048  0.084
+tecnologia     0.210  0.681  0.073  0.036
+deportes       0.467  0.396  0.072  0.066
+negocios       0.330  0.583  0.057  0.029
+nacional       0.418  0.473  0.053  0.056
+internacional  0.463  0.420  0.034  0.082
+estados        0.447  0.441  0.059  0.053
+sociedad       0.292  0.625  0.019  0.064
+
+==========================================================================
+  5. LEMAS CARACTERÍSTICOS POR SECCIÓN (G2 de Dunning)
+==========================================================================
+
+  Sección: deportes (1869 documentos)
+    Sustantivos: liga, club, gol, equipo, partido, selección, futbol, futbolista
+    Verbos: jugar, disputar, ganar, conseguir, vs, terminar, conquistar, llegar
+    Adjetivos: deportivo, primero, mexicano, mejor, ofensivo, gran, disputado, último
+
+  Sección: espectaculos (2003 documentos)
+    Sustantivos: película, cantante, artista, actriz, actor, canción, concierto, música
+    Verbos: interpretar, hablar, compartir, influencer, estrenar, escribir, cantar, ver
+    Adjetivos: musical, artístico, famoso, cultural, contemporáneo, cinematográfico, creativo, junto
+
+  Sección: estados (1664 documentos)
+    Sustantivos: municipio, colonia, gobierno, alcaldía, fiscalía, agua, brugada, seguridad
+    Verbos: atender, informar, realizar, exigir, fortalecer, reportar, detener, contemplar
+    Adjetivos: municipal, estatal, capitalino, federal, público, local, ciudadano, vial
+
+  Sección: internacional (1360 documentos)
+    Sustantivos: trump, sorteo, unidos, donald, presidente, irán, bolsonaro, lula
+    Verbos: acertar, declarar, afirmar, votar, reclamar, sortear, acusar, atacar
+    Adjetivos: estadounidense, militar, ruso, iraní, ganador, israelí, republicano, demócrata
+
+  Sección: nacional (2667 documentos)
+    Sustantivos: ine, morena, sheinbaum, presidenta, aerolínea, nacional, taddei, claudia
+    Verbos: min, sostener, informar, establecer, señalar, garantizar, revisar, aprobar
+    Adjetivos: electoral, demorado, federal, sísmico, llegado, cancelado, político, presunto
+
+  Sección: negocios (1352 documentos)
+    Sustantivos: empresa, crecimiento, mercado, inversión, producto, tasa, dólar, precio
+    Verbos: reducir, crecer, aumentar, fortalecer, cotizar, invertir, elevar, incrementar
+    Adjetivos: comercial, financiero, anual, económico, fiscal, monetario, mayor, productivo
+
+  Sección: sociedad (309 documentos)
+    Sustantivos: tratamiento, enfermedad, paciente, cáncer, síntoma, célula, mama, salud
+    Verbos: requerir, existir, identificar, recomendar, favorecer, significar, ayudar, consumir
+    Adjetivos: clínico, médico, corporal, genético, hormonal, óseo, ultrasonido, tejido
+
+  Sección: tecnologia (776 documentos)
+    Sustantivos: apple, dispositivo, pro, usuario, iphone, ia, pantalla, videojuego
+    Verbos: iphonir, utilizar, ofrecer, incorporar, permitir, funcionar, acceder, convenir
+    Adjetivos: artificial, disponible, digital, inteligente, pulgada, compatible, plegable, diseñado
+
+==========================================================================
+  6. QUE LE HACE EL ETIQUETADOR A LOS PRESTAMOS
+==========================================================================
+  Formas distintas del léxico halladas: 2,269
+  Apariciones totales:                  11,880
+
+  Hipotesis A - NOUN con lema identico al token:
+    en prestamos  76.4%   en espanol  69.6%   razon 1.10x
+    REFUTADA. En espanol el lema de un sustantivo singular es el
+    token mismo, asi que esa firma detecta singulares, no prestamos.
+
+  Hipotesis B - etiquetado como PROPN (nombre propio):
+    en prestamos  42.5%   en espanol  20.3%   razon 2.09x
+    G2 de Dunning: 2177.3
+    IC 95% Wilson: [41.6%, 43.4%]
+    SOSTENIDA. El etiquetador manda a nombre propio lo que no
+    reconoce. Es un error predecible, y por eso es una senal.
+
+  Etiquetas que reciben los préstamos:
+    NOUN      5601  ( 47.1%)
+    PROPN     5046  ( 42.5%)
+    VERB       736  (  6.2%)
+    ADJ        421  (  3.5%)
+    NUM         28  (  0.2%)
+    ADP         17  (  0.1%)
+    ADV         16  (  0.1%)
+    INTJ         4  (  0.0%)
+    PRON         4  (  0.0%)
+    AUX          3  (  0.0%)
+    CCONJ        2  (  0.0%)
+    DET          2  (  0.0%)
+
+--------------------------------------------------------------------------
+  6.1 Senal por grupo, sin usar el lexico
+--------------------------------------------------------------------------
+        tokens  senal  por_mil
+grupo                         
+alta   2080442  80224    38.56
+baja   2045578  94447    46.17
+
+--------------------------------------------------------------------------
+  6.2 Préstamos detectados y su comportamiento
+--------------------------------------------------------------------------
+      forma  frecuencia   pos  pct_propn origen                 detalle
+       fans         523  NOUN        3.8  lista                   lista
+ influencer         446  VERB        2.0  lista                   lista
+       show         443  NOUN       26.0  lista                   lista
+    reality         365  NOUN        1.6  lista                   lista
+       rock         280  NOUN       30.0  lista                   lista
+  streaming         217  NOUN        3.7  lista                   lista
+        pop         200  NOUN       23.0  lista                   lista
+       ring         181  NOUN       36.5  lista                   lista
+        app         155 PROPN       97.4  lista                   lista
+   software         149  NOUN        8.1  lista                   lista
+        top         148 PROPN       62.8  lista                   lista
+      chips         116  NOUN        6.9  lista                   lista
+       post         107 PROPN       73.8  lista                   lista
+        set         105  NOUN       10.5  lista                   lista
+       chip          93  NOUN       14.0  lista                   lista
+    podcast          93  NOUN       33.3  lista                   lista
+       with          92 PROPN       79.3 patrón        patron:w inicial
+    country          92 PROPN       51.1  lista                   lista
+        fan          92  NOUN       31.5  lista                   lista
+    ranking          89  NOUN       10.1  lista                   lista
+influencers          88  NOUN       21.6  lista                   lista
+     rapero          86  NOUN        7.0  lista                   lista
+     online          86 PROPN       40.7  lista                   lista
+       chat          83  NOUN       22.9  lista                   lista
+  marketing          77  NOUN       27.3  lista                   lista
+     gaming          76  NOUN       43.4  lista                   lista
+       home          72 PROPN       94.4  lista                   lista
+       data          70 PROPN       62.9  lista                   lista
+      memes          69  NOUN        5.8  lista                   lista
+      shows          66  NOUN        0.0  lista                   lista
+    trading          63  NOUN       14.3  lista                   lista
+   playoffs          60  NOUN       25.0  lista                   lista
+      chats          58  NOUN       27.6  lista                   lista
+       look          55  NOUN       43.6  lista                   lista
+       baby          55 PROPN       96.4  lista                   lista
+nearshoring          52  NOUN        9.6 patrón patron:terminacion -ing
+    setlist          51  NOUN        3.9  lista                   lista
+        box          51 PROPN       62.7  lista                   lista
+        out          51 PROPN       78.4  lista                   lista
+   streamer          50  NOUN        0.0  lista                   lista
+    fitness          49 PROPN       75.5  lista                   lista
+      coach          49  NOUN       44.9  lista                   lista
+       jazz          48  NOUN       27.1  lista                   lista
+       zoom          46  NOUN       43.5  lista                   lista
+    amateur          45  NOUN       17.8  lista                   lista
+ smartphone          44  NOUN        4.5  lista                   lista
+   hardware          44 PROPN       79.5  lista                   lista
+       punk          43  NOUN       46.5  lista                   lista
+    manager          43 PROPN       48.8  lista                   lista
+        hip          41 PROPN       58.5  lista                   lista
+        hop          41 PROPN       95.1  lista                   lista
+        rap          40  NOUN       15.0  lista                   lista
+  touchdown          39  NOUN        2.6  lista                   lista
+   thriller          39  NOUN       12.8  lista                   lista
+       film          37 PROPN       91.9  lista                   lista
+     tablet          37 PROPN       48.6  lista                   lista
+        jet          37 PROPN       64.9  lista                   lista
+       meme          35 PROPN       45.7  lista                   lista
+       apps          35 PROPN       88.6  lista                   lista
+     remake          34  NOUN       20.6  lista                   lista
+
+==========================================================================
+  FIN DEL REPORTE
+==========================================================================

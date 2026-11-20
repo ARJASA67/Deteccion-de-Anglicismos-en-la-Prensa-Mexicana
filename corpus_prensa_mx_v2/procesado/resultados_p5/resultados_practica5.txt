@@ -1,0 +1,243 @@
+REPORTE — PRÁCTICA 5: ANÁLISIS SEMÁNTICO
+Corpus de prensa mexicana · 2026-11-18 19:49
+
+  Documentos:            12,000
+  Tokens de entrenamiento: 5,431,977
+  Vocabulario (5+):      35,894
+  Con vector preentrenado: 31,593
+  Sentence Transformers: sí
+
+==========================================================================
+  1. MODELOS CONSTRUIDOS
+==========================================================================
+
+           modelo  dimensión  vocabulario              entrenado_en  segundos
+Word2Vec (propio)        100        35894          5,431,977 tokens     474.4
+FastText (propio)        100        35894          5,431,977 tokens    1356.3
+  es_core_news_md        300        20000 corpus general de español       0.0
+
+--------------------------------------------------------------------------
+  2. SIMILITUD SEMÁNTICA
+--------------------------------------------------------------------------
+
+Vecinos por modelo:
+   palabra  frecuencia          modelo                                                                          vecinos
+  gobierno        5575 Word2Vec propio          gabinete, administración, mandatario, congreso, ayuntamiento, gobiernos
+  gobierno        5575 FastText propio            gobierne, gobierna, gobiernos, gabinete, administración, ayuntamiento
+  gobierno        5575    preentrenado            gobiernos, parlamento, mandatario, mandamás, mandataria, exmandatario
+presidenta        2506 Word2Vec propio                         claudia, sheinbaum, pardo, mandataria, consejera, arlett
+presidenta        2506 FastText propio                 claudia, presidentas, sheinbaum, expresidenta, pardo, mandataria
+presidenta        2506    preentrenado               lideresa, elia, homóloga, vicepresidenta, copresidente, presidente
+ violencia        1530 Word2Vec propio    discriminación, inseguridad, homofobia, intrafamiliar, vicaria, sexualización
+ violencia        1530 FastText propio          violencias, discriminación, violento, violentos, inseguridad, homofobia
+ violencia        1530    preentrenado violence, indiscriminada, marginación, intimidación, denigración, discriminación
+    futbol        1148 Word2Vec propio                            fútbol, balompié, club, futbolista, clubes, delantero
+    futbol        1148 FastText propio                    fútbol, balompié, clubes, futbolista, béisbol, basquetbolista
+    futbol        1148    preentrenado                       soccer, fútbol, balompié, baloncesto, voleibol, basquetbol
+ streaming         217 Word2Vec propio                      videojuegos, prime, hulu, netflix, plataforma, suscriptores
+ streaming         217 FastText propio                             stream, roaming, crunchyroll, cinemex, prime, twitch
+ streaming         217    preentrenado                       deadline, streamers, streamer, stream, midstream, playlist
+influencer         446 Word2Vec propio                  streamer, komanche, comediante, creador, clavicular, conductora
+influencer         446 FastText propio                         creadora, komanche, streamer, influencers, vaal, creador
+influencer         446    preentrenado         influyente, influencers, influyentes, influenciado, influenciada, rewind
+
+Acuerdo entre modelo propio y preentrenado, por frecuencia:
+  tramo  palabras  jaccard
+    5–9      9450    0.010
+  10–24      8844    0.020
+  25–49      4628    0.038
+  50–99      3291    0.054
+100–499      4053    0.075
+   500+      1327    0.113
+
+Similitud léxica contra semántica:
+         a           b  lexica  semantica                                 nota
+  gobierno  gobernante   0.500      0.749      misma raíz, significado cercano
+presidenta  presidente   0.900      0.825                    flexión de género
+      casa        caza   0.750      0.153         casi homófonas, sin relación
+ violencia inseguridad   0.273      0.751    sin parecido gráfico, campo común
+    futbol     beisbol   0.429      0.631    sin parecido gráfico, campo común
+     banco       banca   0.800      0.695 misma raíz, significados divergentes
+     actor      actriz   0.500      0.645                    flexión de género
+   partido    elección   0.125      0.492    sin parecido gráfico, campo común
+
+--------------------------------------------------------------------------
+  3. ENTIDADES Y CONCEPTOS
+--------------------------------------------------------------------------
+
+Entidades distintas: 120,724
+Menciones totales:   389,108
+
+          entidad tipo  menciones
+           México  LOC       9124
+   Estados Unidos  LOC       3683
+ Ciudad de México  LOC       1867
+            Trump  PER       1404
+           Morena  PER       1236
+Claudia Sheinbaum  PER       1133
+              INE  ORG       1025
+     Donald Trump  PER       1018
+          Jalisco  LOC        859
+          América  LOC        834
+ Estado de México  LOC        827
+en Estados Unidos  LOC        810
+          Sinaloa  LOC        785
+           España  LOC        766
+           Canadá  LOC        742
+           Brasil  LOC        707
+            China  LOC        696
+           Puebla  LOC        663
+        Cruz Azul  ORG        633
+       Nuevo León  LOC        589
+        Michoacán  LOC        589
+         Congreso  ORG        581
+           Europa  LOC        579
+         Guerrero  LOC        569
+             Irán  LOC        559
+        Monterrey  LOC        546
+      Guadalajara  LOC        544
+        Argentina  LOC        534
+           Senado  ORG        529
+             FIFA  ORG        522
+
+Grupos semánticos:
+ grupo  n                                                                                                                                                                                                                     palabras
+     0 34                                                                      vida, historia, familia, persona, mundo, muerte, casa, música, edad, nombre, cantante, película, mujer, hombre, gente, hijo, cuerpo, veces, actor, lado
+     1 48                                           embargo, equipo, lugar, presidente, partido, frente, presidenta, encuentro, carrera, grupo, temporada, mensaje, comunicado, director, juego, evento, secretario, hora, paso, cargo
+     2 36 personas, autoridades, redes, condiciones, actividades, empresas, acciones, mujeres, familias, operaciones, investigaciones, medidas, elecciones, zonas, unidades, instituciones, decisiones, víctimas, herramientas, cifras
+     3 44                                               parte, millones, través, zona, empresa, ciudad, agua, cuenta, producción, centro, trayectoria, partir, etapa, serie, compañía, región, plataforma, edición, industria, capital
+     4 71                                                           acuerdo, país, momento, tiempo, caso, proceso, trabajo, estado, proyecto, nivel, sistema, tipo, riesgo, apoyo, programa, cambio, acceso, objetivo, número, mercado
+     5 49                                pesos, puntos, servicios, datos, dólares, resultados, recursos, elementos, hechos, países, casos, productos, medios, problemas, equipos, usuarios, proyectos, partidos, trabajadores, precios
+     6 29                                                         años, octubre, septiembre, horas, noviembre, días, agosto, meses, semana, martes, viernes, miércoles, fecha, domingo, lunes, minutos, sábado, noche, jueves, jornada
+     7 89   información, manera, seguridad, atención, investigación, gobierno, participación, situación, salud, forma, relación, decisión, experiencia, desarrollo, capacidad, presencia, respecto, actividad, inteligencia, violencia
+
+--------------------------------------------------------------------------
+  4. VARIACIÓN CONTEXTUAL
+--------------------------------------------------------------------------
+
+  palabra  apariciones  secciones  sim_minima  sim_maxima  sim_media           par_mas_distinto
+     años         9364          8       0.972       0.999      0.986        deportes / sociedad
+    parte         8522          8       0.973       0.998      0.986        deportes / sociedad
+ personas         7508          8       0.970       0.998      0.985 internacional / tecnologia
+  acuerdo         6457          8       0.979       0.998      0.989      deportes / tecnologia
+ millones         5840          8       0.986       0.998      0.992     espectaculos / estados
+seguridad         5433          8       0.976       0.999      0.989       estados / tecnologia
+
+Inicio vs medio: 0.9376
+Inicio vs final: 0.9313
+
+==========================================================================
+  5. SEPARABILIDAD SEMÁNTICA
+==========================================================================
+
+            variable  exactitud  azar  ganancia  clases
+grupo de expectativa      0.881 0.500     0.381       2
+           periódico      0.252 0.083     0.169      12
+             sección      0.719 0.222     0.497       8
+          grupo (ST)      0.884 0.500     0.384       2
+      periódico (ST)      0.286 0.083     0.203      12
+
+Esta es la tabla que hay que volver a correr cuando el corpus incorpore
+periódicos de registros distintos. La ganancia por «periódico» es la
+medida directa de cuánto se distinguen los medios entre sí.
+
+==========================================================================
+  6. PRÉSTAMO Y EQUIVALENTE ESPAÑOL
+==========================================================================
+
+  prestamo   equivalente  frecuencia  frec_equivalente  coseno  percentil  rango                           lectura  coseno_ft  percentil_ft  coseno_md  percentil_md                nota_md
+ streaming   transmisión         217               491   0.513       99.9     79         mismo campo, muy cercanos      0.490          99.1      0.278          81.5                       
+influencer        famoso         446               166   0.484       99.7    160         mismo campo, muy cercanos      0.574          99.8      0.329          87.2                       
+ marketing mercadotecnia          77                20   0.544      100.0      4         mismo campo, muy cercanos      0.536          99.6        NaN           NaN misma fila: no medible
+      show   espectáculo         443               438   0.682      100.0      3         mismo campo, muy cercanos      0.691         100.0      0.634          99.5                       
+       app    aplicación         155               839   0.720      100.0      1         mismo campo, muy cercanos      0.577          99.8      0.354          89.5                       
+  software      programa         149              1846   0.181       56.1   <NA> relacionados sin ser equivalentes      0.159          32.7      0.514          97.7                       
+    hacker        pirata           4                46     NaN        NaN   <NA>                 sin vector propio        NaN           NaN        NaN           NaN                       
+   podcast      programa          93              1846   0.483       99.7     28         mismo campo, muy cercanos      0.472          98.8      0.431          94.7                       
+       fan    aficionado          92                65   0.504       99.8     18         mismo campo, muy cercanos      0.501          99.2      0.279          81.7                       
+      fans   aficionados         523               552   0.698      100.0      4         mismo campo, muy cercanos      0.592          99.9      0.451          95.5                       
+      tour          gira         360               507   0.608      100.0      6         mismo campo, muy cercanos      0.639         100.0      0.552          98.7                       
+   ranking clasificación          89               486   0.602      100.0      2         mismo campo, muy cercanos      0.519          99.4      0.378          91.4                       
+smartphone       celular          44               485   0.565      100.0     66         mismo campo, muy cercanos      0.571          99.8      0.540          98.4                       
+      look        imagen          55               659   0.271       85.0   <NA> relacionados sin ser equivalentes      0.315          84.6      0.255          78.6                       
+     líder     dirigente         829               451   0.480       99.7     24         mismo campo, muy cercanos      0.515          99.3      0.657          99.7                       
+
+Referencia, similitud entre palabras al azar:
+  media 0.171 · p50 0.167 · p90 0.299 · p99 0.424
+
+Lectura principal: Word2Vec entrenado sobre este corpus. «rango» es el
+lugar del equivalente entre los vecinos del préstamo (vacío: más allá
+del 300). Las columnas _ft y _md repiten la medida con FastText
+y con es_core_news_md, cada una contra su propia referencia al azar.
+No medibles con es_core_news_md (las dos palabras comparten fila): marketing/mercadotecnia
+
+==========================================================================
+  7. EMBEDDINGS CONTEXTUALES (BETO)
+==========================================================================
+
+Modelo: dccuchile/bert-base-spanish-wwm-cased, promedio de las últimas 4 capas
+Referencia, centroides de 60 sustantivos al azar:
+  media 0.753 · p50 0.759 · p90 0.809 · p99 0.851
+
+Préstamo vs equivalente en contexto:
+  prestamo   equivalente  n_prestamo  coseno_bert  percentil_bert                      lectura_bert  percentil_w2v
+ streaming   transmisión         210        0.770            58.2 relacionados sin ser equivalentes           99.9
+influencer        famoso         435        0.849            98.8        estrechamente relacionados           99.7
+ marketing mercadotecnia          57        0.809            90.2        estrechamente relacionados          100.0
+      show   espectáculo         330        0.864            99.5         mismo campo, muy cercanos          100.0
+       app    aplicación         113        0.846            98.4        estrechamente relacionados          100.0
+  software      programa         138        0.828            95.8        estrechamente relacionados           56.1
+    hacker        pirata           4          NaN             NaN           menos de 10 apariciones            NaN
+   podcast      programa          88        0.803            87.1 relacionados sin ser equivalentes           99.7
+       fan    aficionado          64        0.891            99.8         mismo campo, muy cercanos           99.8
+      fans   aficionados         503        0.905            99.9         mismo campo, muy cercanos          100.0
+      tour          gira          41        0.942            99.9         mismo campo, muy cercanos          100.0
+   ranking clasificación          80        0.822            94.4        estrechamente relacionados          100.0
+smartphone       celular          42        0.805            88.0 relacionados sin ser equivalentes          100.0
+      look        imagen          32        0.849            98.7        estrechamente relacionados           85.0
+     líder     dirigente         821        0.924            99.9         mismo campo, muy cercanos           99.7
+
+Prueba de sustitución ([MASK], top 10):
+  prestamo   equivalente  contextos  equivalente_top10_%  equivalente_top1_%                                                                     sustitutos_mas_comunes
+ streaming   transmisión         40                  5.0                 0.0                 internet, televisión, comunicación, pago, youtube, música, noticias, video
+influencer        famoso         40                  0.0                 0.0                                 cantante, joven, actriz, mujer, pareja, niña, actor, banda
+ marketing mercadotecnia         40                  NaN                 NaN tecnología, comunicación, desarrollo, publicidad, negocios, ventas, operaciones, servicios
+      show   espectáculo         40                 30.0                 0.0                 programa, juvenil, concierto, espectáculo, evento, real, concurso, partido
+       app    aplicación         40                 60.0                15.0                  aplicación, página, cuenta, red, plataforma, versión, tienda, herramienta
+  software      programa         40                 20.0                 2.5            sistema, producto, equipo, tecnología, seguridad, programa, sistemas, servicios
+   podcast      programa         40                 77.5                45.0                        programa, diario, blog, canal, documental, periódico, libro, evento
+       fan    aficionado         40                 10.0                 2.5                                     fan, parte, amigo, hombre, miembro, joven, fans, dueño
+      fans   aficionados         40                 35.0                 0.0        fans, fanáticos, seguidores, espectadores, usuarios, aficionados, amigos, jugadores
+      tour          gira         40                 22.5                10.0                           tour, concierto, evento, álbum, programa, disco, proyecto, grupo
+   ranking clasificación         40                  5.0                 0.0                    campeonato, calendario, circuito, torneo, listado, cuadro, mundo, grupo
+smartphone       celular         40                 15.0                 2.5                   modelo, dispositivo, producto, teléfono, sistema, vehículo, coche, juego
+      look        imagen         32                 21.9                 6.2                            traje, vestido, estilo, nombre, vida, equipo, vestuario, imagen
+     líder     dirigente         40                 45.0                 7.5              líder, presidente, jefe, dirigente, miembro, fundador, representante, campeón
+
+Variación por sección (brecha = similitud intra − inter sección):
+   palabra            tipo  apariciones  secciones  intra  inter  brecha          par_mas_distinto  sim_centroides_min
+       set        préstamo           91          3  0.814  0.712   0.102     deportes / tecnologia               0.813
+   partido control español         2744          6  0.783  0.706   0.077        deportes / estados               0.788
+     líder        préstamo          821          8  0.791  0.756   0.035  deportes / internacional               0.914
+    equipo control español         3304          8  0.776  0.746   0.031       deportes / sociedad               0.850
+   campaña control español          854          8  0.801  0.781   0.020        deportes / estados               0.917
+  estrella control español          164          2  0.784  0.764   0.020   deportes / espectaculos               0.965
+       top        préstamo           58          2  0.718  0.698   0.020   deportes / espectaculos               0.937
+  programa control español         1635          8  0.808  0.791   0.018   espectaculos / nacional               0.937
+    figura control español          565          7  0.742  0.725   0.017  deportes / internacional               0.937
+       red control español          987          8  0.761  0.744   0.016     nacional / tecnologia               0.937
+      fans        préstamo          503          3  0.837  0.824   0.013     deportes / tecnologia               0.969
+ streaming        préstamo          210          4  0.880  0.867   0.013   espectaculos / negocios               0.971
+ marketing        préstamo           57          2  0.892  0.880   0.012 espectaculos / tecnologia               0.981
+plataforma control español         1232          7  0.792  0.783   0.009    espectaculos / estados               0.962
+   podcast        préstamo           88          2  0.882  0.876   0.006   deportes / espectaculos               0.989
+    online        préstamo           55          2  0.842  0.836   0.005     negocios / tecnologia               0.987
+influencer        préstamo          435          4  0.853  0.849   0.004   espectaculos / nacional               0.979
+       app        préstamo          113          3  0.866  0.862   0.004     nacional / tecnologia               0.985
+      show        préstamo          330          2  0.870  0.866   0.004   deportes / espectaculos               0.990
+  software        préstamo          138          2  0.923  0.920   0.003     negocios / tecnologia               0.994
+
+==========================================================================
+  FIN DEL REPORTE
+==========================================================================
+

@@ -1,0 +1,559 @@
+,token,dep,contexto,razon,seccion
+0,data,acl,"lo anterior , una edificación que data de 1953 saldó la deuda de",lista,espectaculos
+1,chip,obj,"La nueva iPad Mini usará el chip A20 Pro y , por primera",lista,tecnologia
+2,chip,nmod,"exteriores . 
+ - Potencia con chip A20 Pro : Fabricado con arquitectura",lista,tecnologia
+3,chips,nsubj,"
+ - Conectividad : Estrena los chips N1 y C2 , habilitando redes",lista,tecnologia
+4,chip,flat,": 
+ - 128 GB ( Chip A20 Pro - CPU 5 núcleos",lista,tecnologia
+5,chip,flat,". 
+ - 256 GB ( Chip A20 Pro - CPU 5 núcleos",lista,tecnologia
+6,chip,flat,". 
+ - 512 GB ( Chip A20 Pro - CPU 6 núcleos",lista,tecnologia
+7,fans,nsubj,"En las últimas horas , los fans de los videojuegos han sufrido un",lista,tecnologia
+8,fans,nmod,"definiendo al personaje para generaciones de fans "" , publicaron desde sus cuentas",lista,espectaculos
+9,making,appos,publicó sus memorias en el libro Making It So ; además de haber,lista,espectaculos
+10,tights,flat,"estuvieron Robin Hood : Men in Tights ( 1993 ) , Yo ,",patron:grupo ght,espectaculos
+11,premiere,obl,"al recibir la estatuilla durante la Premiere del Latin Grammy , ceremonia en",lista,espectaculos
+12,links,nsubj,"de ella se comparten documentos , links relevantes de otras redes sociales y",lista,tecnologia
+13,slasher,flat,en una figura clave del género slasher . Nació el 14 de mayo,patron:digrafo sh,espectaculos
+14,influencer,nmod,"acuerdo con las declaraciones de la influencer , ella acompaño a un amigo",lista,espectaculos
+15,influencer,conj,"años de edad , y el influencer hondureno por un motivo : él",lista,espectaculos
+16,chat,conj,"través de asistentes de voz y chat para cobranza , atención al cliente",lista,negocios
+17,prompt,conj,la suplantación de identidad y el prompt injection obligan a establecer controles para,lista,negocios
+18,gamers,nmod,fecha que tiene a miles de gamers emocionados ante esta nueva versión que,lista,tecnologia
+19,gaming,obl,"Vandal , medio español especializado en gaming , "" Los jugadores necesitarán una",lista,tecnologia
+20,streaming,nmod,pre-save en los principales servicios de streaming para que los fans sean de,lista,tecnologia
+21,fans,nsubj,servicios de streaming para que los fans sean de los primeros en adquirir,lista,tecnologia
+22,whisky,nmod,"como papas fritas y botellas de whisky . 
+ Los artículos incautados van",lista,deportes
+23,riffs,obj,. Las hermanas Villarreal inyectaron pesados riffs de guitarra y veloces ritmos de,patron:consonante doble ff,espectaculos
+24,rock,nmod,"ranchero en una auténtica pieza de rock contemporáneo . 
+ Camila Fernández conquistó",lista,espectaculos
+25,pop,nmod,compartió los reflectores con la agrupación pop Reik para entregar una sentida interpretación,lista,espectaculos
+26,rock,flat,"su gramófono a Mejor Canción de Rock gracias a su tema original """,lista,espectaculos
+27,influencer,conj,"El deceso del empresario e influencer británico-nigeriano Igho "" Tiny "" Ubiribo",lista,espectaculos
+28,influencer,acl,"identificación . 
+ El fallecimiento del influencer se dio a conocer recientemente ,",lista,espectaculos
+29,jeans,conj,"como una playera de algodón y jeans , que se fabrica en su",lista,negocios
+30,thriller,obj,", por eso decidí aproximarme al thriller para contar una historia apoyada en",lista,espectaculos
+31,thriller,nmod,¿ Qué relación encuentras entre el thriller y el presente del país ?,lista,espectaculos
+32,thriller,nsubj,"presente del país ? 
+ El thriller es un género que ofrece muchas",lista,espectaculos
+33,thriller,nsubj,todo esto . Creo que el thriller apenas está despuntando en nuestro país,lista,espectaculos
+34,playoffs,obj,"ha faltado una vez a los playoffs . 
+ Novena final en su",lista,deportes
+35,coach,nsubj,"el estratega argentino . 
+ El coach español , Iván Deniz , del",lista,deportes
+36,look,flat,", cuando Rockstar ofrecerá una Extended Look de Grand Theft Auto VI a",lista,tecnologia
+37,fans,obj,"tratarse de una recreación hecha por fans o de una versión antigua ,",lista,tecnologia
+38,fans,nsubj,Marvel en una historia que muchos fans esperaron durante años . La película,lista,espectaculos
+39,fans,nsubj,"de ambos éxitos 
+ Aunque los fans de Marvel y de Avatar sigan",lista,espectaculos
+40,fans,nsubj,"21 películas anteriores . 
+ Los fans habían visto cómo se conocieron los",lista,espectaculos
+41,chadwick,conj,"estuvieron Tom Holland como Spider-Man , Chadwick Boseman como Pantera Negra y Anthony",patron:digrafo ck,espectaculos
+42,fans,obj,"regreso al cine prepara a los fans para Avengers : Doomsday 
+ Mientras",lista,espectaculos
+43,hardware,nmod,"medios especializados , el filtrador de hardware conocido como KeplerL2 aseguró que los",lista,tecnologia
+44,fans,conj,rumor en redes sociales y entre fans de que Stan podría interpretar a,lista,espectaculos
+45,plays,ROOT,"
+ Sebastian Stan says that he plays Harvey Dent in ' THE BATMAN",lista,espectaculos
+46,fans,nmod,", y mala suerte para los fans , el actor logró detenerse antes",lista,espectaculos
+47,podcast,obl,"banda PXNDX , admitió en un podcast que plagiaron canciones de Green Day",lista,espectaculos
+48,podcast,obl,"más . 
+ A través del podcast de Melo Montoya , Ricky Treviño",lista,espectaculos
+49,youtuber,nsubj,"Madero , luego de que el youtuber le preguntó respecto el tema ,",lista,espectaculos
+50,influencer,appos,"con Gustavo Adolfo Infante , la influencer y madre de familia indicó que",lista,espectaculos
+51,influencer,csubj,". En ese sentido , la influencer se negó a dar las razones",lista,espectaculos
+52,ksh,ROOT,"por el fenómeno meteorológico . 
+ ksh",patron:digrafo sh,negocios
+53,hit,aux,"
+ 🇹 🇼 🇨 🇳 Taiwan hit back at Xi Jinping after he",lista,internacional
+54,back,ROOT,🇹 🇼 🇨 🇳 Taiwan hit back at Xi Jinping after he urged,lista,internacional
+55,after,flat,Taiwan hit back at Xi Jinping after he urged Trump to oppose Taiwan,lista,internacional
+56,saying,conj,"Trump to oppose Taiwan independence , saying Beijing's push for "" reunification """,patron:terminacion -ing,internacional
+57,push,flat,"oppose Taiwan independence , saying Beijing's push for "" reunification "" distorts the",patron:digrafo sh,internacional
+58,hackers,nmod,"no cumple las demandas de los hackers ? 
+ El grupo denominado Cyberleaks",lista,tecnologia
+59,offline,amod,"Garantizar la preservación de los modos offline . 
+ En su mayoría ,",lista,tecnologia
+60,hackers,nmod,"mayoría , las exigencias de los hackers se relacionan de manera directa con",lista,tecnologia
+61,hackers,obl,¿ Qué se sabe sobre los hackers detrás de los ataques a Rockstar,lista,tecnologia
+62,gamer,amod,ayuda y protección a la comunidad gamer tienen como fin la venta de,lista,tecnologia
+63,app,nsubj,". 
+
+ Finalmente , la ' app ' propiedad de Meta también pretende",lista,tecnologia
+64,chat,nsubj,"país o si está incluido algún chat grupal en común . 
+ Como",lista,tecnologia
+65,sugarbush,nmod,"esto dentro de las proximidades de Sugarbush Mountain . 
+ Lo detuvo la",patron:digrafo sh,internacional
+66,show,obj,"La mandataria interina calificó de "" show "" el multitudinario recorrido . 
+",lista,internacional
+67,show,nmod,"hacen malabarismos , todo tipo de show por el poder "" , agregó",lista,internacional
+68,data,ccomp,que el conflicto sobre las tierras data de hace 22 años y actualmente,lista,estados
+69,influencers,obj,"común que el PT tenga a influencers en sus cuadros "" . 
+",lista,internacional
+70,comics,flat,"frase asociada al superhéroe de DC Comics : "" En el día más",lista,internacional
+71,manufacturing,flat,"acompañados por el letrero "" American Manufacturing "" ( "" Manufactura estadunidense """,patron:terminacion -ing,internacional
+72,diritto,obl,"en X. 
+ Manifestare è un diritto , devastare le nostre città no",patron:consonante doble tt,internacional
+73,città,obj,"un diritto , devastare le nostre città no . Ecco le misure che",patron:consonante doble tt,internacional
+74,cittadini,amod,"violenza e tutelare la sicurezza dei cittadini . https://t.co/kqk51X8YZa 
+ - Giorgia Meloni",patron:consonante doble tt,internacional
+75,mattarella,flat,"a la oposición del presidente Sergio Mattarella . 
+ Meloni enfrenta elecciones el",patron:consonante doble tt,internacional
+76,with,flat,"CHC will enter the 120th Congress with more than 50 members , strengthening",patron:w inicial,internacional
+77,strengthening,flat,"with more than 50 members , strengthening our collective voice and commitment to",patron:terminacion -ing,internacional
+78,ensuring,flat,our collective voice and commitment to ensuring Latino communities are represented at the,patron:terminacion -ing,internacional
+79,dtto,flat,"Anay Beltrán Reyes , Diputada Federal Dtto . 8 Tultitlán , quien fuera",patron:consonante doble tt,nacional
+80,shimon,conj,los dirigentes israelíes Yitzhak Rabin y Shimon Peres por sus esfuerzos para alcanzar,patron:digrafo sh,internacional
+81,hibakusha,obl,"Hiroshima y Nagasaki , conocidos como hibakusha . 
+ Nihon Hidankyo nació en",patron:digrafo sh,internacional
+82,hibakusha,nsubj,"también adquiere otra dimensión . Los hibakusha son cada vez menos y ,",patron:digrafo sh,internacional
+83,selfies,obj,"Rodríguez , que aprovechó para tomarse selfies con actores políticos locales de Morena",lista,nacional
+84,slosh,appos,"
+ Herramientas computacionales como el modelo SLOSH ( Sea , Lake , and",patron:digrafo sh,nacional
+85,rap,nmod,"de Pat Boy , pionero del rap maya que en 2022 con ADN",lista,estados
+86,soundtrack,obj,", el músico participó en el soundtrack de la película Black Panther :",lista,estados
+87,wirikuta,flat,", el repertorio lo completan Viento Wirikuta , Las Bravas , Los Ocelotes",patron:w inicial,estados
+88,jazz,conj,"Ocelotes , Sonido en Movimiento , Jazz Caribbean Proyect , Catik Dj ,",lista,estados
+89,phishing,nsubj,"prácticas más frecuentes se encuentra el phishing , una modalidad de fraude en",lista,tecnologia
+90,smishing,nsubj,"seguridad . 
+ También existe el smishing , que utiliza mensajes SMS para",patron:terminacion -ing,tecnologia
+91,vishing,conj,"a enlaces fraudulentos , y el vishing , mediante llamadas telefónicas en las",patron:terminacion -ing,tecnologia
+92,ransomware,flat,". Según el informe State of Ransomware 2025 , elaborado por Sophos ,",lista,tecnologia
+93,ransomware,nmod,de recuperación de un ataque de ransomware en México llegó a 1.35 millones,lista,tecnologia
+94,hacktivistas,nmod,"atribuye estos hechos a grupos de hacktivistas , entre ellos Chronus , y",patron:digrafo ck,tecnologia
+95,data,nmod,"Fidel Delgado , gerente coordinador de Data Analytics & Cyber Security en Salles",lista,tecnologia
+96,shows,obj,"carrera también fue contratada para dar shows privados y , en algunas ocasiones",lista,espectaculos
+97,show,appos,"programa Guerra de Chistes , un show conducido por Juan Carlos ' El",lista,espectaculos
+98,shows,nsubj,". 
+ ¿ Cómo eran los shows de narcos en los que se",lista,espectaculos
+99,show,obj,"narcotraficantes no solían poner atención al show ; sin embargo , ella debía",lista,espectaculos
+100,show,obj,¿ Y ahora cómo hago el show ? ' . Nada más nos,lista,espectaculos
+101,shows,obj,"Cómo fue para Mariana Echeverría dar shows a narcos ? 
+ En una",lista,espectaculos
+102,fans,nmod,"a encender la pasión entre los fans del país . 
+ Checo agradece",lista,deportes
+103,fans,nmod,"
+ Checo agradece apoyo de los fans en el GP de México 
+",lista,deportes
+104,aquaplaning,obj,"zonas mojadas y los pilotos reportaban aquaplaning , los tiempos comenzaron a mejorar",patron:terminacion -ing,deportes
+105,boxes,obl,"Los pilotos tuvieron que volver a boxes y , ante el empeoramiento de",lista,deportes
+106,boxes,obl,"pilotos hacen una breve parada en boxes . 
+ George Russell vuelve a",lista,deportes
+107,aquaplaning,obj,"los pilotos informan que aún hay aquaplaning , Valtteri Bottas es el primero",patron:terminacion -ing,deportes
+108,spray,obj,"mojada y los autos levantan bastante spray . 
+ ¡ Se reanuda la",lista,deportes
+109,valtter,conj,"
+ ' Checo ' Pérez y Valtter Bottas son los primeros en salir",patron:consonante doble tt,deportes
+110,full,obj,"encuentran cambiando neumáticos y utilizarán los full wet . 
+ ¡ Hay penalizaciones",lista,deportes
+111,amateur,amod,"consiguió títulos importantes dentro del boxeo amateur británico . 
+ En 2019 perdió",lista,deportes
+112,ring,obl,"en 2024 , Joshua regresó al ring en diciembre de 2025 para vencer",lista,deportes
+113,round,obl,"Prenga por nocaut en el segundo round , después de levantarse de dos",lista,deportes
+114,amateur,amod,"como albañil . 
+ - Boxeador amateur : Comenzó a practicar boxeo alrededor",lista,deportes
+115,nocauts,obl,"récord en 30-4 , con 27 nocauts . 
+ - Próximo combate :",lista,deportes
+116,podcast,nmod,"adelanto del tercer episodio de su podcast Puliendo Talentos , cuyo estreno está",lista,deportes
+117,deshacer,xcomp,"una vez que llega me quiero deshacer de ese dinero que llegó """,patron:digrafo sh,negocios
+118,scooters,nmod,"establecer cuotas de control vehicular para scooters , bicicletas y motos eléctricas ,",lista,tecnologia
+119,aliexpress,conj,"operan firmas internacionales como Temu y AliExpress . 
+ La empresa inició operaciones",patron:doble s final,tecnologia
+120,marketing,nmod,sólo con escala o inversión en marketing . Antes de visitar el sitio,lista,tecnologia
+121,smartphone,obj,funciona como soporte para colocar el smartphone y consultar contenido mientras se carga,lista,negocios
+122,influencer,advcl,"tiene y de dónde es esta influencer ? 
+ La Gabito se hizo",lista,espectaculos
+123,walking,flat,"Louise "" y "" Dead Man Walking "" participa desde hace años en",patron:terminacion -ing,espectaculos
+124,trend,nsubj,redes sociales y ya viste el trend de las fotos de los 80s,lista,espectaculos
+125,memes,obl,y te reíste con los mejores memes del trend de las fotos de,lista,espectaculos
+126,trend,nmod,reíste con los mejores memes del trend de las fotos de los años,lista,espectaculos
+127,cassettes,obl,los éxitos musicales se echaban en cassettes y las películas se veían en,patron:consonante doble tt,espectaculos
+128,sheinbaim,flat,ellas fue de la presidenta Claudia Sheinbaim quien se burló de la reunión,patron:digrafo sh,espectaculos
+129,streaming,nmod,K es el nuevo dispositivo de streaming 4 K de Amazon que ofrece,lista,tecnologia
+130,streaming,nmod,"simplifica su línea de dispositivos de streaming en tres opciones claras : 
+",lista,tecnologia
+131,streaming,obl,TV Stick HD : para el streaming del día a día . Es,lista,tecnologia
+132,streaming,nmod,día . Es el dispositivo de streaming más accesible y de entrada de,lista,tecnologia
+133,gamers,nmod,Stick 4 K Max : para gamers y aficionados del cine en casa,lista,tecnologia
+134,streaming,nmod,clientes que buscan el producto de streaming de mayor gama de Fire TV,lista,tecnologia
+135,film,obj,El actor señala que menospreciar un film como este lleva a Hollywood a,lista,espectaculos
+136,marketing,nmod,dólares ( más 100 millones de marketing ) la cinta ha recaudado tan,lista,espectaculos
+137,marketing,nsubj,"audiencias , se ha señalado el marketing como el principal error . 
+",lista,espectaculos
+138,film,nmod,y Perdida- expresó su apoyo al film y calificó de bullying la manera,lista,espectaculos
+139,bullying,obj,apoyo al film y calificó de bullying la manera en que algunas personas,lista,espectaculos
+140,podcast,nmod,". En una entrevista para el podcast "" Happy Sad Confused with Josh",lista,espectaculos
+141,with,flat,"el podcast "" Happy Sad Confused with Josh Horowitz "" para promocionar su",patron:w inicial,espectaculos
+142,film,nsubj,"plataformas como Letterboxd indican que el film podría ganarse un estatus de """,lista,espectaculos
+143,startups,nsubj,"
+ - EL DATO : LAS STARTUPS registraron una tasa de adopción de",lista,tecnologia
+144,chips,nmod,"por ciento en la demanda de chips automotrices "" , señaló . 
+",lista,negocios
+145,chips,obj,"empresarial . 
+ México necesita producir chips de última generación 
+ México debe",lista,negocios
+146,chips,nmod,"para atender la creciente demanda de chips avanzados en la industria automotriz ,",lista,negocios
+147,chips,nmod,"no radica en la fabricación de chips de nodos avanzados , sino en",lista,negocios
+148,smartwatch,obj,"cargar simultáneamente un teléfono , un smartwatch y unos audífonos compatibles . 
+",lista,tecnologia
+149,streaming,nmod,"que tendrá este nuevo servicio de streaming , aunque es posible que deseche",lista,negocios
+150,sheshan,nmod,del Buick LPGA Shanghai en el Sheshan Golf Club que albergará por primera,patron:digrafo sh,deportes
+151,ranking,nmod,años y número 14 en el Ranking Mundial Rolex se presenta en Shanghai,lista,deportes
+152,top,obj,"de los cuales ha obtenido tres Top Five , siendo su mejor resultado",lista,deportes
+153,country,flat,que se jugó en el Hoakalei Country Club en Eba Beach Hawaii el,lista,deportes
+154,amateurs,appos,"invitadas por los patrocinadores : las amateurs Ziyan Meng y Ningyao Xu ,",lista,deportes
+155,preshow,nmod,ese territorio . Las conductoras del preshow de los Latin Grammy han aprendido,patron:digrafo sh,espectaculos
+156,crash,obj,"estruendo . 
+ "" Solamente escuchamos crash y yo : no puede ser",lista,espectaculos
+157,pop,obj,"en la música anglosajona predominaba el pop , mientras que en el ámbito",lista,espectaculos
+158,rock,nmod,"etiqueta muy concreta , como el rock en español . 
+ Ahora ,",lista,espectaculos
+159,preshow,nmod,"México , para acompañarlas en el preshow y conocer de cerca a los",patron:digrafo sh,espectaculos
+160,chat,obj,"Inteligencia Artificial , y encargada de Chat GPT , informó recientemente de un",lista,tecnologia
+161,blog,nmod,al autor de una entrada de blog a partir de pistas biográficas .,lista,tecnologia
+162,streaming,nmod,"
+ Así como los servicios de streaming , HBO Max y Paramount+ ;",lista,negocios
+163,top,flat,"Misión : Imposible "" , "" Top Gun "" y en lo infantil",lista,negocios
+164,pick,nsubj,"total nacional . 
+ "" Las Pick Ups , que concentran el 31.9",patron:digrafo ck,negocios
+165,pick,nsubj,""" , detalló . 
+ Las Pick Ups representaron 32.7 por ciento de",patron:digrafo ck,negocios
+166,irishman,flat,"' Silence ' y ' The Irishman ' , ambas dirigidas por Martin",patron:digrafo sh,internacional
+167,rock,conj,"Uh , autos , moda y rock and roll ! El cabello alocado",lista,espectaculos
+168,trend,obl,los pantalones ajustados regresaron gracias al trend de fotos de los años 80,lista,espectaculos
+169,emmett,appos,"
+ Tal como si el doctor Emmett Brown -personaje de la saga Volver",patron:consonante doble tt,espectaculos
+170,memes,nmod,La respuesta llegó en forma de memes : algunos se burlaron de la,lista,espectaculos
+171,memes,nsubj,"aquella década . 
+ Los mejores memes del trend de fotos de los",lista,espectaculos
+172,trend,nmod,". 
+ Los mejores memes del trend de fotos de los 80 con",lista,espectaculos
+173,feed,obj,"Un día , todos abrimos nuestro feed de Instagram y , como por",lista,espectaculos
+174,rockera,amod,"para quienes tienen una vibra más rockera , chamarras de cuero y jeans",patron:digrafo ck,espectaculos
+175,jeans,conj,"rockera , chamarras de cuero y jeans de mezclilla . 
+ Es así",lista,espectaculos
+176,meme,advcl,"
+ Es así como el clásico meme de Homero , de Los Simpson",lista,espectaculos
+177,trend,nsubj,"fue divertido , poco después el trend se volvió repetitivo , por lo",lista,espectaculos
+178,memes,obl,", por lo que , con memes , pidieron subir las fotos reales",lista,espectaculos
+179,trend,obj,¿ Qué famosos se unieron al trend de las fotos de los 80,lista,espectaculos
+180,memes,conj,"pesar de las críticas y los memes , diferentes celebridades y figuras de",lista,espectaculos
+181,trend,obj,de la política se unieron al trend . Ya sea que hayan vivido,lista,espectaculos
+182,influencers,nsubj,ya que en ella se encuentran influencers como Lupita TikTok ; actrices de,lista,espectaculos
+183,trend,obj,"Adrián Uribe también se sumó al trend . Sin embargo , además de",lista,espectaculos
+184,trend,obj,"Paso a paso para unirte al trend 
+ Si quieres crear tu fotografía",lista,espectaculos
+185,trend,obj,resultado que buscas y sumarte al trend de las fotos de los 80,lista,espectaculos
+186,post,amod,"se necesitan antes de una cirugía post bariátrica ? 
+ El cirujano señaló",lista,sociedad
+187,ruffles,conj,"Cheetos , Doritos , Sabritas y Ruffles , según datos del estudio Brand",patron:consonante doble ff,nacional
+188,tours,conj,"pagado con vuelos , transporte y tours 
+ - Mexicana Charters y Grupos",lista,nacional
+189,app,conj,"- oficina de ventas 
+ - app 
+ Glosa del Segundo Informe :",lista,nacional
+190,set,nmod,"Ante la evidente tensión en el set , la periodista pidió comprensión a",lista,internacional
+191,clips,nsubj,"de San Miguelito . 
+ Varios clips documentaron afectaciones dentro de establecimientos y",lista,internacional
+192,ranking,nmod,". En los primeros lugares del ranking se ubicó Querétaro , que alcanzó",lista,estados
+193,rights,flat,"amparo de la Global Magnitsky Human Rights Accountability Act , legislación estadounidense que",patron:grupo ght,nacional
+194,apps,nsubj,"de ser necesario , se usen apps de finanzas o las herramientas de",lista,espectaculos
+195,marketing,nmod,"de sus equipos , particularmente en marketing y ventas , al tiempo que",lista,tecnologia
+196,lobby,appos,"una enciclopedia de personajes , un lobby dormitorio y otras novedades . Con",lista,tecnologia
+197,core,conj,"las siguientes : SO Hemlock - Core of Thunder , Static-HV - Core",lista,tecnologia
+198,core,conj,"Core of Thunder , Static-HV - Core of Fire o BAL-27 - Core",lista,tecnologia
+199,core,conj,Core of Fire o BAL-27 - Core of Reason . Recuerda que podrás,lista,tecnologia
+200,rosette,flat,"Aphrodite Scythe , el Camuflaje - Rosette Runners , un Reskin de racha",patron:consonante doble tt,tecnologia
+201,runners,flat,"Scythe , el Camuflaje - Rosette Runners , un Reskin de racha de",lista,tecnologia
+202,gamer,advmod,"Otros Eventos para sacar tu lado gamer 
+ A lo largo de la",lista,tecnologia
+203,bracken,flat,"que incluyen al Operador Chuy - Bracken , y cuatro proyectos de armas",patron:digrafo ck,tecnologia
+204,framewright,flat,"
+ - Manta Ray - Mech Framewright , Cipher - Mech Pilot y",patron:grupo ght,tecnologia
+205,software,obj,"una base de datos , utilizar software , comprobar resultados y decidir cuál",lista,tecnologia
+206,software,conj,"utilizados para trabajar con documentos , software y bases de datos ; apoyar",lista,tecnologia
+207,software,conj,una base de datos o el software que una empresa utiliza todos los,lista,tecnologia
+208,remake,nmod,", es común encontrar palabras como remake , remasterización y retrocompatibilidad . Aunque",lista,tecnologia
+209,remake,nsubj,"edición . 
+ ¿ Qué significan remake , remasterización y retrocompatibilidad en los",lista,tecnologia
+210,remake,nsubj,"juego que ya existe , un remake reconstruye el título con cambios más",lista,tecnologia
+211,wake,flat,"
+ - Un ejemplo es Alan Wake Remastered , que actualiza la presentación",patron:w inicial,tecnologia
+212,remake,flat,"conocieron anteriormente . Videojuego Alan 
+ Remake : una nueva versión del juego",lista,tecnologia
+213,remake,nsubj,"versión del juego original 
+ Un remake va más allá de mejorar los",lista,tecnologia
+214,remake,nsubj,en la jugabilidad . Aunque un remake suele conservar la idea central de,lista,tecnologia
+215,remake,ROOT,"la experiencia original . 
+ - Remake : reconstruye el videojuego y puede",lista,tecnologia
+216,rapero,obl,sencillos que reúne nombres desde el rapero Travis Scott hasta los argentinos Catriel,lista,espectaculos
+217,rock,obj,"entrega : el jugador podía escuchar rock , hip hop , música electrónica",lista,espectaculos
+218,hip,case,"el jugador podía escuchar rock , hip hop , música electrónica , funk",lista,espectaculos
+219,hop,obl,"jugador podía escuchar rock , hip hop , música electrónica , funk o",lista,espectaculos
+220,funk,conj,"hip hop , música electrónica , funk o pop mientras recorría una ciudad",lista,espectaculos
+221,pop,conj,", música electrónica , funk o pop mientras recorría una ciudad inspirada en",lista,espectaculos
+222,hip,obl,"amplió esa fórmula enfocándola hacia el hip hop , el funk , el",lista,espectaculos
+223,hop,obj,"esa fórmula enfocándola hacia el hip hop , el funk , el soul",lista,espectaculos
+224,funk,obj,"hacia el hip hop , el funk , el soul y el rock",lista,espectaculos
+225,soul,appos,"hop , el funk , el soul y el rock californiano y aún",lista,espectaculos
+226,rock,conj,"funk , el soul y el rock californiano y aún más importante la",lista,espectaculos
+227,hip,advmod,"productor estadunidense que mezcla electrónica , hip hop y jazz . El propio",lista,espectaculos
+228,hop,flat,"estadunidense que mezcla electrónica , hip hop y jazz . El propio músico",lista,espectaculos
+229,jazz,conj,"mezcla electrónica , hip hop y jazz . El propio músico habló del",lista,espectaculos
+230,hip,case,"estación de GTA V que mezclaba hip hop , rock , cumbia ,",lista,espectaculos
+231,hop,obl,"de GTA V que mezclaba hip hop , rock , cumbia , música",lista,espectaculos
+232,rock,conj,"V que mezclaba hip hop , rock , cumbia , música regional y",lista,espectaculos
+233,playlist,obj,"lo que quisiera . Hice un playlist más ' malandrín ' , de",lista,espectaculos
+234,wave,nmod,"de aquella edición del videojuego como Wave 103 y Flash FM , con",patron:w inicial,espectaculos
+235,flash,conj,"del videojuego como Wave 103 y Flash FM , con canciones de A",lista,espectaculos
+236,funk,obl,", con géneros que iban del funk y el rock al hip hop",lista,espectaculos
+237,rock,conj,que iban del funk y el rock al hip hop y la electrónica,lista,espectaculos
+238,hip,nmod,del funk y el rock al hip hop y la electrónica . Además,lista,espectaculos
+239,hop,appos,"funk y el rock al hip hop y la electrónica . Además ,",lista,espectaculos
+240,rap,nmod,"originales y coloca a artistas de rap , electrónica , pop , música",lista,espectaculos
+241,pop,conj,"artistas de rap , electrónica , pop , música latina , country y",lista,espectaculos
+242,country,conj,", pop , música latina , country y rock dentro de un mismo",lista,espectaculos
+243,rock,conj,", música latina , country y rock dentro de un mismo proyecto musical",lista,espectaculos
+244,rap,nmod,"uno de los principales nombres del rap estadunidense contemporáneo . 
+ Future es",lista,espectaculos
+245,pop,nmod,".. representan una generación vinculada al pop y la electrónica británica . 
+",lista,espectaculos
+246,pop,conj,"mueve entre el reguetón y el pop latino . 
+ Morgan Wallen es",lista,espectaculos
+247,country,nmod,"de los cantantes más populares del country estadunidense . 
+ Keith Richards ,",lista,espectaculos
+248,gaming,flat,"en la nube , Xbox Cloud Gaming , con una modalidad gratuita que",lista,tecnologia
+249,gaming,flat,"qué necesitas ? 
+ Xbox Cloud Gaming permite ejecutar videojuegos mediante servidores remotos",lista,tecnologia
+250,gaming,flat,"y cuánto cuesta utilizar Xbox Cloud Gaming ? 
+ Quienes prefieren sesiones más",lista,tecnologia
+251,gaming,flat,otras alternativas para utilizar Xbox Cloud Gaming sin contratar necesariamente una suscripción mensual,lista,tecnologia
+252,streamers,nmod,El Komanche era uno de los streamers e influencers más destacados en las,lista,espectaculos
+253,influencers,conj,era uno de los streamers e influencers más destacados en las redes sociales,lista,espectaculos
+254,streaming,nmod,"de juegos en las plataformas de streaming . 
+ Nombre real de El",lista,espectaculos
+255,streamer,nsubj,"tenía El Komanche ? 
+ El streamer nació el 27 de septiembre de",lista,espectaculos
+256,influencer,csubj,"es El Komanche ? 
+ El influencer era originario de El Salvador y",lista,espectaculos
+257,streaming,nmod,"su carrera en la comunidad de streaming de habla hispana . 
+ Se",lista,espectaculos
+258,streaming,nmod,"figuras de gran renombre en el streaming . 
+ Esta competencia ambientada en",lista,espectaculos
+259,streaming,nmod,las series comunitarias más influyentes del streaming hispanohablante . Además de este proyecto,lista,espectaculos
+260,influencers,nmod,como organizador en las peleas de influencers como la Velada del Año pero,lista,espectaculos
+261,influencer,ROOT,"San Lucas 
+ - Muere la influencer coreana Yoo Ji-won tras colapsar en",lista,espectaculos
+262,streamer,amod,"La muerte de Komanche , streamer salvadoreño conocido por su participación en",lista,espectaculos
+263,influencer,acl,"decidió pronunciarse sobre el fallecimiento del influencer . 
+ A través de su",lista,espectaculos
+264,streamer,nmod,"el dolor de la familia del streamer y de sus seguidores , pero",lista,espectaculos
+265,influencer,nsubj,"desacreditar su testimonio . 
+ La influencer señaló que su manera de vestir",lista,espectaculos
+266,streamer,nmod,"su postura sobre las controversias del streamer después de su muerte . 
+",lista,espectaculos
+267,influencer,csubj,"lamentan su pérdida . 
+ La influencer también rechazó que su apariencia física",lista,espectaculos
+268,streamer,nmod,"las circunstancias de la muerte del streamer . 
+ Hasta ahora , no",lista,espectaculos
+269,streamer,nmod,"atraviesan los familiares y seguidores del streamer : "" Su dolor merece respeto",lista,espectaculos
+270,influencer,csubj,"cuestionan su testimonio . 
+ La influencer sostuvo que es posible respetar el",lista,espectaculos
+271,bullying,obj,"
+ Fernanda Vaal pide frenar el bullying y los ataques en redes sociales",lista,espectaculos
+272,influencer,advcl,", expresó . 
+ Para la influencer , el respeto no debería depender",lista,espectaculos
+273,streamer,nmod,"y acoso sexual por parte del streamer . 
+ De acuerdo con la",lista,espectaculos
+274,streaming,nmod,"oportunidades profesionales dentro del mundo del streaming . 
+ Las acusaciones provocaron una",lista,espectaculos
+275,streamer,nmod,"Reyes , confirmó la muerte del streamer tras comunicarse con su familia .",lista,espectaculos
+276,reality,obj,"las paces tras participar en un reality . 
+ Todo comenzó cuando Laura",lista,espectaculos
+277,bullying,obj,de Laura Bozzo para hablar del bullying cibernético y la conductora le cuestionó,lista,espectaculos
+278,wooden,flat,"en Broadway con la obra The Wooden Dish , punto de partida de",patron:w inicial,espectaculos
+279,taming,flat,"A Midsummer Night's Dream y The Taming of the Shrew , en las",patron:terminacion -ing,espectaculos
+280,shrew,flat,"Dream y The Taming of the Shrew , en las que participó entre",patron:digrafo sh,espectaculos
+281,suite,flat,"
+ También formó parte de California Suite , en 1976 , y del",lista,espectaculos
+282,rock,conj,"James Dean , Elizabeth Taylor y Rock Hudson . 
+ En 1964 protagonizó",lista,espectaculos
+283,know,flat,"más recientes figuran Somewhere Only We Know ( 2018 ) , The Magnificent",lista,espectaculos
+284,rennick,flat,", con el personaje de Aiemee Rennick . 
+ ¿ En qué otras",patron:digrafo ck,espectaculos
+285,pushing,flat,"Again , Dead Like Me , Pushing Daisies , Army Wives , Nurse",patron:terminacion -ing,espectaculos
+286,wives,flat,"Me , Pushing Daisies , Army Wives , Nurse Jackie y Enlightened .",patron:w inicial,espectaculos
+287,enlightened,conj,"Army Wives , Nurse Jackie y Enlightened . 
+ La actriz estuvo casada",patron:grupo ght,espectaculos
+288,reality,obl,"en riesgo su permanencia dentro del reality . 
+ Conforme avanza la competencia",lista,espectaculos
+289,reality,obl,"movió nuevamente las piezas dentro del reality . 
+ Ahora , el resto",lista,espectaculos
+290,country,amod,"las figuras destacadas de la música country , quien partió de este mundo",lista,espectaculos
+291,country,flat,de la Fama de la Música Country en 2024 y su carrera dentro,lista,espectaculos
+292,country,nmod,"de John Anderson , leyenda del country ? 
+ John Anderson es considerado",lista,espectaculos
+293,country,amod,"como una leyenda de la música country , quien ingresó al Salón de",lista,espectaculos
+294,western,nmod,"grandes bandas sonoras como la del western Maverick ( 1994 ) , protagonizada",lista,espectaculos
+295,beginning,flat,The Dukes of Hazzard : The Beginning .,patron:terminacion -ing,espectaculos
+296,rock,flat,se desarrolla en el desierto Black Rock del estado de Nevada en Estados,lista,espectaculos
+297,show,nmod,basura y pertenencias al término del show para dejar el desierto en las,lista,espectaculos
+298,influencers,obl,décadas el evento ha atraído a influencers y millonarios de Silicon Valley .,lista,espectaculos
+299,sheriff,appos,""" , comentó Jerry Allen , sheriff del condado de Pershing . 
+",patron:digrafo sh,espectaculos
+300,coach,nsubj,", pero todo cambió cuando el coach de Denver decidió sacar a sus",lista,deportes
+301,boxing,flat,Y lo que está haciendo World Boxing es algo increíble para nosotros como,patron:terminacion -ing,deportes
+302,ranking,nmod,"ocupa actualmente el segundo lugar del ranking , mientras Grasso aparece en el",lista,deportes
+303,clip,obj,"la F1 . "" Tenemos un clip al final de la recta en",lista,deportes
+304,crack,acl,"la que Gilberto Mora es un crack mundial a los 18 años 
+",lista,deportes
+305,streaming,nmod,"empresas . 
+ A nivel de streaming , Paramount se ve obligado a",lista,negocios
+306,awardsha,flat,revelado la fecha límite queThe Game Awardsha fijado para considerar a sus nominados,patron:digrafo sh,tecnologia
+307,well,conj,"Hollower , Forza Horizon 6 , Well Dweller , Pokémon Pokopia , Resident",patron:w inicial,tecnologia
+308,zelnick,flat,"sobre las versiones estándar . Strauss Zelnick , director ejecutivo de Take-Two Interactive",patron:digrafo ck,tecnologia
+309,hardware,nmod,brecha entre los dos gigantes del hardware de videojuegos subraya la preferencia actual,lista,tecnologia
+310,newzoo,appos,estimaciones previas publicadas por la agencia Newzoo a mediados de julio . En,patron:vocal doble oo,tecnologia
+311,gamer,amod,posterior al lanzamiento . La comunidad gamer aguarda impaciente el regreso a Vice,lista,tecnologia
+312,ring,flat,". 
+ - Evento 12 - Ring Turbo Deepstack : 11 de septiembre",lista,negocios
+313,deepstack,flat,"- Evento 12 - Ring Turbo Deepstack : 11 de septiembre , con",patron:digrafo ck,negocios
+314,deshabilitar,conj,que las familias pueden configurar y deshabilitar en cualquier momento y de la,patron:digrafo sh,tecnologia
+315,fans,obl,"Para los fans del cosplay , acá hay algo",lista,tecnologia
+316,cosplay,nmod,"Para los fans del cosplay , acá hay algo que les",lista,tecnologia
+317,cosplay,nmod,trata de la primera edición del Cosplay Rumble que busca premiar el talento,lista,tecnologia
+318,cosplay,nmod,"Yokai 2026 , el encuentro de cosplay internacional más grande en la historia",lista,tecnologia
+319,cosplay,nmod,"que debes saber del concurso de cosplay de Expo Yokai 2026 
+ La",lista,tecnologia
+320,cosplay,nsubj,"25 de octubre . 
+ El Cosplay Rumble se realizará durante el segundo",lista,tecnologia
+321,cosplay,nmod,"a los ganadores del concurso de cosplay , el jurado tomará en cuenta",lista,tecnologia
+322,cosplay,nsubj,"cuanto a las temáticas , el Cosplay Rumble permitirá inspirarse en manga ,",lista,tecnologia
+323,comics,conj,"inspirarse en manga , anime , comics y videojuegos . 
+ ¿ Dónde",lista,tecnologia
+324,gesha,flat,"- Nyaromenia de Japón 
+ - Gesha de Rusia 
+ - Nikkosplay de",patron:digrafo sh,tecnologia
+325,morning,flat,"del programa matutino de CBS The Morning Show , y continúa con su",patron:terminacion -ing,espectaculos
+326,show,flat,"programa matutino de CBS The Morning Show , y continúa con su carrera",lista,espectaculos
+327,birdie,flat,"la pantalla grande con Bye Bye Birdie , y para 1964 apareció en",lista,espectaculos
+328,buttons,appos,"los siguientes títulos : 
+ - Buttons , A New Musical Film 
+",patron:consonante doble tt,espectaculos
+329,film,flat,"- Buttons , A New Musical Film 
+ - Mary Poppins Returns 
+",lista,espectaculos
+330,shorts,obj,"Poppins Returns 
+ - Star in Shorts : No Ordinary Love 
+ -",lista,espectaculos
+331,good,flat,"the Terrible , Horrible , No Good , Very Bad Day 
+ -",patron:vocal doble oo,espectaculos
+332,birdie,flat,"What a Way to GoBye Bye Birdie 
+ En 2024 Dick Van Dyke",lista,espectaculos
+333,videoclip,obj,2024 Dick Van Dyke protagonizó el videoclip de la canción All My Love,lista,espectaculos
+334,fans,nmod,de las principales dudas de los fans es qué ocurrirá con el dinero,lista,espectaculos
+335,chip,obj,", los dispositivos Pro incorporan el chip A20 , más rápido , y",lista,tecnologia
+336,set,nsubj,lo que se espera que su set sea de de al menos 1,lista,espectaculos
+337,setlist,conj,"9:15 
+ ¿ Cuál será el setlist de Enjambre en el Zócalo de",lista,espectaculos
+338,rock,nmod,"como una de las bandas de rock más importantes de todo México ,",lista,espectaculos
+339,sprays,conj,"marco , además de avatares , sprays y stickers temáticos . 
+ Las",lista,tecnologia
+340,stickers,conj,"además de avatares , sprays y stickers temáticos . 
+ Las recompensas permitirán",patron:digrafo ck,tecnologia
+341,streaming,nmod,"trabajo remoto hasta las noches de streaming en familia . 
+ Uso y",lista,negocios
+342,laptops,compound,"del Estado de México donde conviven laptops de trabajo , consolas , smart",lista,negocios
+343,boutiques,conj,"de México ( como consultorios , boutiques u oficinas locales ) también dependen",lista,negocios
+344,gamers,obj,inmiscuir a las y los ' gamers ' al mundo criminal ficticio y,lista,tecnologia
+345,fans,obj,17 de septiembre sorprendieron a sus fans anunciando un álbum oficial con canciones,lista,tecnologia
+346,featuring,flat,"The Album Coming November 19 
+ Featuring 34 original tracks that capture the",patron:terminacion -ing,tecnologia
+347,tracks,flat,"November 19 
+ Featuring 34 original tracks that capture the electric energy of",patron:digrafo ck,tecnologia
+348,singles,amod,"
+ Listen to the first six singles today , and pre-order on vinyl",lista,tecnologia
+349,sexy,conj,"RHYNO - Travis Scott 
+ - Sexy Magic - CA7RIEL & Paco Amoroso",lista,tecnologia
+350,deshacerse,acl,"Azul no descarta la idea de deshacerse de sus dos principales delanteros ,",patron:digrafo sh,deportes
+351,fans,obj,"con los que deleitaron a los fans . 
+ Hombres G aprovechó su",lista,espectaculos
+352,coach,flat,"Naciones . 
+ New Germany head coach Jürgen Klopp has called up more",lista,deportes
+353,players,obj,has called up more than 40 players in two separate squads ahead of,lista,deportes
+354,bisseck,flat,"Behrens ( Augsburgo ) , Yann-Aurel Bisseck ( Inter Milán / ITA )",patron:digrafo ck,deportes
+355,josha,conj,"Philipp Treu ( Friburgo ) , Josha Vagnoman ( Stuttgart ) 
+ Centrocampistas",patron:digrafo sh,deportes
+356,hoffenheim,flat,"Maguncia ) , Bambasé Conté ( Hoffenheim ) , Yannik Engelhardt ( Friburgo",patron:consonante doble ff,deportes
+357,mittelstädt,flat,"Jeltsch ( Stuttgart ) , Maximilian Mittelstädt ( Stuttgart ) , David Raum",patron:consonante doble tt,deportes
+358,malick,conj,"Raum ( RB Leipzig ) , Malick Thiaw ( Newcastle / ENG )",patron:digrafo ck,deportes
+359,thiaw,flat,"( RB Leipzig ) , Malick Thiaw ( Newcastle / ENG ) 
+",patron:w final,deportes
+360,woltemade,flat,"( Eintracht Fráncfort ) , Nick Woltemade ( Juventus / ITA ) 
+",patron:w inicial,deportes
+361,fans,nsubj,Llegó el momento para que los fans de KPop Demon Hunters disfruten de,lista,tecnologia
+362,looks,ROOT,de la película . Podrás encontrar looks inspirados en HUNTR / X y,lista,tecnologia
+363,app,nmod,"que este está disponible en la App Store y dispositivos Android . 
+",lista,tecnologia
+364,film,obj,27 Ekim'de yeni kıyafetler ve dört film şarkısı eklenecek . Golden dahil şarkılar,lista,tecnologia
+365,fans,obj,también tiene muy emocionados a los fans es que en esta actualización Toca,lista,tecnologia
+366,how,appos,": "" Golden "" , "" How It's Done "" , "" Soda",patron:w final,tecnologia
+367,pop,flat,"It's Done "" , "" Soda Pop "" y "" Your Idol """,lista,tecnologia
+368,fans,nmod,"esta colaboración es importante para los fans ? 
+ Aunque el videojuego no",lista,tecnologia
+369,ring,obl,"de valor que ganó arriba del ring como boxeador . 
+ El expugilista",lista,deportes
+370,ring,obl,"en su momento recibió sobre el ring . 
+ Por lo tanto ,",lista,deportes
+371,zoom,appos,Sheinbaum se llevará a cabo vía Zoom debido a que el Secretario de,lista,negocios
+372,software,aux,"para evitar daños . 
+ - Software desactualizado : Algunas versiones antiguas del",lista,tecnologia
+373,software,conj,relacionado con la configuración o el software .,lista,tecnologia
+374,sprint,obj,". Isaac Del Toro lideró el sprint por la segunda plaza , con",lista,deportes
+375,smartphones,nsubj,actuales admiten cargas parciales y los smartphones incorporan sistemas para gestionar mejor el,lista,tecnologia
+376,wirecutter,conj,"APPLE , GOOGLE , SAMSUNG Y WIRECUTTER ( NYT ) .",patron:w inicial,tecnologia
+377,checking,flat,". 
+ and suddenly developers are checking if they still remember how to",patron:terminacion -ing,tecnologia
+378,how,obj,"are checking if they still remember how to code without ai . 
+",patron:w final,tecnologia
+379,without,appos,"they still remember how to code without ai . 
+ we really got",patron:w inicial,tecnologia
+380,too,flat,"really got used to this way too quickly.#claudedown pic.twitter.com/Pq77RMFBaf 
+ Usuarios reaccionan a",patron:vocal doble oo,tecnologia
+381,lockwood,nmod,"El artista interpretó al personaje de Lockwood , aunque había hecho un pequeño",patron:digrafo ck,espectaculos
+382,cameo,obj,", aunque había hecho un pequeño cameo en la cinta , se sabe",lista,espectaculos
+383,pop,flat,de celebrar . La Reina del Pop cumplió 68 años rodeada de su,lista,espectaculos
+384,look,nsubj,"formaciones rocosas . 
+ El espectacular look de Dolce & Gabbana que lució",lista,espectaculos
+385,look,nsubj,"más el estilismo . 
+ El look quedó rematado con un llamativo tocado",lista,espectaculos
+386,film,flat,"acompañado por Confessions II : The Film . 
+ Para musicalizar su publicación",lista,espectaculos
+387,gaming,flat,Liverpool Gaming Fest 2026 se prepara para vivir,lista,tecnologia
+388,fans,obj,"de videojuegos más esperados por los fans en México . 
+ Si tú",lista,tecnologia
+389,gaming,flat,de los que acuden al Liverpool Gaming Fest 2026 desde su primera edición,lista,tecnologia
+390,gaming,flat,"
+ ¿ Cuándo será el Liverpool Gaming Fest 2026 ? 
+ El Liverpool",lista,tecnologia
+391,gaming,flat,"Fest 2026 ? 
+ El Liverpool Gaming Fest 2026 se llevará a cabo",lista,tecnologia
+392,gaming,flat,a que este año el Liverpool Gaming Fest 2026 tendrá presencia de más,lista,tecnologia
+393,geek,flat,"con los videojuegos y el mundo geek . 
+ Muestra de ello es",lista,tecnologia
+394,pop,obj,"
+ Además de contar con la pop up store de Liverpool , la",lista,tecnologia
+395,geek,amod,"contará con toda clase de artículos geek , además de tener una dinámica",lista,tecnologia
+396,fans,nmod,"ser un punto de reunión para fans de los videojuegos , es mostrar",lista,tecnologia
+397,geek,amod,"todo lo que involucra el mundo geek . 
+ ¿ Dónde será el",lista,tecnologia
+398,gaming,flat,"
+ ¿ Dónde será el Liverpool Gaming Fest 2026 ? 
+ Nuevamente ,",lista,tecnologia
+399,gaming,flat,"? 
+ Nuevamente , el Liverpool Gaming Fest 2026 se llevará a cabo",lista,tecnologia

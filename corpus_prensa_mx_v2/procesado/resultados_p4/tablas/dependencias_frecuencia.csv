@@ -1,0 +1,32 @@
+,dep,frecuencia,porcentaje,descripción
+0,case,949444,13.88,preposición que marca el caso de un sustantivo
+1,det,864863,12.65,"determinante (el, la, un)"
+2,punct,734424,10.74,signo de puntuación
+3,nmod,471127,6.89,modificador nominal (sustantivo que modifica a otro)
+4,obj,388274,5.68,objeto directo
+5,amod,365088,5.34,modificador adjetival
+6,nsubj,350503,5.13,sujeto nominal
+7,obl,315080,4.61,"oblicuo, complemento circunstancial"
+8,flat,290663,4.25,nombre propio de varias palabras
+9,conj,227517,3.33,segundo elemento de una coordinación
+10,ROOT,220496,3.22,"raíz de la oración, casi siempre el verbo principal"
+11,mark,218321,3.19,"marcador de subordinación (que, si)"
+12,cc,188687,2.76,conjunción coordinante
+13,dep,187448,2.74,relación que el parser no logró clasificar
+14,advmod,182940,2.68,modificador adverbial
+15,advcl,120235,1.76,cláusula adverbial
+16,acl,108746,1.59,cláusula que modifica a un sustantivo
+17,appos,100709,1.47,aposición
+18,fixed,88599,1.3,
+19,nummod,80385,1.18,modificador numeral
+20,ccomp,74716,1.09,cláusula completiva
+21,aux,72846,1.07,verbo auxiliar
+22,cop,54473,0.8,"cópula (ser, estar)"
+23,xcomp,51395,0.75,"cláusula abierta, sin sujeto propio"
+24,compound,46718,0.68,
+25,expl:pass,28077,0.41,
+26,expl:pv,24212,0.35,
+27,iobj,12245,0.18,objeto indirecto
+28,csubj,11293,0.17,
+29,parataxis,6731,0.1,
+30,expl:impers,2365,0.03,

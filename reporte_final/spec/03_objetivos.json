@@ -1,0 +1,15 @@
+{"titulo": "Objetivos",
+ "bloques": [
+  {"tipo": "subtitulo", "texto": "Objetivo general"},
+  {"tipo": "parrafo", "texto": "Construir un corpus de prensa digital mexicana y caracterizar en él los préstamos léxicos no asimilados del inglés en los niveles léxico, morfosintáctico, sintáctico y semántico, con el fin de sentar la base empírica de un detector automático de anglicismos para el español de México."},
+  {"tipo": "subtitulo", "texto": "Objetivos específicos"},
+  {"tipo": "lista", "numerada": true, "items": [
+    "Recolectar un corpus de notas periodísticas mexicanas por medios automáticos, respetando las condiciones de uso de cada sitio.",
+    "Diseñar un flujo de limpieza y normalización que conserve la evidencia ortográfica necesaria para identificar préstamos.",
+    "Elaborar un detector léxico por reglas y medir el efecto de cada uno de sus filtros sobre la cantidad de tokens marcados.",
+    "Describir el corpus con las medidas clásicas de estadística del lenguaje y contrastar la densidad de préstamos entre secciones temáticas.",
+    "Determinar si los préstamos tienen una firma morfológica y sintáctica propia frente al resto del vocabulario.",
+    "Evaluar si el espacio semántico distribucional separa los documentos por grupo temático, por medio y por sección, y si cada préstamo ocupa la misma región que su equivalente en español."
+  ]},
+  {"tipo": "parrafo", "texto": "En las conclusiones se retoma cada uno de los seis objetivos para indicar si se cumple y con qué dato."}
+ ]}

@@ -1,0 +1,1701 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PLN Noticias</title>
+<style>
+/* =========================================================
+   PLN NOTICIAS · Anglicismos no asimilados en la prensa digital mexicana
+   Archivo fuente: usa la carpeta assets/. construir.py genera
+   PLN_Noticias.html con todo incrustado.
+   ========================================================= */
+@font-face{font-family:"Roboto";font-style:normal;font-weight:100 900;src:url(assets/roboto.woff2) format("woff2")}
+@font-face{font-family:"Roboto";font-style:italic;font-weight:100 900;src:url(assets/roboto-italic.woff2) format("woff2")}
+@font-face{font-family:"Roboto Condensed";font-style:normal;font-weight:100 900;src:url(assets/roboto-condensed.woff2) format("woff2")}
+:root{
+  --red:#e10600;
+  --g-red:linear-gradient(180deg,#ff6a5c 0%,#ee2214 38%,#cc0000 52%,#a30000 100%);
+  --g-silver:linear-gradient(180deg,#ffffff 0%,#f0f0f0 38%,#d2d2d2 52%,#e6e6e6 78%,#bcbcbc 100%);
+  --g-silver-h:linear-gradient(90deg,#b8b8b8 0%,#f4f4f4 18%,#ffffff 50%,#e9e9e9 80%,#bdbdbd 100%);
+  --g-dark:linear-gradient(180deg,#6a6a6a 0%,#4a4a4a 50%,#333 100%);
+  --ink:#3a3a3a; --ink-2:#585858;
+  --ok:#25a244; --mid:#e8a000;
+  --font:"Roboto","Segoe UI",Arial,sans-serif;
+  --font-cond:"Roboto Condensed","Arial Narrow","Roboto",Arial,sans-serif;
+  --math:"Cambria Math","Cambria","Times New Roman",serif;
+  --ease:cubic-bezier(.75,0,.25,1);
+  --ease-out:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#000;overflow:hidden;font-family:var(--font);color:#fff}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center;
+  overflow:hidden;background:#141414;transform:translate(-50%,-50%)}
+b,strong{font-weight:900}
+.en{font-style:italic}
+.red{color:#ff3b2a}
+
+/* ---------- Fondo de estudio ---------- */
+.studio{position:absolute;inset:0;
+  background:radial-gradient(ellipse 70% 60% at 50% 42%,#4d4d4d 0%,#2a2a2a 50%,#101010 100%)}
+.studio .dots{position:absolute;inset:0;opacity:.5;
+  background:radial-gradient(circle,rgba(255,255,255,.09) 1.6px,transparent 2.2px) 0 0/30px 30px;
+  -webkit-mask:radial-gradient(ellipse 60% 55% at 50% 45%,#000 0%,transparent 75%);
+          mask:radial-gradient(ellipse 60% 55% at 50% 45%,#000 0%,transparent 75%)}
+.studio .beam{position:absolute;top:-20%;height:140%;width:360px;transform:skewX(-20deg);
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.05),transparent);
+  animation:beam 16s linear infinite}
+.studio .beam.b2{width:180px;animation-duration:23s;animation-delay:-9s}
+@keyframes beam{from{left:-30%}to{left:120%}}
+
+/* ---------- Diapositivas ---------- */
+.slide{position:absolute;inset:0;padding:232px 130px 140px;opacity:0;visibility:hidden;
+  transition:opacity .4s,visibility 0s .4s}
+.slide.has-l3{padding-bottom:330px}
+.slide.active{opacity:1;visibility:visible;transition:opacity .4s}
+.slide .reveal{opacity:0}
+.slide.active .reveal{animation:rise .75s var(--ease-out) both;
+  animation-delay:calc(var(--base,150ms) + var(--i,0) * 120ms)}
+@keyframes rise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
+.notes{display:none}
+.center{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+
+.tag{display:inline-block;background:var(--g-red);color:#fff;font:900 26px/1 var(--font-cond);
+  letter-spacing:.07em;text-transform:uppercase;padding:11px 44px 11px 20px;
+  clip-path:polygon(0 0,100% 0,calc(100% - 20px) 100%,0 100%)}
+.slide h2{font:900 68px/1.04 var(--font);text-transform:uppercase;margin-top:16px;
+  text-shadow:0 4px 18px rgba(0,0,0,.55)}
+.lede{font:400 34px/1.35 var(--font);color:#dadada;margin-top:16px;max-width:1560px}
+.lede b{color:#fff}
+.small{font:400 24px/1.35 var(--font);color:#a9a9a9}
+.mt1{margin-top:24px}.mt2{margin-top:44px}.mt3{margin-top:64px}
+.row{display:flex;gap:44px;align-items:stretch}
+.col{flex:1;min-width:0}
+.grid{display:grid;gap:22px}
+
+/* Paneles y tarjetas */
+.panel{background:rgba(0,0,0,.38);border:1px solid rgba(255,255,255,.09);border-left:8px solid var(--red);
+  padding:24px 30px;box-shadow:0 10px 26px rgba(0,0,0,.35)}
+.panel h3{font:900 30px/1.1 var(--font-cond);text-transform:uppercase;letter-spacing:.05em;color:#ff5b4a;margin-bottom:10px}
+.panel p{font:400 28px/1.35 var(--font);color:#e6e6e6}
+.card{filter:drop-shadow(0 10px 20px rgba(0,0,0,.45))}
+.card .hd{background:var(--g-red);font:900 26px/1 var(--font-cond);letter-spacing:.08em;text-transform:uppercase;padding:15px 22px}
+.card .bd{background:var(--g-silver);color:var(--ink);padding:16px 22px 20px}
+.card .num{font:900 104px/1 var(--font);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.card .num.s{font-size:76px}
+.card .unit{font:500 26px/1.25 var(--font);color:var(--ink-2);margin-top:6px}
+.card.dark .hd{background:var(--g-dark)}
+
+.big{font:900 150px/1 var(--font);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.big.red{color:#ff2a1a}
+.cap{font:500 28px/1.3 var(--font);color:#cfcfcf;margin-top:8px}
+
+.chips{display:flex;flex-wrap:wrap;gap:12px}
+.chips span{background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.22);padding:8px 18px;font:500 28px/1.2 var(--font)}
+.chips.en span{font-style:italic}
+.chips span.r{background:var(--g-red);border-color:transparent}
+.chips span.s{background:var(--g-silver);color:var(--ink);border-color:transparent}
+.chips span i{font-style:normal;font-weight:900;color:#ffb3aa;margin-left:8px}
+.chips span.s i{color:#c40000}
+
+/* Tabla de noticiero */
+.tbl{width:100%;border-collapse:collapse;font:400 28px/1.25 var(--font);box-shadow:0 10px 26px rgba(0,0,0,.4)}
+.tbl th{background:var(--g-red);font:900 24px/1 var(--font-cond);text-transform:uppercase;letter-spacing:.06em;padding:14px 18px;text-align:left}
+.tbl td{padding:11px 18px;background:#f2f2f2;color:var(--ink);border-bottom:2px solid #cdcdcd}
+.tbl tr:nth-child(even) td{background:#e1e1e1}
+.tbl td.k{font-weight:700;color:#222}
+.tbl td.hl{font-weight:900;color:#c40000}
+.yes{color:var(--ok);font-weight:900}.no{color:#c40000;font-weight:900}.meh{color:#b07800;font-weight:900}
+
+/* Flujo horizontal (pipeline) */
+.flow{display:flex;align-items:stretch}
+.flow .st{flex:1;background:var(--g-silver);color:var(--ink);padding:20px 22px 20px 50px;margin-left:-22px;
+  clip-path:polygon(0 0,calc(100% - 30px) 0,100% 50%,calc(100% - 30px) 100%,0 100%,30px 50%);
+  font:500 25px/1.22 var(--font);filter:drop-shadow(0 6px 12px rgba(0,0,0,.4))}
+.flow .st:first-child{margin-left:0;padding-left:24px;clip-path:polygon(0 0,calc(100% - 30px) 0,100% 50%,calc(100% - 30px) 100%,0 100%)}
+.flow .st b{display:block;font:900 23px/1.1 var(--font-cond);color:#c40000;letter-spacing:.05em;text-transform:uppercase;margin-bottom:6px}
+.flow .st.r{background:var(--g-red);color:#fff}.flow .st.r b{color:#ffe0dc}
+
+/* Barras horizontales (las arma el script) */
+.hbar{display:grid;grid-template-columns:var(--lw,300px) 1fr;column-gap:22px;row-gap:var(--gap,14px);align-items:center}
+.hbar .lab{font:700 var(--fs,28px)/1.1 var(--font-cond);text-align:right;color:#eee}
+.hbar .trk{height:var(--bh,44px);position:relative;background:rgba(255,255,255,.05)}
+.hbar .fil{position:relative;height:100%;width:0;background:var(--g-silver);transition:width 1.2s var(--ease-out)}
+.hbar .fil::after{content:attr(data-t);position:absolute;left:calc(100% + 12px);top:50%;transform:translateY(-50%);
+  font:900 var(--fv,28px)/1 var(--font);color:#fff;white-space:nowrap}
+.hbar .fil.r{background:var(--g-red)}
+.hbar .fil.d{background:var(--g-dark)}
+.hbar .fil.k{background:repeating-linear-gradient(135deg,#555 0 10px,#444 10px 20px)}
+.legend{display:flex;gap:30px;font:500 24px var(--font);color:#ccc;flex-wrap:wrap}
+.legend span::before{content:"";display:inline-block;width:22px;height:22px;margin-right:10px;vertical-align:-3px;background:var(--g-silver)}
+.legend .r::before{background:var(--g-red)}.legend .d::before{background:var(--g-dark)}
+.legend .k::before{background:repeating-linear-gradient(135deg,#555 0 5px,#444 5px 10px)}
+
+/* SVG que se dibujan */
+.draw{stroke-dasharray:var(--len);stroke-dashoffset:var(--len)}
+.slide.active .draw{animation:drawIn .7s var(--ease-out) forwards;animation-delay:calc(var(--base,150ms) + var(--d,0ms))}
+@keyframes drawIn{to{stroke-dashoffset:0}}
+.pop{opacity:0}
+.slide.active .pop{animation:popIn .5s var(--ease-out) forwards;animation-delay:calc(var(--base,150ms) + var(--d,0ms))}
+@keyframes popIn{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:none}}
+svg text{font-family:var(--font)}
+
+/* Portada */
+.portada{display:flex;align-items:center;justify-content:center;text-align:center;padding-bottom:300px}
+.portada .logo{font-size:62px;justify-content:center}
+.portada h1{font:900 90px/1.04 var(--font);text-transform:uppercase;margin-top:44px;text-shadow:0 6px 26px rgba(0,0,0,.6)}
+.portada p{font:500 32px var(--font);color:#cfcfcf;margin-top:22px;letter-spacing:.04em}
+.livenews{display:inline-flex;height:76px;margin-top:38px;filter:drop-shadow(0 6px 12px rgba(0,0,0,.5))}
+.livenews span{display:flex;align-items:center;font:900 52px/1 var(--font-cond);letter-spacing:.02em}
+.livenews .r{background:var(--g-red);padding:0 54px 0 28px;clip-path:polygon(0 0,100% 0,calc(100% - 30px) 100%,0 100%);z-index:1}
+.livenews .s{background:var(--g-silver);color:#4a4a4a;padding:0 28px 0 48px;margin-left:-30px;clip-path:polygon(30px 0,100% 0,100% 100%,0 100%)}
+
+/* Gancho */
+.hook-num{font:900 230px/1 var(--font);letter-spacing:-.03em;text-shadow:0 10px 40px rgba(0,0,0,.6)}
+.hook-num .of{font-size:110px;color:#d8d8d8;font-weight:700;margin:0 24px}
+.hook p{font:400 54px/1.25 var(--font);margin-top:26px;color:#e8e8e8}
+.hook p b{color:#fff;background:var(--g-red);padding:0 14px}
+
+/* Personas */
+.person{position:relative;width:360px;flex:none}
+.person img{width:360px;height:360px;object-fit:cover;display:block;border-bottom:8px solid var(--red);box-shadow:0 14px 30px rgba(0,0,0,.55)}
+.person .plate{position:absolute;left:-14px;right:-50px;bottom:-56px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.5))}
+.person .plate .n{display:inline-block;background:var(--g-red);font:900 28px/1 var(--font-cond);text-transform:uppercase;padding:10px 40px 10px 16px;clip-path:polygon(0 0,100% 0,calc(100% - 20px) 100%,0 100%)}
+.person .plate .r{background:var(--g-silver);color:var(--ink);font:500 21px/1.2 var(--font);padding:8px 16px}
+.person.sm{width:200px}.person.sm img{width:200px;height:200px}
+.person.sm .plate{bottom:-62px;right:-120px}
+.person.sm .plate .n{font-size:22px}.person.sm .plate .r{font-size:17px}
+.libs{grid-template-columns:repeat(4,1fr);gap:14px}
+.libs .card{display:flex;flex-direction:column}
+.libs .card .hd{padding:10px 22px}
+.libs .card .bd{flex:1;display:flex;flex-direction:column;gap:8px;padding:12px 22px 14px}
+.libs .lg{height:40px;display:flex;align-items:center;gap:16px}
+.libs .lg img{height:100%;width:auto;max-width:100%}
+.libs .lg .tx{font:900 32px/1 var(--font);color:#2b2b2b;letter-spacing:-.01em}
+.person.md{width:300px}.person.md img{width:300px;height:300px}
+.person.xs{width:160px}.person.xs img{width:160px;height:160px}
+.grid.tight .card .bd{padding:10px 22px 12px}.grid.tight .card .num.s{font-size:56px}
+
+/* Periódicos (placas) */
+.np-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.np{background:var(--g-silver);color:#262626;font:900 31px/1.05 var(--font-cond);text-transform:uppercase;letter-spacing:.01em;
+  padding:22px 14px;text-align:center;border-bottom:6px solid var(--red);box-shadow:0 8px 16px rgba(0,0,0,.4);
+  display:flex;align-items:center;justify-content:center;min-height:92px}
+.np.logo{padding:14px 18px}
+.np.logo img{display:block;max-height:60px;max-width:94%;width:auto}
+.np.logo img.alto{max-height:72px}
+.np.x{background:#262626;color:#8a8a8a;border-bottom-color:#555;flex-direction:column;gap:6px}
+.np.x s{text-decoration-thickness:4px;text-decoration-color:#e10600}
+.np.x small{font:500 18px/1.1 var(--font);text-transform:none;color:#aaa}
+.medios{display:grid;grid-template-columns:330px 1fr;row-gap:12px;column-gap:20px;align-items:center}
+.medios .t{font:900 25px/1.1 var(--font-cond);text-transform:uppercase;letter-spacing:.05em;color:#ff6b5a;text-align:right}
+.medios .chips span{font-size:25px;padding:6px 14px;background:var(--g-silver);color:#2a2a2a;border:none;font-weight:700}
+
+/* Sello y marcador */
+.stamp{display:inline-block;border:4px solid #9a9a9a;color:#9a9a9a;font:900 22px/1 var(--font-cond);padding:8px 14px;transform:rotate(-4deg);letter-spacing:.14em;white-space:nowrap}
+.hyp{display:grid;grid-template-columns:120px 1fr 230px;gap:16px 22px;align-items:center}
+.hyp .c{background:var(--g-red);font:900 36px/1 var(--font);text-align:center;padding:16px 0}
+.hyp .c.sub{background:var(--g-dark);font-size:30px}
+.hyp .t{font:500 32px/1.25 var(--font)}
+.res{font:900 24px/1 var(--font-cond);letter-spacing:.1em;text-align:center;padding:14px 8px;text-transform:uppercase}
+.res.ok{background:var(--ok)}.res.mid{background:var(--mid);color:#222}.res.bad{background:#c40000}
+.hyp .d{font:500 24px/1.2 var(--font);color:#ccc}
+
+/* Fórmulas */
+.formula{font:400 52px/1 var(--math);display:flex;align-items:center;justify-content:center;gap:14px;min-height:130px;color:#fff}
+.frac{display:inline-flex;flex-direction:column;align-items:center}
+.frac>span:first-child{border-bottom:3px solid #fff;padding:0 10px 4px}
+.frac>span:last-child{padding:4px 10px 0}
+.formula sub{font-size:.6em}
+
+/* Donut */
+.donut-wrap{display:flex;align-items:center;gap:40px}
+.donut circle{fill:none;stroke-width:58}
+.donut .lg{display:grid;gap:10px}
+
+/* Nodos de diagramas */
+.node{fill:url(#gSilver)}
+.node-r{fill:url(#gRed)}
+.ntext{font:700 25px var(--font);fill:#333;text-anchor:middle}
+.ntext.w{fill:#fff}
+.arrow{stroke:#fff;stroke-width:4;fill:none}
+.albl{font:900 24px var(--font-cond);fill:#fff;text-transform:uppercase}
+.badge{font:900 24px var(--font);text-anchor:middle}
+
+/* ---------- Logo ---------- */
+.logo{display:inline-flex;align-items:center;gap:.28em;font-size:40px}
+.logo-mark{width:2.1em;height:2.1em;flex:none;filter:drop-shadow(0 .06em .12em rgba(0,0,0,.5))}
+.logo-mark .mer{transform-box:fill-box;transform-origin:center;animation:spin 2.6s ease-in-out infinite alternate}
+.logo-mark .m2{animation-delay:-1.3s}
+@keyframes spin{from{transform:scaleX(1)}to{transform:scaleX(-1)}}
+.logo-word{display:flex;flex-direction:column;line-height:.86;text-align:left}
+.logo-pln{font:italic 900 1.5em/0.9 var(--font);letter-spacing:-.02em;color:#fff;text-shadow:0 .05em .12em rgba(0,0,0,.55)}
+.logo-sub{font:900 .5em/1 var(--font-cond);letter-spacing:.32em;margin-top:.14em;
+  background:var(--g-silver);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* ---------- Mosca LIVE ---------- */
+#bug{position:absolute;left:70px;top:44px;z-index:20;animation:bugIn .9s .3s var(--ease) both}
+@keyframes bugIn{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.bug-live{display:flex;align-items:center;gap:14px;font:900 62px/1 var(--font);letter-spacing:.01em}
+.bug-live .txt{background:linear-gradient(180deg,#fff 0%,#f4f4f4 38%,#8f8f8f 53%,#d9d9d9 72%,#fff 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 3px 3px rgba(0,0,0,.6))}
+.dot{width:20px;height:20px;border-radius:50%;background:#ff1a0a;animation:pulse 1.4s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,30,10,.75);opacity:1}70%{box-shadow:0 0 0 18px rgba(255,30,10,0);opacity:.55}100%{box-shadow:0 0 0 0 rgba(255,30,10,0);opacity:1}}
+.bug-row{display:flex;margin-top:8px;position:relative;overflow:hidden;filter:drop-shadow(0 4px 8px rgba(0,0,0,.5))}
+.bug-row .clock{background:var(--g-silver-h);color:#c40000;font:500 40px/1 var(--font);padding:9px 16px;font-variant-numeric:tabular-nums;min-width:138px;text-align:center}
+.bug-row .colon{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.bug-row .place{background:var(--g-red);font:900 32px/1 var(--font-cond);padding:13px 16px;letter-spacing:.04em}
+.shine::after{content:"";position:absolute;top:0;bottom:0;width:90px;left:-120px;transform:skewX(-20deg);
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.75),transparent);animation:shine 6s 2s ease-in-out infinite}
+@keyframes shine{0%{left:-120px}18%,100%{left:120%}}
+#station{position:absolute;right:70px;top:50px;z-index:20;opacity:.92;animation:fadeIn 1s .6s both}
+#station .logo{font-size:32px}
+@keyframes fadeIn{from{opacity:0}to{opacity:.92}}
+
+/* ---------- Cintillo (lower third) ---------- */
+#l3{position:absolute;left:0;bottom:122px;width:1640px;height:176px;z-index:20;filter:drop-shadow(0 10px 18px rgba(0,0,0,.55))}
+.l3-tabw,.l3-barw{position:absolute;left:0;clip-path:inset(0 100% 0 0)}
+.l3-tabw{top:0;z-index:2}
+.l3-barw{top:56px;right:0;height:120px}
+.l3-tab{height:58px;padding:0 70px 0 72px;background:var(--g-red);display:flex;align-items:center;
+  font:900 36px/1 var(--font-cond);letter-spacing:.04em;text-transform:uppercase;clip-path:polygon(0 0,calc(100% - 36px) 0,100% 100%,0 100%)}
+.l3-bar{position:absolute;inset:0;background:var(--g-silver);padding:16px 90px 0 72px;overflow:hidden}
+.l3-bar::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:rgba(255,255,255,.95)}
+.l3-bar::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:var(--g-red)}
+.l3-head{font:700 52px/1.08 var(--font);color:var(--ink);text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.l3-sub{font:400 29px/1.2 var(--font);color:var(--ink-2);margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.l3-head,.l3-sub{opacity:0}
+.l3-barw .sweep{position:absolute;top:0;bottom:0;width:160px;left:-200px;transform:skewX(-20deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.9),transparent);z-index:3}
+#l3.in .l3-tabw{animation:wipe .45s var(--ease) both}
+#l3.in .l3-barw{animation:wipe .6s .12s var(--ease) both}
+#l3.in .l3-head{animation:textIn .55s .48s var(--ease-out) both}
+#l3.in .l3-sub{animation:textIn .55s .6s var(--ease-out) both}
+#l3.in .sweep{animation:sweep 1s 1s ease-in-out both}
+#l3.out{animation:wipeOut .38s var(--ease) both}
+@keyframes wipe{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes wipeOut{from{clip-path:inset(0 0 0 0)}to{clip-path:inset(0 0 0 100%)}}
+@keyframes textIn{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes sweep{from{left:-200px}to{left:110%}}
+
+/* ---------- Cintillo corrido (ticker) ---------- */
+#ticker{position:absolute;left:0;right:0;bottom:34px;height:70px;display:flex;z-index:21;filter:drop-shadow(0 6px 14px rgba(0,0,0,.6));animation:tickerIn .8s .2s var(--ease) both}
+@keyframes tickerIn{from{transform:translateY(140px)}to{transform:none}}
+.tk-label{flex:0 0 340px;position:relative;z-index:2;background:var(--g-red);perspective:500px;clip-path:polygon(0 0,100% 0,calc(100% - 28px) 100%,0 100%)}
+.tk-face{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding-right:24px;font:900 33px/1 var(--font-cond);letter-spacing:.04em;white-space:nowrap;backface-visibility:hidden;animation:flip 12s var(--ease) infinite}
+.tk-face.b{animation-delay:-6s}
+.tk-face .eng{font:900 15px/1 var(--font-cond);letter-spacing:.08em;background:#ffd400;color:#222;padding:4px 6px;margin-left:10px;border-radius:3px;align-self:flex-start;margin-top:12px}
+@keyframes flip{0%{transform:rotateX(-90deg);opacity:0}5%,45%{transform:rotateX(0);opacity:1}50%,100%{transform:rotateX(90deg);opacity:0}}
+.tk-window{flex:1;margin-left:-28px;background:var(--g-silver);overflow:hidden;position:relative;display:flex;align-items:center;border-top:5px solid var(--red)}
+.tk-track{display:flex;align-items:center;white-space:nowrap;will-change:transform;animation:crawl var(--dur,80s) linear infinite}
+@keyframes crawl{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.tk-item{font:500 31px/1 var(--font);color:#2e2e2e;padding:0 34px}
+.tk-item b{color:#c40000}
+.tk-sep{flex:none;width:15px;height:15px;background:var(--red);transform:rotate(45deg)}
+.tk-end{flex:0 0 auto;display:flex;align-items:center;padding:0 26px 0 30px;background:#1b1b1b;border-top:5px solid var(--red)}
+.tk-end .logo{font-size:20px}
+
+/* ---------- Cortinilla de sección ---------- */
+#stinger{position:absolute;inset:0;z-index:50;visibility:hidden;pointer-events:none}
+#stinger.play{visibility:visible}
+.st-panel{position:absolute;top:-10%;left:-25%;width:150%;height:120%;transform:translateX(115%) skewX(-18deg)}
+.p1{background:linear-gradient(90deg,#6e0000,#d40000 25%,#ff3b2f 50%,#c40000 75%,#6e0000)}
+.p2{background:linear-gradient(90deg,#8a8a8a,#e8e8e8 35%,#fff 50%,#d4d4d4 70%,#8a8a8a)}
+.p3{background:radial-gradient(ellipse 45% 55% at 50% 50%,#4a4a4a,#1a1a1a 70%,#0e0e0e)}
+/* Tiempos (1.9 s): entra 0–0.54 s, cambia la diapositiva a 0.6 s, sale 1.35–1.89 s.
+   Si cambias los tiempos, ajusta ST_COVER y ST_TOTAL en el script. */
+#stinger.play .p1{animation:stIn .4s 0s var(--ease) both,stOut .4s 1.49s var(--ease) forwards}
+#stinger.play .p2{animation:stIn .4s .07s var(--ease) both,stOut .4s 1.42s var(--ease) forwards}
+#stinger.play .p3{animation:stIn .4s .14s var(--ease) both,stOut .4s 1.35s var(--ease) forwards}
+@keyframes stIn{from{transform:translateX(115%) skewX(-18deg)}to{transform:translateX(0) skewX(-18deg)}}
+@keyframes stOut{from{transform:translateX(0) skewX(-18deg)}to{transform:translateX(-125%) skewX(-18deg)}}
+.st-content{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0}
+#stinger.play .st-content{animation:stContent 1.9s linear both}
+@keyframes stContent{0%,21%{opacity:0}25%,68%{opacity:1}73%,100%{opacity:0}}
+.st-logo{position:relative;overflow:hidden;padding:10px 20px}
+.st-logo .logo{font-size:140px}
+#stinger.play .st-logo{animation:logoIn .55s .42s cubic-bezier(.2,1.4,.4,1) both,logoOut .3s 1.2s ease-in forwards}
+@keyframes logoIn{from{transform:scale(.35) rotate(-8deg);filter:blur(12px)}to{transform:none;filter:none}}
+@keyframes logoOut{to{transform:scale(1.25);filter:blur(10px)}}
+.st-logo .flare{position:absolute;top:-20%;bottom:-20%;width:140px;left:-200px;transform:skewX(-20deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.8),transparent);mix-blend-mode:overlay}
+#stinger.play .flare{animation:sweep .5s .85s ease-in-out both}
+.st-section{display:flex;align-items:stretch;margin-top:40px;clip-path:inset(0 100% 0 0)}
+#stinger.play .st-section{animation:wipe .42s .68s var(--ease) both}
+.st-num{background:var(--g-red);font:900 76px/1 var(--font);padding:16px 30px}
+.st-title{background:var(--g-silver);color:var(--ink);font:900 76px/1 var(--font);text-transform:uppercase;padding:16px 40px;letter-spacing:.01em}
+.st-section.no-num .st-num{display:none}
+.st-streak{position:absolute;left:0;height:6px;width:900px;background:linear-gradient(90deg,transparent,#ff2a1a,transparent)}
+.st-streak.s1{top:31%}.st-streak.s2{top:69%;height:3px;background:linear-gradient(90deg,transparent,#fff,transparent)}
+#stinger.play .st-streak{animation:streak .65s .38s ease-in-out both}
+#stinger.play .st-streak.s2{animation-delay:.48s;animation-direction:reverse}
+@keyframes streak{from{transform:translateX(-1000px)}to{transform:translateX(2000px)}}
+
+/* ---------- Ayuda ---------- */
+#hint{position:absolute;left:50%;top:20px;transform:translateX(-50%);z-index:60;background:rgba(0,0,0,.65);border:1px solid rgba(255,255,255,.15);border-radius:8px;padding:10px 20px;font:500 20px var(--font);color:#ddd;transition:opacity .6s;white-space:nowrap}
+#hint.hide{opacity:0}
+#hint kbd{font:700 18px var(--font);background:#333;border-radius:4px;padding:2px 8px;margin:0 2px}
+
+/* ---------- Ventana del presentador ---------- */
+#presenter{display:none}
+body.presenter{overflow:auto;background:#161616}
+body.presenter #stage{display:none}
+body.presenter #presenter{display:grid;grid-template-rows:auto auto 1fr auto;gap:14px;min-height:100vh;padding:18px 22px;font-family:var(--font)}
+.p-top{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+.p-total{font:900 64px/1 var(--font);font-variant-numeric:tabular-nums}
+.p-of{font:500 28px var(--font);color:#999}
+.p-pace{font:900 26px var(--font-cond);letter-spacing:.06em;text-transform:uppercase;padding:10px 16px;border-radius:6px;background:#333}
+.p-pace.ok{background:var(--ok)}.p-pace.late{background:#c40000}.p-pace.early{background:#2563c9}
+.p-btns{margin-left:auto;display:flex;gap:10px}
+.p-btn{font:700 20px var(--font);background:#333;color:#fff;border:1px solid #555;border-radius:6px;padding:12px 18px;cursor:pointer}
+.p-btn:hover{background:#444}
+.p-btn.big{font-size:30px;padding:14px 30px;background:var(--red);border-color:var(--red)}
+.p-bar{height:12px;background:#333;border-radius:6px;overflow:hidden}
+.p-bar i{display:block;height:100%;width:0;background:#bbb;transition:width .4s}
+.p-sec{background:#222;border-radius:10px;padding:14px 18px;display:grid;gap:10px}
+.p-sec-h{display:flex;justify-content:space-between;align-items:baseline;gap:20px}
+.p-sec-name{font:900 30px var(--font-cond);text-transform:uppercase;letter-spacing:.04em;color:#ff6b5a}
+.p-sec-time{font:700 30px var(--font);font-variant-numeric:tabular-nums}
+.p-main{display:grid;grid-template-columns:1fr 360px;gap:18px;min-height:0}
+.p-cur{background:#1f1f1f;border-radius:10px;padding:18px 22px;overflow:auto}
+.p-cur-t{font:900 26px var(--font-cond);color:#aaa;text-transform:uppercase;letter-spacing:.06em}
+.p-cur-h{font:900 40px/1.1 var(--font);margin:6px 0 14px}
+.p-notes{font:400 30px/1.45 var(--font);color:#f2f2f2}
+.p-notes ul{padding-left:30px}.p-notes li{margin-bottom:10px}
+.p-side{display:grid;gap:14px;align-content:start}
+.p-box{background:#222;border-radius:10px;padding:14px 18px}
+.p-box h4{font:900 20px var(--font-cond);letter-spacing:.1em;text-transform:uppercase;color:#888;margin-bottom:6px}
+.p-box div{font:700 24px/1.3 var(--font)}
+.p-slide-time{font:900 44px var(--font);font-variant-numeric:tabular-nums}
+.p-foot{font:400 18px var(--font);color:#888}
+</style>
+</head>
+<body>
+
+<template id="logo-tpl">
+  <div class="logo">
+    <svg class="logo-mark" viewBox="0 0 100 100" aria-hidden="true">
+      <defs>
+        <linearGradient id="lgRed" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#ff6a5c"/><stop offset=".45" stop-color="#ee1c10"/>
+          <stop offset=".55" stop-color="#c80000"/><stop offset="1" stop-color="#930000"/>
+        </linearGradient>
+      </defs>
+      <rect x="3" y="3" width="94" height="94" rx="16" fill="url(#lgRed)"/>
+      <rect x="3" y="3" width="94" height="44" rx="16" fill="#fff" opacity=".12"/>
+      <g fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round">
+        <circle cx="50" cy="50" r="31"/>
+        <ellipse class="mer m1" cx="50" cy="50" rx="31" ry="31"/>
+        <ellipse class="mer m2" cx="50" cy="50" rx="31" ry="31"/>
+        <path d="M19 50H81M24 34.5H76M24 65.5H76"/>
+      </g>
+    </svg>
+    <div class="logo-word"><span class="logo-pln">PLN</span><span class="logo-sub">NOTICIAS</span></div>
+  </div>
+</template>
+
+<!-- Degradados compartidos por los diagramas SVG -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gSilver" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".45" stop-color="#ececec"/><stop offset=".55" stop-color="#d0d0d0"/><stop offset="1" stop-color="#bdbdbd"/></linearGradient>
+    <linearGradient id="gRed" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6a5c"/><stop offset=".45" stop-color="#ee2214"/><stop offset=".55" stop-color="#cc0000"/><stop offset="1" stop-color="#a30000"/></linearGradient>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#fff"/></marker>
+  </defs>
+</svg>
+
+<div id="stage">
+  <div class="studio"><div class="dots"></div><div class="beam"></div><div class="beam b2"></div></div>
+
+<!-- =====================================================================
+     01 · PRESENTACIÓN
+     ===================================================================== -->
+<section class="slide portada" data-section="Presentación" data-num="01" data-budget="90" data-ticker="A"
+  data-title="Portada"
+  data-kicker="En vivo" data-head="Arturo Jaramillo Salmerón"
+  data-sub="Ciencia de Datos · UNAM FES Acatlán · Procesamiento del Lenguaje Natural">
+  <div>
+    <div class="reveal" style="--i:0" data-logo></div>
+    <h1 class="reveal" style="--i:1">Anglicismos no asimilados<br>en la prensa digital mexicana</h1>
+    <div class="reveal" style="--i:2"><div class="livenews"><span class="r">LIVE</span><span class="s">NEWS</span></div></div>
+  </div>
+  <aside class="notes"><ul>
+    <li>Buenas tardes. Bienvenidos a esta edición especial de PLN Noticias.</li>
+    <li>Soy Arturo Jaramillo y hoy les presento mi proyecto: los anglicismos no asimilados en la prensa digital mexicana.</li>
+  </ul></aside>
+</section>
+
+<section class="slide center" data-title="El gancho: 1 de cada 1,000" data-notag>
+  <div class="hook">
+    <div class="hook-num reveal" style="--i:0"><span class="red">1</span><span class="of">de cada</span><span data-count="1000">0</span></div>
+    <p class="reveal" style="--i:1">palabras que se publican en la prensa mexicana<br>es un <b>anglicismo sin adaptar</b></p>
+    <div class="chips en reveal mt2" style="--i:2;justify-content:center"><span>influencer</span><span>streaming</span><span>reality</span><span>playoffs</span><span>nearshoring</span></div>
+  </div>
+  <aside class="notes"><ul>
+    <li>Una de cada mil palabras que se publican en la prensa mexicana es un anglicismo sin adaptar.</li>
+    <li>Palabras como influencer, streaming o reality, escritas tal cual en inglés.</li>
+    <li>Ese número no existía: sale de este proyecto (1.18 por mil palabras).</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="El problema">
+  <h2 class="reveal" style="--i:1">El problema</h2>
+  <div class="row mt2">
+    <div class="col panel reveal" style="--i:2">
+      <h3>España</h3>
+      <div class="chips mt1"><span class="s">COALAS · corpus anotado</span><span class="s">ADoBo · competencia</span><span class="s">Observatorio Lázaro</span><span class="s">pylazaro · modelo libre</span></div>
+      <p class="mt1">Todo se construye con prensa española y con el diccionario de la RAE.</p>
+    </div>
+    <div class="col panel reveal" style="--i:3;border-left-color:#777;display:flex;align-items:center;gap:30px">
+      <div style="font:900 220px/1 var(--font);color:#ff2a1a">?</div>
+      <div><h3 style="color:#fff">México</h3><p>Sin corpus, sin detector y sin cifras propias.</p></div>
+    </div>
+  </div>
+  <p class="lede reveal mt2" style="--i:4">México es el país con más hispanohablantes del mundo y no tiene un recurso para medir sus anglicismos.</p>
+  <aside class="notes"><ul>
+    <li>Los recursos que existen para detectar anglicismos en español son de España: COALAS, ADoBo, el Observatorio Lázaro y su modelo pylazaro.</li>
+    <li>Todos usan prensa española y deciden qué es asimilado con el DLE.</li>
+    <li>Para México no hay nada equivalente. Ese es el vacío que atiende el proyecto.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="Objetivos">
+  <h2 class="reveal" style="--i:1">Objetivos</h2>
+  <p class="lede reveal" style="--i:2"><b>General:</b> construir un corpus de prensa mexicana y caracterizar sus anglicismos no asimilados en los niveles léxico, morfosintáctico, sintáctico y semántico.</p>
+  <div class="grid mt2" style="grid-template-columns:repeat(3,1fr)">
+    <div class="card reveal" style="--i:3"><div class="hd">1 · Recolectar</div><div class="bd"><div class="unit">Un corpus de forma automática y respetuosa</div></div></div>
+    <div class="card reveal" style="--i:4"><div class="hd">2 · Limpiar</div><div class="bd"><div class="unit">Sin perder la evidencia ortográfica</div></div></div>
+    <div class="card reveal" style="--i:5"><div class="hd">3 · Detectar</div><div class="bd"><div class="unit">Un detector por reglas y medir cada filtro</div></div></div>
+    <div class="card reveal" style="--i:6"><div class="hd">4 · Medir</div><div class="bd"><div class="unit">Estadística del corpus y densidad por sección</div></div></div>
+    <div class="card reveal" style="--i:7"><div class="hd">5 · Firma gramatical</div><div class="bd"><div class="unit">¿Morfología y sintaxis propias?</div></div></div>
+    <div class="card reveal" style="--i:8"><div class="hd">6 · Significado</div><div class="bd"><div class="unit">¿Dónde quedan en el espacio semántico?</div></div></div>
+  </div>
+  <aside class="notes"><ul>
+    <li>El objetivo general: construir el corpus y caracterizar los anglicismos en cuatro niveles de la lengua.</li>
+    <li>Seis objetivos específicos, uno por cada etapa del trabajo. Al final regreso a cada uno para decir si se cumplió.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="Hipótesis">
+  <h2 class="reveal" style="--i:1">Lo que se esperaba</h2>
+  <div class="hyp mt2">
+    <div class="c reveal" style="--i:2">H1</div><div class="t reveal" style="--i:2">Se detectan automáticamente con precisión cercana a <b>0.87</b></div><div class="reveal" style="--i:2"><span class="stamp">Pendiente</span></div>
+    <div class="c sub reveal" style="--i:3">H1a</div><div class="t reveal" style="--i:3">Tienen firma morfológica: el etiquetador los manda a nombre propio</div><div class="reveal" style="--i:3"><span class="stamp">Pendiente</span></div>
+    <div class="c sub reveal" style="--i:4">H1b</div><div class="t reveal" style="--i:4">Se integran a la oración igual que un sustantivo español</div><div class="reveal" style="--i:4"><span class="stamp">Pendiente</span></div>
+    <div class="c sub reveal" style="--i:5">H1c</div><div class="t reveal" style="--i:5">Quedan cerca de su equivalente en el espacio semántico</div><div class="reveal" style="--i:5"><span class="stamp">Pendiente</span></div>
+    <div class="c reveal" style="--i:6">H2</div><div class="t reveal" style="--i:6">Aparecen <b>al menos el doble</b> en secciones de alta expectativa</div><div class="reveal" style="--i:6"><span class="stamp">Pendiente</span></div>
+  </div>
+  <aside class="notes"><ul>
+    <li>H1: se pueden detectar con precisión cercana a la de Lázaro, 0.87.</li>
+    <li>Tres subhipótesis, una por nivel: morfología, sintaxis y semántica.</li>
+    <li>H2: en tecnología, espectáculos, deportes y negocios hay al menos el doble que en nacional, internacional, estados y sociedad.</li>
+    <li>Las dejo pendientes; el marcador se llena en las conclusiones.</li>
+  </ul></aside>
+</section>
+
+<!-- =====================================================================
+     02 · ANTECEDENTES: OBSERVATORIO LÁZARO
+     ===================================================================== -->
+<section class="slide" data-section="Observatorio Lázaro" data-num="02" data-budget="120" data-ticker="A" data-title="Observatorio Lázaro">
+  <div class="row" style="gap:70px;margin-top:10px">
+    <div class="reveal" style="--i:1">
+      <div class="person md"><img src="assets/elena.jpg" alt="Elena Álvarez-Mellado">
+        <div class="plate"><div class="n">Elena Álvarez-Mellado</div><div class="r">Creadora del Observatorio Lázaro</div></div></div>
+      <div class="person sm xs" style="margin-top:90px"><img src="assets/lignos.jpg" alt="Constantine Lignos">
+        <div class="plate"><div class="n">Constantine Lignos</div><div class="r">Brandeis University · coautor de COALAS</div></div></div>
+    </div>
+    <div class="col">
+      <h2 class="reveal" style="--i:2;margin-top:0">Observatorio Lázaro</h2>
+      <p class="lede reveal" style="--i:3">Profesora de Lingüística Computacional en la Universidad Autónoma de Madrid, doctora por la UNED y maestra por Brandeis.</p>
+      <div class="grid mt1" style="grid-template-columns:1fr 1fr;gap:18px">
+        <div class="card reveal" style="--i:4"><div class="hd">Observatorio Lázaro · 2020</div><div class="bd"><div class="unit">Revisa cada día la prensa española y guarda sus anglicismos</div></div></div>
+        <div class="card reveal" style="--i:5"><div class="hd">COALAS · 2022</div><div class="bd"><div class="unit">Corpus de prensa anotado a mano para entrenar modelos</div></div></div>
+        <div class="card reveal" style="--i:6"><div class="hd">ADoBo · 2021</div><div class="bd"><div class="unit">Competencia que fija cómo se evalúa un detector</div></div></div>
+        <div class="card reveal" style="--i:7"><div class="hd">pylazaro</div><div class="bd"><div class="unit">El modelo, libre en Python (licencia MIT)</div></div></div>
+      </div>
+      <div class="row mt1 reveal" style="--i:8;gap:50px;align-items:center">
+        <div class="row" style="gap:18px;align-items:center"><div class="big" style="font-size:72px"><span data-count="1880377">0</span></div><div class="cap" style="margin:0;width:220px">artículos desde abril de 2020</div></div>
+        <div class="row" style="gap:18px;align-items:center"><div class="big" style="font-size:72px">26</div><div class="cap" style="margin:0;width:200px">medios revisados cada día</div></div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes"><ul>
+    <li>El antecedente más cercano es el Observatorio Lázaro, de Elena Álvarez-Mellado, de la Universidad Autónoma de Madrid.</li>
+    <li>Ganó el premio Adam Kilgarriff en 2022. Constantine Lignos, de Brandeis, fue coautor de COALAS y codirector de su doctorado.</li>
+    <li>Cuatro productos: el observatorio, el corpus COALAS, la competencia ADoBo y el modelo pylazaro.</li>
+    <li>Lleva casi 1.9 millones de artículos desde 2020.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="Los 26 medios de Lázaro">
+  <h2 class="reveal" style="--i:1">Los 26 medios de Lázaro</h2>
+  <div class="row reveal mt1" style="--i:2;gap:20px;align-items:center">
+    <span class="chips"><span class="s">Abril 2020 · <b>8</b> medios</span></span>
+    <svg width="120" height="30"><path class="arrow" d="M5 15H110" marker-end="url(#ah)"/></svg>
+    <span class="chips"><span class="r">Septiembre 2022 · <b>26</b> medios</span></span>
+  </div>
+  <div class="medios mt2">
+    <div class="t reveal" style="--i:3">Diarios generalistas</div><div class="chips reveal" style="--i:3"><span>El País</span><span>El Mundo</span><span>La Vanguardia</span><span>elDiario.es</span><span>ABC</span><span>20minutos</span><span>El Confidencial</span><span>Público</span></div>
+    <div class="t reveal" style="--i:4">Agencia y deportes</div><div class="chips reveal" style="--i:4"><span>EFE</span><span>Marca</span></div>
+    <div class="t reveal" style="--i:5">Economía</div><div class="chips reveal" style="--i:5"><span>El Economista</span><span>Cinco Días</span><span>Expansión</span></div>
+    <div class="t reveal" style="--i:6">Revistas</div><div class="chips reveal" style="--i:6"><span>Elle</span><span>Fotogramas</span><span>Rolling Stone</span><span>Men's Health</span><span>Muy Interesante</span><span>Diez Minutos</span></div>
+    <div class="t reveal" style="--i:7">Independientes</div><div class="chips reveal" style="--i:7"><span>El Salto</span><span>La Marea</span><span>Jot Down</span><span>Pikara</span></div>
+    <div class="t reveal" style="--i:8">Ciencia y humor</div><div class="chips reveal" style="--i:8"><span>SINC</span><span>Climática</span><span>El Mundo Today</span></div>
+  </div>
+  <aside class="notes"><ul>
+    <li>Empezó en 2020 con 8 diarios y desde septiembre de 2022 revisa 26 medios.</li>
+    <li>Ojo con la mezcla: además de diarios, incluye revistas de moda, música y estilo de vida, que son justo donde más anglicismos hay.</li>
+    <li>Mi corpus, en cambio, solo tiene periódicos de información general.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="Cómo funciona pylazaro">
+  <h2 class="reveal" style="--i:1">Cómo funciona pylazaro</h2>
+  <div class="flow mt1 reveal" style="--i:2">
+    <div class="st"><b>1 · Fuentes</b>Canales RSS de cada medio</div>
+    <div class="st"><b>2 · Limpieza</b>Quita menús, anuncios y HTML</div>
+    <div class="st"><b>3 · spaCy</b>Oraciones y tokens</div>
+    <div class="st r"><b>4 · BiLSTM-CRF</b>Etiqueta cada token</div>
+    <div class="st"><b>5 · Base de datos</b>Préstamo, oración y fecha</div>
+  </div>
+  <div class="row mt1" style="gap:40px">
+    <div class="col panel reveal" style="--i:3">
+      <h3>Etiquetas BIO</h3>
+      <svg viewBox="0 0 760 150" width="100%">
+        <g font-size="34" text-anchor="middle">
+          <text x="60" y="50" fill="#ddd">Vimos</text><text x="160" y="50" fill="#ddd">el</text>
+          <text x="290" y="50" fill="#fff" font-weight="900">reality</text><text x="430" y="50" fill="#fff" font-weight="900">show</text>
+          <text x="530" y="50" fill="#ddd">en</text><text x="660" y="50" fill="#fff" font-weight="900">streaming</text>
+        </g>
+        <g font-size="24" font-weight="900" text-anchor="middle">
+          <rect x="20" y="78" width="80" height="44" fill="#444"/><text x="60" y="109" fill="#ccc">O</text>
+          <rect x="120" y="78" width="80" height="44" fill="#444"/><text x="160" y="109" fill="#ccc">O</text>
+          <rect x="220" y="78" width="140" height="44" fill="url(#gRed)"/><text x="290" y="109" fill="#fff">B-ENG</text>
+          <rect x="370" y="78" width="120" height="44" fill="url(#gRed)" opacity=".75"/><text x="430" y="109" fill="#fff">I-ENG</text>
+          <rect x="500" y="78" width="60" height="44" fill="#444"/><text x="530" y="109" fill="#ccc">O</text>
+          <rect x="580" y="78" width="160" height="44" fill="url(#gRed)"/><text x="660" y="109" fill="#fff">B-ENG</text>
+        </g>
+      </svg>
+      <p class="small">Ve el contexto, así que encuentra préstamos de varias palabras.</p>
+    </div>
+    <div class="col panel reveal" style="--i:4">
+      <h3>Entrenado con COALAS</h3>
+      <div class="big" style="font-size:64px"><span data-count="372701">0</span> <span style="font-size:36px;font-weight:500">tokens</span></div>
+      <svg viewBox="0 0 760 60" width="100%" class="mt1">
+        <rect x="0" y="0" width="471" height="46" fill="url(#gRed)"/><rect x="471" y="0" width="168" height="46" fill="url(#gSilver)"/><rect x="639" y="0" width="121" height="46" fill="#666"/>
+      </svg>
+      <div class="legend mt1"><span class="r">Entrenamiento 231,126</span><span>Desarrollo 82,578</span><span class="d">Prueba 58,997</span></div>
+      <p class="small mt1">Anotado por 9 lingüistas, con acuerdo κ = 0.91.</p>
+    </div>
+  </div>
+  <aside class="notes"><ul>
+    <li>El sistema baja las notas por RSS, las limpia, las parte con spaCy y un modelo BiLSTM-CRF etiqueta cada token.</li>
+    <li>El esquema es BIO: inicio de préstamo, continuación o nada. Por eso detecta "reality show" como una sola unidad.</li>
+    <li>Se entrenó con COALAS: 372 mil tokens de prensa española anotados por 9 lingüistas, con un acuerdo de 0.91.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="Métricas del modelo de Lázaro">
+  <h2 class="reveal" style="--i:1">Qué tan bueno es el modelo</h2>
+  <div class="row mt2" style="gap:30px">
+    <div class="card reveal" style="--i:2;flex:1"><div class="hd">F1</div><div class="bd"><div class="num" data-count="0.86" data-dec="2">0</div><div class="unit">balance entre las dos</div></div></div>
+    <div class="card reveal" style="--i:3;flex:1"><div class="hd">Precisión</div><div class="bd"><div class="num" data-count="0.90" data-dec="2">0</div><div class="unit">de lo que marca, cuánto es préstamo</div></div></div>
+    <div class="card reveal" style="--i:4;flex:1"><div class="hd">Exhaustividad</div><div class="bd"><div class="num" data-count="0.82" data-dec="2">0</div><div class="unit">de los préstamos, cuántos encuentra</div></div></div>
+  </div>
+  <div class="mt2 reveal" style="--i:5">
+    <div class="hbar" data-max="1" data-dec="2" style="--lw:420px;--bh:50px">
+      <div data-v="0.47" data-c="d">Búsqueda en diccionario</div>
+      <div data-v="0.55" data-c="s">CRF con rasgos a mano</div>
+      <div data-v="0.86" data-c="r">BiLSTM-CRF (pylazaro)</div>
+    </div>
+    <p class="small mt1" style="margin-left:442px">F1 a nivel de segmento sobre prensa española (Serigos 2017; COALAS 2022; Lázaro 2026).</p>
+  </div>
+  <aside class="notes"><ul>
+    <li>Sobre su conjunto de prueba, el modelo tiene F1 de 0.86: precisión 0.90 y exhaustividad 0.82.</li>
+    <li>Buscar en un diccionario da apenas 0.47, y un CRF clásico 0.55. El salto viene de leer el contexto.</li>
+    <li>Sus resultados sobre la prensa española los guardo para el final.</li>
+  </ul></aside>
+</section>
+
+<!-- =====================================================================
+     03 · MARCO TEÓRICO
+     ===================================================================== -->
+<section class="slide" data-section="Marco teórico" data-num="03" data-budget="60" data-ticker="A" data-title="Definición operativa">
+  <h2 class="reveal" style="--i:1">¿Qué es un anglicismo no asimilado?</h2>
+  <p class="lede reveal" style="--i:2">Una palabra que cumple las tres condiciones:</p>
+  <div class="row mt2" style="gap:30px">
+    <div class="col card reveal" style="--i:3"><div class="hd">1 · De origen inglés</div><div class="bd"><div class="unit">Deja fuera los galicismos: <i>boutique, ballet, vedette</i></div></div></div>
+    <div class="col card reveal" style="--i:4"><div class="hd">2 · Dentro de un texto en español</div><div class="bd"><div class="unit">Deja fuera citas y tuits en inglés (cambio de código)</div></div></div>
+    <div class="col card reveal" style="--i:5"><div class="hd">3 · Con su grafía original</div><div class="bd"><div class="unit">Deja fuera los adaptados: <i>hackear, futbol, overol</i></div></div></div>
+  </div>
+  <p class="lede reveal mt2" style="--i:6">El criterio es <b>ortográfico</b> y no depende del diccionario de España.</p>
+  <aside class="notes"><ul>
+    <li>Defino el anglicismo no asimilado con tres condiciones, y cada una descarta un tipo de error.</li>
+    <li>Sigo a Poplack y Dion: el cambio de código y el préstamo son fenómenos distintos.</li>
+    <li>La diferencia con Lázaro: ellos deciden con el DLE; yo con la grafía, porque el DLE está centrado en España.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="Qué sí y qué no se busca">
+  <h2 class="reveal" style="--i:1">Qué se busca y qué no</h2>
+  <table class="tbl mt2 reveal" style="--i:2">
+    <tr><th>Caso</th><th>¿Cuenta?</th><th>Ejemplos del corpus</th></tr>
+    <tr><td class="k">Palabra inglesa en una oración española</td><td class="yes">Sí</td><td><i>influencer, streaming, spoiler, malware</i></td></tr>
+    <tr><td class="k">Grafía inglesa ya integrada (asimilado)</td><td class="meh">Sí, aparte</td><td><i>chat, rock, set, chip, software</i></td></tr>
+    <tr><td class="k">Préstamo adaptado</td><td class="no">No</td><td><i>hackear, hackeo, overol</i></td></tr>
+    <tr><td class="k">Pasaje en inglés (cita o tuit)</td><td class="no">No</td><td>“Something went wrong”</td></tr>
+    <tr><td class="k">Nombre propio, marca o título</td><td class="no">No</td><td>The Good Wife, Ace Combat</td></tr>
+    <tr><td class="k">Préstamo de otra lengua</td><td class="no">No</td><td><i>boutique, amateur, ballet</i></td></tr>
+    <tr><td class="k">Palabra española que activa una regla</td><td class="no">No</td><td><i>deshacer, rickettsiosis</i></td></tr>
+  </table>
+  <aside class="notes"><ul>
+    <li>Esta tabla es la que usé para etiquetar a mano los 300 aciertos de la auditoría.</li>
+    <li>Los asimilados, como chat o rock, cumplen la definición pero los reporto aparte, porque Lázaro no los cuenta.</li>
+  </ul></aside>
+</section>
+
+<!-- =====================================================================
+     04 · DATOS
+     ===================================================================== -->
+<section class="slide" data-section="Datos" data-num="04" data-budget="80" data-ticker="B" data-title="Los 12 periódicos">
+  <h2 class="reveal" style="--i:1">12 periódicos mexicanos</h2>
+  <div class="np-grid mt2">
+    <div class="np logo reveal" style="--i:2"><img class="alto" src="assets/logos/tvazteca.svg" alt="TV Azteca"></div><div class="np logo reveal" style="--i:2"><img src="assets/logos/cronica.png" alt="La Crónica de Hoy"></div><div class="np logo reveal" style="--i:2"><img src="assets/logos/sdp.svg" alt="SDP Noticias"></div><div class="np logo reveal" style="--i:2"><img src="assets/logos/milenio.svg" alt="Milenio"></div>
+    <div class="np logo reveal" style="--i:3"><img src="assets/logos/financiero.svg" alt="El Financiero"></div><div class="np logo reveal" style="--i:3"><img src="assets/logos/heraldo.svg" alt="El Heraldo de México"></div><div class="np logo reveal" style="--i:3"><img src="assets/logos/excelsior.svg" alt="Excélsior"></div><div class="np logo reveal" style="--i:3"><img src="assets/logos/publimetro.png" alt="Publimetro"></div>
+    <div class="np logo reveal" style="--i:4"><img src="assets/logos/razon.svg" alt="La Razón"></div><div class="np logo reveal" style="--i:4"><img class="alto" src="assets/logos/24horas.svg" alt="24 Horas"></div><div class="np logo reveal" style="--i:4"><img src="assets/logos/proceso.svg" alt="Proceso"></div><div class="np logo reveal" style="--i:4"><img src="assets/logos/aristegui.svg" alt="Aristegui Noticias"></div>
+  </div>
+  <div class="np-grid mt2" style="grid-template-columns:repeat(5,1fr)">
+    <div class="np x reveal" style="--i:5"><s>El Universal</s><small>robots.txt lo prohíbe</small></div>
+    <div class="np x reveal" style="--i:5"><s>La Jornada</s><small>verificación antirrobots</small></div>
+    <div class="np x reveal" style="--i:5"><s>Sin Embargo</s><small>verificación antirrobots</small></div>
+    <div class="np x reveal" style="--i:5"><s>El Sol de México</s><small>error de acceso</small></div>
+    <div class="np x reveal" style="--i:5"><s>La Prensa</s><small>error de acceso</small></div>
+  </div>
+  <aside class="notes"><ul>
+    <li>Doce periódicos nacionales de información general, unos formales y otros populares.</li>
+    <li>Cinco quedaron fuera: El Universal lo prohíbe en su robots.txt, La Jornada y Sin Embargo tienen verificación contra robots, y El Sol de México y La Prensa devolvían error.</li>
+    <li>Los reemplacé con La Crónica, 24 Horas, Aristegui y TV Azteca.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="Cómo se recolectó">
+  <h2 class="reveal" style="--i:1">Cómo se recolectó</h2>
+  <div class="flow mt2 reveal" style="--i:2">
+    <div class="st"><b>RSS · sitemaps · portadas</b>Tres vías, una por medio</div>
+    <div class="st"><b>Clasificar</b>8 secciones comunes</div>
+    <div class="st r"><b>Cuotas</b>500 alta + 500 baja</div>
+    <div class="st"><b>trafilatura</b>Solo el cuerpo de la nota</div>
+    <div class="st"><b>JSON por líneas</b>Medio, sección y fecha</div>
+  </div>
+  <div class="row mt3" style="gap:30px">
+    <div class="col panel reveal" style="--i:3"><h3>Alta expectativa</h3><p>Tecnología · Espectáculos · Deportes · Negocios</p></div>
+    <div class="col panel reveal" style="--i:4;border-left-color:#888"><h3 style="color:#ddd">Baja expectativa</h3><p>Nacional · Internacional · Estados · Sociedad</p></div>
+  </div>
+  <p class="lede reveal mt2" style="--i:5">Se respeta el robots.txt de cada sitio, con pausa entre peticiones y un agente con correo de contacto.</p>
+  <aside class="notes"><ul>
+    <li>El recolector, recolector_v2.py, combina RSS, sitemaps y portadas, porque cada medio expone su contenido distinto.</li>
+    <li>Cada sección se traduce a una de ocho secciones comunes, y se llenan 500 notas de alta y 500 de baja por periódico.</li>
+    <li>Así ni el tamaño del medio ni su tema dominante se cuelan en las comparaciones.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="El corpus en cifras"
+  data-kicker="Última hora" data-head="Se recolecta un corpus propio de 12,000 notas"
+  data-sub="1,000 notas por periódico, del 18 de agosto al 17 de noviembre de 2026">
+  <h2 class="reveal" style="--i:1">El corpus en cifras</h2>
+  <div class="grid mt2" style="grid-template-columns:repeat(4,1fr);gap:30px">
+    <div class="card reveal" style="--i:2"><div class="hd">Notas</div><div class="bd"><div class="num s" data-count="12000">0</div><div class="unit">1,000 por periódico</div></div></div>
+    <div class="card reveal" style="--i:3"><div class="hd">Palabras</div><div class="bd"><div class="num s"><span data-count="5.9" data-dec="1">0</span> M</div><div class="unit">5,928,859 tokens</div></div></div>
+    <div class="card reveal" style="--i:4"><div class="hd">Días</div><div class="bd"><div class="num s" data-count="92">0</div><div class="unit">18 ago – 17 nov 2026</div></div></div>
+    <div class="card reveal" style="--i:5"><div class="hd">Vocabulario</div><div class="bd"><div class="num s" data-count="103899">0</div><div class="unit">formas distintas</div></div></div>
+  </div>
+  <aside class="notes"><ul>
+    <li>12,000 notas, casi 6 millones de palabras y 104 mil formas distintas en tres meses.</li>
+    <li>Igualar notas no iguala palabras: una nota de Proceso tiene 592 palabras y una de SDP 383. Por eso todo se compara en densidades por mil palabras.</li>
+  </ul></aside>
+</section>
+
+<!-- =====================================================================
+     05 · MATERIALES
+     ===================================================================== -->
+<section class="slide" data-section="Materiales" data-num="05" data-budget="30" data-ticker="B" data-title="Bibliotecas">
+  <h2 class="reveal" style="--i:1">Bibliotecas · Python 3.12</h2>
+  <div class="grid libs mt1">
+    <div class="card reveal" style="--i:2"><div class="hd">trafilatura</div><div class="bd"><div class="lg"><img src="assets/logos/trafilatura.png" alt=""></div><div class="unit">Extraer la nota</div></div></div>
+    <div class="card reveal" style="--i:2"><div class="hd">feedparser · requests</div><div class="bd"><div class="lg"><span class="tx">requests</span></div><div class="unit">RSS y descargas</div></div></div>
+    <div class="card reveal" style="--i:3"><div class="hd">pandas · NumPy</div><div class="bd"><div class="lg"><img src="assets/logos/pandas.svg" alt=""><img src="assets/logos/numpy.svg" alt=""></div><div class="unit">Tablas y conteos</div></div></div>
+    <div class="card reveal" style="--i:3"><div class="hd">NLTK</div><div class="bd"><div class="lg"><span class="tx">NLTK</span></div><div class="unit">Tokens y palabras vacías</div></div></div>
+    <div class="card reveal" style="--i:4"><div class="hd">spaCy</div><div class="bd"><div class="lg"><img src="assets/logos/spacy.svg" alt=""></div><div class="unit">Lemas, etiquetas y dependencias</div></div></div>
+    <div class="card reveal" style="--i:4"><div class="hd">gensim</div><div class="bd"><div class="lg"><img src="assets/logos/gensim.png" alt=""></div><div class="unit">Word2Vec y FastText</div></div></div>
+    <div class="card reveal" style="--i:5"><div class="hd">transformers · BETO</div><div class="bd"><div class="lg"><img src="assets/logos/huggingface.svg" alt=""><span class="tx">Hugging Face</span></div><div class="unit">Vectores en contexto</div></div></div>
+    <div class="card reveal" style="--i:5"><div class="hd">sentence-transformers</div><div class="bd"><div class="lg"><img src="assets/logos/sbert.png" alt=""></div><div class="unit">Vectores de oración</div></div></div>
+    <div class="card reveal" style="--i:6"><div class="hd">scikit-learn</div><div class="bd"><div class="lg"><img src="assets/logos/sklearn.svg" alt=""></div><div class="unit">Regresión logística</div></div></div>
+    <div class="card reveal" style="--i:6"><div class="hd">matplotlib</div><div class="bd"><div class="lg"><img src="assets/logos/matplotlib.svg" alt=""></div><div class="unit">Gráficas</div></div></div>
+    <div class="card dark reveal" style="--i:7;grid-column:span 2"><div class="hd">pylazaro · entorno aparte</div><div class="bd"><div class="lg"><span class="tx">pylazaro</span></div><div class="unit">Exige versiones de torch distintas a las de BETO</div></div></div>
+  </div>
+  <aside class="notes"><ul>
+    <li>Todo es de código abierto. Cada biblioteca cubre una etapa: recolección, limpieza, etiquetado y vectores.</li>
+    <li>pylazaro vive en un segundo entorno virtual porque sus versiones de torch chocan con las de BETO.</li>
+  </ul></aside>
+</section>
+
+<!-- =====================================================================
+     06 · LIMPIEZA DEL CORPUS
+     ===================================================================== -->
+<section class="slide" data-section="Limpieza del corpus" data-num="06" data-budget="40" data-ticker="B" data-title="Limpieza del corpus">
+  <h2 class="reveal" style="--i:1">Tres versiones de cada nota</h2>
+  <div class="flow mt2 reveal" style="--i:2">
+    <div class="st"><b>texto_crudo</b>Tal como sale del extractor</div>
+    <div class="st r"><b>texto_norm · detector</b>Conserva mayúsculas y tildes</div>
+    <div class="st"><b>texto_limpio · conteos</b>Minúsculas y sin puntuación</div>
+  </div>
+  <div class="grid mt3" style="grid-template-columns:repeat(3,1fr);gap:30px">
+    <div class="reveal" style="--i:3"><div class="big"><span data-count="0.88" data-dec="2">0</span>%</div><div class="cap">de los caracteres se quita, y ninguna nota se descarta</div></div>
+    <div class="reveal" style="--i:4"><div class="big red" data-count="18913">0</div><div class="cap">nombres propios aprendidos: mayúscula en ≥ 80% de sus apariciones</div></div>
+    <div class="reveal" style="--i:5"><div class="big">−<span data-count="44.5" data-dec="1">0</span>%</div><div class="cap">de tokens al quitar las palabras vacías</div></div>
+  </div>
+  <aside class="notes"><ul>
+    <li>La decisión clave fue no tener un solo texto limpio sino tres.</li>
+    <li>El detector usa el normalizado: si bajo todo a minúsculas pierdo la diferencia entre nombre propio y préstamo, y si quito acentos pierdo el filtro más barato, porque ningún anglicismo lleva tilde.</li>
+    <li>Aquí se aprenden 18,913 nombres propios del propio corpus.</li>
+  </ul></aside>
+</section>
+
+<!-- =====================================================================
+     07 · REGLAS DEL DETECTOR
+     ===================================================================== -->
+<section class="slide" data-section="Reglas del detector" data-num="07" data-budget="100" data-ticker="B" data-title="Diagrama de flujo del detector">
+  <h2 class="reveal" style="--i:1">El detector, paso a paso</h2>
+  <svg viewBox="0 0 1660 650" width="1430" height="560" style="display:block;margin:6px auto 0">
+    <!-- Salidas -->
+    <g class="pop" style="--d:200ms"><rect x="1050" y="10" width="590" height="80" fill="url(#gRed)"/><text x="1345" y="63" class="ntext w" style="font-size:36px;font-weight:900">ANGLICISMO · 12,526</text></g>
+    <g class="pop" style="--d:200ms"><rect x="20" y="560" width="1620" height="80" fill="url(#gSilver)"/><text x="830" y="613" class="ntext" style="font-size:36px;font-weight:900">NO ANGLICISMO</text></g>
+    <!-- Inicio -->
+    <g class="pop" style="--d:300ms"><rect x="20" y="255" width="150" height="130" rx="65" fill="#555"/><text x="95" y="314" class="ntext w">Palabra</text><text x="95" y="344" class="ntext w" style="font-weight:400;font-size:22px">del texto</text></g>
+    <!-- Decisiones -->
+    <g class="pop" style="--d:450ms"><rect x="210" y="245" width="250" height="150" class="node"/><text class="ntext"><tspan x="335" y="305">¿Menos de 3 letras,</tspan><tspan x="335" y="337">tilde o ñ?</tspan></text></g>
+    <g class="pop" style="--d:650ms"><rect x="500" y="245" width="250" height="150" class="node"/><text class="ntext"><tspan x="625" y="292">¿Adaptado, nombre</tspan><tspan x="625" y="324">propio, URL</tspan><tspan x="625" y="356">o marca?</tspan></text></g>
+    <g class="pop" style="--d:850ms"><rect x="790" y="245" width="250" height="150" class="node"/><text class="ntext"><tspan x="915" y="305">¿Prefijo culto y</tspan><tspan x="915" y="337">fuera de la lista?</tspan></text></g>
+    <g class="pop" style="--d:1050ms"><rect x="1080" y="245" width="250" height="150" class="node-r"/><text class="ntext w"><tspan x="1205" y="305">¿Está en la lista</tspan><tspan x="1205" y="337">de 1,052 formas?</tspan></text></g>
+    <g class="pop" style="--d:1250ms"><rect x="1370" y="245" width="250" height="150" class="node-r"/><text class="ntext w"><tspan x="1495" y="305">¿Cumple una de</tspan><tspan x="1495" y="337">las 11 reglas?</tspan></text></g>
+    <!-- Flechas "no" (siguen) -->
+    <path class="arrow draw" style="--d:400ms" d="M170 320H205" marker-end="url(#ah)"/>
+    <path class="arrow draw" style="--d:600ms" d="M460 320H495" marker-end="url(#ah)"/>
+    <path class="arrow draw" style="--d:800ms" d="M750 320H785" marker-end="url(#ah)"/>
+    <path class="arrow draw" style="--d:1000ms" d="M1040 320H1075" marker-end="url(#ah)"/>
+    <path class="arrow draw" style="--d:1200ms" d="M1330 320H1365" marker-end="url(#ah)"/>
+    <g class="pop" style="--d:700ms"><text x="478" y="305" class="albl" text-anchor="middle" font-size="20">no</text><text x="768" y="305" class="albl" text-anchor="middle" font-size="20">no</text><text x="1058" y="305" class="albl" text-anchor="middle" font-size="20">no</text><text x="1348" y="305" class="albl" text-anchor="middle" font-size="20">no</text></g>
+    <!-- Bajadas a NO ANGLICISMO -->
+    <path class="arrow draw" style="--d:550ms" d="M335 395V553" marker-end="url(#ah)"/>
+    <path class="arrow draw" style="--d:750ms" d="M625 395V553" marker-end="url(#ah)"/>
+    <path class="arrow draw" style="--d:950ms" d="M915 395V553" marker-end="url(#ah)"/>
+    <path class="arrow draw" style="--d:1400ms" d="M1495 395V553" marker-end="url(#ah)"/>
+    <g class="pop" style="--d:1500ms">
+      <text x="350" y="450" class="albl">sí</text><text x="640" y="450" class="albl">sí</text><text x="930" y="450" class="albl">sí</text><text x="1510" y="450" class="albl">no</text>
+      <text x="350" y="500" class="badge" fill="#ffd0c9" style="font-size:22px;text-anchor:start">−494</text>
+      <text x="640" y="500" class="badge" fill="#ffd0c9" style="font-size:22px;text-anchor:start">−28,349</text>
+      <text x="930" y="500" class="badge" fill="#ffd0c9" style="font-size:22px;text-anchor:start">−94</text>
+    </g>
+    <!-- Subidas a ANGLICISMO -->
+    <path class="arrow draw" style="--d:1150ms" d="M1205 245V97" marker-end="url(#ah)"/>
+    <path class="arrow draw" style="--d:1350ms" d="M1495 245V97" marker-end="url(#ah)"/>
+    <g class="pop" style="--d:1500ms">
+      <text x="1220" y="180" class="albl">sí</text><text x="1510" y="180" class="albl">sí</text>
+      <text x="1140" y="215" class="badge" fill="#fff" style="font-size:24px">+9,114</text>
+      <text x="1430" y="215" class="badge" fill="#fff" style="font-size:24px">+3,412</text>
+    </g>
+    <text x="20" y="200" fill="#bbb" style="font:500 24px var(--font)">41,463 candidatos en bruto</text>
+  </svg>
+  <aside class="notes"><ul>
+    <li>El detector es una cascada y el orden importa: cada filtro descarta antes de que el siguiente vea la palabra.</li>
+    <li>Primero se van las palabras cortas o con tilde, luego los adaptados, nombres propios, URL y marcas, y después los prefijos cultos.</li>
+    <li>Lo que sobrevive se busca en la lista de 1,052 formas y, si no está, se prueban las 11 reglas.</li>
+    <li>De 41,463 candidatos quedan 12,526. Solo el filtro de nombres propios descarta el 56%.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="Las 11 reglas ortográficas">
+  <h2 class="reveal" style="--i:1">Las 11 reglas ortográficas</h2>
+  <p class="lede reveal" style="--i:2">Secuencias que el español no produce por sí mismo. Apariciones que entran por cada regla:</p>
+  <div class="mt1 reveal" style="--i:3">
+    <div class="hbar" data-max="700" data-dec="0" style="--lw:360px;--bh:34px;--gap:10px;--fs:27px;--fv:25px">
+      <div data-v="683" data-c="r">Dígrafo <b>sh</b></div>
+      <div data-v="597" data-c="r">Terminación <b>-ing</b></div>
+      <div data-v="563" data-c="r"><b>w</b> inicial</div>
+      <div data-v="500" data-c="r">Dígrafo <b>ck</b></div>
+      <div data-v="321">Vocal doble <b>oo</b></div>
+      <div data-v="301">Doble <b>tt</b></div>
+      <div data-v="159">Doble <b>ff</b></div>
+      <div data-v="105">Doble <b>ss</b> final</div>
+      <div data-v="88">Grupo <b>ght</b></div>
+      <div data-v="84"><b>w</b> final</div>
+      <div data-v="11">Grupo <b>kn</b> inicial</div>
+    </div>
+  </div>
+  <aside class="notes"><ul>
+    <li>Las 11 reglas buscan secuencias de letras que el español no forma solo: sh, -ing, w inicial, ck, oo, tt, ff, ss final, ght, w final y kn.</li>
+    <li>Las cuatro primeras aportan casi todo. Juntas, las reglas aportan 3,412 aciertos.</li>
+    <li>Descarté tres más (-y, ee y ph) porque capturaban hay, leer o nombres propios.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="Ejemplos de la lista y de las reglas">
+  <h2 class="reveal" style="--i:1">Qué encuentra cada mecanismo</h2>
+  <div class="row mt2">
+    <div class="col panel reveal" style="--i:2">
+      <h3>La lista · 1,052 formas en 6 dominios</h3>
+      <div class="chips en mt1"><span>influencer</span><span>streaming</span><span>reality</span><span>show</span><span>software</span><span>podcast</span><span>playoffs</span><span>ranking</span><span>fan</span><span>app</span><span>coach</span><span>marketing</span></div>
+      <p class="small mt1">Préstamos que ya circulan · 9,114 aciertos</p>
+    </div>
+    <div class="col panel reveal" style="--i:3">
+      <h3>Las reglas · préstamos nuevos</h3>
+      <div class="medios" style="grid-template-columns:120px 1fr;row-gap:10px">
+        <div class="t">-ing</div><div class="chips en"><span>nearshoring</span><span>fracking</span><span>smishing</span></div>
+        <div class="t">sh</div><div class="chips en"><span>cashback</span><span>crush</span><span>sheriff</span></div>
+        <div class="t">ck</div><div class="chips en"><span>blockchain</span><span>backend</span><span>stickers</span></div>
+        <div class="t">w · tt · oo</div><div class="chips en"><span>wave</span><span>kilowatt</span><span>woofer</span><span>unfollow</span></div>
+      </div>
+      <p class="small mt1">La orilla del vocabulario · 3,412 aciertos</p>
+    </div>
+  </div>
+  <aside class="notes"><ul>
+    <li>La lista cubre los préstamos que ya circulan; las reglas encuentran los que nadie había documentado.</li>
+    <li>Nearshoring aparece 33 veces en negocios y no estaba en la lista original. Smishing y scraping vienen de seguridad informática.</li>
+  </ul></aside>
+</section>
+
+<!-- =====================================================================
+     08 · ANÁLISIS LÉXICO
+     ===================================================================== -->
+<section class="slide" data-section="Análisis léxico" data-num="08" data-budget="85" data-ticker="C" data-title="Dunning, Baayen y Herdan">
+  <h2 class="reveal" style="--i:1">Tres medidas clave</h2>
+  <div class="row mt2" style="gap:30px">
+    <div class="col card reveal" style="--i:2"><div class="hd">G² de Dunning</div><div class="bd" style="background:#1d1d1d;color:#fff">
+      <div class="formula">G² = 2 <span style="font-size:1.3em">∑</span> O<sub>i</sub> ln <span class="frac"><span>O<sub>i</sub></span><span>E<sub>i</sub></span></span></div>
+      <div class="unit" style="color:#ccc">¿La diferencia entre dos grupos es real? Funciona con frecuencias bajas.</div>
+      <div class="num s mt1" style="color:#ff3b2a" data-count="5600.6" data-dec="1">0</div><div class="unit" style="color:#ccc">alta contra baja expectativa (umbral: 3.84)</div></div></div>
+    <div class="col card reveal" style="--i:3"><div class="hd">P de Baayen</div><div class="bd" style="background:#1d1d1d;color:#fff">
+      <div class="formula">P = <span class="frac"><span>V<sub>1</sub></span><span>N</span></span></div>
+      <div class="unit" style="color:#ccc">Productividad: hapax entre todas las apariciones. ¿Siguen entrando palabras nuevas?</div>
+      <div class="num s mt1" style="color:#ff3b2a" data-count="0.040" data-dec="3">0</div><div class="unit" style="color:#ccc">corregida (0.139 en bruto)</div></div></div>
+    <div class="col card reveal" style="--i:4"><div class="hd">C de Herdan</div><div class="bd" style="background:#1d1d1d;color:#fff">
+      <div class="formula">C = <span class="frac"><span>log V</span><span>log N</span></span></div>
+      <div class="unit" style="color:#ccc">Riqueza léxica que no depende del tamaño del texto.</div>
+      <div class="num s mt1" style="color:#ff3b2a" data-count="0.708" data-dec="3">0</div><div class="unit" style="color:#ccc">préstamos, corregida · periódicos 0.784–0.802</div></div></div>
+  </div>
+  <aside class="notes"><ul>
+    <li>Dunning: compara frecuencias observadas con esperadas. Con 5,600 contra un umbral de 3.84, la diferencia entre grupos es indudable.</li>
+    <li>Baayen: proporción de palabras que aparecen una sola vez. Mide si la clase sigue abierta.</li>
+    <li>Herdan: relación logarítmica entre vocabulario y tamaño. Entre periódicos casi no cambia, así que la riqueza léxica no explica la densidad de préstamos.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="El corpus como texto natural">
+  <h2 class="reveal" style="--i:1">El corpus se porta como texto natural</h2>
+  <div class="grid mt2" style="grid-template-columns:repeat(3,1fr);gap:30px">
+    <div class="card reveal" style="--i:2"><div class="hd">Zipf</div><div class="bd"><div class="num s" data-count="-1.060" data-dec="3">0</div><div class="unit">pendiente; la teórica es −1</div></div></div>
+    <div class="card reveal" style="--i:3"><div class="hd">Heaps β</div><div class="bd"><div class="num s" data-count="0.491" data-dec="3">0</div><div class="unit">típico en prensa: 0.4 a 0.6</div></div></div>
+    <div class="card reveal" style="--i:4"><div class="hd">Hapax</div><div class="bd"><div class="num s"><span data-count="38.1" data-dec="1">0</span>%</div><div class="unit">del vocabulario aparece una vez</div></div></div>
+    <div class="card reveal" style="--i:5"><div class="hd">Cobertura</div><div class="bd"><div class="num s" data-count="171">0</div><div class="unit">formas cubren la mitad del texto</div></div></div>
+    <div class="card reveal" style="--i:6"><div class="hd">Entropía</div><div class="bd"><div class="num s"><span data-count="10.59" data-dec="2">0</span></div><div class="unit">bits sin contexto</div></div></div>
+    <div class="card reveal" style="--i:7"><div class="hd">Con la palabra previa</div><div class="bd"><div class="num s"><span data-count="6.69" data-dec="2">0</span></div><div class="unit">bits: el contexto quita 3.9</div></div></div>
+  </div>
+  <aside class="notes"><ul>
+    <li>Antes de buscar préstamos, el corpus pasa las pruebas clásicas: Zipf de −1.06 y Heaps de 0.49.</li>
+    <li>171 palabras cubren la mitad de todo el texto.</li>
+    <li>Conocer la palabra anterior baja la incertidumbre de 10.6 a 6.7 bits.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="Densidad por sección">
+  <h2 class="reveal" style="--i:1">¿Dónde hay más anglicismos?</h2>
+  <div class="row mt1" style="gap:60px;align-items:center">
+    <div class="col reveal" style="--i:2">
+      <div class="hbar" data-max="6" data-dec="2" style="--lw:250px;--bh:46px;--gap:12px">
+        <div data-v="5.35" data-c="r">Tecnología</div>
+        <div data-v="4.67" data-c="r">Espectáculos</div>
+        <div data-v="2.70" data-c="r">Deportes</div>
+        <div data-v="1.53" data-c="r">Negocios</div>
+        <div data-v="1.39">Internacional</div>
+        <div data-v="0.58">Sociedad</div>
+        <div data-v="0.58">Nacional</div>
+        <div data-v="0.57">Estados</div>
+      </div>
+      <div class="legend mt1" style="margin-left:272px"><span class="r">Alta expectativa</span><span>Baja expectativa</span><span style="color:#999">por mil palabras</span></div>
+    </div>
+    <div style="width:420px" class="reveal" style="--i:3">
+      <div class="big" data-count="2.16" data-dec="2">0</div><div class="cap">anglicismos por mil palabras en bruto</div>
+      <div class="big red mt2"><span data-count="4.63" data-dec="2">0</span>×</div><div class="cap">más en alta que en baja expectativa</div>
+    </div>
+  </div>
+  <aside class="notes"><ul>
+    <li>El detector marca 12,526 apariciones de 2,526 formas: 2.16 por mil palabras.</li>
+    <li>Tecnología tiene 5.35 y estados apenas 0.57: casi diez veces menos.</li>
+    <li>Alta contra baja: 4.63 veces, con intervalo de 4.22 a 5.06. Esto todavía es en bruto; en resultados lo corrijo.</li>
+  </ul></aside>
+</section>
+
+<!-- =====================================================================
+     09 · ANÁLISIS MORFOSINTÁCTICO
+     ===================================================================== -->
+<section class="slide" data-section="Análisis morfosintáctico" data-num="09" data-budget="40" data-ticker="C" data-title="Firma morfológica">
+  <h2 class="reveal" style="--i:1">spaCy no reconoce al préstamo</h2>
+  <div class="row mt2" style="gap:60px;align-items:center">
+    <div class="col reveal" style="--i:2">
+      <p class="lede" style="margin:0 0 18px">Etiquetados como nombre propio (PROPN):</p>
+      <div class="hbar" data-max="50" data-dec="1" data-suf="%" style="--lw:240px;--bh:64px">
+        <div data-v="42.5" data-c="r">Préstamos</div>
+        <div data-v="20.3">Resto</div>
+      </div>
+      <div class="big red mt2"><span data-count="2.09" data-dec="2">0</span>× <span style="font-size:40px;color:#ddd;font-weight:500">más probable · G² = 2,177.3</span></div>
+    </div>
+    <div style="width:560px" class="grid">
+      <div class="panel reveal" style="--i:3"><h3><i>app</i> → PROPN</h3><p><b>97.4%</b> de sus 155 apariciones</p></div>
+      <div class="panel reveal" style="--i:4"><h3><i>influencer</i> → VERB</h3><p>Lo lee como un infinitivo en <b>-er</b></p></div>
+      <div class="panel reveal" style="--i:5"><h3><i>gamer</i> → ADJ</h3><p>Etiqueta equivocada por la terminación</p></div>
+    </div>
+  </div>
+  <aside class="notes"><ul>
+    <li>Como el etiquetador no conoce estas palabras, el 42.5% termina como nombre propio, contra el 20.3% del resto: 2.09 veces más.</li>
+    <li>App es nombre propio el 97% de las veces e influencer sale como verbo, porque termina en -er.</li>
+    <li>La otra firma que probé, el lema idéntico, no distingue nada (1.10 veces).</li>
+  </ul></aside>
+</section>
+
+<!-- =====================================================================
+     10 · ANÁLISIS SINTÁCTICO
+     ===================================================================== -->
+<section class="slide" data-section="Análisis sintáctico" data-num="10" data-budget="40" data-ticker="C" data-title="Integración sintáctica">
+  <h2 class="reveal" style="--i:1">¿Se integra a la oración?</h2>
+  <div class="row mt1" style="gap:50px;align-items:center">
+    <svg viewBox="0 0 760 330" width="700" class="reveal" style="--i:2">
+      <path class="arrow draw" style="--d:500ms" d="M560 215 C560 70 330 70 330 205" marker-end="url(#ah)"/>
+      <path class="arrow draw" style="--d:800ms" d="M330 215 C330 130 110 130 110 205" marker-end="url(#ah)"/>
+      <text x="445" y="88" class="albl" text-anchor="middle" fill="#ff6b5a" style="fill:#ff8a7a">nsubj</text>
+      <text x="220" y="140" class="albl" text-anchor="middle" style="fill:#ff8a7a">det</text>
+      <g text-anchor="middle" font-size="44">
+        <text x="110" y="255" fill="#fff">La</text><text x="330" y="255" fill="#fff" font-weight="900" font-style="italic">influencer</text><text x="560" y="255" fill="#fff">señaló</text>
+      </g>
+      <g text-anchor="middle" font-size="24" font-weight="900" fill="#aaa">
+        <text x="110" y="300">DET</text><text x="330" y="300">NOUN</text><text x="560" y="300">VERB</text>
+      </g>
+    </svg>
+    <div class="col reveal" style="--i:3">
+      <div class="hbar" data-max="60" data-dec="1" data-suf="%" style="--lw:270px;--bh:40px;--gap:8px">
+        <div data-v="49.0" data-c="r">Determinante</div><div data-v="56.1">control</div>
+        <div data-v="19.1" data-c="r">Adjetivo</div><div data-v="24.8">control</div>
+        <div data-v="11.8" data-c="r">Objeto directo</div><div data-v="23.3">control</div>
+      </div>
+      <div class="legend mt1" style="margin-left:292px"><span class="r">Préstamos</span><span>Sustantivos españoles</span></div>
+    </div>
+  </div>
+  <p class="lede reveal mt1" style="--i:4">Sí se integra, pero <b>un poco menos</b> que un sustantivo español.</p>
+  <aside class="notes"><ul>
+    <li>El préstamo toma artículo y concuerda en género: "la influencer señaló".</li>
+    <li>Pero comparado con sustantivos españoles de frecuencia parecida, lleva menos determinante (49 contra 56%), menos adjetivo y es menos veces objeto directo.</li>
+    <li>Con 11,880 apariciones la diferencia es significativa. Es lo esperable de una palabra que todavía está entrando.</li>
+  </ul></aside>
+</section>
+
+<!-- =====================================================================
+     11 · ANÁLISIS SEMÁNTICO
+     ===================================================================== -->
+<section class="slide" data-section="Análisis semántico" data-num="11" data-budget="60" data-ticker="C" data-title="Préstamo y equivalente (Word2Vec)">
+  <h2 class="reveal" style="--i:1">Préstamo y equivalente, juntos</h2>
+  <div class="row mt2" style="gap:60px;align-items:center">
+    <div class="col reveal" style="--i:2">
+      <div class="hbar" data-max="1" data-dec="3" style="--lw:380px;--bh:52px">
+        <div data-v="0.720" data-c="r"><i>app</i> – aplicación</div>
+        <div data-v="0.698" data-c="r"><i>fans</i> – aficionados</div>
+        <div data-v="0.682" data-c="r"><i>show</i> – espectáculo</div>
+        <div data-v="0.167" data-c="k">Pares al azar (mediana)</div>
+      </div>
+      <p class="small mt1" style="margin-left:402px">Similitud coseno con Word2Vec entrenado sobre el corpus</p>
+    </div>
+    <div style="width:430px" class="reveal" style="--i:3">
+      <div class="big red">12<span style="font-size:70px;color:#ddd"> / 14</span></div>
+      <div class="cap">pares arriba del percentil 99 del azar. Fallan <i>look</i> y <i>software</i>.</div>
+    </div>
+  </div>
+  <aside class="notes"><ul>
+    <li>Entrené Word2Vec con el propio corpus. Un par al azar tiene coseno de 0.17; app y aplicación, 0.72.</li>
+    <li>12 de 14 pares quedan arriba del percentil 99. Look y software fallan porque no significan lo mismo que imagen o programa.</li>
+    <li>Además, la sección de una nota se adivina con 0.50 de ganancia sobre el azar, y el periódico con 0.17.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="BETO: prueba de sustitución">
+  <h2 class="reveal" style="--i:1">BETO: ¿qué palabra pondría?</h2>
+  <p class="lede reveal" style="--i:2">Se oculta el préstamo con [MASK] en 40 contextos y se ve si BETO propone el equivalente:</p>
+  <div class="mt2 reveal" style="--i:3">
+    <div class="hbar" data-max="100" data-dec="1" data-suf="%" style="--lw:520px;--bh:56px">
+      <div data-v="77.5" data-c="r"><i>podcast</i> → programa</div>
+      <div data-v="60" data-c="r"><i>app</i> → aplicación</div>
+      <div data-v="5" data-c="s"><i>streaming</i> → transmisión</div>
+      <div data-v="0" data-c="d"><i>influencer</i> → famoso</div>
+    </div>
+  </div>
+  <p class="lede reveal mt2" style="--i:4">Para <i>influencer</i> propone <b>cantante, joven o actriz</b>: no es sinónimo de famoso, es una profesión.</p>
+  <aside class="notes"><ul>
+    <li>Con BETO hice una prueba de sustitución: ocultar el préstamo y ver qué propone el modelo.</li>
+    <li>Para podcast propone programa casi siempre, y para app, aplicación. Para streaming casi nunca dice transmisión.</li>
+    <li>Y para influencer nunca dice famoso. Ese préstamo no tiene equivalente.</li>
+  </ul></aside>
+</section>
+
+<!-- =====================================================================
+     12 · RESULTADOS
+     ===================================================================== -->
+<section class="slide" data-section="Resultados" data-num="12" data-budget="140" data-ticker="C" data-title="Precisión del detector"
+  data-kicker="Breaking news" data-head="El detector acierta la mitad de las veces"
+  data-sub="Auditoría manual de 300 aciertos, con el mismo diseño que Lázaro">
+  <h2 class="reveal" style="--i:1">¿Qué tan certero es el detector?</h2>
+  <div class="row" style="gap:60px;align-items:center;margin-top:0">
+    <div class="reveal" style="--i:2;width:520px">
+      <div class="big" style="font-size:190px" data-count="0.546" data-dec="3">0</div>
+      <div class="cap">precisión ponderada por tokens [0.479, 0.611] · se esperaba ≈ 0.87</div>
+    </div>
+    <div class="col reveal" style="--i:3">
+      <div class="donut-wrap" data-donut="117:#e10600:Anglicismo,22:#ff9a8d:Asimilado,110:#cfcfcf:Nombre propio,28:#7d7d7d:Cambio de código,23:#4a4a4a:Otros errores"></div>
+    </div>
+  </div>
+  <aside class="notes"><ul>
+    <li>Anoté a mano 300 aciertos estratificados, con el mismo diseño de auditoría que Lázaro.</li>
+    <li>139 cumplen la definición. El error más común, por mucho, es el nombre propio: 110 de 300.</li>
+    <li>Ponderada por tokens, la precisión es 0.546, lejos del 0.87 esperado.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="Palabras detectadas (top 20)">
+  <h2 class="reveal" style="--i:1">Las 20 palabras más detectadas</h2>
+  <div class="row mt1 reveal" style="--i:2;gap:40px">
+    <div class="col"><div class="hbar" data-max="650" data-dec="0" style="--lw:170px;--bh:34px;--gap:9px;--fs:28px;--fv:24px">
+      <div data-v="613" data-c="r">fan</div><div data-v="535" data-c="r">influencer</div><div data-v="510" data-c="r">show</div><div data-v="368" data-c="r">reality</div><div data-v="299">pop</div>
+      <div data-v="282">rock</div><div data-v="214" data-c="r">streaming</div><div data-v="209">chip</div><div data-v="190" data-c="r">app</div><div data-v="189" data-c="r">ring</div>
+    </div></div>
+    <div class="col"><div class="hbar" data-max="650" data-dec="0" style="--lw:170px;--bh:34px;--gap:9px;--fs:28px;--fv:24px">
+      <div data-v="149">software</div><div data-v="145" data-c="r">top</div><div data-v="141">chat</div><div data-v="134">set</div><div data-v="125" data-c="d">post</div>
+      <div data-v="102">meme</div><div data-v="101" data-c="r">podcast</div><div data-v="98" data-c="r">ranking</div><div data-v="92" data-c="r">country</div><div data-v="92" data-c="d">with</div>
+    </div></div>
+  </div>
+  <div class="legend mt2 reveal" style="--i:3"><span class="r">Anglicismo no asimilado</span><span>Asimilado</span><span class="d">Error del detector</span></div>
+  <aside class="notes"><ul>
+    <li>Arriba: fan, influencer, show y reality, todas de espectáculos.</li>
+    <li>En gris, las asimiladas: pop, rock, chip, chat, set, meme y software, que para mí ya son del español.</li>
+    <li>Post sale casi siempre de "Washington Post" y with de tuits en inglés: son errores.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="Palabras con problemas">
+  <h2 class="reveal" style="--i:1">Fe de erratas: dónde falla</h2>
+  <div class="row mt1" style="gap:50px">
+    <div class="col reveal" style="--i:2">
+      <p class="lede" style="margin:0 0 14px">Precisión de cada mecanismo en la muestra:</p>
+      <div class="hbar" data-max="1" data-dec="2" style="--lw:230px;--bh:36px;--gap:9px;--fv:24px">
+        <div data-v="0.65" data-c="r">Lista</div>
+        <div data-v="0.33">-ing</div>
+        <div data-v="0.26">ck</div>
+        <div data-v="0.19">sh</div>
+        <div data-v="0.12">w inicial</div>
+        <div data-v="0.08" data-c="d">tt</div>
+        <div data-v="0" data-c="d">oo</div>
+      </div>
+    </div>
+    <div style="width:1000px;grid-template-columns:1fr 1fr;gap:16px" class="grid">
+      <div class="panel reveal" style="--i:3"><h3>sh · <i>deshacer</i></h3><p>El dígrafo se forma entre <b>des-</b> y <b>hacer</b></p></div>
+      <div class="panel reveal" style="--i:4"><h3>w · <i>with</i> (92)</h3><p>Tuits citados en inglés, no préstamos</p></div>
+      <div class="panel reveal" style="--i:5"><h3>ff · <i>saffir</i> (31)</h3><p>Escala Saffir-Simpson: temporada de huracanes</p></div>
+      <div class="panel reveal" style="--i:6"><h3>lista · <i>data</i> (17)</h3><p>Del verbo <b>datar</b>: “una casa que data de 1953”</p></div>
+      <div class="panel reveal" style="--i:7;border-left-color:#888;grid-column:1/-1"><h3 style="color:#ddd">Se pierden: <i>vip</i> 398 · <i>tour</i> 363 · <i>ceo</i> 210</h3><p>El filtro de nombres propios se los come</p></div>
+    </div>
+  </div>
+  <aside class="notes"><ul>
+    <li>La lista acierta 65%; las reglas entre 0 y 33%. Oo y tt casi solo traen apellidos.</li>
+    <li>Deshacer cae en la regla sh por el prefijo des-. With llega al top 20 por tuits en inglés. Saffir viene de los huracanes.</li>
+    <li>Y el filtro de nombres propios se come préstamos reales que casi siempre van con mayúscula, como vip, tour o ceo.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="Densidad corregida">
+  <h2 class="reveal" style="--i:1">Corrigiendo el ruido</h2>
+  <div class="row mt2" style="gap:40px;align-items:center;justify-content:center">
+    <div class="card dark reveal" style="--i:2;width:440px"><div class="hd">Detector en bruto</div><div class="bd"><div class="num" data-count="2.16" data-dec="2">0</div><div class="unit">por mil palabras</div></div></div>
+    <svg width="120" height="60" class="reveal" style="--i:3"><path class="arrow" d="M5 30H110" marker-end="url(#ah)"/></svg>
+    <div class="card reveal" style="--i:4;width:440px"><div class="hd">Detector corregido</div><div class="bd"><div class="num" data-count="1.18" data-dec="2">0</div><div class="unit">por mil palabras</div></div></div>
+    <div style="font:900 110px/1 var(--font);color:#ff3b2a" class="reveal" style="--i:5">=</div>
+    <div class="card reveal" style="--i:6;width:440px"><div class="hd">pylazaro · 60,000 oraciones</div><div class="bd"><div class="num" data-count="1.18" data-dec="2">0</div><div class="unit">por mil palabras [1.12, 1.24]</div></div></div>
+  </div>
+  <p class="lede reveal mt3" style="--i:7;text-align:center;max-width:none">Dos instrumentos que no comparten nada llegan a la <b>misma cifra</b>.</p>
+  <aside class="notes"><ul>
+    <li>Si a cada aparición le aplico la precisión de su estrato, la densidad baja de 2.16 a 1.18 por mil palabras.</li>
+    <li>Luego corrí el modelo de Lázaro sobre 60,000 oraciones de mi corpus y dio exactamente 1.18.</li>
+    <li>Son métodos totalmente distintos y coinciden: eso valida la corrección. De aquí sale el "1 de cada 1,000" del inicio.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="Hipótesis H2">
+  <h2 class="reveal" style="--i:1">H2: el tema manda</h2>
+  <div class="grid mt2" style="grid-template-columns:repeat(3,1fr);gap:30px">
+    <div class="card dark reveal" style="--i:2"><div class="hd">En bruto</div><div class="bd"><div class="num"><span data-count="4.6" data-dec="1">0</span>×</div><div class="unit">G² = 5,600.6</div></div></div>
+    <div class="card reveal" style="--i:3"><div class="hd">Corregida</div><div class="bd"><div class="num" style="color:#c40000"><span data-count="6.0" data-dec="1">0</span>×</div><div class="unit">1.75 contra 0.29 por mil tokens</div></div></div>
+    <div class="card dark reveal" style="--i:4"><div class="hd">Según pylazaro</div><div class="bd"><div class="num"><span data-count="5.71" data-dec="2">0</span>×</div><div class="unit">intervalo de 5.05 a 6.53</div></div></div>
+  </div>
+  <div class="row mt2 reveal" style="--i:5;align-items:center;gap:30px">
+    <span class="tag" style="background:var(--g-silver);color:#333">Meta de H2: 2×</span>
+    <p class="lede" style="margin:0">Al corregir, la diferencia <b>sube</b>: los errores se concentran en las secciones de baja expectativa.</p>
+  </div>
+  <aside class="notes"><ul>
+    <li>H2 pedía al menos el doble. En bruto es 4.6 veces, corregida 6.0 y según pylazaro 5.71.</li>
+    <li>Lo que esperaba era que corregir la debilitara, y pasó lo contrario: en baja expectativa solo el 26% de los aciertos son préstamos, contra el 52% en alta.</li>
+  </ul></aside>
+</section>
+
+<!-- =====================================================================
+     13 · LÁZARO CONTRA ESTE TRABAJO
+     ===================================================================== -->
+<section class="slide" data-section="Lázaro vs. este trabajo" data-num="13" data-budget="100" data-ticker="D" data-title="Comparación punto por punto">
+  <h2 class="reveal" style="--i:1">Lázaro contra este trabajo</h2>
+  <table class="tbl mt1 reveal" style="--i:2">
+    <tr><th>Aspecto</th><th>Este trabajo</th><th>Observatorio Lázaro</th></tr>
+    <tr><td class="k">País · medios</td><td>México · 12 periódicos</td><td>España · 26 medios</td></tr>
+    <tr><td class="k">Tamaño</td><td>12,000 notas</td><td>1,880,377 artículos</td></tr>
+    <tr><td class="k">Método</td><td>Lista + 11 reglas</td><td>BiLSTM-CRF</td></tr>
+    <tr><td class="k">Precisión por tokens</td><td class="hl">0.546</td><td class="hl">0.87</td></tr>
+    <tr><td class="k">Error principal</td><td>Nombre propio · 110 de 300</td><td>Idioma equivocado · 79 de 1,000</td></tr>
+    <tr><td class="k">Exhaustividad</td><td>≈ 0.59 (estimada)</td><td>0.82</td></tr>
+    <tr><td class="k">Hapax corregido</td><td>52.3% de los tipos</td><td>53.6% de los tipos</td></tr>
+    <tr><td class="k">Top 20 en común</td><td colspan="2" style="text-align:center"><b>10 de 20</b>: influencer, app, reality, streaming, ranking, top, podcast, show, software, post</td></tr>
+  </table>
+  <aside class="notes"><ul>
+    <li>La diferencia grande es la precisión, y se explica por los nombres propios: 37% de mi muestra contra 5% de la suya.</li>
+    <li>Un modelo secuencial ve el contexto; las reglas solo ven la palabra. La lista sola tiene 0.65, cerca de su 0.68 en bruto.</li>
+    <li>Ya corregida, la forma de la distribución es casi igual: 52% de hapax contra 54%.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="pylazaro sobre el corpus mexicano">
+  <h2 class="reveal" style="--i:1">pylazaro en la prensa mexicana</h2>
+  <div class="grid mt1" style="grid-template-columns:repeat(4,1fr);gap:24px">
+    <div class="card reveal" style="--i:2"><div class="hd">Segmentos</div><div class="bd"><div class="num s" data-count="1911">0</div><div class="unit">en 60,000 oraciones</div></div></div>
+    <div class="card reveal" style="--i:3"><div class="hd">Cobertura del detector</div><div class="bd"><div class="num s" data-count="0.719" data-dec="3">0</div><div class="unit">de lo que marca pylazaro</div></div></div>
+    <div class="card reveal" style="--i:4"><div class="hd">Confirmados</div><div class="bd"><div class="num s"><span data-count="41.4" data-dec="1">0</span>%</div><div class="unit">de los aciertos del detector</div></div></div>
+    <div class="card reveal" style="--i:5"><div class="hd">Tipos</div><div class="bd"><div class="num s" data-count="627">0</div><div class="unit">399 aparecen una sola vez</div></div></div>
+  </div>
+  <div class="row mt2" style="gap:30px">
+    <div class="col panel reveal" style="--i:6"><h3>Lo que al detector le faltó</h3><div class="chips en mt1"><span>gameplay <i>29</i></span><span>premium <i>17</i></span><span>chance <i>15</i></span><span>chatbot <i>10</i></span><span>esports</span><span>token</span></div></div>
+    <div class="col panel reveal" style="--i:7"><h3>De varias palabras · 13.6%</h3><div class="chips en mt1"><span>reality show <i>28</i></span><span>hip hop <i>20</i></span><span>sold out</span><span>power bank</span><span>carry trade</span></div></div>
+  </div>
+  <aside class="notes"><ul>
+    <li>pylazaro marcó 1,911 segmentos. Mi detector cubre el 72% de ellos, y pylazaro confirma el 41% de mis aciertos.</li>
+    <li>Lo que me faltó es vocabulario de videojuegos y tecnología, más los préstamos de varias palabras, que un detector palabra por palabra no puede ver.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="México contra España"
+  data-kicker="Exclusiva" data-head="México usa la mitad de anglicismos que España"
+  data-sub="Mismo modelo para los dos países, por cada mil tokens">
+  <h2 class="reveal" style="--i:1">México contra España</h2>
+  <div class="mt2 reveal" style="--i:2">
+    <div class="hbar" data-max="2.2" data-dec="2" style="--lw:240px;--bh:96px;--gap:30px;--fs:40px;--fv:56px">
+      <div data-v="1.00" data-c="r">México</div>
+      <div data-v="2.02">España</div>
+    </div>
+  </div>
+  <p class="lede reveal mt1" style="--i:3">En cada sección comparable México queda entre <b>0.41 y 0.66</b> veces el valor español.</p>
+  <aside class="notes"><ul>
+    <li>Con el mismo instrumento, el modelo de Lázaro marca 1.00 por mil tokens en México y 2.02 en España.</li>
+    <li>La diferencia se repite sección por sección. La reserva: el modelo está entrenado con prensa española y puede perder exhaustividad con vocabulario mexicano.</li>
+  </ul></aside>
+</section>
+
+<!-- =====================================================================
+     14 · PERIÓDICOS MEXICANOS
+     ===================================================================== -->
+<section class="slide" data-section="Periódicos mexicanos" data-num="14" data-budget="55" data-ticker="D" data-title="Pronóstico por periódico">
+  <h2 class="reveal" style="--i:1">El pronóstico por periódico</h2>
+  <div class="row mt1" style="gap:50px;align-items:center">
+    <div class="col reveal" style="--i:2">
+      <div class="hbar" data-max="1.8" data-dec="2" style="--lw:300px;--bh:30px;--gap:8px;--fs:26px;--fv:24px">
+        <div data-v="1.61" data-c="r">TV Azteca</div><div data-v="1.36" data-c="r">SDP Noticias</div><div data-v="1.34" data-c="r">La Crónica de Hoy</div>
+        <div data-v="1.12">Milenio</div><div data-v="1.12">El Heraldo de México</div><div data-v="1.11">El Financiero</div><div data-v="1.11">Excélsior</div><div data-v="1.03">Publimetro</div><div data-v="0.95">La Razón</div><div data-v="0.82">24 Horas</div>
+        <div data-v="0.63" data-c="d">Proceso</div><div data-v="0.47" data-c="d">Aristegui Noticias</div>
+      </div>
+      <p class="small mt1" style="margin-left:322px">Densidad corregida por mil tokens</p>
+    </div>
+    <div style="width:420px" class="reveal" style="--i:3">
+      <div class="big red" data-count="0.89" data-dec="2">0</div><div class="cap">Spearman con pylazaro: los dos ordenan igual</div>
+      <div class="big mt2">3.4×</div><div class="cap">del primero al último; entre secciones es 6.0×</div>
+    </div>
+  </div>
+  <aside class="notes"><ul>
+    <li>Tres bloques: arriba TV Azteca, SDP y La Crónica, con mucha televisión y espectáculos; abajo Proceso y Aristegui, de análisis político.</li>
+    <li>pylazaro ordena casi igual: Spearman de 0.89.</li>
+    <li>El tema pesa más que el medio (6.0 contra 3.4 veces), pero el medio no es neutral.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="La palabra de cada periódico">
+  <h2 class="reveal" style="--i:1">La palabra de cada periódico</h2>
+  <div class="grid tight mt1" style="grid-template-columns:repeat(4,1fr);gap:14px">
+    <div class="card reveal" style="--i:2"><div class="hd">TV Azteca</div><div class="bd"><div class="num s en">fans</div><div class="unit">124</div></div></div>
+    <div class="card reveal" style="--i:2"><div class="hd">La Crónica de Hoy</div><div class="bd"><div class="num s en">rock</div><div class="unit">75 · cobertura musical</div></div></div>
+    <div class="card reveal" style="--i:2"><div class="hd">SDP Noticias</div><div class="bd"><div class="num s en">setlist</div><div class="unit">26</div></div></div>
+    <div class="card reveal" style="--i:2"><div class="hd">Excélsior</div><div class="bd"><div class="num s en">trading</div><div class="unit">48 · plataformas de inversión</div></div></div>
+    <div class="card reveal" style="--i:3"><div class="hd">Publimetro</div><div class="bd"><div class="num s en">reality</div><div class="unit">88</div></div></div>
+    <div class="card reveal" style="--i:3"><div class="hd">La Razón</div><div class="bd"><div class="num s en">crack</div><div class="unit">14 · un titular repetido</div></div></div>
+    <div class="card reveal" style="--i:3"><div class="hd">Milenio</div><div class="bd"><div class="num s en">chips</div><div class="unit">32</div></div></div>
+    <div class="card reveal" style="--i:3"><div class="hd">El Financiero</div><div class="bd"><div class="num s en">ring</div><div class="unit">40</div></div></div>
+    <div class="card dark reveal" style="--i:4"><div class="hd">24 Horas</div><div class="bd"><div class="num s en">data</div><div class="unit">17 · error: verbo datar</div></div></div>
+    <div class="card dark reveal" style="--i:4"><div class="hd">Proceso</div><div class="bd"><div class="num s en">post</div><div class="unit">28 · error: Washington Post</div></div></div>
+    <div class="card dark reveal" style="--i:4"><div class="hd">Aristegui</div><div class="bd"><div class="num s en">with</div><div class="unit">28 · error: citas en inglés</div></div></div>
+    <div class="card reveal" style="--i:4"><div class="hd">El Heraldo</div><div class="bd"><div class="num s en">chat</div><div class="unit">34</div></div></div>
+  </div>
+  <aside class="notes"><ul>
+    <li>Los doce comparten un núcleo: show, fans, influencer, pop y reality. Lo que distingue a cada uno está en la orilla.</li>
+    <li>Excélsior es el único donde gana trading; La Crónica tiene rock por su cobertura musical.</li>
+    <li>En los medios con menos préstamos, lo que más pesa son los errores: post en Proceso y with en Aristegui.</li>
+  </ul></aside>
+</section>
+
+<!-- =====================================================================
+     15 · LIMITACIONES Y DISCUSIÓN
+     ===================================================================== -->
+<section class="slide" data-section="Limitaciones y discusión" data-num="15" data-budget="70" data-ticker="D" data-title="Limitaciones">
+  <h2 class="reveal" style="--i:1">Limitaciones</h2>
+  <div class="grid mt2" style="grid-template-columns:1fr 1fr;gap:26px">
+    <div class="panel reveal" style="--i:2"><h3>1 · Exhaustividad sin anotación humana</h3><p>El ≈ 0.59 supone que pylazaro funciona igual en México.</p></div>
+    <div class="panel reveal" style="--i:3"><h3>2 · Un solo anotador</h3><p>Sin acuerdo entre anotadores; Lázaro reporta κ = 0.91.</p></div>
+    <div class="panel reveal" style="--i:4"><h3>3 · Palabra por palabra</h3><p>No ve <i>prime time, kill switch</i> ni <i>power bank</i>.</p></div>
+    <div class="panel reveal" style="--i:5"><h3>4 · Solo tres meses</h3><p>Los huracanes traen <i>saffir</i> y el béisbol <i>outs</i> y <i>playoffs</i>.</p></div>
+  </div>
+  <aside class="notes"><ul>
+    <li>La exhaustividad no se mide contra una anotación humana sino contra pylazaro.</li>
+    <li>Anoté yo solo, sin segundo anotador. El texto limpio tampoco conserva cursivas ni comillas, que son justo las marcas de un extranjerismo.</li>
+    <li>El detector no ve préstamos de varias palabras, y tres meses exageran los temas de temporada.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="Qué se hizo mal y cómo mejorarlo">
+  <h2 class="reveal" style="--i:1">Qué falló y cómo mejorarlo</h2>
+  <table class="tbl mt2 reveal" style="--i:2">
+    <tr><th>Problema</th><th>Dato</th><th>Mejora</th></tr>
+    <tr><td class="k">Nombres propios</td><td class="hl">110 de 300</td><td>Filtro con reconocimiento de entidades</td></tr>
+    <tr><td class="k">Reglas ortográficas</td><td class="hl">12% a 33%</td><td>Validar cada acierto con su contexto</td></tr>
+    <tr><td class="k">Huecos de la lista</td><td class="hl">gameplay, premium</td><td>Ampliarla con lo que encuentra pylazaro</td></tr>
+    <tr><td class="k">Préstamos de varias palabras</td><td class="hl">13.6% en pylazaro</td><td>Un modelo secuencial que vea el contexto</td></tr>
+    <tr><td class="k">Anotación</td><td class="hl">1 anotador</td><td>Segundo anotador y medir κ</td></tr>
+  </table>
+  <aside class="notes"><ul>
+    <li>La mejora con más efecto sería un filtro de entidades, porque los nombres propios son el 37% de la muestra.</li>
+    <li>Las reglas necesitan contexto, y la lista crecer con lo que encuentra pylazaro.</li>
+    <li>A largo plazo, un modelo que lea el contexto entrenado con estos datos mexicanos.</li>
+  </ul></aside>
+</section>
+
+<!-- =====================================================================
+     16 · CONCLUSIONES
+     ===================================================================== -->
+<section class="slide" data-section="Conclusiones" data-num="16" data-budget="75" data-ticker="D" data-title="Marcador de hipótesis">
+  <h2 class="reveal" style="--i:1">El marcador final</h2>
+  <div class="hyp mt2" style="grid-template-columns:120px 1fr 230px 360px">
+    <div class="c reveal" style="--i:2">H1</div><div class="t reveal" style="--i:2">Detección con precisión ≈ 0.87</div><div class="res mid reveal" style="--i:2">Parcial</div><div class="d reveal" style="--i:2">0.546; la lista sola 0.61–0.79</div>
+    <div class="c sub reveal" style="--i:3">H1a</div><div class="t reveal" style="--i:3">Firma morfológica</div><div class="res mid reveal" style="--i:3">En parte</div><div class="d reveal" style="--i:3">PROPN 2.09×; lema idéntico no</div>
+    <div class="c sub reveal" style="--i:4">H1b</div><div class="t reveal" style="--i:4">Integración igual a un sustantivo</div><div class="res bad reveal" style="--i:4">Se refuta</div><div class="d reveal" style="--i:4">Determinante 49.0% contra 56.1%</div>
+    <div class="c sub reveal" style="--i:5">H1c</div><div class="t reveal" style="--i:5">Cerca de su equivalente</div><div class="res ok reveal" style="--i:5">Se cumple</div><div class="d reveal" style="--i:5">12 de 14 pares</div>
+    <div class="c reveal" style="--i:6">H2</div><div class="t reveal" style="--i:6">Al menos el doble en alta expectativa</div><div class="res ok reveal" style="--i:6">Se cumple</div><div class="d reveal" style="--i:6">4.6× · 6.0× · 5.71×</div>
+  </div>
+  <aside class="notes"><ul>
+    <li>H1 se cumple solo en parte: la lista sí sirve, las reglas no.</li>
+    <li>H1b es la única que se refuta: el préstamo se integra, pero un poco menos.</li>
+    <li>H2 se cumple con margen y con los tres criterios. Los seis objetivos se cumplen; el quinto, en parte.</li>
+  </ul></aside>
+</section>
+
+<section class="slide" data-title="El aporte"
+  data-kicker="En vivo" data-head="Primer material de evaluación de anglicismos para México"
+  data-sub="Corpus balanceado, auditoría manual y comparación con el modelo de Lázaro">
+  <h2 class="reveal" style="--i:1">Lo que deja el proyecto</h2>
+  <div class="grid mt2" style="grid-template-columns:repeat(4,1fr);gap:26px">
+    <div class="card reveal" style="--i:2"><div class="hd">Corpus balanceado</div><div class="bd"><div class="num s" data-count="12000">0</div><div class="unit">notas de 12 periódicos</div></div></div>
+    <div class="card reveal" style="--i:3"><div class="hd">Validados a mano</div><div class="bd"><div class="num s" data-count="300">0</div><div class="unit">aciertos con etiqueta</div></div></div>
+    <div class="card reveal" style="--i:4"><div class="hd">Con pylazaro</div><div class="bd"><div class="num s" data-count="60000">0</div><div class="unit">oraciones procesadas</div></div></div>
+    <div class="card reveal" style="--i:5"><div class="hd">México / España</div><div class="bd"><div class="num s">½</div><div class="unit">de la densidad española</div></div></div>
+  </div>
+  <aside class="notes"><ul>
+    <li>El proyecto deja, hasta donde sé, el primer material de evaluación de anglicismos para la prensa mexicana.</li>
+    <li>Y una respuesta clara: México usa alrededor de la mitad que España.</li>
+    <li>Un detector por reglas sirve para empezar y entender el fenómeno; para un observatorio hace falta un modelo que vea el contexto.</li>
+  </ul></aside>
+</section>
+
+<!-- =====================================================================
+     CIERRE
+     ===================================================================== -->
+<section class="slide portada" data-section="Hasta la próxima" data-budget="15" data-ticker="D" data-title="Gracias"
+  data-kicker="Fin de la emisión" data-head="Gracias · ¿Preguntas?"
+  data-sub="Arturo Jaramillo Salmerón · Procesamiento del Lenguaje Natural · UNAM FES Acatlán">
+  <div>
+    <div class="reveal" style="--i:0" data-logo></div>
+    <h1 class="reveal" style="--i:1">Gracias</h1>
+    <p class="reveal" style="--i:2">¿Preguntas?</p>
+  </div>
+  <aside class="notes"><ul>
+    <li>Con esto cierro la emisión. Muchas gracias.</li>
+    <li>Quedo atento a sus preguntas.</li>
+  </ul></aside>
+</section>
+
+  <!-- ============ GRÁFICOS FIJOS ============ -->
+  <div id="bug">
+    <div class="bug-live"><span class="dot"></span><span class="txt">LIVE</span></div>
+    <div class="bug-row shine"><div class="clock" id="clock">12<span class="colon">:</span>00</div><div class="place">CDMX</div></div>
+  </div>
+  <div id="station" data-logo></div>
+
+  <div id="l3">
+    <div class="l3-tabw"><div class="l3-tab" id="l3-kicker"></div></div>
+    <div class="l3-barw"><div class="l3-bar"><div class="l3-head" id="l3-head"></div><div class="l3-sub" id="l3-sub"></div></div><div class="sweep"></div></div>
+  </div>
+
+  <div id="ticker">
+    <div class="tk-label"><div class="tk-face a">ÚLTIMA HORA</div><div class="tk-face b">BREAKING NEWS<span class="eng">ENG</span></div></div>
+    <div class="tk-window"><div class="tk-track" id="tk-track"></div></div>
+    <div class="tk-end" data-logo></div>
+  </div>
+
+  <div id="stinger">
+    <div class="st-panel p1"></div><div class="st-panel p2"></div><div class="st-panel p3"></div>
+    <div class="st-content">
+      <div class="st-streak s1"></div><div class="st-streak s2"></div>
+      <div class="st-logo"><div data-logo></div><div class="flare"></div></div>
+      <div class="st-section" id="st-section"><span class="st-num" id="st-num">01</span><span class="st-title" id="st-title"></span></div>
+    </div>
+  </div>
+
+  <div id="hint"><kbd>→</kbd> siguiente · <kbd>←</kbd> anterior · <kbd>F</kbd> pantalla completa · <kbd>P</kbd> ventana del presentador · <kbd>H</kbd> ocultar cintillo · <kbd>?</kbd> ayuda</div>
+</div>
+
+<!-- ============ VENTANA DEL PRESENTADOR ============ -->
+<div id="presenter">
+  <div>
+    <div class="p-top">
+      <div class="p-total" id="pTotal">00:00</div><div class="p-of">/ 20:00</div>
+      <div class="p-pace" id="pPace">Sin iniciar</div>
+      <div class="p-btns">
+        <button class="p-btn" id="pStart">Iniciar (S)</button>
+        <button class="p-btn" id="pReset">Reiniciar</button>
+      </div>
+    </div>
+    <div class="p-bar" style="margin-top:12px"><i id="pBarTotal"></i></div>
+  </div>
+  <div class="p-sec">
+    <div class="p-sec-h"><div class="p-sec-name" id="pSecName"></div><div class="p-sec-time" id="pSecTime"></div></div>
+    <div class="p-bar"><i id="pBarSec"></i></div>
+  </div>
+  <div class="p-main">
+    <div class="p-cur">
+      <div class="p-cur-t" id="pCurT"></div>
+      <div class="p-cur-h" id="pCurH"></div>
+      <div class="p-notes" id="pNotes"></div>
+    </div>
+    <div class="p-side">
+      <div class="p-box"><h4>En esta diapositiva</h4><div class="p-slide-time" id="pSlideTime">0:00</div></div>
+      <div class="p-box"><h4>Sigue</h4><div id="pNext"></div></div>
+      <div class="p-box" style="display:flex;gap:10px"><button class="p-btn big" id="pPrev">◀</button><button class="p-btn big" id="pNextBtn" style="flex:1">Siguiente ▶</button></div>
+      <div class="p-foot" id="pLink"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+// ===================== TITULARES DEL CINTILLO (por bloque) =====================
+const TITULARES = {
+  A: [
+    "Edición especial: <b>anglicismos no asimilados</b> en la prensa digital mexicana",
+    "Corpus propio de <b>12,000 notas</b> de <b>12 periódicos</b> mexicanos",
+    "El Observatorio Lázaro revisa <b>26 medios españoles</b> cada día desde 2020",
+    "COALAS: <b>372,701 tokens</b> de prensa española anotados a mano",
+    "Anglicismo no asimilado: origen inglés, texto en español y <b>grafía original</b>"
+  ],
+  B: [
+    "Del 18 de agosto al 17 de noviembre de 2026: <b>92 días</b> de recolección",
+    "Cinco medios quedan fuera por <b>robots.txt</b> o bloqueos",
+    "La limpieza solo quita el <b>0.88%</b> de los caracteres",
+    "<b>18,913 nombres propios</b> aprendidos del propio corpus",
+    "Detector: <b>1,052 formas</b> y <b>11 reglas</b> ortográficas",
+    "El filtro de nombres propios descarta el <b>56.2%</b> de los candidatos"
+  ],
+  C: [
+    "<b>2.16</b> anglicismos por mil palabras en bruto",
+    "Tecnología: <b>5.35</b> por mil palabras; estados: <b>0.57</b>",
+    "<i>app</i>: etiquetada como nombre propio el <b>97.4%</b> de las veces",
+    "BETO nunca propone «famoso» para <i>influencer</i>",
+    "<i>fan, influencer, show</i> y <i>reality</i> encabezan la lista",
+    "Precisión del detector: <b>0.546</b> ponderada por tokens"
+  ],
+  D: [
+    "pylazaro encuentra <b>1,911 segmentos</b> en 60,000 oraciones",
+    "México <b>1.00</b> contra España <b>2.02</b> anglicismos por mil tokens",
+    "TV Azteca encabeza; <b>Proceso</b> y <b>Aristegui</b> cierran la tabla",
+    "Detector y pylazaro ordenan igual a los periódicos: <b>Spearman 0.89</b>",
+    "H2 se cumple con los tres criterios: <b>4.6×, 6.0× y 5.71×</b>"
+  ]
+};
+const VELOCIDAD = 130;                  // píxeles por segundo del cintillo
+const ST_COVER = 600, ST_TOTAL = 1920;  // tiempos de la cortinilla (ver CSS)
+const DURACION_TOTAL = 20 * 60;         // segundos
+
+const $ = s => document.querySelector(s);
+const slides = [...document.querySelectorAll('.slide')];
+const PRESENTER = new URLSearchParams(location.search).has('presentador');
+
+// ---------- Secciones ----------
+const sections = [];
+{
+  let cur = null;
+  slides.forEach((s, i) => {
+    if (s.dataset.section) {
+      cur = { num: s.dataset.num || '', name: s.dataset.section, budget: +s.dataset.budget || 0,
+              ticker: s.dataset.ticker || (cur && cur.ticker) || 'A', start: i, slides: [] };
+      sections.push(cur);
+    }
+    cur.slides.push(i); s._sec = cur;
+  });
+  let acc = 0;
+  sections.forEach(sec => { sec.t0 = acc; acc += sec.budget; });
+}
+// Inicio planeado de cada diapositiva (segundos)
+function planAt(i){
+  if (i >= slides.length) return DURACION_TOTAL;
+  const sec = slides[i]._sec, k = sec.slides.indexOf(i);
+  return sec.t0 + sec.budget * k / sec.slides.length;
+}
+function titleOf(i){
+  const s = slides[i]; if (!s) return '';
+  return s.dataset.title || (s.querySelector('h2,h1') || {}).textContent || ('Diapositiva ' + (i + 1));
+}
+const fmt = t => { t = Math.max(0, Math.round(t)); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); };
+
+// ---------- Componentes (se arman una vez) ----------
+const tpl = $('#logo-tpl');
+document.querySelectorAll('[data-logo]').forEach(el => el.appendChild(tpl.content.cloneNode(true)));
+
+slides.forEach(s => {
+  // Etiqueta de sección en la esquina de cada diapositiva
+  if (!s.classList.contains('portada') && !s.hasAttribute('data-notag') && s._sec.num) {
+    const t = document.createElement('span');
+    t.className = 'tag reveal'; t.style.setProperty('--i', 0);
+    t.textContent = s._sec.num + ' · ' + s._sec.name;
+    s.insertBefore(t, s.firstChild);
+  }
+  if (s.dataset.head) s.classList.add('has-l3');
+});
+
+const nf = (v, dec) => v.toLocaleString('es-MX', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+document.querySelectorAll('.hbar').forEach(box => {
+  const max = +box.dataset.max, dec = +(box.dataset.dec || 0), suf = box.dataset.suf || '';
+  [...box.children].forEach(row => {
+    const v = +row.dataset.v, lab = document.createElement('div');
+    lab.className = 'lab'; lab.innerHTML = row.innerHTML;
+    const trk = document.createElement('div'); trk.className = 'trk';
+    const fil = document.createElement('div'); fil.className = 'fil ' + (row.dataset.c || '');
+    fil.dataset.w = Math.max(0, Math.min(100, v / max * 100)).toFixed(2);
+    fil.dataset.t = nf(v, dec) + suf;
+    trk.appendChild(fil); row.replaceWith(lab, trk);
+  });
+});
+
+document.querySelectorAll('[data-donut]').forEach(box => {
+  const parts = box.dataset.donut.split(',').map(p => { const [v, c, l] = p.split(':'); return { v: +v, c, l }; });
+  const tot = parts.reduce((a, p) => a + p.v, 0), R = 150, C = 2 * Math.PI * R;
+  let off = 0, svg = `<svg class="donut" viewBox="0 0 400 400" width="400" height="400"><g transform="rotate(-90 200 200)">`;
+  parts.forEach((p, k) => {
+    const len = p.v / tot * C;
+    svg += `<circle cx="200" cy="200" r="${R}" stroke="${p.c}" stroke-dasharray="0 ${C}" data-len="${len}" data-off="${-off}" style="stroke-dashoffset:${-off};transition:stroke-dasharray .9s ${0.15 * k}s var(--ease-out)"/>`;
+    off += len;
+  });
+  svg += `</g><text x="200" y="195" text-anchor="middle" style="font:900 74px var(--font);fill:#fff">${tot}</text><text x="200" y="240" text-anchor="middle" style="font:500 26px var(--font);fill:#bbb">aciertos</text></svg>`;
+  const lg = parts.map(p => `<div style="display:flex;align-items:center;gap:14px;font:500 28px var(--font)"><span style="width:26px;height:26px;background:${p.c};flex:none"></span><b style="min-width:62px">${p.v}</b>${p.l}</div>`).join('');
+  box.innerHTML = svg + `<div class="lg">${lg}</div>`;
+});
+
+document.querySelectorAll('.draw').forEach(p => p.style.setProperty('--len', Math.ceil(p.getTotalLength ? p.getTotalLength() : 1000)));
+
+// ---------- Animación de datos al entrar ----------
+function animateData(slide, delay){
+  slide.querySelectorAll('[data-count]').forEach(el => {
+    const end = +el.dataset.count, dec = +(el.dataset.dec || 0), t0 = performance.now() + delay, dur = 1300;
+    el.textContent = nf(0, dec);
+    const step = now => {
+      const p = Math.min(Math.max((now - t0) / dur, 0), 1), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = nf(end * e, dec);
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  });
+  slide.querySelectorAll('.fil').forEach(el => {
+    el.style.transition = 'none'; el.style.width = '0'; void el.offsetWidth;
+    el.style.transition = ''; setTimeout(() => el.style.width = el.dataset.w + '%', delay + 250);
+  });
+  slide.querySelectorAll('.donut circle').forEach(c => {
+    const C = 2 * Math.PI * 150;
+    c.style.strokeDasharray = `0 ${C}`;
+    setTimeout(() => c.style.strokeDasharray = `${c.dataset.len} ${C}`, delay + 300);
+  });
+}
+
+// =============================== MODO PRESENTADOR ===============================
+if (PRESENTER) {
+  document.body.classList.add('presenter');
+  document.title = 'Presentador · PLN Noticias';
+  let idx = 0, running = false, acc = 0, t0 = 0, secStart = 0, slideStart = 0, lastSec = null;
+  const elapsed = () => acc + (running ? (performance.now() - t0) / 1000 : 0);
+  const send = m => { try { window.opener && window.opener.postMessage(m, '*'); } catch (e) {} };
+  function start(){ if (!running) { running = true; t0 = performance.now(); $('#pStart').textContent = 'Pausar (S)'; } }
+  function pause(){ if (running) { acc = elapsed(); running = false; $('#pStart').textContent = 'Seguir (S)'; } }
+  $('#pStart').onclick = () => running ? pause() : start();
+  $('#pReset').onclick = () => { running = false; acc = 0; secStart = 0; slideStart = 0; $('#pStart').textContent = 'Iniciar (S)'; render(); };
+  $('#pPrev').onclick = () => send({ type: 'go', idx: idx - 1 });
+  $('#pNextBtn').onclick = () => { if (idx === 0) start(); send({ type: 'go', idx: idx + 1 }); };
+  addEventListener('keydown', e => {
+    if (['ArrowRight','PageDown',' ','Enter'].includes(e.key)) { e.preventDefault(); $('#pNextBtn').click(); }
+    else if (['ArrowLeft','PageUp','Backspace'].includes(e.key)) { e.preventDefault(); $('#pPrev').click(); }
+    else if (e.key === 's' || e.key === 'S') $('#pStart').click();
+  });
+  addEventListener('message', e => {
+    const m = e.data || {};
+    if (m.type === 'state' && typeof m.idx === 'number') {
+      if (m.idx !== idx) { slideStart = elapsed(); if (slides[m.idx]._sec !== slides[idx]._sec) secStart = elapsed(); }
+      idx = m.idx; render();
+    }
+  });
+  function render(){
+    const s = slides[idx], sec = s._sec, el = elapsed();
+    $('#pTotal').textContent = fmt(el);
+    $('#pBarTotal').style.width = Math.min(100, el / DURACION_TOTAL * 100) + '%';
+    $('#pBarTotal').style.background = el > DURACION_TOTAL ? '#c40000' : '#bbb';
+    const a = planAt(idx), b = planAt(idx + 1), pace = $('#pPace');
+    if (!running && el === 0) { pace.className = 'p-pace'; pace.textContent = 'Sin iniciar'; }
+    else if (el > b + 3) { pace.className = 'p-pace late'; pace.textContent = 'Atrasado ' + fmt(el - b); }
+    else if (el < a - 3) { pace.className = 'p-pace early'; pace.textContent = 'Adelantado ' + fmt(a - el); }
+    else { pace.className = 'p-pace ok'; pace.textContent = 'A tiempo'; }
+    const se = el - secStart;
+    $('#pSecName').textContent = (sec.num ? sec.num + ' · ' : '') + sec.name;
+    $('#pSecTime').textContent = fmt(se) + ' / ' + fmt(sec.budget);
+    const r = sec.budget ? se / sec.budget : 0, bar = $('#pBarSec');
+    bar.style.width = Math.min(100, r * 100) + '%';
+    bar.style.background = r > 1 ? '#c40000' : r > .85 ? 'var(--mid)' : 'var(--ok)';
+    $('#pCurT').textContent = 'Diapositiva ' + (idx + 1) + ' de ' + slides.length + ' · objetivo ' + fmt(a) + '–' + fmt(b);
+    $('#pCurH').textContent = titleOf(idx);
+    const n = s.querySelector('.notes'); $('#pNotes').innerHTML = n ? n.innerHTML : '';
+    $('#pSlideTime').textContent = fmt(el - slideStart) + ' / ' + fmt(b - a);
+    const nx = slides[idx + 1];
+    $('#pNext').innerHTML = nx ? (nx.dataset.section ? '<span style="color:#ff6b5a">Cortinilla → ' + (nx.dataset.num ? nx.dataset.num + ' · ' : '') + nx.dataset.section + '</span><br>' : '') + titleOf(idx + 1) : 'Fin de la presentación';
+    $('#pLink').textContent = window.opener ? 'Conectado con la presentación.' : 'Abre esta ventana con la tecla P desde la presentación.';
+  }
+  setInterval(render, 250); render();
+  send({ type: 'hello' });
+} else {
+// =============================== MODO ESCENARIO ===============================
+const stage = $('#stage');
+function fit(){ const s = Math.min(innerWidth / 1920, innerHeight / 1080); stage.style.transform = `translate(-50%,-50%) scale(${s})`; }
+addEventListener('resize', fit); fit();
+
+function tick(){ const d = new Date(); $('#clock').innerHTML = `${String(d.getHours()).padStart(2,'0')}<span class="colon">:</span>${String(d.getMinutes()).padStart(2,'0')}`; }
+tick(); setInterval(tick, 15000);
+
+let tickerSet = null;
+function buildTicker(set){
+  if (set === tickerSet) return; tickerSet = set;
+  const track = $('#tk-track');
+  const one = (TITULARES[set] || TITULARES.A).map(t => `<span class="tk-item">${t}</span><span class="tk-sep"></span>`).join('');
+  track.innerHTML = one + one;
+  track.style.animation = 'none'; void track.offsetWidth; track.style.animation = '';
+  track.style.setProperty('--dur', (track.scrollWidth / 2 / VELOCIDAD) + 's');
+}
+
+const l3 = $('#l3'); let l3Hidden = false, l3Timer;
+function restart(el, cls){ el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); }
+function l3Show(slide){
+  clearTimeout(l3Timer);
+  const has = slide && slide.dataset.head && !l3Hidden, visible = l3.classList.contains('in');
+  const put = () => {
+    l3.classList.remove('out', 'in');
+    if (!has) return;
+    $('#l3-kicker').textContent = slide.dataset.kicker || 'Última hora';
+    $('#l3-head').textContent = slide.dataset.head;
+    $('#l3-sub').textContent = slide.dataset.sub || '';
+    restart(l3, 'in');
+  };
+  if (visible) { l3.classList.add('out'); l3Timer = setTimeout(put, 420); } else put();
+}
+function l3Hide(){ clearTimeout(l3Timer); if (l3.classList.contains('in')) l3.classList.add('out'); }
+
+let cur = -1, busy = false, presenterWin = null;
+function tellPresenter(){ try { presenterWin && !presenterWin.closed && presenterWin.postMessage({ type: 'state', idx: cur }, '*'); } catch (e) {} }
+function show(i, base){
+  slides.forEach(s => s.classList.remove('active'));
+  const s = slides[i];
+  s.style.setProperty('--base', base + 'ms');
+  void s.offsetWidth; s.classList.add('active');
+  cur = i; try { history.replaceState(null, '', location.pathname + location.search + '#' + (i + 1)); } catch (e) {}
+  buildTicker(s._sec.ticker);
+  animateData(s, base);
+  tellPresenter();
+}
+function stinger(num, title, onCover){
+  busy = true;
+  $('#st-num').textContent = num || '';
+  $('#st-section').classList.toggle('no-num', !num);
+  $('#st-title').textContent = title;
+  l3Hide();
+  restart($('#stinger'), 'play');
+  setTimeout(onCover, ST_COVER);
+  setTimeout(() => { $('#stinger').classList.remove('play'); busy = false; }, ST_TOTAL);
+}
+function go(i, opts = {}){
+  if (busy || i < 0 || i >= slides.length || (i === cur && !opts.force)) return;
+  const next = slides[i], forward = i > cur;
+  if ((next.dataset.section && forward && cur !== -1) || opts.stinger) {
+    const t = opts.stinger || next.dataset;
+    stinger(t.num, t.section || t.title, () => show(i, ST_TOTAL - ST_COVER - 200));
+    setTimeout(() => l3Show(next), ST_TOTAL - 100);
+  } else { show(i, 120); l3Show(next); }
+}
+
+function openPresenter(){
+  const url = location.href.split('#')[0].split('?')[0] + '?presentador';
+  presenterWin = window.open(url, 'pln-presentador', 'width=1200,height=800');
+  setTimeout(tellPresenter, 800);
+}
+addEventListener('message', e => {
+  const m = e.data || {};
+  if (m.type === 'go') go(m.idx);
+  if (m.type === 'hello') { presenterWin = presenterWin || e.source; tellPresenter(); }
+});
+
+addEventListener('keydown', e => {
+  const k = e.key;
+  if (['ArrowRight','PageDown',' ','Enter'].includes(k)) { e.preventDefault(); go(cur + 1); }
+  else if (['ArrowLeft','PageUp','Backspace'].includes(k)) { e.preventDefault(); go(cur - 1); }
+  else if (k === 'Home') go(0);
+  else if (k === 'End') go(slides.length - 1);
+  else if (k === 'f' || k === 'F') document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
+  else if (k === 'p' || k === 'P') openPresenter();
+  else if (k === 'h' || k === 'H') { l3Hidden = !l3Hidden; l3Hidden ? l3Hide() : l3Show(slides[cur]); }
+  else if (k === '?') $('#hint').classList.toggle('hide');
+});
+stage.addEventListener('click', () => go(cur + 1));
+
+function start(){
+  const n = parseInt(location.hash.slice(1)) - 1;
+  if (n > 0 && n < slides.length) { buildTicker(slides[n]._sec.ticker); go(n); }
+  else { buildTicker('A'); go(0, { stinger: { title: 'En vivo' } }); }
+  setTimeout(() => $('#hint').classList.add('hide'), 7000);
+}
+let started = false;
+const once = () => { if (!started) { started = true; start(); } };
+(document.fonts ? document.fonts.ready : Promise.resolve()).then(once);
+setTimeout(once, 2000);
+}
+</script>
+</body>
+</html>

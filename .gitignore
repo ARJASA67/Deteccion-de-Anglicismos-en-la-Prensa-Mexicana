@@ -1,0 +1,33 @@
+# Entornos y cachés de Python
+.venv/
+.venv_*/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Texto de las notas (derechos de autor de cada periódico): no se publica
+corpus_prensa_mx*/articulos.jsonl
+corpus_prensa_mx*/**/articulos.jsonl
+corpus_prensa_mx*/texto/
+corpus_prensa_mx*/crudo/
+corpus_prensa_mx*/candidatos/
+corpus_prensa_mx*/estado.json
+corpus_prensa_mx*/log.txt
+corpus_prensa_mx*/procesado/corpus_limpio.jsonl
+
+# Intermedios pesados que se regeneran con los cuadernos
+*.pkl
+*.npy
+corpus_prensa_mx*/procesado/resultados_p5/modelos/
+
+# Generación del .docx del reporte
+reporte_final/_node/
+reporte_final/versiones_anteriores/
+
+# Archivos de revisión temporal de la presentación
+presentacion/_revision.html
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store

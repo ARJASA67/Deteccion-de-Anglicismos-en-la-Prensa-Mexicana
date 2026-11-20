@@ -1,0 +1,19 @@
+,UPOS,descripción,frecuencia,porcentaje
+0,NOUN,noun,1288060,18.84
+1,ADP,adposition,1074999,15.72
+2,DET,determiner,852380,12.46
+3,PUNCT,punctuation,732615,10.71
+4,PROPN,proper noun,649715,9.5
+5,VERB,verb,581123,8.5
+6,ADJ,adjective,431523,6.31
+7,PRON,pronoun,246621,3.61
+8,CCONJ,coordinating conjunction,185323,2.71
+9,SPACE,space,182149,2.66
+10,ADV,adverb,181852,2.66
+11,AUX,auxiliary,140843,2.06
+12,NUM,numeral,139266,2.04
+13,SCONJ,subordinating conjunction,134606,1.97
+14,SYM,symbol,13954,0.2
+15,INTJ,interjection,1931,0.03
+16,PART,particle,1653,0.02
+17,X,other,7,0.0

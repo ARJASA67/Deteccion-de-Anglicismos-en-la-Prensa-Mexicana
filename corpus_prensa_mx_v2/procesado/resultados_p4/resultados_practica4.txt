@@ -1,0 +1,185 @@
+REPORTE — PRÁCTICA 4: ANÁLISIS SINTÁCTICO
+Corpus de prensa mexicana · 2026-11-18 15:14
+
+  Documentos:  12,000
+  Oraciones:   220,542
+  Tokens:      6,838,620
+  Modelo:      es_core_news_sm (Universal Dependencies, AnCora)
+  Parseo:      385.2 s (17,754 tokens/s)
+
+==========================================================================
+  1. ESTRUCTURAS SINTÁCTICAS
+==========================================================================
+
+  Raíces verbales:         181,196
+  Raíces no verbales:       39,300
+  Sujetos:                 350,503
+  Pasivas reflejas:         28,077
+  Impersonales con «se»:     2,365
+  Objetos directos:        388,274
+  Objetos indirectos:       12,245
+  Cláusulas subordinadas:  355,092
+
+--------------------------------------------------------------------------
+  2. RELACIONES DE DEPENDENCIA
+--------------------------------------------------------------------------
+
+   dep  frecuencia  porcentaje                                          descripción
+  case      949444       13.88       preposición que marca el caso de un sustantivo
+   det      864863       12.65                            determinante (el, la, un)
+ punct      734424       10.74                                  signo de puntuación
+  nmod      471127        6.89 modificador nominal (sustantivo que modifica a otro)
+   obj      388274        5.68                                       objeto directo
+  amod      365088        5.34                                modificador adjetival
+ nsubj      350503        5.13                                       sujeto nominal
+   obl      315080        4.61                  oblicuo, complemento circunstancial
+  flat      290663        4.25                     nombre propio de varias palabras
+  conj      227517        3.33                 segundo elemento de una coordinación
+  ROOT      220496        3.22  raíz de la oración, casi siempre el verbo principal
+  mark      218321        3.19                  marcador de subordinación (que, si)
+    cc      188687        2.76                               conjunción coordinante
+   dep      187448        2.74           relación que el parser no logró clasificar
+advmod      182940        2.68                                modificador adverbial
+ advcl      120235        1.76                                   cláusula adverbial
+   acl      108746        1.59                cláusula que modifica a un sustantivo
+ appos      100709        1.47                                            aposición
+ fixed       88599        1.30                                                     
+nummod       80385        1.18                                  modificador numeral
+
+--------------------------------------------------------------------------
+  3. CONECTIVIDAD
+--------------------------------------------------------------------------
+
+Verbos con más dependientes directos:
+      verbo  apariciones  hijos_media  hijos_max
+  depreciar           24         5.58          9
+      mudar           37         5.49          8
+    asustar           21         5.24         11
+   apoderar           26         5.19          8
+ pronunciar          212         5.11         12
+  comportar           26         5.08          8
+     evalúa           50         5.06          8
+  disculpar           30         4.87          7
+reencontrar           25         4.84          9
+    centrar          197         4.83          8
+     turnar           42         4.81          8
+ deteriorar           36         4.78         10
+     golear           41         4.78          9
+     privar           70         4.77          9
+      basar          114         4.77          9
+
+Palabras más conectadas del corpus:
+   palabra   pos  apariciones  hijos_media
+  encuesta PROPN          101         6.46
+     mudar  VERB           37         5.49
+pronunciar  VERB          212         5.11
+    evalúa  VERB           50         5.06
+ disculpar  VERB           30         4.87
+   centrar  VERB          197         4.83
+    turnar  VERB           42         4.81
+    golear  VERB           41         4.78
+deteriorar  VERB           36         4.78
+   agencia PROPN          314         4.78
+    privar  VERB           70         4.77
+     basar  VERB          114         4.77
+  percatar  VERB           34         4.74
+    ubicar  VERB          682         4.73
+    quejar  VERB           36         4.72
+
+==========================================================================
+  4. COMPLEJIDAD SINTÁCTICA
+==========================================================================
+
+Por oración, sobre todo el corpus:
+         longitud  profundidad  dependencias         mdd  subordinacion
+count  215590.000   215590.000    215590.000  215590.000     215590.000
+mean       28.282        5.489        27.282       2.525          0.434
+std        16.405        2.071        16.405       0.783          0.289
+min         4.000        1.000         3.000       1.000          0.000
+25%        17.000        4.000        16.000       2.100          0.000
+50%        26.000        5.000        25.000       2.433          0.500
+75%        36.000        7.000        35.000       2.828          0.667
+max      1474.000       87.000      1473.000      89.851          0.966
+
+  Longitud media:    28.28 tokens
+  Profundidad media: 5.49 niveles
+  MDD:               2.525
+  Subordinación:     0.434
+
+--------------------------------------------------------------------------
+  5. COMPARACIONES
+--------------------------------------------------------------------------
+
+Contraste alta vs baja expectativa:
+      metrica    alta    baja  diferencia        t      p
+     longitud 29.7863 31.3374     -1.5510  -9.6341 0.0000
+  profundidad  5.5352  5.8300     -0.2948 -18.4126 0.0000
+ dependencias 28.7865 30.3375     -1.5510  -9.6340 0.0000
+          mdd  2.5787  2.5951     -0.0164  -2.2080 0.0273
+subordinacion  0.4424  0.4513     -0.0089  -3.9813 0.0001
+
+Por medio:
+              longitud  profundidad  dependencias   mdd  subordinacion  notas
+medio                                                                        
+24horas          32.49         5.85         31.49  2.67           0.46   1000
+aristegui        31.63         5.84         30.63  2.66           0.45   1000
+cronica          30.72         5.77         29.72  2.55           0.44   1000
+elfinanciero     28.28         5.49         27.28  2.53           0.42   1000
+excelsior        28.91         5.63         27.91  2.52           0.44   1000
+heraldo          30.36         5.67         29.36  2.54           0.46   1000
+larazon          31.74         5.71         30.74  2.64           0.46   1000
+milenio          30.14         5.69         29.14  2.58           0.46   1000
+proceso          32.71         5.85         31.71  2.70           0.45   1000
+publimetro       27.86         5.61         26.86  2.46           0.45   1000
+sdpnoticias      32.41         5.67         31.41  2.64           0.45   1000
+tvazteca         29.49         5.41         28.49  2.55           0.43   1000
+
+Por sección:
+               longitud  profundidad  dependencias   mdd  subordinacion  notas grupo
+seccion                                                                             
+negocios          31.97         5.85         30.97  2.65           0.46   1352  alta
+estados           32.12         5.95         31.12  2.62           0.45   1664  baja
+nacional          31.59         5.84         30.59  2.61           0.45   2667  baja
+deportes          30.12         5.42         29.12  2.59           0.44   1869  alta
+espectaculos      28.97         5.45         27.97  2.57           0.44   2003  alta
+internacional     30.59         5.72         29.59  2.56           0.46   1360  baja
+sociedad          28.17         5.56         27.17  2.48           0.43    309  baja
+tecnologia        27.31         5.46         26.31  2.44           0.45    776  alta
+
+==========================================================================
+  6. SINTAXIS DE LOS PRÉSTAMOS
+==========================================================================
+
+  Préstamos analizados:         11,880
+  Sustantivos españoles (base): 1,261,243
+
+Pruebas de integración (con intervalo de Wilson al 95%):
+             prueba  prestamos_pct  ic_bajo  ic_alto  nativos_pct  razon       g2
+Admite determinante         29.722   28.907   30.551       56.092   0.53 1766.655
+    Admite adjetivo         10.901   10.353   11.474       24.780   0.44 1162.187
+
+Con el control de fragmentos de nombre propio:
+  Préstamos etiquetados NOUN fuera de flat/appos: 5,315
+      prueba            conjunto     n  prestamos_pct  ic_bajo  ic_alto  nativos_pct  razon       g2
+determinante  todos los marcados 11880         29.722   28.907   30.551       56.092  0.530 1766.655
+determinante NOUN sin flat/appos  5315         48.975   47.632   50.319       56.092  0.873   49.971
+    adjetivo  todos los marcados 11880         10.901   10.353   11.474       24.780  0.440 1162.187
+    adjetivo NOUN sin flat/appos  5315         19.135   18.099   20.214       24.780  0.772   73.957
+
+Posición sintáctica:
+     dep  prestamos_pct  nativos_pct  diferencia                                          descripción
+    flat          20.93         0.25       20.67                     nombre propio de varias palabras
+    amod           3.74         0.47        3.27                                modificador adjetival
+   appos           5.60         3.05        2.55                                            aposición
+    ROOT           2.23         1.20        1.03  raíz de la oración, casi siempre el verbo principal
+    conj           7.26         7.21        0.05                 segundo elemento de una coordinación
+compound           0.26         1.70       -1.43                                                     
+    nmod          22.07        25.83       -3.76 modificador nominal (sustantivo que modifica a otro)
+   nsubj          10.64        14.41       -3.77                                       sujeto nominal
+     obl          10.08        17.60       -7.51                  oblicuo, complemento circunstancial
+     obj          11.80        23.31      -11.50                                       objeto directo
+
+==========================================================================
+  FIN DEL REPORTE
+==========================================================================
+

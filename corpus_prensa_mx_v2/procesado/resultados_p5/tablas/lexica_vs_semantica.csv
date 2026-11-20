@@ -1,0 +1,9 @@
+a,b,lexica,semantica,nota
+gobierno,gobernante,0.5,0.749,"misma raíz, significado cercano"
+presidenta,presidente,0.9,0.825,flexión de género
+casa,caza,0.75,0.153,"casi homófonas, sin relación"
+violencia,inseguridad,0.273,0.751,"sin parecido gráfico, campo común"
+futbol,beisbol,0.429,0.631,"sin parecido gráfico, campo común"
+banco,banca,0.8,0.695,"misma raíz, significados divergentes"
+actor,actriz,0.5,0.645,flexión de género
+partido,elección,0.125,0.492,"sin parecido gráfico, campo común"

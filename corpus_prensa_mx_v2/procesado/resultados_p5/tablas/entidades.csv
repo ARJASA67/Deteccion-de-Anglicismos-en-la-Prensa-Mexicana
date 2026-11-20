@@ -1,0 +1,6934 @@
+entidad,tipo,menciones
+México,LOC,9124
+Estados Unidos,LOC,3683
+Ciudad de México,LOC,1867
+Trump,PER,1404
+Morena,PER,1236
+Claudia Sheinbaum,PER,1133
+INE,ORG,1025
+Donald Trump,PER,1018
+Jalisco,LOC,859
+América,LOC,834
+Estado de México,LOC,827
+en Estados Unidos,LOC,810
+Sinaloa,LOC,785
+España,LOC,766
+Canadá,LOC,742
+Brasil,LOC,707
+China,LOC,696
+Puebla,LOC,663
+Cruz Azul,ORG,633
+Nuevo León,LOC,589
+Michoacán,LOC,589
+Congreso,ORG,581
+Europa,LOC,579
+Guerrero,LOC,569
+Irán,LOC,559
+Monterrey,LOC,546
+Guadalajara,LOC,544
+Argentina,LOC,534
+Senado,ORG,529
+FIFA,ORG,522
+Pumas,ORG,515
+Oaxaca,LOC,502
+Chihuahua,LOC,500
+Apple,ORG,494
+Veracruz,LOC,493
+PAN,ORG,491
+Francia,LOC,477
+EFE,ORG,477
+Washington,LOC,461
+Fiscalía General de la República,ORG,460
+Colombia,LOC,458
+Estado,LOC,450
+Nueva York,LOC,450
+Querétaro,LOC,448
+Pemex,ORG,421
+PRI,ORG,421
+Toluca,LOC,418
+Texas,LOC,417
+Cámara de Diputados,ORG,414
+UNAM,ORG,398
+Baja California,LOC,397
+Morena,LOC,389
+León,LOC,380
+Selección Mexicana,ORG,378
+California,LOC,369
+Chiapas,LOC,367
+Guanajuato,LOC,359
+Gobierno,LOC,353
+América Latina,LOC,351
+Rusia,LOC,345
+Tamaulipas,LOC,340
+Lula,PER,338
+Fiscalía,PER,335
+Cuauhtémoc,LOC,331
+Israel,LOC,325
+Perú,LOC,324
+Tijuana,LOC,314
+Colima,LOC,314
+Cargando,PER,312
+Meta,LOC,310
+Claudia Sheinbaum Pardo,PER,310
+Nayarit,LOC,308
+Sonora,LOC,306
+Venezuela,LOC,303
+NFL,ORG,301
+Morelos,LOC,297
+Pachuca,LOC,297
+Real Madrid,ORG,293
+Pacífico,LOC,289
+Guardia Nacional,ORG,286
+Casa Blanca,LOC,279
+Florida,LOC,274
+AFP,ORG,267
+ONU,ORG,267
+Tigres,ORG,261
+Zacatecas,LOC,260
+Gobierno de México,LOC,254
+Chile,LOC,249
+Instituto Nacional Electoral,ORG,248
+Centro,LOC,244
+Portugal,LOC,242
+Quintana Roo,LOC,241
+Ucrania,LOC,239
+Coahuila,LOC,237
+Secretaría de Seguridad,ORG,232
+Cristiano Ronaldo,PER,231
+Barcelona,LOC,229
+Netflix,PER,229
+Ministerio Público,LOC,227
+Baja California Sur,LOC,224
+Madrid,LOC,222
+Liga MX,ORG,221
+Tabasco,LOC,221
+Jamaica,LOC,219
+San Luis Potosí,LOC,218
+Andrés Manuel López Obrador,PER,212
+Aguascalientes,LOC,212
+Guadalupe Taddei,PER,212
+Alemania,LOC,209
+Yucatán,LOC,209
+Microsoft,ORG,209
+Omar García Harfuch,PER,203
+Los Ángeles,LOC,202
+Cártel de Sinaloa,LOC,201
+ISSSTE,LOC,201
+Latinoamérica,LOC,200
+Hacienda,PER,198
+Movimiento Ciudadano,ORG,197
+CFE,ORG,196
+Cadillac,ORG,192
+Inglaterra,LOC,192
+Japón,LOC,191
+Google,ORG,189
+T-MEC,ORG,189
+Atlante,ORG,189
+Proceso,ORG,186
+La Casa de los Famosos México,LOC,183
+Rafael Márquez,PER,181
+Acapulco,LOC,181
+Chivas,ORG,180
+Hidalgo,LOC,180
+Benito Juárez,PER,179
+París,LOC,177
+Italia,LOC,175
+Secretaría de Seguridad Ciudadana,ORG,172
+Lionel Messi,PER,170
+Marina,ORG,169
+Además,LOC,169
+Durango,LOC,166
+Gobierno federal,LOC,163
+Constitución,ORG,163
+Banco de México,LOC,162
+los Estados Unidos,LOC,162
+UEFA,ORG,162
+Palacio Nacional,LOC,160
+Ecatepec,LOC,159
+Reino Unido,LOC,159
+Arabia Saudita,LOC,158
+CDMX,LOC,158
+Fiscalía General del Estado,ORG,152
+Messi,PER,151
+Clara Brugada,PER,151
+SEP,ORG,151
+Erik Lira,PER,150
+Manchester City,LOC,150
+Necaxa,ORG,149
+Gaza,LOC,149
+Tlaxcala,LOC,148
+Londres,LOC,147
+Querétaro,PER,147
+FBI,ORG,145
+Iztapalapa,LOC,145
+Atlético de Madrid,ORG,144
+Fiscalía General,ORG,144
+Chivas,PER,143
+SAT,ORG,143
+Cuba,LOC,142
+República,LOC,141
+Uruapan,LOC,141
+Servicio Sismológico Nacional,ORG,140
+Campeche,LOC,139
+Universidad Nacional Autónoma de México,ORG,138
+Miami,LOC,137
+Nvidia,PER,136
+Corea del Sur,LOC,134
+Metro,LOC,134
+de Colombia,LOC,133
+Australia,LOC,131
+Gilberto Mora,PER,130
+Paraguay,LOC,130
+Secretaría de Marina,LOC,129
+Grecia,LOC,129
+Fed,ORG,128
+Consejo General,ORG,128
+Gabinete de Seguridad,ORG,128
+Estadio Banorte,LOC,128
+Inés Gómez Mont,PER,127
+Gran Premio de México,LOC,126
+Elon Musk,PER,126
+Paseo de la Reforma,LOC,126
+López Obrador,PER,125
+Laura Bozzo,PER,125
+Mexicali,LOC,124
+Instituto,ORG,124
+OMS,ORG,124
+Norteamérica,LOC,124
+EE.UU.,LOC,123
+Camilo Séptimo,PER,123
+Rayados,ORG,122
+Secretaría de la Defensa Nacional,ORG,122
+Cámara de Representantes,ORG,122
+Unión Europea,ORG,120
+Rubén Rocha Moya,PER,120
+Servicio Meteorológico Nacional,ORG,120
+Lázaro Cárdenas,PER,120
+Caribe,LOC,119
+Centro Histórico,LOC,118
+Tricolor,ORG,118
+Monterrey,ORG,117
+Comisión,ORG,117
+Secretaría de Salud,ORG,117
+CNN,ORG,117
+Rocha Moya,PER,117
+Zapopan,LOC,117
+Rafa Márquez,PER,117
+Jesse,PER,117
+TV Azteca,ORG,116
+Liverpool,LOC,116
+Uruguay,LOC,115
+Carlos Manzo,PER,115
+Águilas,LOC,115
+Autódromo Hermanos Rodríguez,LOC,114
+Cártel Jalisco Nueva Generación,LOC,113
+Jensen Huang,PER,113
+Corte,ORG,112
+Asia,LOC,112
+Ese Pérez,PER,112
+Guatemala,LOC,112
+Warner Bros,ORG,111
+Gala Montes,PER,111
+Chivas,LOC,110
+Reuters,ORG,110
+Ejecutivo,ORG,110
+Economía,ORG,110
+Ciudad Juárez,LOC,110
+Álvaro Obregón,PER,110
+PRD,ORG,109
+huachicol,PER,109
+CIA,ORG,109
+Ecuador,LOC,108
+García Harfuch,PER,108
+Selección,ORG,107
+Luiz Inácio Lula da Silva,PER,106
+Roma,LOC,106
+Manchester United,ORG,106
+WhatsApp,ORG,105
+Secretaría de Gobernación,LOC,105
+Suprema Corte de Justicia de la Nación,ORG,105
+Plan México,LOC,104
+Mariana Ochoa,PER,103
+Liga Femenil BBVA,ORG,103
+Reserva Federal,LOC,102
+García,PER,102
+Instituto Mexicano del Seguro Social,LOC,102
+Gustavo A. Madero,PER,101
+Nepal,LOC,101
+Sony,ORG,100
+León XIV,PER,100
+Xochimilco,LOC,100
+Cuarta Transformación,ORG,100
+Rosa Icela Rodríguez,PER,99
+Zócalo,LOC,99
+José Eduardo Derbez,PER,98
+Estado mexicano,LOC,97
+estrecho de Ormuz,LOC,97
+Hollywood,LOC,97
+Paramount,ORG,97
+Banamex,ORG,97
+Club América,ORG,97
+Manzanillo,LOC,96
+Ricardo Monreal,PER,96
+Edomex,LOC,96
+Buenos Aires,LOC,95
+Cancún,LOC,95
+NBA,ORG,95
+Las Vegas,LOC,94
+Rodríguez,PER,94
+Senado de la República,ORG,94
+Luis de Llano,PER,94
+PSG,ORG,93
+Taiwán,LOC,93
+Fiscalía General de Justicia,ORG,93
+Petróleos Mexicanos,LOC,93
+Marco Rubio,PER,93
+Miguel Hidalgo,PER,93
+HBO,ORG,92
+Karina Torres,PER,92
+Pike,PER,92
+Federación,ORG,91
+Checo,LOC,91
+Sasha Sokol,PER,91
+Guadalupe,LOC,91
+FC Barcelona,ORG,91
+Televisa,ORG,91
+Bloomberg,ORG,90
+Inter Miami,ORG,90
+La Fiscalía,LOC,90
+Partido del Trabajo,ORG,90
+Dinamarca,LOC,90
+Mariana,PER,90
+Hidalgo,PER,90
+Morena,ORG,89
+Moscú,LOC,88
+Secretaría de Economía,ORG,88
+Samsung,ORG,88
+Palacio de los Deportes,LOC,88
+Javier Aguirre,PER,87
+Paola Dalay,PER,87
+Naciones Unidas,ORG,87
+Mercedes,ORG,87
+Tlalpan,LOC,87
+Atlas,PER,87
+Papa,PER,86
+Tri,ORG,86
+Auditorio Nacional,LOC,85
+Bienestar,ORG,85
+Nicolás Maduro,PER,85
+Frente,ORG,85
+Cuernavaca,LOC,85
+Diésel,ORG,85
+Turquía,LOC,84
+En México,LOC,84
+Torreón,LOC,84
+Secretaría de Relaciones Exteriores,LOC,84
+Profeco,LOC,84
+Arizona,LOC,84
+Tesla,PER,83
+Gobierno de la Ciudad de México,LOC,83
+África,LOC,83
+Sudamérica,LOC,83
+Puerto Vallarta,LOC,82
+Secretaría de Hacienda y Crédito Público,LOC,81
+Instituto Nacional de Estadística y Geografía,ORG,81
+Gala,PER,81
+Mérida,LOC,81
+Jesús de Miguel,PER,81
+Edson Álvarez,PER,81
+Cuauhtémoc Cárdenas,PER,80
+Partido Verde,ORG,80
+Juárez,PER,80
+Corea del Norte,LOC,80
+Henry Martín,PER,80
+Christa Pike,PER,80
+Polo,LOC,80
+FC Juárez,ORG,79
+MÉXICO,ORG,79
+Comisión Nacional del Agua,ORG,79
+Georgia,LOC,79
+Santiago Peña,PER,79
+OCDE,ORG,78
+Disney,PER,78
+Ayuntamiento,LOC,78
+Azcapotzalco,LOC,78
+San Francisco,LOC,77
+Mesa Directiva,ORG,77
+Samuel García,PER,77
+Costa Rica,LOC,77
+Spotify,ORG,77
+India,LOC,77
+Col,LOC,77
+Gobernación,PER,76
+Checo Pérez,PER,76
+Volkswagen,ORG,76
+Poder Judicial,LOC,76
+Marvel,ORG,75
+Leagues Cup,ORG,75
+AMLO,PER,75
+Santos,ORG,75
+Panamá,LOC,75
+San Luis,LOC,75
+Polonia,LOC,75
+Jonathan Meléndez,PER,75
+Zoé Robledo,PER,75
+Noruega,LOC,74
+Enrique Inzunza,PER,74
+Lewis Hamilton,PER,74
+Marcelo Ebrard,PER,74
+Países Bajos,LOC,74
+Bolivia,LOC,74
+Valencia,LOC,73
+Gobierno,ORG,73
+Pérez,PER,73
+Galilea Montijo,LOC,73
+Ciudad Universitaria,LOC,73
+Fuerzas Armadas,ORG,73
+Secretaría de Marina,ORG,72
+Max Verstappen,PER,72
+Nvidia,ORG,72
+Guillermo Almada,PER,72
+Interpol,ORG,72
+Super Bowl,ORG,72
+Universidad,ORG,72
+Congreso de la Unión,LOC,71
+Defensa,ORG,71
+Naucalpan,LOC,71
+Grecia Quiroz,PER,71
+Chicago,LOC,71
+Tren Maya,LOC,70
+Gabriel Milito,PER,70
+Comisión Federal de Electricidad,ORG,70
+Xi Jinping,PER,70
+la Tierra,LOC,70
+Santos Laguna,ORG,70
+Carlos,PER,70
+ESPN,ORG,70
+partido de la,ORG,69
+Policía,ORG,69
+Sudáfrica,LOC,69
+Armando González,PER,69
+Unidad de Inteligencia Financiera,ORG,69
+Estamos,ORG,69
+Avengers,ORG,68
+Morelos,PER,68
+Ensenada,LOC,68
+Memo Schutz,PER,68
+Cristiano,PER,68
+Isaac del Toro,PER,68
+Rachel,PER,68
+Marruecos,LOC,67
+FMI,ORG,67
+El Salvador,LOC,67
+Organización Mundial de la Salud,ORG,67
+Departamento de Justicia,ORG,67
+Xolos,ORG,67
+Tampico,LOC,67
+Pentágono,ORG,67
+NASA,ORG,66
+Iglesia,ORG,66
+Partido Acción Nacional,ORG,66
+Ticketmaster,ORG,66
+Gobierno Federal,LOC,66
+América del Norte,LOC,66
+Ceuta,LOC,66
+Milwaukee,LOC,66
+Atlas,ORG,66
+Aerolínea,ORG,66
+Policía Estatal,ORG,66
+Aeropuerto Internacional de la Ciudad de México,LOC,65
+MLS,ORG,65
+Delcy Rodríguez,PER,65
+Altiplano,LOC,65
+Suiza,LOC,65
+Secretaría de Educación Pública,ORG,65
+SRE,ORG,64
+Higinio Martínez,PER,64
+Procuraduría Federal del Consumidor,LOC,64
+Venustiano Carranza,PER,64
+Bayern Múnich,ORG,64
+Jorge Jesus,PER,64
+Honduras,LOC,64
+Maribel Guardia,PER,64
+Putin,PER,64
+Banco Base,LOC,63
+Ejército Mexicano,LOC,63
+Nicaragua,LOC,63
+Dolly Parton,PER,63
+Canelo,PER,63
+Raúl Jiménez,PER,63
+Maru Campos,PER,63
+Juan Gabriel,PER,62
+Lula da Silva,PER,62
+Vicente Fox,PER,62
+Sergio Pérez,PER,62
+Centroamérica,LOC,61
+Singapur,LOC,61
+Arsenal,ORG,61
+Nuevo Laredo,LOC,61
+Instituto Mexicano del Seguro Social,ORG,60
+MLB,ORG,60
+Nueva Jersey,LOC,60
+González,PER,60
+Gema Garoa,PER,60
+Después,LOC,60
+Casa de los Famosos México,LOC,60
+Wendy Guevara,PER,60
+Rommel Pacheco,PER,60
+Andorra,LOC,60
+CPI,ORG,60
+Pablo Lemus,PER,59
+Volaris,ORG,59
+Diana,PER,59
+Riad,LOC,59
+Fiscalía General de Justicia de la Ciudad de México,ORG,59
+Felipe Calderón,PER,58
+Golfo de México,LOC,58
+Estadio Azteca,LOC,58
+Huerta,PER,58
+Acertar,PER,58
+Primera División,ORG,57
+Houston,LOC,57
+Vaticano,LOC,57
+Estadio GNP Seguros,LOC,57
+CDC,ORG,57
+Santiago Giménez,PER,57
+Alejandra Guzmán,PER,57
+Jesús Owono,PER,57
+Austin,LOC,57
+Palacio Municipal,LOC,57
+Posteriormente,LOC,56
+Zaragoza,LOC,56
+Fiscalía Especializada,ORG,56
+Sede,ORG,56
+Toledo,LOC,56
+Alice Huang,PER,56
+Puerto Rico,LOC,56
+The New York Times,ORG,56
+Soriana,LOC,56
+Pedro Sánchez,PER,56
+Rayados de Monterrey,ORG,55
+Mantener,PER,55
+Irlanda,LOC,55
+WWE,ORG,55
+Nuevo México,LOC,55
+Rockstar Games,ORG,54
+Williams,PER,54
+Atlético de San Luis,ORG,54
+Ferrari,ORG,54
+Hamilton,PER,54
+Partido Verde Ecologista de México,ORG,54
+Ivonne Montero,PER,54
+Matamoros,LOC,54
+Partido Demócrata,ORG,54
+Julián Quiñones,PER,54
+Andrea Chávez,PER,54
+Banco del Bienestar,ORG,53
+ICE,PER,53
+Lima,LOC,53
+Gran Premio,LOC,53
+El Niño,LOC,53
+Sheinbaum Pardo,PER,53
+Jonathan,PER,53
+Kiev,LOC,52
+Citlalli Hernández,PER,52
+Saltillo,LOC,52
+Bélgica,LOC,52
+Aldo Rendón,PER,52
+Muse,LOC,51
+Timbiriche,PER,51
+Secretaría de Seguridad Pública,ORG,51
+Vietnam,LOC,51
+Acción Nacional,ORG,51
+Joe Biden,PER,51
+Gobierno mexicano,LOC,51
+Ronaldo,PER,51
+Javier Milei,PER,51
+Ronald Johnson,PER,51
+Joel Huiqui,PER,50
+las Chivas,ORG,50
+Órgano Interno de Control,ORG,50
+Juárez,LOC,50
+República Mexicana,ORG,50
+McLaren,ORG,50
+Hermosillo,LOC,50
+Nintendo,ORG,50
+Chávez,PER,50
+Cuajimalpa,LOC,50
+Andrés Manuel López Beltrán,PER,50
+Martínez,PER,49
+San Lázaro,LOC,49
+Don Omar,PER,49
+Kimi Antonelli,PER,49
+Andy,PER,49
+Grandes Ligas,ORG,49
+Tenerife,LOC,49
+Mario Delgado,PER,49
+Centro Nacional de Inteligencia,ORG,49
+Azteca Noticias,LOC,49
+Maduro,PER,49
+Secretaría de Infraestructura,ORG,48
+Secretaría de Hacienda,LOC,48
+Fox,PER,48
+Cárdenas,PER,48
+Irapuato,LOC,48
+Nigeria,LOC,48
+Max,PER,48
+Indonesia,LOC,48
+Mora,PER,48
+Reynosa,LOC,48
+Roberto Velasco,PER,48
+UMA,ORG,48
+49ers,ORG,48
+Farath Coronel,PER,48
+Alejandro Moreno,PER,48
+Matías Almeyda,PER,47
+Ottawa,LOC,47
+Vivo,LOC,47
+La Fiscalía,PER,47
+Chalco,LOC,47
+Asamblea General de la ONU,ORG,47
+Madonna,PER,47
+Álvaro Fidalgo,PER,47
+Estadio Olímpico Universitario,LOC,47
+Poder Legislativo,ORG,47
+Circuito Interior,LOC,47
+BTS,ORG,47
+Johnson,PER,47
+Bogotá,LOC,47
+Altamira,LOC,47
+Lira,PER,46
+Justicia,ORG,46
+OTAN,ORG,46
+República Dominicana,LOC,46
+Tenemos,LOC,46
+Montreal,LOC,46
+La Paz,LOC,46
+Celaya,LOC,46
+Morelia,LOC,46
+estado de,LOC,46
+Simón,PER,46
+Diablos Rojos,ORG,45
+Calderón,PER,45
+Christian,PER,45
+UAM,ORG,45
+Nevada,LOC,45
+Tatiana Clouthier,PER,45
+Barcelona,ORG,45
+G20,ORG,45
+Departamento del Tesoro,LOC,45
+Álvarez,PER,45
+Julio Camejo,PER,45
+James Bond,PER,45
+Alaska,LOC,45
+Emma Coronel,PER,44
+Albiceleste,ORG,44
+BBVA,ORG,44
+Aeropuerto Internacional Felipe Ángeles,LOC,44
+Del Toro,LOC,44
+Bad Bunny,PER,44
+Azteca,LOC,44
+"México
+- Sede",LOC,44
+Canelo Álvarez,PER,44
+AT&T México,LOC,44
+Tokio,LOC,44
+Valentín Elizalde,PER,44
+Ueno Bank,PER,44
+Fuerza Aérea,ORG,44
+Andy López Beltrán,PER,44
+Congreso de la Ciudad de México,LOC,44
+Ricardo Gallardo,PER,44
+Marina del Pilar,ORG,44
+Lorenzo Córdova,PER,44
+Agencia de Investigación Criminal,ORG,44
+César Jáuregui,PER,44
+Tesoro,LOC,43
+Guillermo Ochoa,PER,43
+Mark Carney,PER,43
+Federación Mexicana de Futbol,ORG,43
+Netflix,ORG,43
+MILENIO,ORG,43
+Charles Leclerc,PER,43
+Chelsea,LOC,43
+Alimentos,ORG,43
+Filipinas,LOC,43
+Tuzos,ORG,43
+Sevilla,LOC,43
+Valle de México,LOC,43
+FIA,ORG,43
+Alabama,LOC,43
+Ernestina Godoy,PER,43
+Alexis Vega,PER,42
+Xalapa,LOC,42
+Eugenio Derbez,PER,42
+George Russell,PER,42
+Red Bull,ORG,42
+Quad,LOC,42
+Mexicana,ORG,42
+Ernesto Laguardia,PER,42
+Español,LOC,42
+Consejo,ORG,42
+Jesús,PER,42
+Rubio,PER,42
+Oriente Medio,LOC,42
+BBC,ORG,42
+Peña,PER,42
+Gales,LOC,41
+Benjamin Netanyahu,PER,41
+Guillermo del Toro,PER,41
+Alfredo Adame,PER,41
+Porto,LOC,41
+Entonces,PER,41
+Río de Janeiro,LOC,41
+Bobby Pulido,PER,41
+Hernández,PER,41
+Belinda,PER,41
+Velasco,PER,41
+Guadalupe Taddei Zavala,PER,41
+Somos,ORG,41
+Insurgentes,LOC,41
+Croacia,LOC,40
+Agencia Nacional de Aduanas de México,ORG,40
+Leo,PER,40
+Brian Rodríguez,PER,40
+Sam Altman,PER,40
+Dallas,LOC,40
+Caracas,LOC,40
+Sergio 'Checo' Pérez,PER,40
+Atlanta,LOC,40
+Departamento de Justicia de Estados Unidos,ORG,40
+Cártel del Noreste,LOC,40
+Energía,ORG,40
+Cemex,ORG,40
+San Diego,LOC,40
+San Francisco 49ers,ORG,40
+Minnesota,LOC,40
+Wall Street,LOC,40
+Cuautitlán,LOC,40
+Godoy,PER,40
+Relaciones Exteriores,LOC,40
+Clara Brugada Molina,PER,40
+Claudia Tacoronte,PER,40
+Claudia,PER,40
+Amnistía Internacional,ORG,40
+Estadio BBVA,LOC,39
+Rockstar,ORG,39
+Liga,ORG,39
+Machado,PER,39
+Carolina del Sur,LOC,39
+São Paulo,LOC,39
+Checo' Pérez,LOC,39
+Mark Zuckerberg,PER,39
+Atlántico,LOC,39
+Mónica Escobedo,PER,39
+Natalia Alcocer,PER,39
+Aristegui Noticias,PER,39
+Liguilla,ORG,39
+RJ Mitte,ORG,39
+Buenavista,LOC,39
+María Vargas,PER,39
+Estrecho de Ormuz,LOC,39
+Kim Jong-un,PER,39
+Patrick Stewart,PER,38
+Gobierno del Estado,ORG,38
+Capitolio,LOC,38
+Marcador,ORG,38
+Partido Republicano,ORG,38
+Romero,PER,38
+Defensa de la Transformación,ORG,38
+Bolsa Mexicana de Valores,ORG,38
+Tesoro de Estados Unidos,LOC,38
+Sánchez,PER,38
+Memo,PER,38
+Boston,LOC,38
+Taylor Swift,PER,38
+Castro,PER,38
+Consejo de Administración,ORG,38
+Tulum,LOC,38
+Charlyn Corral,PER,38
+Chapultepec,LOC,37
+Latin Grammy,ORG,37
+Delfina Gómez,PER,37
+Infonavit,ORG,37
+Palacio de Gobierno,LOC,37
+Centro Nacional de Huracanes,LOC,37
+Hugo Sánchez,PER,37
+Norte,LOC,37
+Johan Vásquez,PER,37
+Niurka Marcos,PER,37
+Ejecutivo federal,ORG,37
+Barça,ORG,37
+Rafa Mercadante,PER,37
+Profeco,PER,37
+Fitch,PER,37
+Seattle,LOC,37
+Frankie Muniz,PER,37
+Armando León,PER,37
+Jasmine Bugarín,PER,37
+portugués,PER,36
+Jason,PER,36
+Asamblea General,ORG,36
+Partido Revolucionario Institucional,ORG,36
+Fox News,ORG,36
+Ejecutivo Federal,ORG,36
+Zona Metropolitana de Guadalajara,LOC,36
+MILENIO,LOC,36
+Dios,PER,36
+Borussia Dortmund,ORG,36
+Malasia,LOC,36
+Shenzhen,LOC,36
+Manelyk González,PER,36
+Santiago Sandoval,PER,36
+Luis Romo,PER,36
+Emiratos Árabes Unidos,LOC,36
+Metrobús,LOC,36
+Fernández,PER,36
+Gobierno del,LOC,36
+Flores,PER,36
+Estado de Guerrero,LOC,36
+Universidad Autónoma del Estado de Morelos,ORG,36
+Gina Hinojosa,PER,36
+Nació,LOC,35
+Milito,PER,35
+Norris,PER,35
+Estado de Morelos,LOC,35
+Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado,ORG,35
+Carolina del Norte,LOC,35
+Mendoza,LOC,35
+Fernando Lozada,PER,35
+Ohio,LOC,35
+Entre,LOC,35
+Luis Chaparro,PER,35
+Rita Cetina,PER,35
+Jesse Huerta,PER,35
+World Trade Center,LOC,35
+José Alfredo Hernández Casillas,PER,35
+Tribunal Electoral del Poder Judicial de la Federación,ORG,35
+Según,PER,34
+Tailandia,LOC,34
+la Luna,LOC,34
+Santiago,LOC,34
+Delfina Gómez Álvarez,PER,34
+Massachusetts,LOC,34
+Tribunal Electoral,ORG,34
+Policía de Investigación,ORG,34
+Alfredo Ramírez Bedolla,PER,34
+Denver,LOC,34
+Natanael Cano,PER,34
+Carlos Álvarez,PER,34
+Kansas,LOC,34
+Cabo Corrientes,LOC,34
+Mateo Chávez,PER,34
+AZ Alkmaar,ORG,34
+Paola,PER,34
+Pete Hegseth,PER,34
+Filadelfia,LOC,34
+Emmanuel Macron,PER,34
+Bodega Aurrera,LOC,34
+Uber,PER,34
+Otto Sirgo,PER,34
+Robbie Williams,PER,34
+Seguir,LOC,34
+Luis Miguel,PER,34
+Galilea,LOC,34
+Ueno Bank,ORG,34
+Tlalnepantla,LOC,34
+Gustavo Petro,PER,34
+Secretaría de Gestión Integral de Riesgos y Protección Civil,ORG,34
+Logan,PER,33
+Cámara,ORG,33
+Juan Villoro,PER,33
+Ángel de la Independencia,LOC,33
+Casa Jalisco,LOC,33
+Distrito Federal,LOC,33
+Nasdaq,ORG,33
+Ernesto Ruffo,PER,33
+Rubén Rocha,PER,33
+Moreno,PER,33
+Cabo San Lucas,LOC,33
+Lady Gaga,PER,33
+Córdoba,LOC,33
+Salomón Rondón,PER,33
+Liga de Naciones,ORG,33
+Consejo Mundial de Boxeo,ORG,33
+CR7,PER,33
+La Casa de los Famosos,LOC,33
+López Beltrán,PER,33
+jefa de,ORG,33
+Fondo de Cultura Económica,ORG,33
+Servicio de Inmigración y Control de Aduanas,ORG,33
+Poncho de Nigris,PER,33
+AT&T,ORG,33
+Sam's Club,ORG,33
+Yolanda Andrade,PER,33
+Estados,LOC,33
+Carlos Albert,PER,33
+Río Bravo,LOC,33
+Ariadna Montiel Reyes,PER,33
+Alejandro Armenta Mier,PER,33
+Abelardo de la Espriella,PER,33
+De la Espriella,PER,33
+CED,ORG,33
+Departamento de Estado,ORG,32
+Escocia,LOC,32
+César Romo,PER,32
+Secretaría de Cultura,ORG,32
+Selección Nacional,ORG,32
+César Huerta,PER,32
+Colorado,LOC,32
+Ramírez,PER,32
+Shakira,PER,32
+Bayern,ORG,32
+Consejo Coordinador Empresarial,ORG,32
+Cruz,LOC,32
+Nueva Zelanda,LOC,32
+Roberto Alvarado,PER,32
+Apple Intelligence,ORG,32
+Sistema Nacional de Seguridad Pública,LOC,32
+Los Cabos,LOC,32
+Herrera,PER,32
+NVIDIA,ORG,32
+Hijo,PER,32
+Palacio de Bellas Artes,LOC,32
+Dólar,ORG,32
+CBP,ORG,32
+Istmo de Tehuantepec,LOC,32
+Miguel Borja,PER,32
+Texcoco,LOC,32
+Tere Jiménez,PER,32
+Sala Superior,LOC,32
+Vladimir Putin,PER,32
+Alessandra Rojo de la Vega,PER,32
+Segundo Informe de Gobierno,PER,31
+Instituto Nacional de Antropología e Historia,ORG,31
+Zócalo de la Ciudad de México,LOC,31
+Sasha,PER,31
+Diego,PER,31
+Iguala,LOC,31
+Esteban Solari,PER,31
+Todavía,LOC,31
+Flores,LOC,31
+Arena CDMX,LOC,31
+Hormiga González,PER,31
+Pokémon,ORG,31
+Antonio Mohamed,PER,31
+Agencia de Transformación Digital,ORG,31
+Tampa Bay,LOC,31
+Universidad Iberoamericana,ORG,31
+Atizapán de Zaragoza,LOC,31
+Karina,PER,31
+Estadio Jalisco,LOC,31
+Morales,PER,31
+Walmart,ORG,31
+Milpa Alta,LOC,31
+Diego Sebastián,PER,31
+Rocío Nahle,PER,31
+Monterrey · Tipo,LOC,31
+A20 Pro,LOC,30
+Christian Nodal,PER,30
+Lyon,LOC,30
+Egipto,LOC,30
+José Alfredo Jiménez,PER,30
+Dario Amodei,PER,30
+David Kershenobich,PER,30
+Arteaga,PER,30
+Defensa Nacional,ORG,30
+Policía Federal,ORG,30
+Chapo,LOC,30
+Audi,ORG,30
+Viejo Continente,LOC,30
+Fórmula 1,ORG,30
+Unión Americana,ORG,30
+Libia,LOC,30
+Esteban Ocon,PER,30
+Maluma,PER,30
+Carlos Trejo,PER,30
+Adal Ramones,PER,30
+Detroit,LOC,30
+Enrique Peña Nieto,PER,30
+Flor Vigna,PER,30
+Blanco,PER,30
+Los Pinos,LOC,30
+Consejo de Seguridad,ORG,30
+César Bono,PER,30
+Sofía,PER,30
+Coronel,PER,30
+Laura,PER,30
+Alzheimer,ORG,30
+Suprema Corte,ORG,30
+Informó,LOC,30
+Nathan Johnson,PER,30
+Carlos Torres,PER,30
+Reginaldo Sandoval,PER,30
+Beatriz Mojica,PER,30
+Congreso del Estado,LOC,30
+Guardia Costera,ORG,30
+EE. UU.,LOC,29
+América Latina,ORG,29
+Majo Aguilar,PER,29
+UFC,ORG,29
+Barack Obama,PER,29
+Tepic,LOC,29
+Michelle Vieth,PER,29
+Fernando Alonso,PER,29
+Hong Kong,LOC,29
+Comité Ejecutivo Nacional,ORG,29
+Amazon,PER,29
+Siempre,ORG,29
+Corte Penal Internacional,ORG,29
+Grupo Televisa,ORG,29
+Irak,LOC,29
+Indiana,LOC,29
+Juventus,ORG,29
+Finanzas,PER,29
+Miguel,PER,29
+Minnesota Vikings,LOC,29
+Rey Fénix,PER,29
+Servicio Médico Forense,ORG,29
+Salazar,PER,29
+Sindicato Nacional de Trabajadores del Seguro Social,ORG,29
+Joy,ORG,29
+James,PER,29
+Danna,PER,29
+Seguridad,ORG,29
+Harry Kane,PER,29
+Poder Ejecutivo,ORG,29
+Condesa,LOC,29
+Policía Municipal,ORG,29
+El Paso,LOC,29
+Cruz Pérez Cuéllar,PER,29
+huracán Polo,LOC,29
+Blanca Cruz,PER,29
+Clara Luz Flores,PER,29
+Aduanas,LOC,28
+Vice City,LOC,28
+Estado de derecho,LOC,28
+López,PER,28
+Instituto Politécnico Nacional,ORG,28
+Fondo Monetario Internacional,ORG,28
+Luis,PER,28
+Bruselas,LOC,28
+Zihuatanejo,LOC,28
+Kingston,LOC,28
+Gobierno de Jalisco,LOC,28
+Jun Maeda,PER,28
+Ricardo Marín,PER,28
+Ferrari,PER,28
+Real Betis,ORG,28
+República Democrática del Congo,ORG,28
+la Ley,LOC,28
+Aldo,PER,28
+City,LOC,28
+Obed Vargas,PER,28
+Fátima Bosch,PER,28
+Arena México,LOC,28
+Víctor Manuel Vucetich,PER,28
+Ciudad,LOC,28
+Yanet García,PER,28
+Ricky Martin,PER,28
+Nuestro,PER,28
+Emiliano,PER,28
+Joy,PER,28
+Abu Dabi,LOC,28
+"Diego Sebastián ""N",PER,28
+Junta de Coordinación Política,ORG,28
+Buró de Crédito,ORG,28
+Enrique Quiñones,PER,28
+Alzheimer,PER,28
+Torres Gemelas,LOC,28
+Delgado,PER,28
+Campos,PER,28
+Renfe,ORG,28
+Franja de Gaza,LOC,28
+Inteligencia,ORG,27
+Liguilla,PER,27
+Secretaría de Bienestar,ORG,27
+del Valencia,LOC,27
+Aguirre,PER,27
+Finalmente,PER,27
+Seguridad Pública,ORG,27
+Partido de los Trabajadores,ORG,27
+Partido de la Revolución Democrática,ORG,27
+Recordó,LOC,27
+Papa León XIV,PER,27
+Comercio,LOC,27
+Ministerio Público Federal,LOC,27
+Instituto Nacional de Migración,ORG,27
+Atlas,LOC,27
+Presley Gerber,PER,27
+Departamento de Seguridad Nacional,ORG,27
+Policía Cibernética,ORG,27
+Bajío,LOC,27
+Guardia Civil,ORG,27
+Santa Fe,LOC,27
+Sor Juana,PER,27
+Serbia,LOC,27
+Berlín,LOC,27
+Rafael Mercadante,PER,27
+Consulta,ORG,27
+Ochoa,PER,27
+Junta de Gobierno,ORG,27
+Roman Reigns,PER,27
+Comité Olímpico Mexicano,LOC,27
+Diablos,ORG,27
+Pitbull,PER,27
+Comisión Nacional Bancaria,ORG,27
+Jiménez,PER,27
+DIF,LOC,27
+Actualmente,ORG,27
+Polanco,LOC,27
+Verónica,PER,27
+Mayito Flaco,PER,27
+Ken Urker,PER,27
+Ignacio Mier,PER,27
+Doctor Doom,PER,27
+Tránsito,PER,27
+Marina del Pilar,LOC,27
+José Alfredo,PER,26
+River Plate,ORG,26
+MADRID,LOC,26
+En Estados Unidos,LOC,26
+Spider-Man,PER,26
+Gustavo Adolfo Infante,PER,26
+Aclaró,ORG,26
+María Corina Machado,PER,26
+Siberia,LOC,26
+Aristegui Noticias,LOC,26
+Ricardo Salinas Pliego,PER,26
+Los Chapitos,LOC,26
+Andrea Kimi Antonelli,PER,26
+Tuxtla Gutiérrez,LOC,26
+Carlos Slim,PER,26
+The Guardian,ORG,26
+Karely Ruiz,PER,26
+CBS News,ORG,26
+Tim Curry,PER,26
+Carlos Jiménez,PER,26
+Roma Norte,LOC,26
+Venecia,LOC,26
+Mercado Libre,LOC,26
+Howard Lutnick,PER,26
+París,PER,26
+Hasta,LOC,26
+Carín León,PER,26
+Secretaría de Energía,ORG,26
+Corea,LOC,26
+Armando,PER,26
+Michigan,LOC,26
+Comisión Nacional de los Derechos Humanos,ORG,26
+Tenía,ORG,26
+FC Andorra,ORG,26
+Movistar,ORG,26
+Dos Bocas,LOC,26
+France Football,ORG,26
+Qatar,LOC,26
+Selección de Portugal,ORG,26
+Liguilla,LOC,26
+Rafael Olivos,PER,26
+Administración Federal de Aviación,ORG,26
+Scarlett Camberos,PER,26
+Ciudad Victoria,LOC,26
+DEA,ORG,26
+Universidad Nacional,ORG,26
+Tom Skerritt,PER,26
+El Castillo,LOC,26
+Verónica Díaz,PER,26
+Plan Michoacán,LOC,26
+Raúl Rangel,PER,25
+Estadio Akron,LOC,25
+Gabriela Siller,PER,25
+José Eduardo,PER,25
+Milán,LOC,25
+Chiclayo,LOC,25
+Francisco,PER,25
+Comisión Federal para la Protección contra Riesgos Sanitarios,ORG,25
+Mayo Clinic,PER,25
+Policía Nacional,ORG,25
+Racing Bulls,ORG,25
+Carlos Sainz,PER,25
+CEN,ORG,25
+Toluca,ORG,25
+Tom Cruise,PER,25
+Pacheco,PER,25
+Villahermosa,LOC,25
+Agregó,PER,25
+Manhattan,LOC,25
+Descansa,PER,25
+Oficina de Control de Activos Extranjeros,ORG,25
+San Antonio,LOC,25
+Palestina,LOC,25
+Oferta,LOC,25
+Diego Campillo,PER,25
+Concordia,LOC,25
+Yuri,PER,25
+Mon Laferte,PER,25
+Coordinación Nacional de Protección Civil,ORG,25
+jefa,ORG,25
+Educación Pública,ORG,25
+Gómez Mont,PER,25
+Gabito Ballesteros,PER,25
+Gates,PER,25
+David,PER,25
+Musk,PER,25
+Recursos Naturales,LOC,25
+Guayaquil,LOC,25
+Montevideo,LOC,25
+Lee,PER,25
+Ayer,ORG,25
+Víctor Manuel Álvarez Puga,PER,25
+José David,PER,25
+Hernández Casillas,PER,25
+Terry Cole,PER,25
+Raúl Bolaños,PER,25
+El Pinal,LOC,25
+Francisco Garfias,PER,25
+Charles Xavier,PER,24
+Simon,PER,24
+Había,PER,24
+Édgar Amador,PER,24
+Iván,PER,24
+Henry,PER,24
+Comisión Europea,ORG,24
+Oslo,LOC,24
+Playa del Carmen,LOC,24
+Héctor Soberón,PER,24
+NBC News,ORG,24
+Gerardo Fernández Noroña,PER,24
+Alexa,PER,24
+Seguro Social,ORG,24
+Sala Nezahualcóyotl,ORG,24
+Fidalgo,PER,24
+Aston Villa,ORG,24
+Altos Hornos,LOC,24
+Departamento del,LOC,24
+Kevyn Contreras,PER,24
+Gabriela Siller Pagaza,PER,24
+Algunos,PER,24
+Alavés,ORG,24
+Santander,LOC,24
+Liga de Naciones de la Concacaf,ORG,24
+Comisión Nacional de Cultura Física y Deporte,ORG,24
+Grupo A,ORG,24
+Austria,LOC,24
+Secretaría de Turismo,ORG,24
+Comisión Reguladora de Telecomunicaciones,ORG,24
+CD Tenerife,ORG,24
+Wisconsin,LOC,24
+Christian Mbilli,PER,24
+tapatío,ORG,24
+Mane,PER,24
+Virginia,LOC,24
+los Estados,LOC,24
+López Ordóñez,PER,24
+Beca,ORG,24
+Elton John,PER,24
+AFA,ORG,24
+Plaza de la Constitución,LOC,24
+Pedro López,PER,24
+Metro de la Ciudad de México,LOC,24
+Dolly,PER,24
+Suecia,LOC,24
+Santiago Peña,LOC,24
+Ciudad Hidalgo,LOC,24
+Estado de Oaxaca,LOC,24
+Comisión Nacional de Elecciones,ORG,24
+Elvis Guerra,PER,24
+Villarreal,ORG,23
+Edgar Barrera,PER,23
+Héctor González,PER,23
+Iowa,LOC,23
+Infonavit,LOC,23
+Los Mochis,LOC,23
+Ambos,PER,23
+tapatío,LOC,23
+Secretaría Anticorrupción y Buen Gobierno,LOC,23
+Lando Norris,PER,23
+Pumas de la UNAM,ORG,23
+Grammy,ORG,23
+Santiago Nieto,PER,23
+La ley,LOC,23
+Supernova,LOC,23
+Michael Polansky,PER,23
+Betis,ORG,23
+Lille,LOC,23
+César Montes,PER,23
+Teams,ORG,23
+Dua Lipa,PER,23
+Liga Mexicana,ORG,23
+Justin Bieber,PER,23
+Cristian,PER,23
+Paquita la del Barrio,PER,23
+Diego Schoening,PER,23
+Phoenix,LOC,23
+Paul Aguilar,PER,23
+Segunda División,ORG,23
+David Faitelson,PER,23
+HR Ratings,ORG,23
+Corte Suprema,ORG,23
+Consejo Ciudadano,ORG,23
+Vargas,PER,23
+Gerardo Germán Pineda,PER,23
+United,ORG,23
+Salina Cruz,LOC,23
+Pixar,ORG,23
+Ángela Aguilar,PER,23
+María,PER,23
+Olmecas,LOC,23
+Parlamento,ORG,23
+Los Tigres del Norte,ORG,23
+Presidenta Claudia Sheinbaum,PER,23
+Alan Cervantes,PER,23
+Joy Huerta,PER,23
+Lisa,PER,23
+Hospital General,LOC,23
+Asunción,LOC,23
+Maryland,LOC,23
+Gobierno estatal,LOC,23
+CCH Sur,LOC,23
+Periférico Sur,LOC,23
+Vladímir Putin,PER,23
+Retraso,LOC,23
+Pue,LOC,23
+Kremlin,LOC,23
+PISA,ORG,23
+El Altiplano,LOC,23
+Mauricio Kuri,PER,23
+Claudia Tacoronte Aguilera,PER,23
+Punta San Telmo,LOC,23
+Metro CDMX,LOC,23
+Secretaría de Cultura,LOC,22
+Academia,ORG,22
+Ligue 1,ORG,22
+Marsella,LOC,22
+Mourinho,PER,22
+Kaspersky,ORG,22
+Senegal,LOC,22
+Departamento de Comercio,ORG,22
+Leo Messi,PER,22
+Revolución Mexicana,ORG,22
+Victoria Ruffo,PER,22
+Brooklyn,LOC,22
+Hugo Aguilar Ortiz,PER,22
+Estudiantes,ORG,22
+Cuauhtémoc Blanco,PER,22
+Nobel,ORG,22
+Comité,ORG,22
+La Habana,LOC,22
+Pulido,PER,22
+Loyd Price,PER,22
+Margarita González Saravia,PER,22
+Beatriz Mojica Morga,PER,22
+Magna,LOC,22
+JD Vance,PER,22
+Arena Ciudad de México,LOC,22
+Selección Argentina,ORG,22
+Rayadas,PER,22
+Explicó,ORG,22
+Además,PER,22
+Américo Villarreal Anaya,PER,22
+Paris Saint-Germain,LOC,22
+Congo,LOC,22
+Huawei,ORG,22
+Ernesto Ruffo Appel,PER,22
+La Profeco,LOC,22
+Telecomunicaciones,LOC,22
+Josefina Rodríguez Zamora,PER,22
+Orbelín Pineda,PER,22
+Pablo Montero,PER,22
+Instituto de Seguridad y Servicios Sociales para los Trabajadores del Estado,ORG,22
+Villa 360,LOC,22
+Mónica,PER,22
+Julián Figueroa,PER,22
+Basílica de Guadalupe,LOC,22
+Travis,PER,22
+Castañeda,PER,22
+Premios Rolling Stone,ORG,22
+García Luna,PER,22
+Océano Pacífico,LOC,22
+Calzada de Tlalpan,LOC,22
+Spencer,PER,22
+Bank of America,ORG,22
+Magdalena Contreras,PER,22
+Santa Sede,LOC,22
+Ricardo Anaya,PER,22
+Movimiento del Sombrero,ORG,22
+Tel Aviv,LOC,22
+Mario Delgado Carrillo,PER,22
+Benjamín Netanyahu,PER,22
+golfo de México,LOC,22
+BCP,ORG,22
+Laura Itzel Castillo,PER,22
+Estado de Estados Unidos,LOC,22
+Nadia Beller,PER,22
+Christopher Landau,PER,22
+Thomas Markle,PER,22
+Tigres UANL,ORG,21
+Martes,PER,21
+Avengers,PER,21
+Robert Pattinson,PER,21
+Rafa,PER,21
+Partido Liberal,ORG,21
+Gobernación,LOC,21
+Ejecutivo estatal,ORG,21
+Nobel de la Paz,ORG,21
+Franco Colapinto,PER,21
+Alan Mozo,PER,21
+Sur,LOC,21
+Legislativo,ORG,21
+Azucena Uresti,PER,21
+Jorge Romero,PER,21
+Organización para la Cooperación y el Desarrollo Económicos,ORG,21
+Illinois,LOC,21
+John Ternus,PER,21
+Julián Álvarez,PER,21
+Guaymas,LOC,21
+Fernando,PER,21
+Cruz Roja,ORG,21
+Arantza Ruiz,PER,21
+Liga Americana,ORG,21
+PAC,ORG,21
+La Bebeshita,LOC,21
+AAA,ORG,21
+Asamblea,ORG,21
+Galilea Montijo,PER,21
+Ultra,ORG,21
+Telcel,ORG,21
+app,ORG,21
+Ninel Conde,PER,21
+Harry Styles,PER,21
+Ortiz,PER,21
+Gael García Bernal,PER,21
+West Ham,ORG,21
+Alfredo Olivas,PER,21
+Allende,PER,21
+Marcelo Ebrard Casaubón,PER,21
+Fitch Ratings,ORG,21
+Natalia Téllez,PER,21
+Julieta Venegas,PER,21
+el Reino Unido,LOC,21
+Dijo,LOC,21
+Hoy,LOC,21
+Nissan,ORG,21
+Solari,PER,21
+Vox,ORG,21
+Borja,PER,21
+Ana Paula,PER,21
+Rey,PER,21
+ACS,ORG,21
+Utah,LOC,21
+Secretaría de Educación,ORG,21
+Cuautla,LOC,21
+Central,LOC,21
+Francisco I. Madero,PER,21
+Medicamentos de Estados Unidos,ORG,21
+Roberto Velasco Álvarez,PER,21
+Seguridad Nacional,ORG,21
+Russell Brand,PER,21
+Los Mayos,ORG,21
+Fiscalía de Jalisco,LOC,21
+Evelyn Salgado,PER,21
+Consejo Técnico,ORG,21
+Jefa de Gobierno,ORG,21
+Ueno,LOC,21
+Almoloya de Juárez,LOC,21
+Estado de Guanajuato,LOC,21
+Periférico Oriente,LOC,21
+Universidad de Granada,LOC,21
+Paulina Rubio,PER,20
+Salinas,PER,20
+Parlamento Europeo,ORG,20
+el Caribe,LOC,20
+David Ellison,PER,20
+Asimismo,PER,20
+Politico,ORG,20
+Homero,PER,20
+Organización de las Naciones Unidas,ORG,20
+Cervantino,PER,20
+Granada,LOC,20
+Rebaño,ORG,20
+Museo Nacional de Antropología,LOC,20
+Brent,LOC,20
+Peso,PER,20
+Rebeca Bernal,PER,20
+Agencia Federal de Aviación Civil,ORG,20
+De Llano,PER,20
+Pablo,PER,20
+Kenia,LOC,20
+Diego Rivera,PER,20
+Federico Viñas,PER,20
+Sean Duffy,PER,20
+Catar,LOC,20
+Humanidades,ORG,20
+La Procuraduría Federal del Consumidor,LOC,20
+Humberto Musacchio,PER,20
+Memo Ochoa,PER,20
+Apertura,ORG,20
+Frida Sofía,PER,20
+Martha Elena,PER,20
+SME,ORG,20
+República Checa,LOC,20
+Dakar,LOC,20
+Los Reyes,LOC,20
+Asimismo,LOC,20
+Carlos Rivera,PER,20
+Estoy,PER,20
+Julio César Chávez,PER,20
+Poncho,PER,20
+Consejo Universitario,ORG,20
+Mauro,PER,20
+Juan José López Ordóñez,PER,20
+Teatro Metropólitan,LOC,20
+Mike,PER,20
+Secretaría del Bienestar,ORG,20
+United Airlines,ORG,20
+Robert Morales,PER,20
+Toyota,ORG,20
+Kim,PER,20
+Brian,PER,20
+Bruce Willis,PER,20
+Ricardo Monreal Ávila,PER,20
+Sao Paulo,LOC,20
+Emiliano Zapata,PER,20
+Familia,LOC,20
+The Washington Post,ORG,20
+Kane,PER,20
+Martí Batres,PER,20
+Arturo Carmona,PER,20
+Julieta Ramírez,PER,20
+Carlos Albert Llorente,PER,20
+México-Toluca,LOC,20
+Santa Catarina,LOC,20
+Azucena Cisneros Coss,PER,20
+Tanque,LOC,20
+Parque España,LOC,20
+Sindicato de Inquilinas,ORG,20
+San Felipe,LOC,20
+Fernando Farías Laguna,PER,20
+Fiscalía de Michoacán,LOC,20
+Fernando Cerimedo,PER,20
+Gas LP,ORG,20
+Grupo Herdez,ORG,20
+Instituto Nacional de Bellas Artes y Literatura,ORG,19
+Stewart,PER,19
+Alejandro Fernández,PER,19
+Distrito de Columbia,LOC,19
+Tecnológico de Monterrey,LOC,19
+IFE,ORG,19
+Centro Histórico de la Ciudad de México,LOC,19
+Doctores,LOC,19
+INM,ORG,19
+Russell,PER,19
+Tribunal,ORG,19
+Daddy Yankee,PER,19
+Segundo Informe,PER,19
+Centros para el Control y la,ORG,19
+Pro Max,LOC,19
+Universidad Autónoma de Sinaloa,ORG,19
+Carrillo,PER,19
+Clemente Castañeda,PER,19
+Boca Juniors,ORG,19
+Kenny Avilés,PER,19
+Adrián Marcelo,PER,19
+Aldo de Nigris,PER,19
+La FGR,LOC,19
+Golfo,LOC,19
+Mexicanos,LOC,19
+Pachuca,ORG,19
+Colegio Nacional,LOC,19
+Hecho,LOC,19
+Pakistán,LOC,19
+Turner,PER,19
+Édgar Amador Zamora,PER,19
+Mauricio Ochmann,PER,19
+Wendy,PER,19
+Las Águilas,LOC,19
+Luis Enrique,PER,19
+Hansi Flick,PER,19
+Delta,ORG,19
+Iron Maiden,ORG,19
+Epic Games,ORG,19
+Hugo Camberos,PER,19
+De Miguel,PER,19
+Sergio Mayer,PER,19
+Gloria Trevi,PER,19
+Alejandro Armenta,PER,19
+ATP,ORG,19
+apps,ORG,19
+Pati Chapoy,PER,19
+Destacó,LOC,19
+Porter,PER,19
+Toronto,LOC,19
+César,PER,19
+Gallos Blancos,PER,19
+Copenhague,LOC,19
+Cristina Romero,PER,19
+Recuperar,LOC,19
+Cristina Rivera Garza,PER,19
+Vinícius Jr,PER,19
+María Karunna,PER,19
+Sydney Sweeney,PER,19
+Sindicato,ORG,19
+New England Patriots,ORG,19
+Secretaría de las Mujeres,ORG,19
+Kevin Warsh,PER,19
+"Gerardo ""N",PER,19
+estado de Hidalgo,LOC,19
+Banco Azteca,LOC,19
+Congreso del,LOC,19
+LCDLF México,LOC,19
+Associated Press,ORG,19
+Arabia Saudí,LOC,19
+César Gastélum,PER,19
+Ávila,LOC,19
+Arriaga,LOC,19
+Universidad,LOC,19
+Imelda Castro,PER,19
+Estado de Puebla,LOC,19
+Fiscalía,ORG,19
+Enrique Inzunza Cázarez,PER,19
+placa de Cocos,LOC,19
+Brugada Molina,PER,19
+Guardia Revolucionaria,ORG,19
+Comisión Permanente,ORG,19
+Unidad de Cuidados Intensivos Neonatales,ORG,19
+Centro Médico Nacional Siglo XXI,ORG,19
+Estado de Jalisco,LOC,19
+Playa Pérula,LOC,19
+Agencia Central de Inteligencia,ORG,19
+Secretaría de Relaciones Exteriores,ORG,19
+Sierra Tarahumara,LOC,19
+Arturo Ávila,PER,19
+SSP,LOC,19
+Farías Laguna,LOC,19
+Guardia Estatal,ORG,19
+La Línea,LOC,19
+Tatiana Schlossberg,PER,19
+ISO,ORG,18
+Hungría,LOC,18
+Congreso de Estados Unidos,ORG,18
+Dana White,PER,18
+Medina,LOC,18
+el Valencia,LOC,18
+Marte,LOC,18
+Nemesio Oseguera Cervantes,PER,18
+en Nicaragua,LOC,18
+Ministerio Público,ORG,18
+Delincuencia Organizada,ORG,18
+Pablo Lemus Navarro,PER,18
+Área Metropolitana de Guadalajara,LOC,18
+DiDi,ORG,18
+Brian Hickerson,PER,18
+Departamento de Policía,ORG,18
+General,LOC,18
+Proceso Electoral Federal,ORG,18
+Katie Zacharia,PER,18
+Prince,PER,18
+Navi Pillay,PER,18
+Ricardo Gallardo Cardona,PER,18
+UNESCO,ORG,18
+Cristo,PER,18
+Puente Grande,LOC,18
+Corregidora,LOC,18
+Afirmó,ORG,18
+Secretaría de Seguridad Ciudadana de la Ciudad de México,ORG,18
+AS Mónaco,ORG,18
+Meta AI,ORG,18
+Real Sociedad,ORG,18
+Periférico,LOC,18
+Hugo,PER,18
+Potros de Hierro,LOC,18
+Santa Fe Klan,LOC,18
+Ford,PER,18
+Frida Kahlo,PER,18
+González de León,PER,18
+Mundiales,LOC,18
+SRE,LOC,18
+San Pedro,LOC,18
+Ixtapaluca,LOC,18
+American Express,ORG,18
+Ignacio Zaragoza,PER,18
+John Cena,PER,18
+Miley,PER,18
+Poder Judicial de la Federación,LOC,18
+Mariana Garza,PER,18
+Víctor,PER,18
+Miguel Herrera,PER,18
+WASHINGTON,LOC,18
+Río Churubusco,LOC,18
+Moody's,ORG,18
+Fortune's Weave,PER,18
+James Gunn,PER,18
+Universidad Nacional Rosario Castellanos,ORG,18
+Walter White Jr,PER,18
+Monte de Piedad,LOC,18
+Nacional Monte de Piedad,LOC,18
+Bicolor,PER,18
+Melbourne,LOC,18
+Gutiérrez,PER,18
+Rodrigo Cigarroa,PER,18
+Fintech Holdings,ORG,18
+Calvin Harris,PER,18
+la Virgen,PER,18
+Secretaría del Trabajo y Previsión Social,ORG,18
+Está,PER,18
+Club,ORG,18
+María José,PER,18
+Scott Bessent,PER,18
+Bis,PER,18
+Universidad de Guadalajara,ORG,18
+la India,LOC,18
+Oregón,LOC,18
+Domínguez,PER,18
+Cuevas,LOC,18
+Regina Torné,PER,18
+Central de Abasto,LOC,18
+Elías,PER,18
+Bellas Artes,LOC,18
+Secretaría de Agricultura y Desarrollo Rural,LOC,18
+Isabel,PER,18
+Edwin Luna,PER,18
+Salamanca,LOC,18
+Castilla-La Mancha,LOC,18
+José Ramón Fernández,PER,18
+Eje Central,ORG,18
+Petro,PER,18
+France,ORG,18
+Instituto Electoral de la Ciudad de México,ORG,18
+Secretaría Ejecutiva,ORG,18
+Estado de Chihuahua,LOC,18
+Lilly Téllez,PER,18
+Romina Contreras,PER,18
+Puerto Morelos,LOC,18
+Estado de Sinaloa,LOC,18
+Ciudad Madero,LOC,18
+División del Norte,LOC,18
+Joshua Abreu,PER,18
+Claudia Curiel de Icaza,PER,17
+Javier,PER,17
+Alexis,PER,17
+Eduardo Clark,PER,17
+Cuauhtémoc Cárdenas Solórzano,PER,17
+Cuautitlán Izcalli,LOC,17
+CTM,ORG,17
+Comisión Nacional,ORG,17
+GUADALAJARA,ORG,17
+Liam Lawson,PER,17
+Oscar Piastri,PER,17
+Izzi,ORG,17
+Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros,ORG,17
+Noticias,LOC,17
+Asamblea General de Naciones Unidas,ORG,17
+Cámara Alta,ORG,17
+Tyler Zacharia,PER,17
+estado de Guanajuato,LOC,17
+ENSU,ORG,17
+Alejandro Moreno Cárdenas,PER,17
+Óscar,PER,17
+Instituto Mexicano de la Propiedad Industrial,LOC,17
+Cámara Nacional de Comercio,ORG,17
+Pedro Fernández,PER,17
+ITA,ORG,17
+ENG,LOC,17
+Capcom,ORG,17
+Departamento del Tesoro,ORG,17
+Slovan Bratislava,ORG,17
+A24,ORG,17
+Ed Sheeran,PER,17
+Mario,PER,17
+Pero,LOC,17
+Canelo,LOC,17
+Teléfono del Consumidor,LOC,17
+Fuerza Aérea Mexicana,ORG,17
+Grupo B,ORG,17
+Materia de Delincuencia Organizada,ORG,17
+Oasis,ORG,17
+los Bravos,ORG,17
+Rodríguez Zamora,PER,17
+J Balvin,PER,17
+Sainz,PER,17
+Víctor Guzmán,PER,17
+Alessandros Racing,ORG,17
+Cerveceros,PER,17
+Gobierno de Puebla,LOC,17
+Natalia,LOC,17
+Seattle Seahawks,ORG,17
+Kimberly,LOC,17
+Emilio Azcárraga,PER,17
+Felipe VI,PER,17
+DC Studios,ORG,17
+Pumas Femenil,ORG,17
+Dagoberto Espinoza,PER,17
+UNICEF,ORG,17
+Paola Suárez,PER,17
+Gallos Blancos,LOC,17
+Telemundo,ORG,17
+Verónica Fonseca,PER,17
+Juan Brunetta,PER,17
+Posteriormente,PER,17
+Imelda Garza Tuñón,PER,17
+Este,LOC,17
+Daniel Craig,PER,17
+Mohamed,PER,17
+Brown,PER,17
+Inés,PER,17
+Jacqueline Ovalle,PER,17
+Club León,ORG,17
+Torres,PER,17
+Quiñones,PER,17
+Primark,LOC,17
+Vázquez,PER,17
+San Luis de la Paz,LOC,17
+Brian Gutiérrez,PER,17
+Miguel Ángel Félix Gallardo,PER,17
+México-Querétaro,PER,17
+Autoridades,PER,17
+Ramírez Cuéllar,PER,17
+Tribunal Supremo,LOC,17
+Estado,ORG,17
+Gobierno del Estado,LOC,17
+Zamora,LOC,17
+Servicio Universal de Salud,ORG,17
+Doña Alegría,PER,17
+Aleyda Romero,PER,17
+Cártel del Golfo,LOC,17
+Eje Central,LOC,17
+Larry Rubin,PER,17
+Martí Batres Guadarrama,PER,17
+Xavier Becerra,PER,17
+Sistema de Transporte Colectivo,LOC,17
+Diego Sebastián 'N,PER,17
+Islas Marías,LOC,17
+Peter Byrne,PER,17
+Cocos,LOC,17
+Parlamento,LOC,17
+Bomberos,ORG,17
+Caribeña Noche,LOC,17
+RTP,ORG,17
+Aeromexico · Destino: Ciudad de México · Tipo,LOC,17
+San Pedro Tlaquepaque,LOC,17
+Cajas Graf,PER,17
+Escobedo,LOC,17
+Convención,ORG,17
+García Cabeza de Vaca,PER,17
+Gobierno capitalino,LOC,17
+Jorge Álvarez Máynez,PER,17
+San Juan del Río,LOC,17
+Zenyazen Escobar,PER,17
+Héctor Melesio Cuén,PER,17
+Alberto Anaya,PER,17
+"Carlos ""N",PER,17
+Jay Rockefeller,PER,17
+Nueva Orleans,LOC,16
+Xolos de Tijuana,ORG,16
+CIG,ORG,16
+Cámara Nacional del Autotransporte de Carga,ORG,16
+Estadio Cuauhtémoc,LOC,16
+Luna,LOC,16
+Batman,PER,16
+Raúl Rocha Cantú,PER,16
+Grupo Pryse,ORG,16
+la Presidenta,PER,16
+Asamblea Nacional,ORG,16
+Carlos Salinas de Gortari,PER,16
+Islandia,LOC,16
+Rocha,PER,16
+Doctores,ORG,16
+Obama,PER,16
+Alcantarillado,LOC,16
+Golfo de California,LOC,16
+Banco Mundial,ORG,16
+Anthony Joshua,PER,16
+Gran Bretaña,LOC,16
+AMB,ORG,16
+Juan,PER,16
+Fernández Noroña,PER,16
+Caen,LOC,16
+Kentucky,LOC,16
+Mattel,ORG,16
+Travis Scott,PER,16
+Museo Tamayo,LOC,16
+Jacob Coxon,PER,16
+Consejo de la FIFA,ORG,16
+Andrés Guardado,PER,16
+Europa Press,ORG,16
+Partidos,ORG,16
+Rodrigo Huescas,PER,16
+Querétaro,ORG,16
+Quién,PER,16
+Paul Seixas,PER,16
+Comarca Lagunera,LOC,16
+León,PER,16
+Fórmula Uno,ORG,16
+Pumas UNAM,ORG,16
+Pepsi Center,LOC,16
+Carin León,PER,16
+Jorge Messi,PER,16
+Alexia Putellas,PER,16
+Joaquín 'El Chapo' Guzmán,PER,16
+Rondón,PER,16
+Miley Cyrus,PER,16
+Analistas,PER,16
+José Antonio Kast,PER,16
+Aline Herrera,PER,16
+María José Alcalá,PER,16
+BBVA Research,ORG,16
+El País,LOC,16
+Puerto Peñasco,LOC,16
+Originario,LOC,16
+Julio,PER,16
+OPS,ORG,16
+Daniel,PER,16
+De la Fuente,PER,16
+Universidad Autónoma Metropolitana,ORG,16
+Pollo,PER,16
+Ariana Grande,PER,16
+Octavio Paz,PER,16
+Alejandro,PER,16
+Daniel Ortega,PER,16
+ABC,ORG,16
+Katia Itzel García,PER,16
+NASCAR,ORG,16
+Emiliano Aguilar,PER,16
+Educación,LOC,16
+Asia-Pacífico,LOC,16
+Estará,LOC,16
+Anne Carson,PER,16
+Grand Viure,LOC,16
+Al-Nassr,PER,16
+Salinas Pliego,PER,16
+Mesa Directiva de la Cámara de Diputados,ORG,16
+Robert,PER,16
+Braulio Vázquez,PER,16
+Ubicación,LOC,16
+Monumento a la Revolución,LOC,16
+Constitución Política de los Estados Unidos Mexicanos,ORG,16
+Oklahoma,LOC,16
+Los Zetas,ORG,16
+Félix Gallardo,PER,16
+María Alicia Delgado,PER,16
+Delantero,PER,16
+San Juan,LOC,16
+Transformación,ORG,16
+Samuel García Sepúlveda,PER,16
+Biblioteca Vasconcelos,LOC,16
+Patti Smith,PER,16
+San Miguel de Allende,LOC,16
+Otis,PER,16
+Ken Salazar,PER,16
+La Casa Blanca,LOC,16
+Benemérita Universidad Autónoma de Puebla,ORG,16
+Aaron Mercury,PER,16
+Hospital General de México,LOC,16
+Estado de Hidalgo,LOC,16
+Horacio Beamonte,PER,16
+Rubén Moreira,PER,16
+secretario de Defensa,ORG,16
+Fiscalía de Morelos,LOC,16
+Históricamente,LOC,16
+Líbano,LOC,16
+Jefatura de Gobierno,LOC,16
+Luis Cárdenas,PER,16
+Ejército mexicano,ORG,16
+Carlos Carvallo,PER,16
+Ana Paty Peralta,PER,16
+Mara Lezama,PER,16
+El Rosario,LOC,16
+Graciela Domínguez Nava,PER,16
+Marine Le Pen,PER,16
+Observatorio,LOC,16
+Azucena Cisneros,PER,16
+Solano Ruiz,PER,16
+FOVISSSTE,LOC,16
+Agencia Estatal de Investigación,ORG,16
+Somos México,LOC,16
+Marath Bolaños,PER,16
+Luis Benítez Alcántara,PER,16
+Louis Prevost,PER,16
+Jeffrey Archer,PER,16
+Marvel Studios,ORG,15
+Miller,PER,15
+Rebaño Sagrado,ORG,15
+Disney,ORG,15
+AEI,LOC,15
+Miss Universo,ORG,15
+Secretaría Anticorrupción y Buen Gobierno,ORG,15
+Banco Central,LOC,15
+Fuerza del Centro,ORG,15
+Confederación Patronal de la República Mexicana,ORG,15
+Instituto Nacional de Estadística y Geografía,LOC,15
+Lerma,LOC,15
+Jal,LOC,15
+Aston Martin,PER,15
+La Noria,LOC,15
+La Razón,ORG,15
+Rande Gerber,PER,15
+Hugging Face,ORG,15
+MTV,ORG,15
+HSI,ORG,15
+Santiago Nieto Castillo,PER,15
+Nieto Castillo,PER,15
+Fernanda Vaal,PER,15
+Fernanda,PER,15
+Broadway,LOC,15
+Nuggets,ORG,15
+TAS,ORG,15
+Orden,ORG,15
+Cristian Castro,PER,15
+Para México,LOC,15
+Díaz,PER,15
+Bernal,PER,15
+Serie A,ORG,15
+AMD,ORG,15
+Levante,LOC,15
+Karol G,PER,15
+Kenny,PER,15
+Primero,PER,15
+Teodoro González de León,PER,15
+Finalmente,LOC,15
+Insistió,PER,15
+Tecnología e Innovación,ORG,15
+Keylor Navas,PER,15
+Airbnb,ORG,15
+Efraín Juárez,PER,15
+Música,LOC,15
+Fuerza Regida,ORG,15
+Toros de Tijuana,LOC,15
+Alicia Bárcena,PER,15
+América Femenil,ORG,15
+El América,LOC,15
+K-pop,ORG,15
+Consejo Mundial de Lucha Libre,ORG,15
+Benny Ibarra,PER,15
+Santiago Bueno,PER,15
+Unidad de Medida,ORG,15
+Reyes,PER,15
+García Bernal,PER,15
+Iberoamérica,LOC,15
+Wisin,PER,15
+José,PER,15
+Don Omar,LOC,15
+Lua Blanco,PER,15
+Dylan,PER,15
+American Airlines,ORG,15
+Enrique,PER,15
+Selección Nacional de México,ORG,15
+Alejandro Zendejas,PER,15
+Selección Mexicana Femenil,ORG,15
+Parque Bicentenario,LOC,15
+Luis Chávez,PER,15
+Diana Galván Santos,PER,15
+Tenía,LOC,15
+R&B,ORG,15
+Administración de Empresas,ORG,15
+Corona Capital 2026,LOC,15
+Vargas Llosa,PER,15
+Mao Zedong,PER,15
+Andrés Montaño,PER,15
+Jonathan 'Honas' Meléndez,PER,15
+Refirió,LOC,15
+Barbie,PER,15
+Cabeza de Vaca,PER,15
+La Presidenta,PER,15
+Overwatch,ORG,15
+Selena,PER,15
+Siri AI,ORG,15
+Valverde,LOC,15
+Esperanza,LOC,15
+Genaro García Luna,PER,15
+Robledo,PER,15
+Gobierno estatal,ORG,15
+Miguel Ángel,PER,15
+Jeremy Márquez,PER,15
+Juntos,ORG,15
+Grupo Salinas,PER,15
+Secretaría de Medio Ambiente,LOC,15
+Óscar García,PER,15
+Palm Beach,LOC,15
+Muñoz,PER,15
+Comisión Nacional Antimonopolio,ORG,15
+Ken,PER,15
+Marilyn Monroe,PER,15
+Merck,ORG,15
+ASEA,ORG,15
+"Gabriel ""N",PER,15
+San José Iturbide,LOC,15
+Kalimba,PER,15
+Ismael Zambada Sicairos,PER,15
+estado de Morelos,LOC,15
+Graciela Domínguez,PER,15
+Tijuana · Tipo,LOC,15
+Ueno Bank,LOC,15
+Banco Central del Paraguay,ORG,15
+Siria,LOC,15
+Armada,ORG,15
+Eduardo Ramírez,PER,15
+Sinuano Noche,PER,15
+Caribeña,LOC,15
+Formulario SIPLAFT,PER,15
+Jóvenes Construyendo el Futuro,ORG,15
+Suprema Corte,LOC,15
+El Vaticano,LOC,15
+Bill Lee,PER,15
+Gobierno de,LOC,15
+Santa Marta,LOC,15
+Alfonso Durazo,PER,15
+Becerra,PER,15
+Rafael Olivos Hernández,PER,15
+Luisa María Alcalde,PER,15
+Grupo Interinstitucional,ORG,15
+Mauricio Kuri González,PER,15
+Miguel Sánchez Altamirano,PER,15
+"Arturo ""N",PER,15
+Fernando Blumenkron Escobar,PER,15
+Clara Luz,PER,15
+Fausto Corrales,PER,15
+"Ismael ""El Mayo"" Zambada",PER,15
+Puerta del Sol,LOC,15
+Madrid-Sevilla,LOC,15
+Volaris · Destino: Puerto Vallarta · Estatus,ORG,15
+Lindsay Clancy,PER,15
+Adrián de la Garza,PER,15
+Adán Augusto López,PER,15
+Andrés Mijes,PER,15
+Mariana Moguel Robles,PER,15
+María de los Ángeles,PER,15
+Cándido,PER,15
+Formación,ORG,14
+Camila Fernández,PER,14
+Diego Simeone,PER,14
+José Mourinho,PER,14
+Sabemos,LOC,14
+Gil,PER,14
+Ley Aduanera,ORG,14
+Estadio Monumental,LOC,14
+Jorge,PER,14
+Federico Fernández Montañez,PER,14
+Consejo General del Instituto Nacional Electoral,ORG,14
+Centro de Comando y Control,ORG,14
+Von der Leyen,PER,14
+Dolores Huerta,PER,14
+Progreso,LOC,14
+Además,ORG,14
+Derecho,ORG,14
+Yordi Rosado,PER,14
+Estadio GNP,LOC,14
+Williams,ORG,14
+Tyson Fury,PER,14
+Alejandro González Iñárritu,PER,14
+Ilhan Omar,PER,14
+Congreso de Sinaloa,LOC,14
+Jorge Romero Herrera,PER,14
+UAS,LOC,14
+Mexicana,LOC,14
+Estado de Michoacán,LOC,14
+Departamento de Estado de Estados Unidos,ORG,14
+OEA,ORG,14
+Bosque de Chapultepec,LOC,14
+Silicon Valley,LOC,14
+Ángel Sepúlveda,PER,14
+Canales,LOC,14
+Foro de Cooperación Económica Asia-Pacífico,ORG,14
+Ramón,PER,14
+Camilo,PER,14
+PEMEX,ORG,14
+Uganda,LOC,14
+Aquí,LOC,14
+Alameda Central,LOC,14
+Milan,ORG,14
+Murillo,PER,14
+J. García López,PER,14
+Amazonas,LOC,14
+Liga Femenil,ORG,14
+Santiago de Chile,LOC,14
+Cámara de Senadores,ORG,14
+Mira,LOC,14
+Agustín Fernández,PER,14
+Coppel,LOC,14
+Honda,ORG,14
+Rocha Cantú,PER,14
+Jorge Jesús,PER,14
+Cruz Azul Femenil,ORG,14
+Farmacias del Ahorro,LOC,14
+Swift,PER,14
+Tabacalera,LOC,14
+John Frieda,PER,14
+Leones Negros,PER,14
+Poniente,LOC,14
+Deportivo,ORG,14
+Crack de la Selección,PER,14
+Tuzos del Pachuca,ORG,14
+FOX,ORG,14
+Israel Reyes,LOC,14
+Israel Reyes,PER,14
+partido de la Jornada 3,ORG,14
+Cervantes,PER,14
+Abel,PER,14
+Jesús López,PER,14
+Universal,ORG,14
+Miguel Hidalgo,LOC,14
+Chino' Huerta,PER,14
+Bosch,PER,14
+Los Ángeles Azules,ORG,14
+Búho,PER,14
+Minnesota Vikings,PER,14
+Astra,ORG,14
+Zona Metropolitana del Valle de México,LOC,14
+Corral,LOC,14
+Finlandia,LOC,14
+Jorge Sánchez,PER,14
+Academia Mexicana de la Lengua,ORG,14
+Cali,LOC,14
+Conmebol,ORG,14
+Irlanda del Norte,LOC,14
+los Rays,ORG,14
+Grandes Premios,ORG,14
+Javier Ibarreche,PER,14
+Tío Cardef,PER,14
+OXXO,ORG,14
+Contreras,PER,14
+Presidente,PER,14
+el Pachuca,LOC,14
+The Athletic,ORG,14
+Congreso,LOC,14
+Red Sox,ORG,14
+Gerardo,PER,14
+Garbage,ORG,14
+Bond,PER,14
+Delgado Carrillo,PER,14
+Laredo,LOC,14
+Izcalli,LOC,14
+USA,LOC,14
+Presupuesto,PER,14
+Club de Golf México,ORG,14
+Salomón Jara,PER,14
+Javier Tebas,PER,14
+Corona Capital,LOC,14
+Red Bull Racing,ORG,14
+Occidente,LOC,14
+Alex Padilla,PER,14
+agencia EFE,ORG,14
+Neymar,PER,14
+Fuerza Aérea de,ORG,14
+Beijing,LOC,14
+Nogales,LOC,14
+Chucho Gallegos,PER,14
+Administración para el Control de Drogas,ORG,14
+Tecate,LOC,14
+Asamblea General de las Naciones Unidas,ORG,14
+Comisión Interamericana de Derechos Humanos,ORG,14
+Mayo,LOC,14
+CAT,ORG,14
+Bob Dylan,PER,14
+Philadelphia,LOC,14
+Oeste,LOC,14
+Ismael 'El Mayo' Zambada,PER,14
+Niu Lai,PER,14
+Armando León Reséndez,PER,14
+Aruba,LOC,14
+Centro Penitenciario,ORG,14
+Epson,ORG,14
+Instituto,LOC,14
+Protección Ciudadana,ORG,14
+Américas,LOC,14
+Emily,PER,14
+Eduardo Verástegui,PER,14
+Ávila Olmeda,PER,14
+Ginebra,LOC,14
+Tribunal Superior Electoral,ORG,14
+Número,LOC,14
+Carlos Torres Piña,PER,14
+las Malvinas,LOC,14
+ministro de Defensa,ORG,14
+estado de Puebla,LOC,14
+República Islámica,ORG,14
+Pérez Cuéllar,PER,14
+Rojo de la Vega,PER,14
+Monumento a la Madre,LOC,14
+Comisión Nacional de Elecciones de Morena,ORG,14
+Contraloría,ORG,14
+Gobierno de Estados Unidos,ORG,14
+Gobierno de Nuevo León,LOC,14
+Dennise García Muñoz Ledo,PER,14
+Eje 1 Norte,LOC,14
+José María Izazaga,PER,14
+Isaac Montoya,PER,14
+Karla Margarita,PER,14
+océano Pacífico,LOC,14
+Constanza Peña,PER,14
+Los Linos,LOC,14
+Hernán Bermúdez Requena,PER,14
+Jean-Luc Picard,PER,13
+Camila,PER,13
+Zidane,PER,13
+La Laguna,LOC,13
+The Warning,ORG,13
+Cámara de Comercio,ORG,13
+Robert Downey Jr,PER,13
+Universo Cinematográfico de Marvel,ORG,13
+San Pedro Garza García,LOC,13
+Mallorca,LOC,13
+Santa Lucía,LOC,13
+Facultad de Derecho,ORG,13
+La Unión,LOC,13
+Grupo Monex,ORG,13
+El Chapo,LOC,13
+Santa Cruz,LOC,13
+Instituto Federal Electoral,ORG,13
+Sistema Intermunicipal de los Servicios de Agua Potable,LOC,13
+Tribunal de Disciplina Judicial,ORG,13
+Pierre Gasly,PER,13
+Lance Stroll,PER,13
+Aston Martin,ORG,13
+Cindy Crawford,PER,13
+General Motors,ORG,13
+Walter,PER,13
+Oakland,LOC,13
+Ruth González,PER,13
+Ingresa,LOC,13
+Nieto,PER,13
+Billboard,ORG,13
+Thiago Scuro,PER,13
+Televisión,ORG,13
+Gómez Palacio,PER,13
+Mauricio Sulaimán,PER,13
+Saber,ORG,13
+Intel,ORG,13
+CAR,LOC,13
+Universidad de México,ORG,13
+Oposición,ORG,13
+Matamoros,PER,13
+Hugo Cuypers,PER,13
+Leal,LOC,13
+David Pablos,PER,13
+Owen,PER,13
+Amador Zamora,PER,13
+Topo Gigio,PER,13
+Quién,ORG,13
+Cristina Bucsa,PER,13
+Fuente,LOC,13
+Johnny Depp,PER,13
+Zona Norte,LOC,13
+Reforma,PER,13
+Grupo Andrade,PER,13
+Al Nassr,ORG,13
+SoFi Stadium,LOC,13
+Jahir Ocampo,PER,13
+Rayadas,LOC,13
+Travis Kelce,PER,13
+Taylor,PER,13
+Univision,ORG,13
+Monclova,LOC,13
+San Blas,LOC,13
+Gran Premio de la Ciudad de México,LOC,13
+Fox Sports,ORG,13
+Valeria,LOC,13
+Estadio Universitario,LOC,13
+Estadio Corregidora,LOC,13
+Milwaukee Brewers,ORG,13
+Teletón,ORG,13
+SEGUI,LOC,13
+Autoridades,LOC,13
+Oviedo,LOC,13
+Amazon México,LOC,13
+Organización,ORG,13
+Saúl 'Canelo' Álvarez,PER,13
+Chicharito,PER,13
+Padres,ORG,13
+Cristina,PER,13
+Luis Alfonso,PER,13
+Manchester City,ORG,13
+Chocó,LOC,13
+Tecnológico Nacional de México,LOC,13
+Titán,LOC,13
+provincia de Toledo,LOC,13
+Farmacias Benavides,PER,13
+Academia Sueca,LOC,13
+Romina Hinojosa,PER,13
+Sabrina Carpenter,PER,13
+Olivia Rodrigo,PER,13
+Kim Kardashian,PER,13
+Cineteca Nacional,LOC,13
+Buffalo,LOC,13
+La Casa,LOC,13
+TECNO,ORG,13
+Valentín,PER,13
+Carlos Moreno,PER,13
+LeBron James,PER,13
+Centro Federal de Conciliación,LOC,13
+Majo,PER,13
+Jorge Medina,PER,13
+Luis Buñuel,PER,13
+Confederación,ORG,13
+MILENIO Televisión,PER,13
+Erick Sánchez,PER,13
+Málaga,LOC,13
+Andy Williams,PER,13
+Lizzie Borden,PER,13
+Mariana Treviño,PER,13
+Raiders,ORG,13
+Jóvenes Escribiendo el Futuro,ORG,13
+Blizzard,ORG,13
+Silvana Flores,PER,13
+Terranova,LOC,13
+Tolkien,PER,13
+Bill Gates,PER,13
+Arizona Cardinals,ORG,13
+Hospital General de Zona,LOC,13
+Santiago Gimenez,PER,13
+Asociación de Bancos de México,ORG,13
+Julián,PER,13
+Banco Central,ORG,13
+Grupo Vázquez,PER,13
+Rafael Caro Quintero,PER,13
+Avril Lavigne,PER,13
+Cruz Roja Mexicana,ORG,13
+New York Times,ORG,13
+Atenas,LOC,13
+Asegura,LOC,13
+Paramédicos,ORG,13
+Real Federación Española de Fútbol,ORG,13
+Peter,PER,13
+Kimberly Flores,PER,13
+Harald V,PER,13
+Cecilia Galliano,PER,13
+Atlético San Luis,ORG,13
+Jorge Kahwagi Macari,PER,13
+Karim López,PER,13
+Ciudad del Carmen,LOC,13
+Estado de Derecho,LOC,13
+Alicia Villarreal,PER,13
+Alice,PER,13
+Coatzacoalcos,LOC,13
+Valle del Río Grande,LOC,13
+Jorge Durán,PER,13
+Sonic Racing,ORG,13
+Columba López,PER,13
+Protección Fronteriza,LOC,13
+Selva Mágica,LOC,13
+Valle de Bravo,LOC,13
+Kenia López Rabadán,PER,13
+Pablo Vázquez Camacho,PER,13
+"Sergio ""N",PER,13
+Cámara alta,ORG,13
+Secretaría de Seguridad Pública de Sinaloa,ORG,13
+Alfredo Hernández Casillas,PER,13
+Le Pen,PER,13
+"Cuauhtémoc
+- Hora",LOC,13
+Av. Cuauhtémoc,LOC,13
+Estado de Sonora,LOC,13
+Mier,PER,13
+Manuel Añorve,PER,13
+Gobierno de Veracruz,LOC,13
+Gobierno de Sinaloa,LOC,13
+Lomas de Angelópolis,LOC,13
+Belisario Domínguez,PER,13
+Sandra Cuevas,PER,13
+Pamela Cisneros,PER,13
+Michelle Zepeda,PER,13
+Rafael Soto,PER,13
+Consejo Técnico Escolar,ORG,13
+Complejo Cultural Los Pinos,LOC,12
+Vicente Fernández,PER,12
+Pepe Aguilar,PER,12
+Zinedine Zidane,PER,12
+Secretaría de Gobernación,ORG,12
+Hirving Lozano,PER,12
+Academia Latina de la Grabación,ORG,12
+Santiago,PER,12
+Astros,ORG,12
+Grupo Financiero,ORG,12
+Elena Poniatowska,PER,12
+José Madero,PER,12
+San José,LOC,12
+Secretaría General de Gobierno,ORG,12
+Feria Internacional del Libro del Zócalo,LOC,12
+Valle de Toluca,LOC,12
+Secretaría de Movilidad,ORG,12
+Gabriel Bortoleto,PER,12
+Petróleos Mexicanos,ORG,12
+Chino Huerta,PER,12
+Franja,LOC,12
+Anne Hathaway,PER,12
+Jorge Drexler,PER,12
+Gabriel Rivas Ríos,PER,12
+Cabildo,LOC,12
+Cruz García,PER,12
+Junta General Ejecutiva,ORG,12
+Mariana Rodríguez,PER,12
+Glosa del Segundo Informe,LOC,12
+Grupo Carso,ORG,12
+Dennise García,PER,12
+Encuesta Nacional de Seguridad Pública Urbana,ORG,12
+Feria Internacional del Libro de Guadalajara,LOC,12
+Siento,LOC,12
+Barbara Barrie,PER,12
+Salón de la Fama,LOC,12
+España,ORG,12
+Cronos,PER,12
+Gabriel Fernández,PER,12
+Gerard Piqué,PER,12
+Osvaldo Benavides,PER,12
+SEGA,ORG,12
+Trejo,PER,12
+Napoli,ORG,12
+Armando 'Hormiga' González,PER,12
+Halo,PER,12
+Miguel Layún,PER,12
+Verónica Castro,PER,12
+Acapulco Shore,LOC,12
+Bobby,PER,12
+Vecinos,ORG,12
+Callum Turner,PER,12
+James Talarico,PER,12
+Manuel,PER,12
+Bruno Mars,PER,12
+Adidas,ORG,12
+Nike,ORG,12
+Santiago Bernabéu,LOC,12
+AEK Atenas,ORG,12
+Matthew Perry,PER,12
+Liam,PER,12
+Comisión Disciplinaria,ORG,12
+Penta,PER,12
+Evita,PER,12
+Cinthia Aparicio,PER,12
+Canal 5,LOC,12
+Huang,PER,12
+Sindicato Mexicano de Electricistas,ORG,12
+Camp Nou,LOC,12
+Espero,LOC,12
+Mayer,PER,12
+Sergio,PER,12
+Jesús Gallardo,PER,12
+Emmanuel Carrère,PER,12
+Junta,ORG,12
+Josefina Rodríguez,PER,12
+El Malilla,LOC,12
+Káiser,PER,12
+Tuve,ORG,12
+Despacho Oval,LOC,12
+Turismo,PER,12
+Alba,LOC,12
+Dakota Johnson,PER,12
+Maricarmen Reyes,PER,12
+Stephanie Ribeiro,PER,12
+Disney+,ORG,12
+Universidad del Perreo,ORG,12
+Atlético,ORG,12
+Coloso de Santa Úrsula,LOC,12
+Pedro Vite,PER,12
+Hormiga' González,PER,12
+Estado Mexicano,LOC,12
+Leonardo,PER,12
+MIT,ORG,12
+Macarena García,PER,12
+Edgar Cadena,PER,12
+Actualmente,LOC,12
+Transporte,PER,12
+ABC News,ORG,12
+Bueno,PER,12
+EEUU,LOC,12
+Alrededor,LOC,12
+Ciencias Políticas,ORG,12
+Alejandro Lira,PER,12
+Rafael,PER,12
+Seat,ORG,12
+Suavecito,PER,12
+Carlos Fuentes,PER,12
+Josi Cuen,PER,12
+Lucia,PER,12
+Guillermo Cortés,PER,12
+Mauricio Pochettino,PER,12
+Shakespeare,PER,12
+Antonio,PER,12
+Estadio Caliente,LOC,12
+Indicó,PER,12
+Marco Fabián,PER,12
+Gonzalo Piovi,PER,12
+José Paradela,PER,12
+DJ Livi,PER,12
+Fede Vigevani,PER,12
+Leo San Juan,PER,12
+Distrito,LOC,12
+HSBC,ORG,12
+Anna,PER,12
+Javier May,PER,12
+Hungría,PER,12
+Bryan Cranston,PER,12
+Clásico Tapatío,ORG,12
+Kylie Jenner,PER,12
+Miguel Vázquez,PER,12
+FCE,ORG,12
+Esmeralda Pimentel,PER,12
+Ryan García,PER,12
+Alfonso Ramírez Cuéllar,PER,12
+Joaquín Guzmán López,PER,12
+Fuerza Regia,ORG,12
+Alexa Tremo,PER,12
+Paul Jackson Jr,PER,12
+Distrito Sur,LOC,12
+Ignacio Mier Velazco,PER,12
+Gypsy Rose,PER,12
+Imelda Garza-Tuñón,PER,12
+Curry,PER,12
+Selena Gomez,PER,12
+El Financiero,ORG,12
+aeropuerto de Riad,LOC,12
+Davis,PER,12
+Elektra,ORG,12
+Montijo,LOC,12
+Seguridad Ciudadana,ORG,12
+Guzmán Loera,PER,12
+Yasmín Esquivel Mossa,PER,12
+Cleveland Clinic,PER,12
+Raúl,PER,12
+Patrulla Fronteriza,LOC,12
+Frida,PER,12
+Tribunal Superior de Justicia,ORG,12
+Estephany Paulette Ley,PER,12
+Fiscalía Especializada de Control Regional,ORG,12
+Llave MICHELIN,PER,12
+Comisión Nacional de Energía,ORG,12
+CNE,ORG,12
+La Molienda,LOC,12
+San Jerónimo,LOC,12
+Crossworlds - Pack Godzilla,ORG,12
+Adela Micha,PER,12
+Inés 'N,PER,12
+Ari Telch,PER,12
+Muse Wonder,PER,12
+Comisión Nacional de Búsqueda,ORG,12
+Juan Solo,PER,12
+Al Qaeda,ORG,12
+Cuen,PER,12
+Cazarín Molina,PER,12
+Transportes,PER,12
+Centro de Control,ORG,12
+el Vaticano,LOC,12
+Zenyazen Roberto Escobar García,PER,12
+Rita Bell López,PER,12
+Carla Humphrey,PER,12
+Estado de Querétaro,LOC,12
+Servicio de Control de Inmigración,ORG,12
+Cilia Flores,PER,12
+Hugo Aguilar,PER,12
+CUERNAVACA,LOC,12
+Ciudad Azteca,LOC,12
+Ely,PER,12
+Unidad Especializada,ORG,12
+Donald Tusk,PER,12
+Maine,LOC,12
+Ricardo Trevilla Trejo,PER,12
+César Jáuregui Moreno,PER,12
+Fiscalía del Estado,ORG,12
+Escobar García,PER,12
+El Amarillo,LOC,12
+Beltrán Olmeda,PER,12
+Somos México,ORG,12
+Loreto,LOC,12
+Rubén Alberto Curiel Tejeda,PER,12
+Escobedo,PER,12
+Carlos Ulloa,PER,12
+Fernando 'N,PER,12
+San Quintín,LOC,12
+Abby Choi,PER,12
+Mor,PER,12
+Cártel de Tláhuac,LOC,12
+Zenón Juárez Hernández,PER,12
+Tribunal Constitucional,ORG,12
+MSI,ORG,11
+Budapest,LOC,11
+Comisión Económica para América Latina,ORG,11
+Laguna,LOC,11
+Renta,LOC,11
+Conservar,PER,11
+Inter de Milán,ORG,11
+Luis Suárez,PER,11
+Vengadores,ORG,11
+Dirección General de Epidemiología,ORG,11
+Osasuna,ORG,11
+FC Dallas,ORG,11
+Horacio Duarte Olivares,PER,11
+Puerto Iguazú,LOC,11
+Ryan,PER,11
+Plaza de las Tres Culturas,LOC,11
+Policías,PER,11
+John F. Kennedy,PER,11
+Ursula von der Leyen,PER,11
+Anay Beltrán Reyes,PER,11
+Blanca Cruz García,PER,11
+Adolfo López Mateos,PER,11
+Panteón Rococó,PER,11
+Sonido,ORG,11
+Victoria,PER,11
+SEC,ORG,11
+Fire TV,ORG,11
+Pedregal,LOC,11
+Van,PER,11
+Bruno Fernandes,PER,11
+Ben Affleck,PER,11
+Garza,LOC,11
+Janecarlo Lozano,PER,11
+Mark Walter,PER,11
+México-Puebla,LOC,11
+Chapala-Guadalajara,LOC,11
+Michael Jackson,PER,11
+"Rusia
+¿A",LOC,11
+Romero Herrera,PER,11
+Universidad de Harvard,ORG,11
+Harvard,ORG,11
+La Haya,LOC,11
+Grupo Mundo Maya,ORG,11
+Expo Guadalajara,LOC,11
+Keith Richards,PER,11
+Fred,PER,11
+Dani Alves,PER,11
+Claro,PER,11
+Gran Premio de México 2026,LOC,11
+Jorge Campos,PER,11
+Rocha Moya,LOC,11
+La Secretaría de Hacienda,LOC,11
+Rocha,LOC,11
+Alfonso Cuarón,PER,11
+Universidad del Claustro,ORG,11
+Preventa Banamex,ORG,11
+Órgano de Administración Judicial,ORG,11
+La Ley,LOC,11
+Sebastián Cáceres,PER,11
+Luz Elena González Escobar,PER,11
+Gobierno de Tamaulipas,LOC,11
+EA Sports FC,ORG,11
+Psicología,ORG,11
+Oporto,LOC,11
+Jorge Amílcar Olán Aparicio,PER,11
+Universidad Pedagógica Nacional,ORG,11
+Estadio Libertad Financiera,LOC,11
+Bono,PER,11
+Abdul El-Sayed,PER,11
+Carlos Alcaraz,PER,11
+Natalia Lafourcade,PER,11
+Centro Panamericano de Tenis,LOC,11
+"Sergio ""Checo"" Pérez",PER,11
+Estadio Olímpico,LOC,11
+Después,PER,11
+Estoy,LOC,11
+Stephen King,PER,11
+Instituto Mexicano para la Competitividad,LOC,11
+Lucía,PER,11
+Toros,LOC,11
+Ticketmaster,PER,11
+Cruise,PER,11
+Ángel,PER,11
+Tri,PER,11
+Brandon Díaz,PER,11
+New York Post,ORG,11
+Guillermo,PER,11
+Barclays,ORG,11
+Sandoval,LOC,11
+Sebastián Lelio,PER,11
+Ambos,LOC,11
+US Open,ORG,11
+Forbes,ORG,11
+Aeropuerto Internacional de Monterrey,LOC,11
+Kany García,PER,11
+Aarón Mercury,PER,11
+Lucas Ocampos,PER,11
+Macondo Park,LOC,11
+Gran Premio de Azerbaiyán,LOC,11
+Otros,PER,11
+Cataluña,LOC,11
+"Jonathan ""Honas"" Meléndez",PER,11
+Rays,ORG,11
+Edén Muñoz,PER,11
+Ojalá,PER,11
+Crista Montes,PER,11
+Óscar Perea,PER,11
+FCC,ORG,11
+Friedrich Merz,PER,11
+Isabel Allende,PER,11
+Daniel Bisogno,PER,11
+Luis de la Fuente,PER,11
+Jesús Molina,PER,11
+Tula,LOC,11
+Pedro Proença,PER,11
+Universidad Rosario Castellanos,ORG,11
+Tecnología,ORG,11
+Yankees,PER,11
+Inicialmente,PER,11
+Puebla,ORG,11
+Amador,PER,11
+Kamala Harris,PER,11
+Viaducto,LOC,11
+Granjas México,LOC,11
+Viena,LOC,11
+San Nicolás de los Garza,LOC,11
+Kevin Álvarez,PER,11
+Iván de la Rioja,PER,11
+LeBron,ORG,11
+Cowboys,ORG,11
+CCTV,ORG,11
+Paquete Económico,ORG,11
+Rey Mysterio,PER,11
+Arena Monterrey,LOC,11
+Álvaro Díaz,PER,11
+Cannes,LOC,11
+Confederación de Cámaras Nacionales de Comercio,ORG,11
+Bulgaria,LOC,11
+Maribel,PER,11
+Barrio NFL,ORG,11
+Santiago Domínguez,PER,11
+MediaTek,ORG,11
+Omar,PER,11
+Chicago Fire,ORG,11
+Ghana,LOC,11
+Albania,LOC,11
+ACME,ORG,11
+Acme,ORG,11
+Arquitectura,LOC,11
+La Fiera,LOC,11
+A.B. Quintanilla,PER,11
+Peter Cullen,PER,11
+MUAC,ORG,11
+Mercado Pago,LOC,11
+Museo de Arte Moderno,LOC,11
+Florentino Pérez,PER,11
+Pide,PER,11
+Rivera,PER,11
+Manolo Jiménez Salinas,PER,11
+Testigos,ORG,11
+Vega,LOC,11
+Cártel de Guadalajara,LOC,11
+Federación Portuguesa de Futbol,ORG,11
+Bayern Munich,ORG,11
+Carlo Ancelotti,PER,11
+Penta,LOC,11
+El País,ORG,11
+Michel Brown,PER,11
+Autor,PER,11
+Gypsy Rose Blanchard,PER,11
+Gallegos,LOC,11
+Rodrigo,PER,11
+Metallica,ORG,11
+Kaya,PER,11
+Coco,PER,11
+César Cravioto,PER,11
+Muse Charm,LOC,11
+Selma Blair,PER,11
+Congreso de Nuevo León,LOC,11
+Torres Brandy,LOC,11
+Torres,LOC,11
+Jackson,PER,11
+Casino Royale,LOC,11
+Glee,PER,11
+Alvarado,PER,11
+Pau Cubarsí,PER,11
+Siempre,LOC,11
+Platino,ORG,11
+Poza Rica,LOC,11
+Luisito Comunica,PER,11
+Mariana Mazzucato,PER,11
+Decenas,LOC,11
+Ángel de la Independencia,PER,11
+Dan Lin,PER,11
+Olmeca,LOC,11
+Moderna,PER,11
+Felipe Ángeles,PER,11
+OASIS,ORG,11
+Golfo Pérsico,LOC,11
+Milenio,PER,11
+Tlajomulco de Zúñiga,LOC,11
+Calidad Agroalimentaria,ORG,11
+Sisi,PER,11
+Washington,PER,11
+Línea 3,LOC,11
+Piedras Negras,ORG,11
+Eduardo,PER,11
+Metepec,LOC,11
+Piero,PER,11
+Pedro Alliana,PER,11
+Bravo,PER,11
+Hitler,PER,11
+Atlante Femenil,ORG,11
+Ministerio del Interior,LOC,11
+Ari Borovoy,PER,11
+Albert,PER,11
+Carlos III,PER,11
+Plataforma Nacional de Transparencia,ORG,11
+Taylor Lautner,PER,11
+TSE,ORG,11
+Rivers,PER,11
+Marie,PER,11
+Eduardo Ramírez Aguilar,PER,11
+Armenta Mier,PER,11
+Lotería Nacional,ORG,11
+Caribe Mexicano,LOC,11
+Indios Verdes,ORG,11
+Quinto Informe de Gobierno,PER,11
+Unidad Técnica,ORG,11
+Contencioso Electoral,ORG,11
+Profundidad,LOC,11
+Peña Nieto,PER,11
+George W. Bush,PER,11
+presa Las Pintas,LOC,11
+Wanda Maximoff,PER,11
+Tommy,PER,11
+López Rabadán,PER,11
+Haro,PER,11
+Himalaya,LOC,11
+Secretaría de Gobierno,ORG,11
+Evelyn Salgado Pineda,PER,11
+Víctor Hugo Carvente,PER,11
+Óscar Puente,PER,11
+Precisó,PER,11
+Amazonía,LOC,11
+San Mateo Atenco,LOC,11
+Participación Ciudadana,ORG,11
+Comisión Nacional de Derechos Humanos,ORG,11
+Gabinete de Seguridad de México,ORG,11
+Reporteros Sin Fronteras,ORG,11
+Gobierno español,LOC,11
+Andalucía,LOC,11
+Steve Witkoff,PER,11
+Línea A,LOC,11
+Avenida Juárez,LOC,11
+AMIC,ORG,11
+Deportivo Oceanía,ORG,11
+República Islámica de Irán,LOC,11
+Fiscalía de Chihuahua,LOC,11
+Periférico Norte,LOC,11
+Alejandro Svarch,PER,11
+PSOE,ORG,11
+Glorieta,LOC,11
+Espino,PER,11
+Agricultura y Desarrollo Rural,LOC,11
+Juan Daniel Manzo,PER,11
+Avenida Cuauhtémoc,LOC,11
+Paola Buenrostro,PER,11
+Oficialía Mayor,LOC,11
+Casa de la Cultura,LOC,11
+Ayacucho,LOC,11
+Alejandra León Gastélum,PER,11
+Ortega,PER,11
+Ciencia,ORG,11
+William,PER,11
+Chis,LOC,11
+Las Granjas,LOC,11
+Ruffo Appel,PER,11
+Irene León,PER,11
+Cristina Ramos,PER,11
+Rotonda de las Personas Ilustres,LOC,11
+Octavio Jorge Cortés,PER,11
+Javier Cardoza Rodríguez,PER,11
+Pol Lorente,PER,10
+Dolores Hidalgo,LOC,10
+Banco de Japón,ORG,10
+Operaciones,ORG,10
+Carrera,PER,10
+Mota-Engil México,ORG,10
+La Secretaría,LOC,10
+Tribunal de Justicia Administrativa,ORG,10
+Lorenzo Salgado Araujo,PER,10
+Explicó,LOC,10
+Instituto del Fondo Nacional de la Vivienda para los Trabajadores,ORG,10
+Feria,LOC,10
+Héctor de Mauleón,PER,10
+Jesucristo,PER,10
+Corte Interamericana de Derechos Humanos,ORG,10
+Nicolás Romero,PER,10
+Inversiones,LOC,10
+Grupo Parlamentario de Morena,ORG,10
+Myanmar,LOC,10
+estado de Colima,LOC,10
+Alejandro 'Alito' Moreno,PER,10
+Deadline,ORG,10
+Talleres Gráficos de México,LOC,10
+Higinio Martínez Miranda,PER,10
+Mario Puga,PER,10
+Comité Directivo Estatal,ORG,10
+Corte Internacional de Justicia,ORG,10
+Cámara Alta,LOC,10
+Estado Islámico,LOC,10
+Casa Baños de Chapultepec,LOC,10
+Investigar,PER,10
+Festival Cultura UNAM,LOC,10
+Denver Nuggets,ORG,10
+Tribunal de Arbitraje Deportivo,ORG,10
+Los Ángeles,ORG,10
+Bolsa Institucional de Valores,ORG,10
+Andrade,PER,10
+Luxemburgo,LOC,10
+Tim Cook,PER,10
+Manuel Pellegrini,PER,10
+Nico Paz,PER,10
+Educación Superior,LOC,10
+Blue Demon Jr,PER,10
+RB Leipzig,ORG,10
+ESP,ORG,10
+Amalia Hernández,PER,10
+Sebastian Vettel,PER,10
+Electronic Arts,ORG,10
+CEA,ORG,10
+JYP Entertainment,ORG,10
+Sánchez,LOC,10
+El Colegio Nacional,LOC,10
+Felipe Leal,PER,10
+Orozco,PER,10
+Guadalajara,ORG,10
+Andrés,PER,10
+The Sun,ORG,10
+Osvaldo Sánchez,PER,10
+Roja,ORG,10
+Financiera para el Bienestar,ORG,10
+Alexander Zverev,PER,10
+El Universal,ORG,10
+Alfonso Reyes,PER,10
+Ahí,LOC,10
+Katy Perry,PER,10
+Inclusive,LOC,10
+Teatro,LOC,10
+Ryo Hirakawa,PER,10
+Rosaura Ruiz,PER,10
+Los Rays,ORG,10
+Birmingham,LOC,10
+GI Euromex,PER,10
+Dragon Lee,PER,10
+Andrea,PER,10
+Alexis Ayala,PER,10
+Bravos,ORG,10
+San Ángel,LOC,10
+Guerra,PER,10
+Daniel Saborío,PER,10
+Santiago Ramos Mingo,PER,10
+Black Friday,ORG,10
+Tigres Femenil,ORG,10
+SSC-CDMX,ORG,10
+Kevin,PER,10
+América Móvil,LOC,10
+Noel,PER,10
+Solicitar,LOC,10
+Liga Nacional,ORG,10
+Jonathan Aranda,PER,10
+Diego Luna,PER,10
+Carolina,ORG,10
+Podrían,PER,10
+Rels B,PER,10
+Kanye West,PER,10
+La Bebeshita,PER,10
+Motorola,ORG,10
+Joanna Vega-Biestro,PER,10
+Podemos,ORG,10
+Río,LOC,10
+Kenia Os,LOC,10
+Menor,PER,10
+Oliver,PER,10
+Monumental,LOC,10
+Buffalo Bills,PER,10
+Dallas Cowboys,ORG,10
+Alana Flores,PER,10
+Medellín,LOC,10
+Sandoval,PER,10
+Secretaría de Ciencia,ORG,10
+La Cukis,LOC,10
+The Hollywood Reporter,ORG,10
+Yeri Mua,PER,10
+Sindicato Independiente de Trabajadores de la Industria Automotriz Volkswagen,ORG,10
+Aquiles,PER,10
+Estado de Coahuila,LOC,10
+Athletic Club,ORG,10
+Olga Sana,PER,10
+Gema,LOC,10
+Física,ORG,10
+Lisboa,LOC,10
+Luis Moncada,PER,10
+Félix,PER,10
+MORELIA,ORG,10
+Zoom,PER,10
+Alberta,LOC,10
+Álvaro Ortiz,PER,10
+Kuwait,LOC,10
+Mineral de la Reforma,ORG,10
+Financial Times,ORG,10
+CONOCER,ORG,10
+La Hormiga,PER,10
+Kei Linch,PER,10
+Señaló,LOC,10
+Gigante de Acero,LOC,10
+Banda El Recodo,LOC,10
+Estadio Alfredo Harp Helú,LOC,10
+Arena Guadalajara,LOC,10
+Capitanes,LOC,10
+Jets,LOC,10
+Pumas CU,ORG,10
+Coordinación,ORG,10
+Agustín Palavecino,PER,10
+Jennifer Lopez,PER,10
+Rio de Janeiro,LOC,10
+Alejandro Domínguez,PER,10
+Buscan,LOC,10
+Germán Berterame,PER,10
+Mario Girón,PER,10
+Gracias,PER,10
+Atlante,LOC,10
+Estadio Victoria,LOC,10
+Malta,LOC,10
+Lincoln,PER,10
+Estambul,LOC,10
+Erik Vázquez,PER,10
+Mónica León,PER,10
+Julio César Chávez Jr,PER,10
+Iva Jovic,ORG,10
+Benjamín Gil,PER,10
+Burkina Faso,LOC,10
+Tottenham,ORG,10
+UCI,ORG,10
+Lee Jae-myung,PER,10
+República de Corea,ORG,10
+Gran Premio de Estados Unidos,LOC,10
+El Tanque,LOC,10
+NK Osijek,LOC,10
+Quiñones,LOC,10
+Paul,PER,10
+Nadal,PER,10
+Leonardo Lomelí Vanegas,PER,10
+Quería,PER,10
+Paola Aguilar,PER,10
+Oxford Economics,ORG,10
+Equipo Rojo,ORG,10
+"Joaquín ""El Chapo"" Guzmán",PER,10
+Alfonso Herrera,PER,10
+Sara,PER,10
+Getafe,LOC,10
+Emmanuel,PER,10
+Gracias,LOC,10
+Barranquilla,LOC,10
+Gamaliel Garza García,PER,10
+Miguel Ángel Navarro Quintero,PER,10
+DiDi,LOC,10
+Estadio Hidalgo,LOC,10
+Zuria Vega,PER,10
+Julio Menchaca Salazar,PER,10
+Wall Street Journal,ORG,10
+Mazda,ORG,10
+Alejandra,PER,10
+Coca-Cola FEMSA,ORG,10
+República Mexicana,LOC,10
+Grupo ECO,ORG,10
+Julián Carranza,PER,10
+Tala,PER,10
+Edén,LOC,10
+Universidad de California,ORG,10
+Charro Negro,PER,10
+David Zepeda,PER,10
+Desarrollo Económico,PER,10
+Gobierno del,ORG,10
+Rafael Leão,PER,10
+Suárez,PER,10
+Calle,LOC,10
+Ramón Juárez,PER,10
+tráiler,ORG,10
+Los Angeles Rams,ORG,10
+Stephanie Vaquer,PER,10
+Secretaría de Finanzas,ORG,10
+Celestino,PER,10
+Mariano Alatorre,PER,10
+Números,ORG,10
+Alex Fernández,PER,10
+Ian,PER,10
+La ciudad,LOC,10
+Felipe,PER,10
+Asociación,ORG,10
+Lorena de la Garza,PER,10
+Campos,LOC,10
+Arisbe Cueto,PER,10
+Mineros,PER,10
+América del Sur,LOC,10
+Thor,PER,10
+Chicago Bears,LOC,10
+Congreso federal,LOC,10
+Servicio Geológico de Estados Unidos,ORG,10
+NFL México,ORG,10
+Mexico,LOC,10
+Rodeo Saltillo,LOC,10
+Felipe Mendoza,PER,10
+Figueroa,PER,10
+Víctor Álvarez,PER,10
+Mariana BO,PER,10
+Mike P. Nelson,PER,10
+Arkansas,LOC,10
+Funda,PER,10
+Cetes,ORG,10
+la Procuraduría,LOC,10
+Recordar,PER,10
+Gas Natural del Noroeste,LOC,10
+Pablo Alborán,PER,10
+Akira Yamaoka,PER,10
+Gerardo 'N,PER,10
+Sepultura,ORG,10
+Justin Trudeau,PER,10
+Martes,LOC,10
+Soriana Ya,ORG,10
+Reforma,LOC,10
+Angie Guzmán,PER,10
+José Ramón,PER,10
+Islas Malvinas,LOC,10
+La Maldita Vecindad,LOC,10
+Circunvalación,LOC,10
+"Miguel ""N",PER,10
+Cártel del Pacífico,LOC,10
+Lord Molécula,PER,10
+Iberia · Destino,ORG,10
+Thomas Massie,PER,10
+Mónica Soto,PER,10
+Gabinete,LOC,10
+Valle del Sinú,LOC,10
+Resultados,ORG,10
+Consejo Nacional,ORG,10
+Iván Cazarín Molina,PER,10
+Cole,PER,10
+Cinturón de Fuego,LOC,10
+Beto Granados,PER,10
+Gobierno Municipal,LOC,10
+lago Ontario,LOC,10
+Omar H Garcia Harfuch,PER,10
+Unidad de Inteligencia Naval,ORG,10
+estado de Chiapas,LOC,10
+Congreso de Jalisco,LOC,10
+Ernesto 'N,PER,10
+Benito,PER,10
+Partido Popular,ORG,10
+Policía Ministerial,ORG,10
+Rodrigo Paz,PER,10
+Rafael Marín Mollinedo,PER,10
+Julieta Ramírez Padilla,PER,10
+Greenpeace,ORG,10
+Claudia Arlett Espino,PER,10
+Nueva Escuela Mexicana,LOC,10
+Astro Luna,LOC,10
+Edomex,ORG,10
+Mauricio Tabe,PER,10
+Ministerio de Defensa,ORG,10
+Greg Abbott,PER,10
+Héctor Melesio Cuén Ojeda,PER,10
+Taylor Farms,ORG,10
+río Atoyac,LOC,10
+Corporativo ZEG,ORG,10
+Estado judío,LOC,10
+Pereyra,PER,10
+Presidencia Municipal,LOC,10
+Samuel,PER,10
+Sancor Seguros,ORG,10
+Plaza Tlaxcoaque,LOC,10
+Blumenkron Escobar,PER,10
+Rosarito,LOC,10
+Jáuregui Moreno,PER,10
+Juan Manzo,PER,10
+Puente Nacional,LOC,10
+Zenyazen Escobar García,PER,10
+Av. División del Norte,LOC,10
+Desarrollo Urbano,PER,10
+Gran Canal,LOC,10
+Kuri González,PER,10
+Thomas Markle Jr,PER,10
+Miguel Ángel Solano Ruiz,PER,10
+golfo de Tehuantepec,LOC,10
+AMAR,LOC,10
+AMIS,ORG,10
+Rinconada del Valle,LOC,10
+Calz,LOC,10
+Betzabé Martínez,PER,10
+"Iván ""N",PER,10
+Manuel Velasco,PER,10
+Sociedad,ORG,10
+partido Morena,ORG,10
+Carlos Torres Torres,PER,10
+MORELOS,LOC,10
+Banco Central de Paraguay,ORG,10
+Cártel de Juárez,LOC,10
+Benítez Alcántara,PER,10
+Choi,PER,10
+Uuc-kib Espadas,PER,10
+Vizsla Silver,PER,10
+California Skateparks,LOC,10
+Kimberly Moore,PER,10
+Karol Nawrocki,PER,10
+El Güero Gym,PER,10
+Dinamo Zagreb,ORG,9
+Konami,ORG,9
+Valle de Chalco,LOC,9
+Barrera,PER,9
+Sultana del Norte,LOC,9
+Club Puebla,ORG,9
+Santana,PER,9
+Matt Reeves,PER,9
+Espanyol,ORG,9
+Están,LOC,9
+Salgado,PER,9
+Estado estadounidense,LOC,9
+Alexandre de Moraes,PER,9
+Zona Militar,LOC,9
+Cholo Iván,PER,9
+Santa Cruz de Succhabamba,LOC,9
+Minutos,LOC,9
+Peña,LOC,9
+Foro América Libre,ORG,9
+Han,PER,9
+Constitución,LOC,9
+Emilio Lozoya,PER,9
+Materia Penal,ORG,9
+Secretaría,ORG,9
+Legisladores,ORG,9
+Bruno,PER,9
+Emmanuel Reyes Carmona,PER,9
+Luis García,PER,9
+Apenas,LOC,9
+Oliver Bearman,PER,9
+Jake Paul,PER,9
+Marcelo Ebrard Casaubon,PER,9
+Oribe Peralta,PER,9
+Aquivaldo Mosquera,PER,9
+Rolex,PER,9
+Paola Rojas,PER,9
+Nueva América,LOC,9
+Aseveró,PER,9
+Camino,LOC,9
+José María Morelos,PER,9
+Yeraldine Bonilla,PER,9
+Comité Ejecutivo Estatal,ORG,9
+Palenque,LOC,9
+Grupo Lauman,ORG,9
+Gandhi,PER,9
+Recientemente,LOC,9
+Byron Reyes,PER,9
+Maradona,PER,9
+Festival de Cannes,LOC,9
+Inter de Miami,ORG,9
+Alves,PER,9
+Verde Valle,LOC,9
+Boca del Río,LOC,9
+Asociación Nacional de Actores,ORG,9
+Clásicos,LOC,9
+Louis Barré,PER,9
+Liverpool Gaming Fest,ORG,9
+Lomas de Chapultepec,LOC,9
+Minera del Norte,LOC,9
+Colegio de San Ildefonso,LOC,9
+Praga,LOC,9
+Panem,LOC,9
+Suzanne Collins,PER,9
+Volaris,LOC,9
+Aparicio,PER,9
+Era,PER,9
+Rosario,LOC,9
+Estado.,LOC,9
+EMA,ORG,9
+Comisión de,ORG,9
+Coca-Cola,ORG,9
+Ontario,LOC,9
+Universitarios,ORG,9
+Ken Paxton,PER,9
+Historia,ORG,9
+Ramos Arizpe,LOC,9
+Fundación,ORG,9
+Rosa María Noguerón,PER,9
+Valeria Fabbri,PER,9
+Santi,PER,9
+Tala Rangel,PER,9
+Álex Padilla,PER,9
+Chevron,ORG,9
+Cleveland,PER,9
+Grupo B del Apertura,ORG,9
+Elizabeth,PER,9
+TV Azteca Deportes,ORG,9
+Salón,LOC,9
+Águilas,ORG,9
+Secretaría del Trabajo,ORG,9
+Saúl Álvarez,PER,9
+Hugo Martínez Manterola,PER,9
+Real Salt Lake,LOC,9
+Mineros de Zacatecas,LOC,9
+Florence Pugh,PER,9
+París Saint-Germain,LOC,9
+Paquita,PER,9
+Estados Unidos de América,LOC,9
+Consulado General de México,ORG,9
+Franco,PER,9
+Ibai Llanos,PER,9
+Andrés Manuel,PER,9
+Rosas,PER,9
+Gerardo Torrado,PER,9
+Flor,PER,9
+Viva Aerobus,ORG,9
+Telmex,ORG,9
+Michael,PER,9
+Velázquez,PER,9
+Victoria Rodríguez Ceja,PER,9
+Encuesta Nacional de Ocupación y Empleo,ORG,9
+Apenas,ORG,9
+Coordinadora Nacional de Trabajadores de la Educación,ORG,9
+Monza,LOC,9
+Jessica,PER,9
+Abel Núñez,PER,9
+Mineral de la Reforma,LOC,9
+Valentina Ferrer,PER,9
+Yankees,ORG,9
+Reserva Federal de,LOC,9
+San Francisco 49ers,LOC,9
+Tren Ligero,LOC,9
+Exatlón México,LOC,9
+Cuautitlán Izcalli,ORG,9
+Fuentes,PER,9
+Ciudad Deportiva,LOC,9
+Martin,PER,9
+Expansión,ORG,9
+Oficina del Sheriff,ORG,9
+Colegio de Ciencias y Humanidades,ORG,9
+Esmeraldas,LOC,9
+Construcciones,LOC,9
+Escobar,PER,9
+Limón,LOC,9
+Ari Volovich,PER,9
+Hernán Pérez,PER,9
+Kelly,PER,9
+Jonathan Guzmán,PER,9
+Vadhir 'N,PER,9
+Ernesto,PER,9
+Bolonia,LOC,9
+Universidad de Columbia,ORG,9
+Marta Kostyuk,PER,9
+Kate Hudson,PER,9
+UAE Team Emirates,ORG,9
+Isaac Hernández,PER,9
+Itatí López,PER,9
+Telefónica,ORG,9
+El Búho,PER,9
+Leticia Ramírez,PER,9
+Tesla,LOC,9
+"Armando ""Hormiga"" González",PER,9
+Fintech,ORG,9
+Viaducto Río de la Piedad,LOC,9
+Administración Pública,ORG,9
+David Medrano,PER,9
+AAC,ORG,9
+Yolanda,PER,9
+Guinea Ecuatorial,LOC,9
+Kim Shantal,PER,9
+Queen,ORG,9
+River,ORG,9
+RAE,ORG,9
+Leticia Ramírez Amaya,PER,9
+Adam Elliot,PER,9
+THE,ORG,9
+Aguilar,PER,9
+Starbucks,ORG,9
+Sports Illustrated Stadium,LOC,9
+Raúl Bolaños-Cacho Cué,PER,9
+OPE,ORG,9
+La Liga,ORG,9
+David Zaslav,PER,9
+Consideró,PER,9
+Vince Lombardi,PER,9
+Gran Circo,LOC,9
+Pascal Nadaud,PER,9
+Liga Mexicana del Pacífico,ORG,9
+Chanel,PER,9
+Conferencia Nacional,ORG,9
+Productos,ORG,9
+José Julián,PER,9
+La Presidenta,LOC,9
+Washington D.C.,LOC,9
+FIL Guadalajara,LOC,9
+Saudi Pro League,ORG,9
+Europa Press,LOC,9
+Silvana Estrada,PER,9
+Jesús Ochoa,PER,9
+Quito,LOC,9
+QUERÉTARO,ORG,9
+Teatro de la Ciudad Esperanza Iris,LOC,9
+Ella Bucio,PER,9
+Guzmán,PER,9
+Noé Hernández,PER,9
+Ana,PER,9
+Encuesta Nacional de Victimización y Percepción sobre Seguridad Pública,ORG,9
+Arturo Beltrán Leyva,PER,9
+Alfredo Díaz Ordaz,PER,9
+Afuera,LOC,9
+Apodaca,LOC,9
+Lupita,PER,9
+Tiger Woods,PER,9
+Serie Divisional,ORG,9
+Garza García,PER,9
+Altagracia Gómez,PER,9
+Gómez,PER,9
+Cámara Baja,LOC,9
+Laurent Nuñez,PER,9
+Nacional,ORG,9
+Castillo de Chapultepec,LOC,9
+Junta de Gobierno del,ORG,9
+Debutó,ORG,9
+Jorge Salinas,PER,9
+Parkinson,PER,9
+The Beatles,ORG,9
+Club Deportivo Guadalajara,ORG,9
+Safo,PER,9
+BMW,ORG,9
+Miguel Ángel Rojas,PER,9
+Berenice Giles,PER,9
+San Nicolás,LOC,9
+Dr. Simi,PER,9
+Hathaway,PER,9
+Universidad Autónoma de Nuevo León,ORG,9
+Jaime Munguía,PER,9
+James Wehr,PER,9
+Rumania,LOC,9
+Palacio de Hierro,LOC,9
+Naegleria fowleri,PER,9
+Dani Flow,PER,9
+Carlota,PER,9
+Al Nassr,PER,9
+Washington Commanders,LOC,9
+Flaco,PER,9
+Christian Cousins,PER,9
+Organización Panamericana de la Salud,ORG,9
+Biblioteca Nacional de Francia,LOC,9
+Luz Elena González,PER,9
+Crepúsculo,PER,9
+Álvaro Pava,PER,9
+Ryan Murphy,PER,9
+Irene,PER,9
+Nueva España,LOC,9
+Alex Bobadilla,PER,9
+Libertad,LOC,9
+Chapo' Guzmán,LOC,9
+Leticia Guajardo,PER,9
+Murphy,PER,9
+BBC Mundo,ORG,9
+Drenaje de Monterrey,LOC,9
+John,PER,9
+AO3,LOC,9
+Dame Snap,PER,9
+Juan Domingo Beckmann,PER,9
+State Farm Stadium,LOC,9
+José Manuel,PER,9
+Gioconda Belli,PER,9
+Carla Jeffery,PER,9
+Universidad Veracruzana,LOC,9
+Mario Torruco,PER,9
+Augusto Ramos Melo,PER,9
+Lyn May,PER,9
+Venustiano Carranza,LOC,9
+Jaime Camil,PER,9
+Toei Animation,ORG,9
+Ana Silvia,PER,9
+Agencia de Seguridad,ORG,9
+Mike Patton,PER,9
+Anthony Hopkins,PER,9
+Atlético Morelia,ORG,9
+Atlético La Paz,ORG,9
+Servicio Nacional de Sanidad,ORG,9
+Riviera Maya,LOC,9
+Gabriel,PER,9
+Allen,PER,9
+Baja,LOC,9
+Cámara de Representantes de Estados Unidos,ORG,9
+Burger King,ORG,9
+Moldavia,LOC,9
+Armenia,LOC,9
+Llaves,LOC,9
+UCM,ORG,9
+Brand,ORG,9
+Kirk,PER,9
+Ministerio de Exteriores,ORG,9
+Río Grande,LOC,9
+San Andrés Cholula,LOC,9
+Austin,PER,9
+Agua,LOC,9
+El Ruso,PER,9
+Lady Wuuu,PER,9
+Salvador González de los Santos,PER,9
+Cantinflas,PER,9
+Samuel Umtiti,PER,9
+Bayer,ORG,9
+Gobierno,PER,9
+Arturo,PER,9
+Diego 'N,PER,9
+Paloma Sánchez,PER,9
+Sonia,PER,9
+David Monreal,PER,9
+Cedillo Ramírez,PER,9
+"Chiapas
+Profundidad",LOC,9
+Comités de Defensa de la Transformación y la Soberanía Nacional,ORG,9
+Istmo,LOC,9
+Fovissste,LOC,9
+Avila Olmeda,PER,9
+Soto,PER,9
+Autoridad Investigadora,ORG,9
+Sinuano Noche,ORG,9
+Linares,LOC,9
+Elizabeth Holmes,PER,9
+Plutarco Elías Calles,PER,9
+Reynolds,PER,9
+Margarita Maza,PER,9
+ONU-DH,ORG,9
+Nora Ruvalcaba,PER,9
+Jane Doe,PER,9
+Aeropuerto,LOC,9
+Fuerza Civil,ORG,9
+Nicolás Bravo,PER,9
+Melania Trump,PER,9
+Ciudad de México · Tipo,LOC,9
+Francisco Garduño,PER,9
+Mara Lezama Espinosa,PER,9
+Mañanera del Pueblo,LOC,9
+Bahamas,LOC,9
+Ángel Aguirre,PER,9
+Academia Internacional de Capacitación Policial,ORG,9
+Daniel Noboa,PER,9
+Instituto Electoral,ORG,9
+Steve Hilton,PER,9
+Leonardo Lomelí,PER,9
+Sindicato Nacional de Trabajadores de la Educación,ORG,9
+Comisión Estatal de Derechos Humanos,ORG,9
+Tania Larios,PER,9
+Sucre,LOC,9
+Alberto Núñez Feijóo,PER,9
+Alcaldía Cuauhtémoc,LOC,9
+CAMe,LOC,9
+Domínguez Nava,PER,9
+Álvarez Máynez,PER,9
+precaución,LOC,9
+Bolaños,PER,9
+Gino Segura,PER,9
+Víctor Valverde,PER,9
+Martha Herrera,PER,9
+Cártel de Los Reyes,LOC,9
+Fernando Calvillo,PER,9
+Rocío Nahle García,PER,9
+Jesús Elizondo,PER,9
+Cárteles Unidos,ORG,9
+Smith,PER,9
+Polo,PER,9
+Avenida Chapultepec,LOC,9
+Carolina Viggiano,PER,9
+Sims,ORG,9
+Financiero Multiva,ORG,9
+Saab,ORG,9
+Arquidiócesis,ORG,9
+Jardinero,LOC,9
+Bachelet,PER,9
+Raúl Castro,PER,9
+Gobierno de Huixquilucan,LOC,9
+Brenda,PER,9
+Andy' López Beltrán,PER,9
+Vero Delgadillo,PER,9
+Raymundo Morales,PER,9
+Comisión de Estudios Legislativos,ORG,9
+Clark,PER,9
+Raúl Bolaños Cacho Cué,PER,9
+Asuntos Internos,LOC,9
+Jostin Santamaría,PER,9
+Leticia Ocampos,PER,9
+Malo,PER,9
+Departamento de Seguridad Interior,ORG,9
+OAXACA,ORG,9
+Charlie Kirk,PER,9
+Poder Judicial,ORG,9
+Manuel Roberto Farías Laguna,PER,9
+Francisco Rodríguez Cisneros,PER,9
+GEO Group,ORG,9
+Andrew Clark,PER,9
+Wendy Briceño,PER,9
+Lucía Trasviña,PER,9
+Estrella Roja,ORG,8
+Sabe,PER,8
+Confederación de Cámaras Industriales de los Estados Unidos Mexicanos,ORG,8
+Portland,LOC,8
+Intocable,PER,8
+Tec de Monterrey,ORG,8
+Foto,LOC,8
+Arcelia Ramírez,PER,8
+Partido,ORG,8
+Espinoza,PER,8
+Recursos Humanos,LOC,8
+la Liga,ORG,8
+Pensión Bienestar,ORG,8
+Chris Evans,PER,8
+Tom Holland,PER,8
+Erik,PER,8
+Erik Rubín,PER,8
+Agencia Estatal de Investigaciones,ORG,8
+El Vasco,LOC,8
+Arturo Medina,PER,8
+Ricardo Salinas,PER,8
+Roma Sur,LOC,8
+Volaris · Destino,ORG,8
+Jorge Iván Gastélum Ávila,PER,8
+Cholo,ORG,8
+Adicionalmente,LOC,8
+Robert Prevost,PER,8
+Tereso Medina,PER,8
+Santo Tomás,LOC,8
+Secretaría,LOC,8
+Comité Noruego,ORG,8
+Bill Clinton,PER,8
+Fiscalía General de Justicia de Nuevo León,ORG,8
+Unesco,ORG,8
+Centro de Justicia Penal Federal,ORG,8
+estado de Nayarit,LOC,8
+Poder Judicial Federal,LOC,8
+Gran Premio de Brasil,LOC,8
+Nico Hülkenberg,PER,8
+Alpine,LOC,8
+Rosado Jiménez,PER,8
+César Luis Merlo,PER,8
+Principado,LOC,8
+David Villa,PER,8
+Rojas,PER,8
+Jefa,ORG,8
+Michael Mann,PER,8
+El Zapotillo,LOC,8
+Pensión,PER,8
+Manuel Arroyo,PER,8
+Damián Peralta,PER,8
+Comando Central,ORG,8
+Baños,PER,8
+Juan Rulfo,PER,8
+Centro Cultural Universitario,LOC,8
+Pensé,PER,8
+Rauw Alejandro,PER,8
+Morgan Wallen,PER,8
+Diego Armando Maradona,PER,8
+Anderson,PER,8
+Pascal Siakam,PER,8
+La Pulga,LOC,8
+Fernando Castillo,PER,8
+Departamento de Transporte de Estados Unidos,ORG,8
+Templo Mayor,LOC,8
+Dow Jones,ORG,8
+Betis,LOC,8
+Efraín Rosas León,PER,8
+Línea de la Vida,LOC,8
+Manchester,LOC,8
+Administración Federal de Aviación de Estados Unidos,ORG,8
+Mayor,PER,8
+Villa,PER,8
+Brighton,LOC,8
+Goldman Sachs,PER,8
+Centro Banamex,ORG,8
+Rufino Tamayo,PER,8
+Hortensia,PER,8
+Juanes,PER,8
+Escribir,PER,8
+Jimmy Eat World,ORG,8
+Fenerbahçe,ORG,8
+Distrito 12,LOC,8
+AC Milan,ORG,8
+Kendrick Lamar,PER,8
+Caló,ORG,8
+Daniela Alexis,PER,8
+J.Y. Park,LOC,8
+De la Cruz,PER,8
+Juan Carlos,PER,8
+Gonzalo,PER,8
+Piojo,ORG,8
+Tesoro estadounidense,LOC,8
+Global ACI,ORG,8
+Sarah Ferguson,PER,8
+Marín,PER,8
+Ricardo,PER,8
+Nestlé,ORG,8
+Uriel Antuna,PER,8
+Consuelo Sáizar de la Fuente,PER,8
+Ciudad Obregón,LOC,8
+Alto Exceso,LOC,8
+Guadalajara Open,LOC,8
+Touring,ORG,8
+Maratón de la Ciudad de México,LOC,8
+Charros de Jalisco,ORG,8
+Sultanes,LOC,8
+DOT,LOC,8
+Zona Metropolitana,LOC,8
+Isla Mujeres,LOC,8
+Sahara Ray,PER,8
+Tropicana Field,LOC,8
+Nietzsche,PER,8
+Benjamin Satterley,PER,8
+LATAM,ORG,8
+Eros,PER,8
+Roberto Tapia,PER,8
+Gerardo Ortiz,PER,8
+Benjamín Mora,PER,8
+Alan Bautista,PER,8
+Museo de Arte Carrillo Gil,LOC,8
+Obviamente,LOC,8
+Citi,ORG,8
+Místico,ORG,8
+Místico,PER,8
+Francisco Iturbide,PER,8
+Carta,ORG,8
+Cuándo,PER,8
+Grand Slam,LOC,8
+Huang,LOC,8
+Mercedes-Benz,ORG,8
+Ajustes,PER,8
+Christopher Nolan,PER,8
+Page,PER,8
+Trayectoria,PER,8
+Rodolfo Cota,PER,8
+Andrew Paxman,PER,8
+Once,ORG,8
+Vega,PER,8
+Everardo López,PER,8
+Nextel,ORG,8
+Rachel,LOC,8
+Llegamos,LOC,8
+Víctor Velázquez,PER,8
+Cuidar,LOC,8
+Juana,PER,8
+Quintana,LOC,8
+Vinícius Júnior,PER,8
+Racing de Santander,ORG,8
+Michael Forest,PER,8
+Apolo,PER,8
+André Jardine,PER,8
+José Luis García Parra,PER,8
+Mesoamérica,LOC,8
+American Family Field,ORG,8
+Meta Glasses,LOC,8
+Broncos,LOC,8
+Gomita,PER,8
+Compras,LOC,8
+Canelo' Álvarez,PER,8
+Lester Martínez,PER,8
+"Raúl ""Tala"" Rangel",PER,8
+Países,LOC,8
+Arena VFG,LOC,8
+Academia Mexicana de Artes y Ciencias Cinematográficas,ORG,8
+Luego,ORG,8
+Green Bay Packers,ORG,8
+Antonio Rosique,PER,8
+Guido Pizarro,PER,8
+MARCO,LOC,8
+Letizia,PER,8
+La Arrolladora Banda El Limón,ORG,8
+Don Cheto,PER,8
+Amazon Music,ORG,8
+CCH,ORG,8
+Gobierno de la CDMX,LOC,8
+Mundial,LOC,8
+Gobiernos,PER,8
+UAM,LOC,8
+Imanol Alguacil,PER,8
+Ibarra,PER,8
+Jordan Carrillo,PER,8
+Arenas,PER,8
+Omar Chaparro,PER,8
+Oficina de Aduanas,LOC,8
+Estado de Nayarit,LOC,8
+Secretaría de Agricultura y Desarrollo Rural,ORG,8
+The Boots Group,ORG,8
+Michael Woodford,PER,8
+Rod Contreras,PER,8
+Inversión,LOC,8
+Jorge Kahwagi,PER,8
+Arce,PER,8
+Fermín López,PER,8
+Isaac,PER,8
+West Ham United,ORG,8
+Alex Albon,PER,8
+La Granja,LOC,8
+Bills,ORG,8
+Paquete Económico 2027,ORG,8
+Amo,PER,8
+Godzilla,PER,8
+Kevin Mier,PER,8
+Tour,ORG,8
+New York Yankees,ORG,8
+Manuel Huerta Ladrón de Guevara,PER,8
+Anaya,PER,8
+Dublín,LOC,8
+Racing,ORG,8
+The Associated Press,ORG,8
+Marco Chacón,PER,8
+Alonso Beceiro,PER,8
+Azalia Ojeda,PER,8
+Centro Nacional de las Artes,LOC,8
+Juventino Rosas,PER,8
+Leonardo López Luján,PER,8
+Nami,LOC,8
+San Rafael,LOC,8
+Sean Connery,PER,8
+Diego Boneta,PER,8
+Ellos,PER,8
+Raquel Buenrostro,PER,8
+Mario Vargas Llosa,PER,8
+Rosario Murillo,PER,8
+Gabriel García Márquez,PER,8
+UAE Team,ORG,8
+Estadio Fray Nano,LOC,8
+Hernán Crespo,PER,8
+Sandra Bullock,PER,8
+Noreste,LOC,8
+Habrá,PER,8
+Randy Arozarena,PER,8
+Víctor Álvarez Puga,PER,8
+Puff Daddy Sean Combs,PER,8
+Guiada,LOC,8
+Austin Abrams,PER,8
+Resident Evil,ORG,8
+Argelia,LOC,8
+La Ciudad de México,LOC,8
+Roberto Cobo,PER,8
+Bicho,PER,8
+Luis Rosendo Gutiérrez,PER,8
+Aprox,LOC,8
+Resistencia,ORG,8
+Gala Montes,LOC,8
+María Sabina,PER,8
+golfo Pérsico,LOC,8
+japonés,LOC,8
+Carlos Slim Domit,PER,8
+S&P Global,ORG,8
+Secretaría de Desarrollo Económico,ORG,8
+Centro Cultural Universitario Tlatelolco,LOC,8
+Hospital Universitario Nuestra Señora de Candelaria,LOC,8
+Thomas Tuchel,PER,8
+Joan Sebastian,PER,8
+Novo Nordisk,PER,8
+Energía y Ambiente,ORG,8
+Ruiz,PER,8
+Sevilla,ORG,8
+Confianza,LOC,8
+CEM,LOC,8
+La Selección Mexicana,ORG,8
+Puedes,PER,8
+La Jefa,ORG,8
+Rafael Nadal,PER,8
+Voz,ORG,8
+Atlético de San Luis,LOC,8
+Contar,ORG,8
+Transparencia,ORG,8
+Jack Black,PER,8
+Bryan González,PER,8
+Ana Gabriel,PER,8
+Alex Bregman,PER,8
+Faro Santander,LOC,8
+Zoe Robledo,PER,8
+Angélica Rivera,PER,8
+Barbados,LOC,8
+García,LOC,8
+Cultura,PER,8
+Senadores,ORG,8
+Memorial Coliseum,LOC,8
+Parecía,PER,8
+Andy Burnham,PER,8
+Miguel Calero,PER,8
+blockchain,PER,8
+Cancún FC,ORG,8
+Universidad de Oxford,ORG,8
+Península de Yucatán,LOC,8
+Universidad Panamericana,LOC,8
+Café Tacvba,LOC,8
+Der Spiegel,ORG,8
+Resulta,LOC,8
+Emily Rudd,PER,8
+Sebastián Abreu,PER,8
+Cartelera,LOC,8
+Lee Yong-joo,PER,8
+Denzell García,PER,8
+Villa Unión,LOC,8
+Times Square,LOC,8
+Mamá Elena,PER,8
+Alan Ibarra,PER,8
+Instituto Nacional de Enfermedades Respiratorias,ORG,8
+Warner,ORG,8
+Paco Stanley,PER,8
+Anuel AA,PER,8
+Vaquero Navarrete,PER,8
+Foster,PER,8
+Cámaras,LOC,8
+Jorge Martínez,PER,8
+Unión Soviética,ORG,8
+Reggae Boyz,ORG,8
+Sony Music,ORG,8
+Obras,LOC,8
+Centinelas,ORG,8
+Pedrito Sola,PER,8
+Lamar Jackson,PER,8
+Carlos Serrano,PER,8
+Itati López,PER,8
+Administración de Control de Drogas,ORG,8
+"Checo"" Pérez",LOC,8
+Terminal Puerto del Norte,LOC,8
+Peter Parker,PER,8
+Hábitat,LOC,8
+Afromexicanos,PER,8
+Ana María Alvarado,PER,8
+Getty,PER,8
+papa León XIV,PER,8
+New York,ORG,8
+Paraíso,LOC,8
+Ustedes,ORG,8
+Lucero,PER,8
+Xavi Hernández,PER,8
+Comisión Nacional de Inversiones Extranjeras,ORG,8
+Beca,LOC,8
+Picasso,PER,8
+"Saúl ""Canelo"" Álvarez",PER,8
+Mar Solís,LOC,8
+Miami Dolphins,ORG,8
+UDIS,ORG,8
+EAU,LOC,8
+Benny Blanco,PER,8
+Gomez,PER,8
+Junior,ORG,8
+La Comer,LOC,8
+Ministerio de Asuntos Exteriores,LOC,8
+Gobierno de Morelos,LOC,8
+Javier Ceriani,PER,8
+Noel Clarke,PER,8
+Charles Spencer,PER,8
+Ley,LOC,8
+Valores,ORG,8
+Tom Brady,PER,8
+Chun-Li,PER,8
+Buró Federal de Investigaciones,ORG,8
+Productores,LOC,8
+Advirtió,LOC,8
+José Manuel Figueroa,PER,8
+Alex Hoyer,PER,8
+Rodolfo,PER,8
+Gabino Palomares,PER,8
+Ciro Gómez Leyva,PER,8
+Guyana,LOC,8
+Nicolás Córdova,PER,8
+Eldense,LOC,8
+Luciano Darderi,PER,8
+American Society of Mexico,ORG,8
+Mia Goth,PER,8
+Del Valle,LOC,8
+Narvarte,LOC,8
+Congreso de Michoacán,LOC,8
+BOGOTÁ,LOC,8
+Claudio Lomnitz,PER,8
+El Cairo,LOC,8
+El Marqués,LOC,8
+Dos Llaves,PER,8
+José López Portillo,PER,8
+Juan José López,PER,8
+Fidel Castro,PER,8
+Salinas de Gortari,PER,8
+David Guetta,PER,8
+Maximino Martínez,PER,8
+Secretaría de la Defensa,ORG,8
+Morgan,PER,8
+Young Miko,PER,8
+Jorge García Orozco,PER,8
+Memphis,LOC,8
+Carlos Alberto Torres Torres,PER,8
+San Marcos,LOC,8
+Nicolás Morales,PER,8
+Laura Velázquez,PER,8
+Gabriel Boric,PER,8
+Tren Interoceánico,LOC,8
+Arturo 'Lobito' Torres,PER,8
+Organismos Públicos Locales Electorales,ORG,8
+Maelo Ruiz,PER,8
+Ejército de Estados Unidos,ORG,8
+Distrito 15 de Texas,LOC,8
+Lomas de San Lorenzo,LOC,8
+Campo Marte,LOC,8
+Melissa Galindo,PER,8
+Alfonso Waithsman,PER,8
+Aeropuerto Internacional del Bajío,LOC,8
+Ramírez Bedolla,PER,8
+Según,LOC,8
+Retiro,LOC,8
+Paz,PER,8
+Secretaría de Obras y Servicios,LOC,8
+Fausto,PER,8
+Pinotepa Nacional,LOC,8
+Estado de Chiapas,LOC,8
+Quinta Balota,LOC,8
+Secretaría de Salud federal,ORG,8
+Pablo Vázquez,PER,8
+Galindo,PER,8
+Consejos Distritales,ORG,8
+Quinta Zona,LOC,8
+Narvarte Poniente,LOC,8
+Los Cafres,ORG,8
+Centro Prodh,LOC,8
+Vivienda,PER,8
+Secretaría de Marina-Armada de México,LOC,8
+Talleres Gráficos de México,ORG,8
+Emiliano García-Page,PER,8
+Tren de Aragua,LOC,8
+Exteriores,LOC,8
+María Eugenia Campos,PER,8
+Bendito Menor,PER,8
+Gobernador,LOC,8
+Luis Mendoza,PER,8
+Salvador 'N,LOC,8
+Plaza de la República,LOC,8
+Adán Augusto López Hernández,PER,8
+Familia Michoacana,ORG,8
+Navy SEAL,ORG,8
+Batres Guadarrama,PER,8
+Pipe Bueno,PER,8
+Transporte,LOC,8
+Cártel de Jalisco Nueva Generación,LOC,8
+La SRE,LOC,8
+"Óscar ""N",PER,8
+Policía Auxiliar,ORG,8
+Municipio,LOC,8
+Lenia Batres Guadarrama,PER,8
+Media Luna Roja,ORG,8
+Haakon VIII,PER,8
+Silao · Tipo,LOC,8
+Giovani Gutiérrez,PER,8
+Tercer Informe de Gobierno,ORG,8
+Juan Pérez Moral,PER,8
+Carretera Federal,LOC,8
+Av. Gran Canal,LOC,8
+estado de Sonora,LOC,8
+Lorenia Valles,LOC,8
+Américo Villarreal,ORG,8
+Solar II,PER,8
+Isaac Herzog,PER,8
+Policía Federal Ministerial,ORG,8
+Antibiótico,LOC,8
+Buscadoras,PER,8
+Línea B,LOC,8
+Viva,ORG,8
+Raúl Basulto Luviano,PER,8
+Comisión Permanente del Congreso de la Unión,ORG,8
+Federal,LOC,8
+Alianza Nacional de Pequeños Comerciantes,ORG,8
+Servicio de Inmigración,ORG,8
+Blanca Cruz,ORG,8
+Instituto de Control Vehicular,ORG,8
+Pablo Gutiérrez Lazarus,PER,8
+Eduardo Bujaidar,PER,8
+Terrance Cole,PER,8
+Cinturón de Fuego del Pacífico,LOC,8
+Avenida Central,LOC,8
+Gobierno de Trump,LOC,8
+La Gallera,LOC,8
+Supremo Tribunal Federal,ORG,8
+Dr. Vértiz,PER,8
+Elda Aurora Viñas,PER,8
+Guardia Civil Estatal,ORG,8
+Rivas,PER,8
+Red de Transporte de Pasajeros,ORG,8
+Waldo Fernández,PER,8
+Refugio Franciscano,LOC,8
+Clara Luz Flores Carrales,PER,8
+Betzabé Martínez Arango,PER,8
+MORENA,ORG,8
+J. Sullivan,PER,8
+Regular,LOC,8
+Gobierno de Monterrey,LOC,8
+Rafael Ojeda,PER,8
+Consulado de Estados Unidos,ORG,8
+Consejo de Ministros,ORG,8
+Materia Administrativa,ORG,8
+Alito Moreno,PER,8
+Estatal,LOC,8
+Alcalde,PER,8
+La Unión Tepito,ORG,8
+México-Querétaro,LOC,8
+Brenda Valenzuela,PER,8
+Humberto Cavazos Chena,PER,8
+La Barredora,PER,8
+Ryan James Wedding,PER,8
+Alexander Darchiev,PER,8
+Centro Federal de Readaptación Social,LOC,8
+Martha Ramos,PER,8
+Marko Cortés,PER,8
+Rafael Álvarez Ayala,PER,8
+Diego Ruzzarín,PER,8
+Aquila,LOC,8
+Mesa Directiva del,ORG,8
+Gasolina Regular,LOC,8
+Guadalupe Acosta Naranjo,PER,8
+Gobierno de Guadalajara,LOC,8
+Jorge Fernández Menéndez,PER,8
+Morena Morelos,PER,8
+Evo Morales,PER,8
+María Montserrat Alvarado,PER,8
+Reyes Carmona,PER,8
+Ricardo Moreno,PER,8
+Nueva Caledonia,LOC,8
+Niña Blanca,LOC,8
+Roberto Lazzeri,PER,8
+Ocasio-Cortez,PER,8
+río Bravo,LOC,8
+Arquidiócesis de Puebla,LOC,8
+Ana Lilia Rivera,PER,8
+Amelia Earhart,PER,8
+Colín Huerta,PER,8
+Raymundo Gómez,PER,8
+Lex Ashton,PER,8
+San Andrés Tomatlán,LOC,8
+Paola Mandri,PER,8
+Ricardo Alejandro,PER,8
+Antonio Martínez Dagnino,PER,8
+"Chapo"" Guzmán",LOC,7
+Davis Flow,PER,7
+Joaquín,PER,7
+Secretaría de Marina,PER,7
+Turco Mohamed,PER,7
+María Isabel Manjarrez,PER,7
+Aranceles,LOC,7
+Hayley Williams,PER,7
+Hablé,LOC,7
+La Franja,LOC,7
+Representantes,ORG,7
+MMA,ORG,7
+Take-Two Interactive,ORG,7
+Ingeniería,PER,7
+Alberto Chimal,PER,7
+Madero,PER,7
+Muciño Negrete,PER,7
+Lorenzo Salgado,PER,7
+Administración Trump,ORG,7
+PES,ORG,7
+Horacio Duarte,PER,7
+Consejería Jurídica,ORG,7
+Daria Shipilova,PER,7
+Joaquín El Chapo Guzmán,PER,7
+Joaquín Guzmán Loera,PER,7
+Cusco,LOC,7
+Ríos González,PER,7
+La Merced,LOC,7
+Departamento de Justicia de los Estados Unidos,ORG,7
+Alfred Nobel,PER,7
+Las Torres,LOC,7
+AMG,LOC,7
+Revolucionario Institucional,ORG,7
+Comisión de Economía,ORG,7
+Alianza del Pacífico,ORG,7
+Tecnología,LOC,7
+Mariana Echeverría,PER,7
+Tribunal Superior de Justicia de la Ciudad de México,ORG,7
+Alexander Albon,PER,7
+Larry Ellison,PER,7
+Manlio Fabio Beltrones,PER,7
+Sporting,ORG,7
+Shanghai,LOC,7
+Jack,PER,7
+Latin GRAMMY,ORG,7
+español,LOC,7
+Lety,PER,7
+Santa Mónica,LOC,7
+Los Angeles Dodgers,ORG,7
+Adam Mosseri,PER,7
+Golfo de América,LOC,7
+Mann,PER,7
+Nickelodeon,ORG,7
+Blanca Yassahara Cruz García,PER,7
+Trump,ORG,7
+Ruth González Silva,PER,7
+Sistema Nacional de Protección Civil,LOC,7
+María Dueñas,PER,7
+Teatro Juárez,LOC,7
+Disponibilidad,LOC,7
+Alejandra de la Fuente,PER,7
+Universidad de Texas,ORG,7
+Reno,LOC,7
+Hormiga,PER,7
+Dick Van Dyke,PER,7
+Tribunal Federal de Justicia Administrativa,ORG,7
+Gaga,PER,7
+Estado de Derecho,ORG,7
+IGN,ORG,7
+Nicolás Ibáñez,PER,7
+Red Devils,ORG,7
+Washington Spirit,ORG,7
+David Summers,PER,7
+Lennart Karl,PER,7
+Presidenta Sheinbaum,PER,7
+Ubisoft,ORG,7
+William Shakespeare,PER,7
+País,LOC,7
+Olympiacos de Grecia,ORG,7
+Gas,ORG,7
+Hill,PER,7
+González Escobar,PER,7
+Pato,PER,7
+Liverpool,ORG,7
+Paris,PER,7
+Joseph Zada,PER,7
+Oxxo,LOC,7
+José Medina Mora,PER,7
+La Huerta,LOC,7
+Secretaría de Gestión Integral de Riesgos,ORG,7
+Tienes,LOC,7
+JBL,ORG,7
+Esteban Andrada,PER,7
+Silencio,LOC,7
+Ernesto Chavana,PER,7
+NPR Music,ORG,7
+Mariano López Sosa,PER,7
+Bienal,ORG,7
+Mexicano,LOC,7
+Tour de Francia,ORG,7
+Jesús Esteva Medina,PER,7
+José Medina Mora Icaza,PER,7
+Caminar,PER,7
+Ejército de Israel,ORG,7
+Sol León,PER,7
+Sol,PER,7
+Marketing,ORG,7
+Cine,LOC,7
+Foro Shakespeare,LOC,7
+Spotify Camp Nou,LOC,7
+Ocon,PER,7
+Cleveland,LOC,7
+Jorge Enrique 'N,PER,7
+Santos,LOC,7
+Ocampo,PER,7
+Consejo Directivo,ORG,7
+Universidad Anáhuac,ORG,7
+E.N.R.,ORG,7
+Enrique Guzmán,PER,7
+Fans,PER,7
+Lucha Brothers,ORG,7
+All Elite Wrestling,ORG,7
+Carlos Monsiváis,PER,7
+Gustavo Cerati,PER,7
+Conforme,LOC,7
+Último Guerrero,PER,7
+Sanz,PER,7
+Pelé,PER,7
+El Guadalajara,LOC,7
+Romo,PER,7
+Pablo Cruz,PER,7
+Flushing Meadows,LOC,7
+Crumbl Cookies,PER,7
+Infobae,ORG,7
+Philips,ORG,7
+Nación Deportes,ORG,7
+Daniela,LOC,7
+Luis Ángel Malagón,PER,7
+Conviene,PER,7
+Rey Midas,PER,7
+Fan Forum,LOC,7
+Roc Nation,ORG,7
+Daniel Arcila,PER,7
+Allí,LOC,7
+Roman,PER,7
+Federación Internacional del Automóvil,ORG,7
+Gran Premio de Baréin,LOC,7
+Los Cerveceros,ORG,7
+Reconozco,PER,7
+Juanpa Zurita,PER,7
+Museo Nacional de Arte,LOC,7
+Potros,LOC,7
+Claro Sports,PER,7
+Palacio de los Deportes de la CDMX,LOC,7
+Palacio de los Deportes de la Ciudad de México,LOC,7
+Universal Music,ORG,7
+Liga de Naciones de la UEFA,ORG,7
+Dodgers de Los Ángeles,ORG,7
+La Granja VIP,LOC,7
+Patrick Mahomes,PER,7
+Old Trafford,ORG,7
+Emiliano Torres,PER,7
+Gran Premio de Italia,LOC,7
+Daniels,PER,7
+puerta,PER,7
+Susana Zabaleta,PER,7
+Dulce María,PER,7
+Roberta Messi,PER,7
+César 'Chino' Huerta,PER,7
+Edwin Cerrillo,PER,7
+Sicilia,LOC,7
+Martin Garrix,PER,7
+Goya,PER,7
+Dortmund,ORG,7
+Anthony Ippolito,PER,7
+huracán Simón,LOC,7
+Museo de Arte Contemporáneo,LOC,7
+Asociados,LOC,7
+Christian McCaffrey,PER,7
+Moisés Peñaloza,PER,7
+Apple Music,ORG,7
+Kristal Silva,ORG,7
+Facultad de Ciencias,ORG,7
+Gobierno de España,LOC,7
+Vincent Kompany,PER,7
+Zorros,ORG,7
+Mejor Actor,PER,7
+Saúl Hernández,PER,7
+John Malkovich,PER,7
+Club Guadalajara,ORG,7
+Verde,LOC,7
+Santos Bravos,ORG,7
+Gema,PER,7
+Kansas City,LOC,7
+Parques,LOC,7
+Eduardo Matos Moctezuma,PER,7
+Universidad de Stanford,ORG,7
+Consejo Empresarial Mexicano de Comercio Exterior,ORG,7
+Enrique Krauze,PER,7
+Gabriel Jesus,PER,7
+Mauro Menéndez,PER,7
+Walter White,PER,7
+Circuito Cervantino,LOC,7
+Mich,PER,7
+Cristina Romero Álvarez,PER,7
+Patrick,PER,7
+Jennifer Lawrence,PER,7
+Lawrence,PER,7
+Agencia de Trenes,ORG,7
+Transporte Público Integrado,LOC,7
+Peter Safran,PER,7
+Austin FC,LOC,7
+Apenas,PER,7
+estado de Nueva York,LOC,7
+Koljós,LOC,7
+Feria Internacional del Libro de Monterrey,LOC,7
+Feria del Alfeñique,LOC,7
+El City,LOC,7
+Circuito de las Américas,LOC,7
+Secretaría del Medio Ambiente,LOC,7
+Emma,PER,7
+Los Tucanes de Tijuana,ORG,7
+condado de Los Ángeles,LOC,7
+Boston Red Sox,ORG,7
+Greg Brockman,PER,7
+CRE,ORG,7
+García Alcocer,PER,7
+Rosales,PER,7
+Shirley Manson,PER,7
+CISOs mexicanos,LOC,7
+Carlos Acevedo,PER,7
+Luffy,PER,7
+Fernanda Castillo,PER,7
+Casemiro,PER,7
+Paralelamente,LOC,7
+Tadej Pogačar,PER,7
+EDC México,LOC,7
+Brad Pitt,PER,7
+Christian Ebere,PER,7
+Solano,PER,7
+Harrison,LOC,7
+Obviamente,PER,7
+Orlando,LOC,7
+Jairo Vélez,PER,7
+Instituto Estatal Electoral,ORG,7
+La Corregidora,LOC,7
+ONU Turismo,ORG,7
+Trevi,PER,7
+Ford,ORG,7
+Isaac Montoya Márquez,PER,7
+Fuerza,ORG,7
+Chávez Jr,PER,7
+Club Campestre,ORG,7
+partido Atlas,ORG,7
+Kevyn Contreras 'Bicolor,PER,7
+Mono Osuna,PER,7
+Nahuel Guzmán,PER,7
+José Heraclio de Lucas González,PER,7
+Ticketmaster,LOC,7
+Secretaría de Cultura del Gobierno de México,LOC,7
+Tequila,LOC,7
+área metropolitana de,LOC,7
+Agricultura,LOC,7
+Fiscalía General de Justicia de la CDMX,ORG,7
+Guillermo Ortiz,PER,7
+Minutos,ORG,7
+Fox,ORG,7
+Whitney Houston,PER,7
+Josh Hartnett,PER,7
+Qro,LOC,7
+Nunca,ORG,7
+Michael Carrick,PER,7
+Federación Mexicana de Golf,ORG,7
+Carmona,LOC,7
+Esa,PER,7
+Nacho Libre,PER,7
+Rose,PER,7
+Daniel Aguirre,PER,7
+Fernando González,PER,7
+Creemos,LOC,7
+Edgar Amador,PER,7
+Gran Premio de Fórmula 1,LOC,7
+Asociación Nacional de Productores de Autobuses,ORG,7
+Camiones,LOC,7
+Tractocamiones,LOC,7
+Zapata,PER,7
+Valencia CF,ORG,7
+F9 Ultra,ORG,7
+Colibrí,LOC,7
+Paramount Skydance,ORG,7
+Especialistas,ORG,7
+Secretaría de Hacienda y,LOC,7
+Universidad de Cambridge,ORG,7
+Bahía de Banderas,LOC,7
+River Phoenix,PER,7
+Salón de la Plástica,LOC,7
+Afore,ORG,7
+Respecto,ORG,7
+UD Almería,ORG,7
+Eminem,PER,7
+Santo Domingo,LOC,7
+Antrax,ORG,7
+Bob Iger,PER,7
+Alex,PER,7
+Wang,LOC,7
+Instituto Francés de América Latina,LOC,7
+Bill Rasmussen,PER,7
+Mercedes,PER,7
+Años,PER,7
+Pierce Brosnan,PER,7
+Wang Yi,PER,7
+Axel,PER,7
+Procuraduría Federal de Protección al Ambiente,LOC,7
+Raúl Briones,PER,7
+Arquero,PER,7
+Voy,ORG,7
+Kang,PER,7
+Magneto,ORG,7
+"María ""N",PER,7
+Luis Hernández-González,PER,7
+Ozzy Osbourne,PER,7
+Infinity Ward,ORG,7
+Alhóndiga de Granaditas,LOC,7
+OV7,ORG,7
+Peyton Stearns,PER,7
+Consultar,LOC,7
+Comité Federal de Mercado Abierto,ORG,7
+Alcalá,LOC,7
+Alan Franco,PER,7
+Mastercard,ORG,7
+Nicolas Mathieu,PER,7
+Ismael El Mayo Zambada,PER,7
+Darren Foster,PER,7
+Museo del Palacio de Bellas Artes,LOC,7
+agencia AP,ORG,7
+Comisión de Hacienda y,ORG,7
+Varias,PER,7
+Bangkok,LOC,7
+Raúl Asencio,PER,7
+Daniela,ORG,7
+Crespo,PER,7
+Tesorería de la Federación,LOC,7
+John Milton,PER,7
+Emiliano Caballero,PER,7
+Banda,LOC,7
+Tyler Duckworth,PER,7
+Chris Wright,PER,7
+La Sonora Dinamita,ORG,7
+Ian Brennan,PER,7
+Aeropuerto Internacional de Miami,LOC,7
+Fernando Mendoza,PER,7
+Becky Lynch,PER,7
+Martín Rejtman,PER,7
+CURP,LOC,7
+La Casa de los Fieles,LOC,7
+Paco Ignacio Taibo II,PER,7
+Mikel Arriola,PER,7
+Soda Stereo,ORG,7
+Mota-Engil,ORG,7
+Callao,LOC,7
+Gypsy,PER,7
+FED,ORG,7
+Bruce,PER,7
+Instituto Nacional de Bellas Artes y Literatura,LOC,7
+Viaducto Miguel Alemán,LOC,7
+Kevin Lamour,PER,7
+Scarlett,PER,7
+Buffalo,PER,7
+Huei Tzompantli,LOC,7
+Calvo,PER,7
+Khaldoon Al Mubarak,PER,7
+Juan Pablo,PER,7
+Índice Nacional de Precios al Consumidor,ORG,7
+Lucha Villa,PER,7
+Congreso de la CDMX,LOC,7
+Manrique,PER,7
+Paramount Pictures,ORG,7
+COM,LOC,7
+Duarte,PER,7
+Verónica Delgadillo,PER,7
+Features,ORG,7
+Omar Mejía,PER,7
+Masad Al-Tamimi,PER,7
+Universidad de Pensilvania,ORG,7
+Arturo Olivé,PER,7
+Grupo PRODI,ORG,7
+mar Rojo,LOC,7
+Periodistas,ORG,7
+Pedro Alonso,PER,7
+Paletas,ORG,7
+Toño,PER,7
+Ley Olimpia,ORG,7
+Pablo Lyle,PER,7
+Agricultura,PER,7
+Ned,PER,7
+Betty McGuire,PER,7
+Melenie Carmona,PER,7
+Jet,PER,7
+İlker,PER,7
+Alberto Híjar,PER,7
+Casa Azul,LOC,7
+Ryu,PER,7
+Eslovaquia,LOC,7
+Estonia,LOC,7
+Kate del Castillo,PER,7
+Tribunal Colegiado,ORG,7
+José Ramón Cossío,PER,7
+Boletos,ORG,7
+Juan Pablo Hernández González,PER,7
+Jensen,PER,7
+Michael Gray,PER,7
+Billy,PER,7
+Hypervisor,LOC,7
+Monica De La Cruz,PER,7
+Federación Mexicana de Fútbol,ORG,7
+Teatro del Pueblo,LOC,7
+Sanofi,ORG,7
+Tula de Allende,LOC,7
+Mariah Carey,PER,7
+Detectan,LOC,7
+Nelly,PER,7
+Rata Blanca,LOC,7
+The Offspring,ORG,7
+Paolo Barilla,PER,7
+Barilla,LOC,7
+Juan José Ponce Félix,PER,7
+Miércoles de Campo,PER,7
+Miércoles de Campo,LOC,7
+Palacio de Buckingham,LOC,7
+Las Choapas,LOC,7
+Santa Martha Acatitla,PER,7
+Ximena,PER,7
+Alejandro Arteaga,PER,7
+Chris Rock,PER,7
+Valentina Paloma Pinault,PER,7
+Nokia,ORG,7
+Lizbeth Ángeles,PER,7
+Martha,PER,7
+Pavón,PER,7
+Prevenir,PER,7
+Servicio Secreto,ORG,7
+Vicente Guerrero,PER,7
+Asuntos Exteriores,LOC,7
+Insurgentes Norte,LOC,7
+Federico Döring,PER,7
+Gobierno de Tabasco,LOC,7
+Adán Augusto,PER,7
+Raúl Morón,PER,7
+Castilla,LOC,7
+Encuesta Intercensal,ORG,7
+Eduardo Martínez,PER,7
+Ayuntamiento de Puebla,LOC,7
+Jennifer,PER,7
+"Edgar ""N",PER,7
+Reembolso,ORG,7
+Iliana Araceli Hernández Gómez,PER,7
+Mercosur,ORG,7
+Villanueva,LOC,7
+Cámara baja,LOC,7
+estadio de Atlas,LOC,7
+Flavio Bolsonaro,PER,7
+Gonzalo Hevia Baillères,PER,7
+Visión,PER,7
+San Pedro Cholula,LOC,7
+Aeropuerto Internacional de Puerto Vallarta,LOC,7
+Los Estrambóticos,LOC,7
+Gustavo Pacheco López,PER,7
+Paddock Club,ORG,7
+Apaseo el Grande,LOC,7
+Departamento,LOC,7
+Salgado Pineda,PER,7
+Fernando de Jesús Calvillo Silva,PER,7
+Betsy Klein,PER,7
+ELN,ORG,7
+Mercado Juárez,LOC,7
+Asamblea General de la Organización de las Naciones Unidas,ORG,7
+Sociedad Interamericana de Prensa,ORG,7
+John Ratcliffe,PER,7
+Kremlin,PER,7
+Kremlin,ORG,7
+Javier López Casarín,PER,7
+La Concordia,LOC,7
+Gobierno de la Ciudad,LOC,7
+Jardines del Pedregal,LOC,7
+Tribunal de Enjuiciamiento,ORG,7
+Estado extranjero,LOC,7
+Trabajo Social,PER,7
+Estado de Veracruz,LOC,7
+Contrato Colectivo de Trabajo,ORG,7
+Xavier Flores,PER,7
+Eugenio Segura,PER,7
+Edmundo Jacobo Molina,PER,7
+Facultad de Medicina,ORG,7
+GAM,LOC,7
+Grupo Interdisciplinario de Expertos Independientes,ORG,7
+Lucifer,PER,7
+Espíritu Santo,PER,7
+Dijeron,LOC,7
+Eduardo Flores Salado,PER,7
+Educación Básica,ORG,7
+Obras Públicas,PER,7
+Herrera Castañeda,PER,7
+Educación,PER,7
+Futuro,PER,7
+Comité Técnico de Evaluación,ORG,7
+Administración para el Control de Drogas de Estados Unidos,ORG,7
+Marcela Figueroa Franco,PER,7
+Magdalena Contreras,LOC,7
+Carlos Orvañanos,PER,7
+Tony Montana,PER,7
+Metro de la CDMX,LOC,7
+Stephen Miller,PER,7
+Corrales,PER,7
+Carlos Omar Félix Gutiérrez,PER,7
+Francisco Javier García Cabeza de Vaca,PER,7
+Javier Sicilia,PER,7
+Joaquín Díaz Mena,PER,7
+Pesquería,LOC,7
+Centro de Orientación Vial,LOC,7
+Escudo de las Américas,LOC,7
+Ave,LOC,7
+Playas de Rosarito,LOC,7
+Instituto Electoral del Estado,ORG,7
+IEE,LOC,7
+Educación Pública,LOC,7
+Frente Frío,ORG,7
+Delta Air Lines · Destino: Puerto Vallarta · Estatus,ORG,7
+Manifestantes,PER,7
+Jon Ossoff,PER,7
+Carlos Gutiérrez Mancilla,PER,7
+Gutiérrez Mancilla,PER,7
+El Ayuntamiento,LOC,7
+Departamento de Bomberos,ORG,7
+Arturo Castillo,PER,7
+Banco Master,LOC,7
+"Eduardo ""N",PER,7
+Ana Lilia Rivera Rivera,PER,7
+MC Davo,PER,7
+Fiscalía de Oaxaca,ORG,7
+Presidenta @Claudiashein,PER,7
+Alternativa para Alemania,ORG,7
+García Parra,PER,7
+Vía Morelos,LOC,7
+Universidad Autónoma de San Luis Potosí,LOC,7
+Cajas Graf,ORG,7
+Beca Universal Benito Juárez,ORG,7
+Jardín Flotante Tlallipan,LOC,7
+Luis Enrique Barragán Chávez,PER,7
+El Beneficio,LOC,7
+Francisco Sánchez González,PER,7
+Arturo Zaldívar,PER,7
+José Chedraui Budib,PER,7
+Pepe Chedraui,PER,7
+Comisión de Búsqueda de Personas,ORG,7
+Eje 5 Sur,LOC,7
+Fray Servando Teresa de Mier,PER,7
+Eduardo Bolsonaro,PER,7
+Alejandro Murat,PER,7
+Jesús Seade,PER,7
+Comisión Ejecutiva de Atención a Víctimas,ORG,7
+Karol Toledo,PER,7
+Movimiento Independiente del Sombrero,ORG,7
+Mariana Rodríguez Cantú,PER,7
+río Bhotekoshi,LOC,7
+Héctor Santana,PER,7
+Tren Felipe Ángeles,LOC,7
+Cartel de Sinaloa,ORG,7
+Los Tlacos,ORG,7
+La Presita,LOC,7
+CIS,ORG,7
+Daños,LOC,7
+Flores Carrales,PER,7
+Brenda,LOC,7
+Policía Estatal Preventiva,ORG,7
+La Embajada,LOC,7
+Educación Física,ORG,7
+Raymundo Pedro Morales,PER,7
+Proceso Electoral Local Ordinario,ORG,7
+Seguridad Pública,LOC,7
+Héctor Vasconcelos,PER,7
+Ejército israelí,ORG,7
+Mariano Rosado López,PER,7
+Sánchez Altamirano,PER,7
+Centro Federal de Readaptación Social Número 1,LOC,7
+Los Lobos,LOC,7
+La Semar,LOC,7
+Eduardo Flores,PER,7
+Miguel Ángel 'N,PER,7
+Premium,LOC,7
+Propuesta Cívica,ORG,7
+Miguel Ángel de Quevedo,PER,7
+Guillermo Zuany,PER,7
+Química,ORG,7
+Goliath,PER,7
+Lilia Cedillo Ramírez,PER,7
+Luis Alberto Olán,PER,7
+Itamar Ben-Gvir,PER,7
+DIF Monterrey,ORG,7
+Santa Rosa,LOC,7
+Pereira,LOC,7
+Gobierno de Baja California,LOC,7
+Edith Olivares Ferreto,PER,7
+Armour King,ORG,7
+Ernestina Godoy Ramos,PER,7
+Coah,LOC,7
+Víctor Hugo Carvente Contreras,PER,7
+Comisión de Vigilancia,ORG,7
+MONTERREY,LOC,7
+Cynthia López Castro,PER,7
+Tecpan de Galeana,LOC,7
+Gro.,LOC,7
+Farías Laguna,PER,7
+Cacho,PER,7
+Erie,LOC,7
+Sofía Alegría,PER,7
+Castro Saavedra,PER,7
+Eje 3 Sur,LOC,7
+José Armando,PER,7
+Salomón Jara Cruz,PER,7
+Av. Juárez,LOC,7
+María de Jesús,PER,7
+Jorge Ramos,PER,7
+Lian,PER,7
+"Francisco Javier ""N",PER,7
+Martín Faz,PER,7
+Enrique Vargas,PER,7
+Águila Alta,LOC,7
+Unión Tepito,ORG,7
+Fuerza de IA,ORG,7
+Alto Golfo de California,LOC,7
+Suárez Maldonado,PER,7
+Fabián Vázquez Romaña,PER,7
+Distrito Oeste,LOC,7
+Marco Tulio Pedroza Amarillas,PER,7
+Primer Tribunal Colegiado,ORG,7
+Álvarez Icaza,PER,7
+AMIC Dental,ORG,7
+Pedro Román Oseguera Cervantes,PER,7
+Pedro Cárdenas,PER,7
+Cruz Pérez,PER,7
+La Polar,LOC,7
+México-Pachuca,LOC,7
+TUXTLA GUTIÉRREZ,LOC,7
+Martín Gustavo,PER,7
+"Alexis ""N",PER,7
+Grupo Parlamentario de Movimiento Ciudadano,ORG,7
+Línea 12 del Metro,LOC,7
+Ovidio Guzmán,PER,7
+Antonino Morales,PER,7
+Duda Alves,PER,7
+CCC,ORG,6
+Sir Patrick Stewart,PER,6
+ministro del Interior,LOC,6
+Parque de los Príncipes,LOC,6
+Emma Coronel Aispuro,PER,6
+"Joaquín ""El Chapo"" Guzmán Loera",PER,6
+Augusto Ramos,PER,6
+Vasco,LOC,6
+Remedios Varo,PER,6
+Richard,PER,6
+Bryan Soto,PER,6
+New Found Glory,ORG,6
+Andrés Lillini,PER,6
+Anthony,PER,6
+Harvey Dent,PER,6
+Amado Nervo,PER,6
+Ricky,PER,6
+Víctor Hugo Arteaga,PER,6
+El Faro,LOC,6
+Infobae,PER,6
+Octavio Romero Oropeza,PER,6
+Fernández Montañez,PER,6
+Andes,LOC,6
+Aguilar,LOC,6
+Eli Lilly,PER,6
+Juan Pablo Guanipa,PER,6
+Cárdenas,LOC,6
+María Estela Ríos González,PER,6
+Irving Espinosa Betanzo,PER,6
+hospital Gemelli,LOC,6
+Juan José Sierra Álvarez,PER,6
+Bangladesh,LOC,6
+Javier May Rodríguez,PER,6
+Paseo Tollocan,LOC,6
+Salles Sainz Grant Thornton,PER,6
+Britney Spears,PER,6
+Rafael Câmara,PER,6
+Juan Reynoso,PER,6
+Maxi Rodríguez,PER,6
+Luis Roberto Alves 'Zague,PER,6
+Carga,PER,6
+MGM Grand Garden Arena,LOC,6
+Foro Económico Mundial,ORG,6
+Choque,PER,6
+Puentes Federales,LOC,6
+Martínez Miranda,PER,6
+Claude Opus,PER,6
+Gobierno de Michoacán,LOC,6
+Esthela Damián Peralta,PER,6
+Asamblea Informativa,ORG,6
+Farmacias del Bienestar,LOC,6
+ISIS,ORG,6
+Porfiriato,PER,6
+Gabriela Ortiz,PER,6
+Paco Amoroso,PER,6
+Vice City,ORG,6
+Hércules,PER,6
+Alexa Grasso,PER,6
+Scott,PER,6
+West Texas Intermediate,ORG,6
+Rod Stewart,PER,6
+Vol,PER,6
+Alexander Acha,PER,6
+Rose Bean Polansky,PER,6
+Asociación Nacional de Intérpretes,ORG,6
+Estar,LOC,6
+Ajax,ORG,6
+Presidencia,PER,6
+Isaac Del Toro,PER,6
+Reducir,LOC,6
+Dolce & Gabbana,ORG,6
+Derek Trejo,PER,6
+Alejandra de la Paz Nájera,ORG,6
+Centro de Alto Rendimiento,LOC,6
+Estuvo,ORG,6
+Grupo Frontera,ORG,6
+División,ORG,6
+Isabelle Sava,PER,6
+Consejo de Seguridad Nacional,ORG,6
+Celta de Vigo,ORG,6
+Cáceres,LOC,6
+Zona de Peligro,LOC,6
+Woody Harrelson,PER,6
+Asociación Mexicana de Administradoras de Fondos para el Retiro,ORG,6
+República Democrática del Congo,LOC,6
+AURORA,ORG,6
+FC Porto,ORG,6
+Flor Rubio,PER,6
+Portacelis Gas and Oil,LOC,6
+River Rouge,ORG,6
+Andrea Martínez,PER,6
+Centro de Estudios Económicos del Sector Privado,ORG,6
+Ileana Dávila,PER,6
+Depeche Mode,ORG,6
+Transporte de Estados Unidos,LOC,6
+Ron DeSantis,PER,6
+Darío,PER,6
+Gustavo Díaz Ordaz,PER,6
+Jean,PER,6
+Mariachi,ORG,6
+Mass Effect,ORG,6
+Parks,LOC,6
+Rodolfo Rotondi,PER,6
+Explanada de la Alhóndiga de Granaditas,LOC,6
+Guevara,PER,6
+Ricardo Margaleff,PER,6
+Acompañado,LOC,6
+EP).- Apple,ORG,6
+Greg Joswiak,PER,6
+Aunado,ORG,6
+Metropolitano,LOC,6
+el Porto,LOC,6
+El Komanche,PER,6
+Tame Impala,PER,6
+Tan,ORG,6
+Levante,ORG,6
+Rays de Tampa Bay,ORG,6
+Carlos Garza Galán,PER,6
+Centro de Justicia Penal Federal de Almoloya de Juárez,ORG,6
+Los Diablos Rojos,ORG,6
+Canal,LOC,6
+Lily Collins,PER,6
+Alto Rendimiento,ORG,6
+Dentro,ORG,6
+Santos Laguna,LOC,6
+Economía,PER,6
+Empezó,PER,6
+Junta Directiva,ORG,6
+Joaquín Guzmán,PER,6
+Centro de Atención,LOC,6
+CURP,ORG,6
+Grupo Gigante,ORG,6
+Patricia Armendáriz,PER,6
+Recuerdo,LOC,6
+Alejandro Sanz,PER,6
+Martha Elena Martínez Viveros,PER,6
+David Alfaro Siqueiros,PER,6
+Liga Nacional de Baloncesto Profesional,ORG,6
+SKY,ORG,6
+San Sebastián,LOC,6
+Teatro Morelos,LOC,6
+Hora,PER,6
+Apio Quijano,PER,6
+Facundo,PER,6
+Diego Rossi,PER,6
+Manuel Turizo,PER,6
+Entre,ORG,6
+Grupo México,ORG,6
+Noel León,PER,6
+Richard Riehle,PER,6
+Michael Bublé,PER,6
+Milwaukee,PER,6
+Olímpico Universitario,LOC,6
+Rodríguez Ceja,PER,6
+mar Caribe,LOC,6
+Jeff Bezos,PER,6
+Bolsa,ORG,6
+Sierra Norte de Puebla,LOC,6
+Cholula,LOC,6
+Heath Ledger,PER,6
+SEN,ORG,6
+Ángel Zárraga,PER,6
+Life360,ORG,6
+Venta General,LOC,6
+Jonathan Samuel Meléndez Ochoa,PER,6
+Lucerna,LOC,6
+Tampa Bay Rays,LOC,6
+Coro,LOC,6
+Constituyentes,LOC,6
+Kansas City Chiefs,ORG,6
+Denver Broncos,ORG,6
+Núñez,PER,6
+Compras,PER,6
+Christian M'Billi,PER,6
+Roland Garros,PER,6
+Aloy,PER,6
+Jugadores,ORG,6
+Paulette Gallardo,PER,6
+Consejo Ciudadano para la Seguridad y Justicia de la Ciudad de México,ORG,6
+Michael Olise,PER,6
+Artes Visuales,LOC,6
+Áreas Naturales Protegidas,LOC,6
+Teléfono,PER,6
+Hatsune Miku,PER,6
+Quetzal,LOC,6
+Deporte,LOC,6
+Gabriela Elizalde,PER,6
+Valentina Elizalde,PER,6
+Valentina,PER,6
+Los Angeles Times,ORG,6
+Olga Tañón,PER,6
+Ha*Ash,PER,6
+Role Model,PER,6
+Hijo de Fishman,PER,6
+Bears,LOC,6
+Eagles,ORG,6
+Pedro Páramo,PER,6
+Rafael Louzán,PER,6
+Pachuca Femenil,ORG,6
+Corral,PER,6
+Belo Horizonte,LOC,6
+Manuel Capasso,PER,6
+Federación Portuguesa de Fútbol,ORG,6
+Pepe,PER,6
+Philippe Diallo,PER,6
+Disco Bahía,ORG,6
+Nissan Mexicana,ORG,6
+Fernando Vidal Olmos,PER,6
+Sierra,LOC,6
+portugués,LOC,6
+Adonis Medina,PER,6
+Rubio,LOC,6
+Steven Soderbergh,PER,6
+Mongolia,LOC,6
+Alberto Ascari,PER,6
+Robert E. Hall,PER,6
+La Academia,ORG,6
+LAIKA Studios,ORG,6
+Hudson,PER,6
+Yareli Salazar,PER,6
+Sara Roel,PER,6
+Luego,LOC,6
+Gabriela Mistral,PER,6
+Oxxo,ORG,6
+Colonia,LOC,6
+Rumi,PER,6
+Universidad de Guanajuato,LOC,6
+Anderlecht de Bélgica,LOC,6
+Milićević,LOC,6
+Volcán,LOC,6
+New York Knicks,ORG,6
+Así,LOC,6
+Jason Duval,PER,6
+Hugh Jackman,PER,6
+aeropuerto de Miami,LOC,6
+Lila Downs,PER,6
+Sofía Coppola,PER,6
+Tijuana,ORG,6
+Centro Deportivo Cultural 11 de Julio,ORG,6
+Detroit Lions,ORG,6
+Sonora Santanera,LOC,6
+Consejo Nacional de Normalización,ORG,6
+Certificación de Competencias Laborales,LOC,6
+OPA,ORG,6
+BBB,ORG,6
+Manuel Otto,PER,6
+Threads,LOC,6
+Trolebús,ORG,6
+Línea 1,LOC,6
+The Verge,ORG,6
+Luis Jiménez,PER,6
+Copa Airlines,ORG,6
+Sears,LOC,6
+Checo,PER,6
+Sprint,ORG,6
+Gran Premio de Singapur,LOC,6
+Laura Cardoso,PER,6
+La Coreañera,LOC,6
+Feria Internacional del Libro Infantil y Juvenil,LOC,6
+Parque Fundidora,LOC,6
+Pensar,PER,6
+Nu Stadium,LOC,6
+Merino,PER,6
+Slim,PER,6
+Vicente Gutiérrez Camposeco,PER,6
+Insomniac Games,ORG,6
+Pogačar,LOC,6
+Enric Mas,PER,6
+Gong Yoo,PER,6
+Bosques del Lago,LOC,6
+BBB+,ORG,6
+Liga de Naciones de Concacaf,ORG,6
+Sistema Nacional de Creadores de Arte,LOC,6
+Miriam,PER,6
+Yorkshire,LOC,6
+Isabel II,PER,6
+Stanley,PER,6
+Joel Embiid,PER,6
+Álvarez Puga,PER,6
+Trabaja,ORG,6
+Palacio Legislativo de San Lázaro,LOC,6
+Grupo Firme,ORG,6
+Carmen Aristegui,PER,6
+The Times,ORG,6
+Azteca Deportes,ORG,6
+Posibles,PER,6
+DEVON,ORG,6
+Kenia Os,PER,6
+Anime Music Lab,ORG,6
+Santa María la Ribera,LOC,6
+Ford Motor Company,ORG,6
+María Fernanda Pons,PER,6
+Flor,LOC,6
+Leonardo Aguilar,PER,6
+Bosque Esmeralda,LOC,6
+Prefiero,PER,6
+Juan Manuel Lillo,PER,6
+Vidal Paloma,PER,6
+Giovanni Figueroa Mejía,PER,6
+Moderniza,PER,6
+Mario 'Mono' Osuna,PER,6
+Spurs,ORG,6
+"Armando ""La Hormiga"" González",PER,6
+Cebolla,LOC,6
+Patricio Salas,PER,6
+Ximena Sariñana,PER,6
+Guardia,ORG,6
+Electricidad,LOC,6
+Guillermo Martínez,PER,6
+Invitado de Honor,ORG,6
+Bugs Bunny,PER,6
+João Félix,PER,6
+Nicolas Cage,PER,6
+Cage,PER,6
+Línea 4,LOC,6
+Club Universidad Nacional,ORG,6
+Andy García,PER,6
+Selena Quintanilla,PER,6
+Xavi,PER,6
+Aria Vega,PER,6
+Sergio Checo Pérez,PER,6
+Lozano,LOC,6
+Francisco Céspedes,PER,6
+Aarón Guerrero,PER,6
+Bravos de Juárez,PER,6
+Facultad de Filosofía,LOC,6
+Centre Pompidou,LOC,6
+La Roja,ORG,6
+Damon Albarn,PER,6
+Equipo Azul,ORG,6
+Fede,PER,6
+Héctor Kotsifakis,PER,6
+Efraín Álvarez,PER,6
+De Miñaur,PER,6
+Sergio Villarreal,PER,6
+Cultura,LOC,6
+Cozumel,LOC,6
+POCO F9 Pro,ORG,6
+Ayoub El Kaabi,PER,6
+Congreso estadounidense,ORG,6
+Universidad de Washington,ORG,6
+Woods,PER,6
+Gamaliel Garza Elías,PER,6
+Edificaciones Garza Elías,LOC,6
+Oscar García,PER,6
+Alfredo Wiebel,PER,6
+Montse Tomé,LOC,6
+Wild Card,ORG,6
+West Hollywood,LOC,6
+Federico Miguel Vázquez Villasanti,PER,6
+San Salvador,LOC,6
+Cádiz,LOC,6
+Marc Hirschi,PER,6
+Isaac del Toro,LOC,6
+B2B,ORG,6
+Sociología,ORG,6
+Administración Pública Federal,ORG,6
+Museo del Louvre,LOC,6
+Hernán Cortés,PER,6
+Neymar Jr,PER,6
+Alfredo Echávarri Olvera,PER,6
+Nailea Vidrio,PER,6
+Rafaela Pimenta,PER,6
+Tigres de la UANL,ORG,6
+José Emilio Pacheco,PER,6
+Gloria,PER,6
+Anwar Ben Rhouma,PER,6
+Yuki Tsunoda,PER,6
+Miss Universo México,ORG,6
+Miami-Dade,LOC,6
+Barrio Arriba,LOC,6
+Black Sabbath,ORG,6
+Baby Face,PER,6
+FIL,LOC,6
+Bryan Seaver,PER,6
+Óleos,PER,6
+Navegantes,PER,6
+Gto,LOC,6
+FIC,LOC,6
+México-Francia,LOC,6
+Laboratorio Nacional de Protección al Consumidor,ORG,6
+Centro Cultural,LOC,6
+Cristian Zuárez,PER,6
+Régimen Simplificado de Confianza,ORG,6
+Adam,PER,6
+Rodrigo Cachero,PER,6
+Jones,PER,6
+Declan Rice,PER,6
+Paige Price,PER,6
+Ramos,PER,6
+Forthing Global,ORG,6
+Carlota Casiraghi,PER,6
+Guzmán López,PER,6
+Miguel Fernández Flores,PER,6
+West Texas Intermediate,LOC,6
+Queens,LOC,6
+Palacio,LOC,6
+Didi-Huberman,PER,6
+Nathan Silva,PER,6
+Roku,PER,6
+Literatura,PER,6
+Naomi Preizler,PER,6
+Eddy Reynoso,PER,6
+Tuvimos,ORG,6
+Alto Rendimiento,LOC,6
+Arnold Schwarzenegger,PER,6
+Colonia Centro,LOC,6
+Pabellón Oeste,LOC,6
+Kim Jong Un,PER,6
+Sargazo,LOC,6
+Ocarina of Time,ORG,6
+Distrito Frecuencia,LOC,6
+Universidad de las Américas Puebla,ORG,6
+Kevin Kaarl,PER,6
+Gran Canaria,LOC,6
+Tesla,ORG,6
+Hispanoamérica,LOC,6
+Inés Arredondo,PER,6
+Juan Pablo II,PER,6
+Jorge Linares,PER,6
+Kirk Cousins,PER,6
+Fest,LOC,6
+Alan Zezatti,PER,6
+Mets,ORG,6
+Blue Jays,ORG,6
+Mark Bingham,PER,6
+Pasajeros,ORG,6
+Leica,ORG,6
+Leyenda,PER,6
+Los Ángeles 2028,LOC,6
+Boston Celtics,ORG,6
+El Salto,LOC,6
+Ligas,ORG,6
+Paolita Suárez,PER,6
+Bandai-Namco,PER,6
+Ace Combat,ORG,6
+Leeds,LOC,6
+José Castillo,PER,6
+Saben,LOC,6
+Gypsy,ORG,6
+Candi,PER,6
+Ronald D. Johnson,PER,6
+Daily Mail,ORG,6
+Eric Bauza,PER,6
+Está,LOC,6
+Dior,PER,6
+Alejandro Fierro,PER,6
+Los Angeles,LOC,6
+Sean McVay,PER,6
+Gonzalo López Beltrán,PER,6
+El Hijo,PER,6
+Sebastián Rulli,PER,6
+Cantera,LOC,6
+Pablo Gómez,PER,6
+Meses,ORG,6
+Jonathan Honas Meléndez,PER,6
+William Contreras,PER,6
+Asociación de Hoteles,ORG,6
+Rogelio Arzate,PER,6
+Llorente,PER,6
+Pedro Martínez,PER,6
+Filipe Luís,PER,6
+Medio Ambiente,LOC,6
+Confirmó,LOC,6
+El Mundo,ORG,6
+Edimburgo,LOC,6
+Miguel 'N,PER,6
+Víctor Valdés,PER,6
+Salinas Victoria,PER,6
+Mañana,PER,6
+Ejército Zapatista de Liberación Nacional,ORG,6
+Diego Enrique Osorno,PER,6
+Antonio Sancho,PER,6
+Volvo,ORG,6
+De Botton,PER,6
+Línea 6,LOC,6
+Japón,ORG,6
+Josefa Ortiz de Domínguez,PER,6
+Greta Espinoza,PER,6
+Danny Trejo,PER,6
+Springfield,LOC,6
+Jonathan Heath,PER,6
+Infraestructura,LOC,6
+Elda María,PER,6
+Gloria Steinem,PER,6
+La Magdalena Contreras,LOC,6
+ING,ORG,6
+México GP,ORG,6
+Correos de México,LOC,6
+San Lorenzo,LOC,6
+Fede Dorcaz,PER,6
+Aragón,LOC,6
+chile serrano,LOC,6
+Candy,PER,6
+L'Équipe,PER,6
+Angelina Jolie,PER,6
+Liliana,LOC,6
+Cyrus,PER,6
+Cuatrero,PER,6
+Alex Ruiz,PER,6
+Ley Taylor Swift,PER,6
+Jerusalén,LOC,6
+Manzanero,PER,6
+Asociaciones,ORG,6
+División Este,ORG,6
+José Guadalupe Posada,PER,6
+Ernesto Zedillo,PER,6
+San José del Cabo,LOC,6
+Karla,PER,6
+Lorenzo,PER,6
+Fundación Teletón,ORG,6
+Mariana Matija,PER,6
+María Félix,PER,6
+Rafael Valdez,PER,6
+Lituania,LOC,6
+Javier Garciadiego,PER,6
+Talavera González,PER,6
+Seguridad de Jalisco,LOC,6
+Silva,PER,6
+D.C.,LOC,6
+Fiscalía Federal,LOC,6
+Rubén Rada,PER,6
+Valeria Márquez,PER,6
+Tres Llaves,PER,6
+Tribunal de Apelación,ORG,6
+Steve Rogers,PER,6
+Montaña de Guerrero,LOC,6
+Ticketmaster México,LOC,6
+J. D. Vance,PER,6
+Guerrero,PER,6
+CTRL,ORG,6
+Gómez Palacio,LOC,6
+Justin Verlander,PER,6
+Pedro Infante,PER,6
+Brooke George,PER,6
+San Miguel Chapultepec,LOC,6
+El Palmar,LOC,6
+Santiago Homenchenko,PER,6
+Grupo Simec,ORG,6
+Paolo,PER,6
+La Secretaría de Salud,LOC,6
+Luis Alfonso Torres Torres,PER,6
+Secciones,LOC,6
+Trinidad y Tobago,LOC,6
+Saúl Blanch,PER,6
+Madre,PER,6
+Sierra Norte,LOC,6
+Federico Luis,PER,6
+David Cabrera,PER,6
+Julián Oro Duro,PER,6
+Richard Prince,PER,6
+Jack Antonoff,PER,6
+Posesión,LOC,6
+Centro Nacional de Prevención de Desastres,ORG,6
+Jack Derzavich,PER,6
+Villa de Álvarez,LOC,6
+Fabio Cannavaro,PER,6
+Consejo de Seguridad de la,ORG,6
+el CJNG,LOC,6
+Seguimos,LOC,6
+Picacho-Ajusco,LOC,6
+Barrales,PER,6
+Vatican News,LOC,6
+Bodegas Alianza,PER,6
+Lydia Cacho,PER,6
+Montiel Reyes,PER,6
+Frida Maya,PER,6
+Papa Francisco,PER,6
+Miles,PER,6
+Reporta,LOC,6
+Pérez Pérez,PER,6
+Octavio,PER,6
+Félix Salgado Macedonio,PER,6
+Morón,ORG,6
+Félix Salgado,PER,6
+Constitución Mexicana,ORG,6
+Procuraduría General de Justicia,ORG,6
+"José David ""N",PER,6
+Maurice Morrow,PER,6
+Movimiento de Regeneración Nacional,ORG,6
+Oficina,ORG,6
+Estado Mayor,LOC,6
+Departamento de Defensa,ORG,6
+Zona Cero,LOC,6
+Emmanuel Reyes,PER,6
+Organización Meteorológica Mundial,ORG,6
+Comisión Estatal del Agua,ORG,6
+Secretaría de Gestión Integral del Agua,ORG,6
+Pío López Obrador,PER,6
+Jaime Barrera,PER,6
+"Rusia
+- Cuatro",LOC,6
+Ermita Iztapalapa,LOC,6
+Alejandro Svarch Pérez,PER,6
+Sandra Félix,PER,6
+Juan Manuel Bernal,PER,6
+Isabel la Católica,PER,6
+Venom,PER,6
+Luigi Carbone,PER,6
+Caos,LOC,6
+Tlapa de Comonfort,LOC,6
+Mercedes Alemán,PER,6
+Sombrero,PER,6
+Rectoría General,ORG,6
+Tribunal Supremo de Estados Unidos,LOC,6
+Yuri Ushakov,PER,6
+Secretaría de Vivienda,LOC,6
+Secretaría de Anticorrupción y Buen Gobierno,ORG,6
+Fuerzas de Seguridad Pública del Estado,ORG,6
+Secretaría de Gobierno,LOC,6
+Romina Contreras Carrasco,PER,6
+Oriente,LOC,6
+Salud,LOC,6
+Festival Cultural del Alfeñique Toluca,LOC,6
+Fuerza Espacial,ORG,6
+Punta Cuerna,LOC,6
+Karol Quinto,PER,6
+AC/DC,ORG,6
+Laura Imelda Pérez Segura,PER,6
+Pérez Segura,PER,6
+Brigada de Vigilancia Animal,ORG,6
+Operación,ORG,6
+Instituto Nacional sobre el Envejecimiento,ORG,6
+Carter,PER,6
+Raúl Basulto,PER,6
+Taxco de Alarcón,LOC,6
+Víctor Manuel,PER,6
+CUBO,ORG,6
+Identificar,LOC,6
+Cabo San Lázaro,LOC,6
+Habitantes,LOC,6
+Antonio Betancourt,PER,6
+estado de Michoacán,LOC,6
+Centro Federal de Readaptación Social (Cefereso,LOC,6
+Guardia Revolucionaria de Irán,ORG,6
+Guardia Revolucionaria Islámica,ORG,6
+Pérez Bernal,PER,6
+Ana Rosa,PER,6
+La CNDH,LOC,6
+Coordinación Estatal de Protección Civil,ORG,6
+Iberia · Destino: Ciudad de México · Tipo,ORG,6
+Luis Donaldo Colosio,PER,6
+el CJNG,PER,6
+Rancho Izaguirre,LOC,6
+Jean-Luc Mélenchon,ORG,6
+"Juan ""N",PER,6
+Diego Bladimir,PER,6
+"Raúl ""N",PER,6
+Raymundo Pedro Morales Ángeles,PER,6
+Marín Mollinedo,PER,6
+río Grande,LOC,6
+Aaron Ramsey,PER,6
+Leche para el Bienestar,ORG,6
+Andreia Vieira Gaspar,PER,6
+Durupınar,ORG,6
+Media Luna Roja Palestina,ORG,6
+Miguel Varela,PER,6
+Fernando Murillo,PER,6
+Emilio Suárez Licona,PER,6
+Edgar Maldonado,PER,6
+Congreso Nacional,LOC,6
+San Fernando,LOC,6
+Olivia Garza,PER,6
+Secretario General de Gobierno,ORG,6
+Quinta,LOC,6
+Edwin,PER,6
+Resistencia Estudiantil,ORG,6
+San Juan de Aragón,LOC,6
+Juan Atkins,PER,6
+Luis Carlos Ugalde,PER,6
+Jazmín,PER,6
+Barranca del Muerto,LOC,6
+Lorenzo Córdova Vianello,PER,6
+Huracán Polo,PER,6
+Laura Ballesteros,PER,6
+Rosario Piedra Ibarra,PER,6
+Comisión Ambiental de la Megalópolis,ORG,6
+Mercado Central de Acapulco,LOC,6
+Jorge D'Alessio,PER,6
+Lee Jae Myung,PER,6
+Pereyra Gálvez,PER,6
+García Luna,LOC,6
+Ángel Aguirre Rivero,PER,6
+La Defensa,ORG,6
+Santiago Ixcuintla,LOC,6
+Consejeros,ORG,6
+Eduardo Molina,PER,6
+Aleyda Romero Victorio,PER,6
+San Martín Cuautlalpan,LOC,6
+Comisión Electoral Central,ORG,6
+Israel Vega Rodríguez,PER,6
+Cuauhtémoc Cárdenas,LOC,6
+Jorge Rodríguez,PER,6
+Aeromexico · Destino: Puerto Vallarta · Estatus,LOC,6
+Carlos Galindo,PER,6
+María Elvira Salazar,PER,6
+Fiscalía,LOC,6
+México Imparable,ORG,6
+Ejército estadounidense,ORG,6
+Rhode Island,LOC,6
+Silver Rail,ORG,6
+Antonio Guterres,PER,6
+Comando Chihuahua,ORG,6
+Daniel Vorcaro,PER,6
+Puente Nichupté,LOC,6
+Arco Norte,LOC,6
+Juan Pablo Hernández,PER,6
+Indira Vizcaíno,PER,6
+Héctor Villasana Ramírez,PER,6
+Iván 'N,PER,6
+Centro Médico Nacional,ORG,6
+Fort Hood,LOC,6
+Junta de Coordinación Política del Senado,ORG,6
+Hospital General de Zona No,LOC,6
+Lotería Nacional,LOC,6
+Clément L.,PER,6
+DIF Salamanca,LOC,6
+David Surkamp,PER,6
+Secretario de Seguridad,ORG,6
+Policía Bancaria,ORG,6
+Industrial,ORG,6
+Ricardo Ahued Bardahuil,PER,6
+Luis Donaldo Colosio Riojas,PER,6
+Al Jazeera,ORG,6
+Atocha,LOC,6
+Alianza de Sindicatos,ORG,6
+Comisión Nacional de Vivienda,ORG,6
+Acatlán de Osorio,LOC,6
+Nuevo Necaxa,LOC,6
+Juan Galindo,PER,6
+Fiscalía de Coahuila,LOC,6
+Drenaje,LOC,6
+Hemiciclo,LOC,6
+Av. Insurgentes Sur,LOC,6
+San Tiburcio-Vanegas,LOC,6
+Miguel Ángel Almaraz Maldonado,PER,6
+Mateo Hernández,PER,6
+Fiscalía de Puebla,LOC,6
+Tribunal de Disciplina,ORG,6
+Malone Lam,PER,6
+Convención Internacional para la Protección de Todas las Personas,ORG,6
+Espinoza Paz,PER,6
+Esquivel Mossa,ORG,6
+Iglesia Católica,ORG,6
+Óscar Mejía,PER,6
+Elí César Cervantes,PER,6
+Junta Nacional de Seguridad,ORG,6
+Pase Turístico,LOC,6
+Héctor Villasana,PER,6
+Villa de Aragón,LOC,6
+Loretta Ortiz,PER,6
+Giovanni Figueroa,PER,6
+Lisa María,PER,6
+SLP,ORG,6
+Fiscalía CDMX,ORG,6
+Fuerzas de Defensa de Israel,ORG,6
+Unidad Deportiva,ORG,6
+Santa Teresa,LOC,6
+Jesús María,PER,6
+Santiago Apóstol,PER,6
+Jornada,PER,6
+Lineamientos,ORG,6
+La Mayiza,LOC,6
+Blanca Pardo,PER,6
+Servicio de Urgencias,ORG,6
+Keisha Lance Bottoms,PER,6
+La Secretaría de Relaciones Exteriores,LOC,6
+Eduardo Isaac,PER,6
+Organización de Estados Americanos,ORG,6
+Güero Gym,PER,6
+Felipe Fernando Macías,PER,6
+Lorenia Valles Sampedro,PER,6
+"Carlos Alberto ""N",PER,6
+Cártel de Tepalcatepec,LOC,6
+Antonio Astiazarán,PER,6
+Secretaría de Protección Civil,ORG,6
+Manuel López San Martín,PER,6
+Israel González Villegas,PER,6
+Nedi Edith Nevárez González,PER,6
+Gobernadora Delfina Gómez Álvarez,PER,6
+La Parca,PER,6
+Línea 12,LOC,6
+Alfonso Durazo Montaño,PER,6
+Los Choneros,ORG,6
+Dan Sullivan,PER,6
+Acuña,PER,6
+Tierra Blanca,LOC,6
+Emilio Álvarez Icaza,PER,6
+ONU Hábitat,ORG,6
+Estudios Legislativos,ORG,6
+Organismo Internacional de Energía Atómica,ORG,6
+Fernando 'N,LOC,6
+Casa de la Cultura de Cuautla,LOC,6
+ayatolás,ORG,6
+Azteca Noticias,PER,6
+Ángela Karime Venegas,PER,6
+Ricardo Trevilla,PER,6
+Marath Bolaños López,PER,6
+Artículo 19,ORG,6
+Cierran,LOC,6
+Beca Benito Juárez,PER,6
+Pedro Ariel Mendívil García,PER,6
+Los Cuates,LOC,6
+Territorios de Paz,LOC,6
+Estado de EU,LOC,6
+Godoy Ramos,PER,6
+SALTILLO,LOC,6
+Ixtlán del Río,LOC,6
+Verónica Ruffo,PER,6
+Alfredo Jorge Colín Huerta,PER,6
+La Nueva Familia Michoacana,LOC,6
+Diana Sánchez Barrios,PER,6
+Raymundo Francisco Hernández Casillas,PER,6
+Interior,PER,6
+Kivu del Norte,LOC,6
+Panteón Francés,LOC,6
+Duranes de Arriba,LOC,6
+Josefina,PER,6
+Navarro,PER,6
+ASF,ORG,6
+Reyes Rodríguez Mondragón,PER,6
+Viva México,LOC,6
+Óscar Luciano Martínez Larios,PER,6
+Andrade-Covarrubias,PER,6
+Lorena,PER,6
+Corregidora,PER,6
+Gerardo Sánchez Zumaya,PER,6
+Comisión de Elecciones de Morena,ORG,6
+Comando Norte,ORG,6
+Enrique Vargas del Villar,PER,6
+Asamblea Legislativa,ORG,6
+Manuel Cota,PER,6
+José Medina,PER,6
+Departamento de Guerra,LOC,6
+Juana Olivia Alarcón Rivera,PER,6
+Marco Bonilla,PER,6
+Juan Luis Solalinde Trejo,PER,6
+Presa León,LOC,6
+Tres Puentes,LOC,6
+El Pleno,LOC,6
+Los Tiguerones,LOC,6
+Campos Sánchez,PER,6
+Núcleo Nacional,ORG,6
+Satán,LOC,6
+Parque del Agua,LOC,6
+Secretario de Estado de Estados Unidos,ORG,6
+Operaciones Estratégicas,ORG,6
+Beatriz Gutiérrez Müller,PER,6
+Dr. Andrew Chesnut,PER,6
+Francisco Rodríguez Morales,PER,6
+Pemex Logística,ORG,6
+Emilio Portes Gil,PER,6
+Moore,PER,6
+SUMA,ORG,6
+Baba Vanga,PER,6
+Van Gogh,PER,6
+Juan Antonio Vera Carrizal,PER,6
+la Libertad,LOC,6
+Dafne Zapata,PER,6
+Colegio Americano del Noreste,LOC,6
+Administración de Tamaulipas,LOC,6
+Francisco 'N,PER,6
+Tito,PER,6
+Trump Jr,PER,6
+San Francisco Cozoaltepec,LOC,6
+Bejarano,PER,6
+Lápiz,PER,6
+César Gustavo J.M,PER,6
+Villa Esperanza,LOC,6
+Emiliano Andrade,PER,6
+La Pocha,LOC,6
+Keffe D,PER,6
+Meny Carranza,PER,6
+F.B.R.,LOC,6
+Servicio de Protección Federal,ORG,6
+Deutsche Bank,ORG,6
+Lameiro Camacho,PER,6
+Kratos,PER,5
+La Fernández,LOC,5
+Paris Saint-Germain,PER,5
+Ligue,ORG,5
+Fabián Ruiz,PER,5
+MasterChef,ORG,5
+Raúl 'Tala' Rangel,PER,5
+Gil Mora,PER,5
+Oregon,LOC,5
+Bryan,PER,5
+El Recodo,LOC,5
+Tenemos,ORG,5
+Soles de Mexicali,LOC,5
+Inter Miami CF,ORG,5
+Lara,LOC,5
+Sebastian Stan,PER,5
+Vale,PER,5
+Riviera Nayarit,LOC,5
+Élmer Mendoza,PER,5
+Enrique Serna,PER,5
+Estado de Nuevo León,LOC,5
+Centro Estatal de Cancerología,ORG,5
+Silvia Muciño Negrete,PER,5
+condado de Harris,LOC,5
+Castillo,LOC,5
+Castillo,PER,5
+Catedral,LOC,5
+"AFP
+¿Qué",ORG,5
+Batallón de Infantería,ORG,5
+Integración Sectorial y Coordinación de Servicios de Atención Médica,PER,5
+Aeropuerto Internacional de Guadalajara,LOC,5
+Guadalajara · Tipo,LOC,5
+MÉRIDA,LOC,5
+Fausto Isidro Meza Flores,PER,5
+Chapo Guzmán,LOC,5
+Penal del Altiplano,LOC,5
+El Mencho,PER,5
+Marea Rosa,ORG,5
+Frente Democrático Nacional,ORG,5
+San Francisco Tepojaco,LOC,5
+Confederación de Trabajadores de México,ORG,5
+CETA,ORG,5
+Juan de Dios Gámez Mendívil,PER,5
+UTOPÍAS,ORG,5
+Nobel,PER,5
+Palacio de Miraflores,LOC,5
+Cindy,PER,5
+Tren Interurbano,LOC,5
+Enrique Alfaro,PER,5
+Mipymes,LOC,5
+Borrego,PER,5
+Lalo,PER,5
+José José,PER,5
+N'haux,LOC,5
+Gaby López,PER,5
+Pollitos,PER,5
+Lety Sahagún,PER,5
+Ese,ORG,5
+Los Angeles Lakers,ORG,5
+Comedy Central,ORG,5
+Bolsa de Valores de Nueva York,ORG,5
+Confío,LOC,5
+Investigaciones de Seguridad Nacional,ORG,5
+Prensa,PER,5
+Mario Puga?,PER,5
+Carlos Bautista Tafolla,PER,5
+Beto,PER,5
+Costa Chica,LOC,5
+Tribunal Penal Internacional para Ruanda,ORG,5
+Médico Cirujano,ORG,5
+Santa Elena,LOC,5
+Roberto,PER,5
+Nicole,PER,5
+Plaza Morelos,LOC,5
+Gro,LOC,5
+Moreno Cárdenas,PER,5
+Carta de las Naciones Unidas,ORG,5
+Pew Research Center,LOC,5
+Operadores,LOC,5
+Static-HV,ORG,5
+Apple México,ORG,5
+Dueñas,PER,5
+Gabriela,LOC,5
+Lara,PER,5
+Carlos Mauricio Gómez,PER,5
+Mariana Bo,PER,5
+AuronPlay,ORG,5
+Yoo Ji-won,PER,5
+John Anderson,PER,5
+Los Yaguarú,LOC,5
+Departamento de Transporte,ORG,5
+Estar,PER,5
+Armando Hormiga González,PER,5
+Alvarado,LOC,5
+anillo,PER,5
+Enrique González Casanova,PER,5
+Pellegrini,PER,5
+La Bombonera,LOC,5
+ANDA,ORG,5
+Actualmente,PER,5
+Federación 2027,ORG,5
+Coloso de Reforma,LOC,5
+NED,ORG,5
+Inter Milán,ORG,5
+Consejo de Empresas Globales,ORG,5
+Paul Magnier,PER,5
+Gala,LOC,5
+Armando 'La Hormiga' González,PER,5
+Materia de Concursos Mercantiles,ORG,5
+El Generalito,PER,5
+Real,ORG,5
+Michel Platini,PER,5
+partido de la Jornada 2,ORG,5
+Johan Manzambi,PER,5
+Grupo de Acción Financiera Internacional,ORG,5
+Francis Lawrence,PER,5
+Edith Barr,PER,5
+Oxxo Gas,ORG,5
+Juan Carlos Carpio Fragoso,PER,5
+Museo Experimental El Eco,LOC,5
+Previo,PER,5
+Máquina Celeste,LOC,5
+Jorge Negrete,PER,5
+Claudio Yarto,PER,5
+Abigail Pak,PER,5
+Linet Puente,PER,5
+Jorge Amílcar Olán,PER,5
+Portacelis Gas and Oil,ORG,5
+Confederación Autónoma de Trabajadores y Empleados de México,ORG,5
+Pedro Haces,PER,5
+Bobby,LOC,5
+Yeri Mao,PER,5
+Academia de San Carlos,LOC,5
+Mateo,PER,5
+Heriberto Jurado,PER,5
+Cruz,ORG,5
+Andrés Sánchez,PER,5
+Richard Ledezma,PER,5
+Agrupación Nacional,ORG,5
+Diana Ordóñez,PER,5
+Asociación Mexicana de Venta Online,ORG,5
+Óscar Menéndez,PER,5
+Congreso de EU,LOC,5
+Puente Alameda Oriente,LOC,5
+Secretaría de Agricultura,ORG,5
+A19 Pro,LOC,5
+Ben Shelton,PER,5
+Universidad Autónoma de Tamaulipas,LOC,5
+Horas,LOC,5
+Sara Bejlek,PER,5
+Zócalo de la CDMX,LOC,5
+Zona Centro,LOC,5
+Fontaines D.C.,LOC,5
+Hoteles,LOC,5
+Basta,LOC,5
+Oficinas de Defensa del Consumidor,ORG,5
+Agrega,LOC,5
+Yung Lean,PER,5
+Cardi B,PER,5
+Posadas,LOC,5
+Vicepresidente de Asuntos Corporativos,LOC,5
+partido Chivas,ORG,5
+Kevin Systrom,PER,5
+Mike Krieger,PER,5
+Ricardo Alfonso Santos Dorantes,PER,5
+Vázquez Ruiz,PER,5
+Charlan Salazar,PER,5
+Calzada,LOC,5
+Juan Escutia,PER,5
+Raúl Gutiérrez,PER,5
+Antonio Ramírez,PER,5
+Edgar,PER,5
+Jaime,PER,5
+Phil Collins,PER,5
+Collins,PER,5
+Ocampo,LOC,5
+Ana Gabriela Guevara,PER,5
+Kansas City Chiefs,LOC,5
+International,ORG,5
+Martes de Café,PER,5
+Mexican Destroyer,ORG,5
+Artes de México,LOC,5
+London City Lionesses,LOC,5
+Tapia,PER,5
+Aquí,PER,5
+Sebastián Jurado,PER,5
+Nicola Porcella,PER,5
+María Luisa Valdés Doria,PER,5
+partido Atlético de Madrid,ORG,5
+Va de Crews,PER,5
+Germán Medina,PER,5
+Fox Sports México,ORG,5
+Liga Endesa,ORG,5
+Camargo,PER,5
+Charlotte,PER,5
+Reyes,LOC,5
+Hernán Elizondo,PER,5
+Iglesias,PER,5
+Arda Güler,PER,5
+Federico Pereira,PER,5
+Entrenador,PER,5
+Árbitro,PER,5
+Shell Energy Stadium,ORG,5
+Juan Luis Ordaz,PER,5
+Educación Financiera,ORG,5
+Banorte,LOC,5
+Christian Martinoli,PER,5
+Bar Bar,LOC,5
+Comprobar,LOC,5
+Tecatito Corona,PER,5
+Joey Ortiz,PER,5
+Tampa Bay Rays,ORG,5
+Henry Cavill,PER,5
+Enrique Quintana,PER,5
+Charlotte,LOC,5
+Cultura del Gobierno de México,LOC,5
+Saturnino Herrán,PER,5
+Círculo,ORG,5
+Gran Premio de Países Bajos,LOC,5
+Deiry Ramírez,PER,5
+Alice Soto,PER,5
+Maldita Vecindad,LOC,5
+Yandel,PER,5
+Eslovenia,LOC,5
+Afirmó,LOC,5
+U.S. Polo Assn,ORG,5
+La Asamblea,ORG,5
+Meta,ORG,5
+Muse,ORG,5
+Plaza de Toros México,LOC,5
+Alfredo,PER,5
+Adrián,PER,5
+Marie Claire,PER,5
+Centro de Justicia para la Paz y el Desarrollo,ORG,5
+Amazon.com.mx,ORG,5
+Alex de Miñaur,PER,5
+Rebelde,PER,5
+pequeña,LOC,5
+Javier Hernández,PER,5
+San Diego,PER,5
+Investigadores,ORG,5
+A$AP Rocky,ORG,5
+La Perla,PER,5
+Veneno,PER,5
+Muñeco,ORG,5
+Moscas,LOC,5
+Astro,PER,5
+ANCH,ORG,5
+Susana Gómez,PER,5
+Azteca Deportes,PER,5
+Registral,LOC,5
+Punta Mita,LOC,5
+Supermanzana,LOC,5
+Los CDC,ORG,5
+Pep Guardiola,PER,5
+Al-Qadsiah,ORG,5
+Rodeo,LOC,5
+Conference League,ORG,5
+Estadio Heliodoro Rodríguez López,LOC,5
+Gabriela Sabag,PER,5
+Podrán,PER,5
+Medina Mora,PER,5
+CDS,ORG,5
+Del Bosque,LOC,5
+Split,LOC,5
+Bettyna Salazar,PER,5
+Ximena Herrera,PER,5
+La Procuraduría,LOC,5
+Compañía Nacional de Danza,ORG,5
+Orquesta del Teatro de Bellas Artes,ORG,5
+Elisa Ramos,PER,5
+Mike Flanagan,PER,5
+Radamel Falcao,PER,5
+Frontera,LOC,5
+Kristal Silva,PER,5
+Tuzas,LOC,5
+Jugó,ORG,5
+Estadio Nemesio Diez,LOC,5
+Facultad de Ciencias de la UNAM,ORG,5
+Max Eberl,PER,5
+Camilo Vargas,PER,5
+Ángela,PER,5
+FFF,ORG,5
+Comité Ejecutivo de la UEFA,ORG,5
+Los Mesoneros,PER,5
+Sal,LOC,5
+National Stadium,LOC,5
+Silvana Ibarra,PER,5
+Francisco Selecta,PER,5
+Amaury Vergara,PER,5
+Ferran Torres,PER,5
+Negro,LOC,5
+Protección Fronteriza de Estados Unidos,LOC,5
+Tete,PER,5
+Heliud Pulido,PER,5
+Autódromo,LOC,5
+Reconoció,LOC,5
+Frankie Rivers,PER,5
+"Ornella Barra?
+Ornella Barra",PER,5
+Génova,LOC,5
+Matos Moctezuma,PER,5
+Hall,PER,5
+Hall,LOC,5
+Ben,PER,5
+Sebastián Ruiz,PER,5
+estado de Leonida,LOC,5
+Jonathan Toache,PER,5
+Gerardo Rincón,PER,5
+Celtic,ORG,5
+Gilberto García,PER,5
+Festival de San Sebastián,LOC,5
+Monte de Piedad?,LOC,5
+Santa Claus,PER,5
+Mario Bezares,PER,5
+Elena,PER,5
+Fondo,ORG,5
+Mariana Seoane,PER,5
+Venus,LOC,5
+Álvaro,PER,5
+Da Vinci,PER,5
+Máscara Sagrada NG,LOC,5
+Cerca,LOC,5
+Los Bills,LOC,5
+Roger Goodell,PER,5
+Consiste,LOC,5
+Clave de Centro de Trabajo,LOC,5
+Ron,PER,5
+Hermione,PER,5
+Tuya,PER,5
+Sexto Piso,PER,5
+Lira,LOC,5
+Asociación de Internet MX,ORG,5
+Velódromo,LOC,5
+Goma,LOC,5
+Gerber,PER,5
+Kaia Gerber,PER,5
+GNP Seguros,ORG,5
+Martín Varini,PER,5
+OpenBank,PER,5
+Iberia,ORG,5
+El Palacio de Hierro,LOC,5
+Pantera,ORG,5
+Sean Paul y Deorro,PER,5
+Comisión Reguladora de Energía,ORG,5
+Reclusorio Norte,LOC,5
+Hummer,ORG,5
+Asociación Mexicana de Distribuidores de Automotores,ORG,5
+Kia,ORG,5
+Premio Nobel de Literatura,PER,5
+Hugo Mujica,PER,5
+Amazon MGM Studios,ORG,5
+Denis Villeneuve,PER,5
+Gaby,PER,5
+Kily González,PER,5
+Orlando,PER,5
+Correa,PER,5
+Secretaría Anticorrupción,ORG,5
+la Canaco,LOC,5
+Luka,PER,5
+Margarita,PER,5
+Rosa Salvaje,PER,5
+Descanse,PER,5
+Tom,PER,5
+Segovia,LOC,5
+china,LOC,5
+Congreso estadunidense,ORG,5
+Segundo,PER,5
+Vamos,LOC,5
+Puerto Escondido,LOC,5
+Hyun Bin,PER,5
+Travis,ORG,5
+Fran Healy,PER,5
+"César ""Chino"" Huerta",PER,5
+Roger Federer,PER,5
+Dulce Gipsy,PER,5
+Aardman Animations,PER,5
+Bad Gyal,ORG,5
+Jonathan David,PER,5
+Jesús Corona,PER,5
+Estadio Nemesio Díez,LOC,5
+LG Electronics,ORG,5
+Casa del Lago UNAM,LOC,5
+Rockstar North,ORG,5
+Marco,PER,5
+Royal Shakespeare Company,ORG,5
+Jesse & Joy,ORG,5
+Madison Square Garden,LOC,5
+Rosa Icela Rodríguez Velázquez,PER,5
+Fort Dix,LOC,5
+Puff Daddy,PER,5
+Sean Combs,PER,5
+Coparmex Nuevo León,ORG,5
+Alexia Delgado,PER,5
+Alix Small,PER,5
+En Perú,LOC,5
+Consejo Mundial de Viajes y Turismo,ORG,5
+Museo Universitario del Chopo,LOC,5
+Pedro Lemebel,PER,5
+Tottenham,PER,5
+Comercio Exterior,LOC,5
+Felipe Mora,PER,5
+Alí Ávila,PER,5
+Piojo Herrera,PER,5
+Ballesteros,PER,5
+Icho Van,PER,5
+Eduardo Huerta,PER,5
+Instituto Mexicano,ORG,5
+La UEFA,ORG,5
+Universidad Autónoma de Nayarit,LOC,5
+Constitución mexicana,ORG,5
+Telcel,LOC,5
+Guadalajara Open 2026,LOC,5
+Melichar-Martinez,PER,5
+El Fantasma,LOC,5
+Atlanta Falcons,ORG,5
+New Orleans Saints,ORG,5
+Jitomate,LOC,5
+Dallas-Fort Worth,LOC,5
+Seguridad Nacional de Estados Unidos,ORG,5
+Nico,PER,5
+Leandro Paredes,PER,5
+Águilas del América,LOC,5
+Toto Wolff,PER,5
+María Julissa,PER,5
+Iglesia católica,ORG,5
+Zona Esmeralda,LOC,5
+"Manuel ""Coe"" Mendoza",PER,5
+HONOR,LOC,5
+Superman,PER,5
+Melo,PER,5
+Peacock Theater de Los Ángeles,LOC,5
+INA,ORG,5
+Abraham,PER,5
+Azteca Deportes,LOC,5
+Cullen,PER,5
+Grupo Niche,ORG,5
+Suburbia,LOC,5
+Pineda,PER,5
+Céspedes,PER,5
+Rocky,PER,5
+18 Pro Max,LOC,5
+La Roca,LOC,5
+Grupo A del Apertura,ORG,5
+Mexicana de Aviación,ORG,5
+Memo Shutz,PER,5
+Empresas,ORG,5
+Azteca Uno,LOC,5
+Katia Gallegos,PER,5
+Federico Valverde,PER,5
+Puerto Rico Golf Association,LOC,5
+Chava Cartas,PER,5
+Héctor Rosales,PER,5
+Héroes,ORG,5
+Silver King,PER,5
+Gallos,PER,5
+Omar Govea,PER,5
+Claro de Luna,PER,5
+GASA,ORG,5
+Oficina del Representante Comercial de Estados Unidos,ORG,5
+José Clemente Orozco,PER,5
+América,ORG,5
+Asientos,LOC,5
+Palco Club,ORG,5
+Parker,PER,5
+Parral,LOC,5
+Huatulco,LOC,5
+Helena Bianco,PER,5
+"Alejandra de la Fuente?
+Alejandra de la Fuente",PER,5
+Caroline Dolehide,PER,5
+Saturno,LOC,5
+Rob Bonta,PER,5
+Judge,PER,5
+Club La Molienda,ORG,5
+Nou Camp,LOC,5
+Padilla,PER,5
+ADA,ORG,5
+Comisión de Presupuesto,ORG,5
+Diputados,ORG,5
+Monreal Ávila,PER,5
+Victoria's Secret,PER,5
+Sonora Dinamita,ORG,5
+Viva,LOC,5
+Grupo Planeta,ORG,5
+Activision Blizzard,ORG,5
+Raúl Aldana,PER,5
+Diferencias,PER,5
+Leganés,LOC,5
+Centro de Usos Múltiples,LOC,5
+Paco Memo,PER,5
+San Pedro,PER,5
+San Pedro de los Pinos,LOC,5
+Stanford,PER,5
+Downing Street,LOC,5
+Bruno Kramm,PER,5
+Teresita Miranda,PER,5
+Americana,LOC,5
+Page Six,PER,5
+Reik,PER,5
+Jefe de Jefes,PER,5
+Narcos,ORG,5
+Estadio Nou Camp,LOC,5
+Antonio Rüdiger,PER,5
+Montero,PER,5
+Camila Osorio,PER,5
+Muse,PER,5
+Árbitros,LOC,5
+Zero Miedo,PER,5
+Mick Jagger,PER,5
+Oficina del,ORG,5
+Plaza Mayor,LOC,5
+Saks Global,ORG,5
+Aztecas,ORG,5
+Comunicación Social,ORG,5
+Tomás,PER,5
+Elche,LOC,5
+Alcaldía,LOC,5
+Huawei,PER,5
+Alibaba,ORG,5
+Blue Tower,LOC,5
+Estudios Económicos de Banamex,ORG,5
+Cabo Verde,LOC,5
+CONMEBOL,ORG,5
+Dale Carnegie México,PER,5
+Solares,LOC,5
+CSA,ORG,5
+Servicio Exterior Mexicano,ORG,5
+Buscamos,LOC,5
+Décadas,PER,5
+Radio Fórmula,ORG,5
+Chen Daojiang,PER,5
+"Vadhir ""N",PER,5
+Auditorio Nacional de la Ciudad de México,LOC,5
+University College London,ORG,5
+Adams,PER,5
+Autódromo Hermanos Rodríguez de la Ciudad de México,LOC,5
+Mike McFarland,PER,5
+Juan Carlos Uribe,PER,5
+Jis,PER,5
+Bernardo Silva,PER,5
+Saúl Canelo Álvarez,PER,5
+GUANAJUATO,LOC,5
+Malik Tillman,PER,5
+Brandon McNulty,PER,5
+Next Energy,ORG,5
+Miguelito,PER,5
+Dante,PER,5
+el Guadalajara,LOC,5
+UVM,LOC,5
+UVM,ORG,5
+Carrère,PER,5
+Guardado,LOC,5
+Schmidt,PER,5
+Confederación de Asociaciones de Agentes Aduanales de la República Mexicana,ORG,5
+Angélica Vale,PER,5
+Dongfeng México,PER,5
+Al Hilal,PER,5
+Marbella,LOC,5
+Seguiré,LOC,5
+Usa,LOC,5
+Gabo Cuevas,PER,5
+Sean 'Diddy' Combs,PER,5
+Freddy,LOC,5
+Sala Principal,LOC,5
+las Bahamas,LOC,5
+Daniel Aguilar,PER,5
+Ramón Rojo Villa,PER,5
+Sami Zayn,PER,5
+TWG Global,ORG,5
+Barrera,LOC,5
+Estocolmo,LOC,5
+Porteros,LOC,5
+Carretera,LOC,5
+Celulares,LOC,5
+Madison,LOC,5
+Alberto Manguel,PER,5
+Monzón,PER,5
+Marcela Mistral,PER,5
+Felipe Calderón Hinojosa,PER,5
+Yolanda Miranda,PER,5
+Centro Cultural de España,LOC,5
+Caballero,PER,5
+Jacobo Dayán,PER,5
+Ariana Harwicz,PER,5
+Gran Premio de España,LOC,5
+Deportivo la Coruña,ORG,5
+Roger Moore,PER,5
+Erik von Detten,PER,5
+Unidad de Cuidados Intensivos,ORG,5
+Unión Africana,ORG,5
+Florián Monzón,PER,5
+Atera Energy,ORG,5
+Centros de Datos,ORG,5
+Kristen Stewart,PER,5
+Fest Guadalajara,LOC,5
+Arturo Ripstein,PER,5
+José María de Tavira,PER,5
+Jesús Zavala,PER,5
+Washington D. C.,LOC,5
+Subrayó,ORG,5
+He Lifeng,PER,5
+Luis Miguel Tour,PER,5
+Sudán del Sur,LOC,5
+Gracie Bon,PER,5
+Universidad de Guanajuato,ORG,5
+Estudios Económicos Banamex,ORG,5
+El Mayo Zambada,PER,5
+Acapulco de Juárez,LOC,5
+VIVO,ORG,5
+Osaka,LOC,5
+Ben Saunders,PER,5
+Master Chris,PER,5
+Ferrer,PER,5
+Turco,PER,5
+Estadio León,LOC,5
+Instituto Nacional de Salud Pública,ORG,5
+James Blake,PER,5
+"Ximena Herrera
+- Fede Vigevani",PER,5
+"Luis Chaparro
+- Aldo Rendón",PER,5
+Moverse,PER,5
+Correcaminos,LOC,5
+SOS,ORG,5
+Rubén Duarte,PER,5
+Sostener,PER,5
+La Maraka,LOC,5
+Antonio de Nigris,PER,5
+Octavio de la Torre de Stéffano,PER,5
+San Martín Texmelucan,LOC,5
+Pan,PER,5
+Bayer Leverkusen,ORG,5
+Warren Zaïre-Emery,PER,5
+MUBI Fest,LOC,5
+Yeison Jiménez,PER,5
+MENA,ORG,5
+Tello,PER,5
+Fidel,PER,5
+Orizaba,LOC,5
+Jaylen Brown,PER,5
+Bodega Aurrerá,LOC,5
+Aaron,PER,5
+Filis,ORG,5
+Lewis,PER,5
+Cooperación,ORG,5
+Vincent,PER,5
+Tatiana,PER,5
+Villarreal CF,ORG,5
+Enrique Quiñones Garzón,PER,5
+PEP,ORG,5
+Policía Metropolitana de Londres,ORG,5
+Encuesta Intercensal 2025,ORG,5
+Anteriormente,PER,5
+Bending Spoons,LOC,5
+Cinema Tepito,ORG,5
+London Palladium,LOC,5
+Tottenham,LOC,5
+Islas,LOC,5
+Quebec,LOC,5
+Irene Guerrero,PER,5
+Daniel Manrique,PER,5
+Sabinas Hidalgo,LOC,5
+Marco Antonio Solís,PER,5
+Atlético Nacional,ORG,5
+Universidad Autónoma de Baja California,LOC,5
+Centro Cultural Tijuana,LOC,5
+Jorge Ortiz de Pinedo,PER,5
+Congreso de la Unión,ORG,5
+Copacabana,LOC,5
+Loki,PER,5
+Federación Mexicana,ORG,5
+Luciano Herrera,PER,5
+Xavier Villaurrutia,PER,5
+Juan García Ponce,PER,5
+Paul Bettany,PER,5
+Peter Pan,PER,5
+Lamborghini,PER,5
+Nancy Sánchez Moya,PER,5
+Jesús Esteva,PER,5
+Akira Toriyama,PER,5
+Christian Bale,PER,5
+Bale,PER,5
+Freddy Krueger,PER,5
+Canal Once,ORG,5
+FRA,LOC,5
+Gonçalo Ramos,PER,5
+Peña Téllez,PER,5
+Slavia Praga,PER,5
+DAX,ORG,5
+José E. Feliciano,PER,5
+Rolling Stone,ORG,5
+NK Osijek de Croacia,LOC,5
+ALTA,ORG,5
+Fomento Cultural Banamex,ORG,5
+Salma Hayek,PER,5
+Balam Rodrigo,PER,5
+Manolo Jiménez,PER,5
+Dolores,LOC,5
+Grandeza,PER,5
+Olivia,PER,5
+Gobierno de China,LOC,5
+Aeropuerto Internacional Amado Nervo,LOC,5
+Rafael 'N,PER,5
+Estrada,PER,5
+Afortunadamente,PER,5
+María Guadalupe,PER,5
+Nakamura Yuri,PER,5
+James Wan,PER,5
+Ahome,LOC,5
+A21,LOC,5
+Los Angeles Chargers,ORG,5
+Auditorio Jalisco,LOC,5
+Mozart,PER,5
+Proença,LOC,5
+Dani Olmo,PER,5
+Darren Star,PER,5
+Newcastle,ORG,5
+Dorados de Chihuahua,LOC,5
+Yuri Nakamura,PER,5
+Cody Rhodes,PER,5
+Silvia Molina,PER,5
+la Panamericana,LOC,5
+Paty Cantú,PER,5
+Kyle Shanahan,PER,5
+José Luis Guerrero,PER,5
+Cibad Hernández,PER,5
+Pascual Pérez,PER,5
+Keegan Allen,PER,5
+Mike Johnson,PER,5
+Marte R. Gómez,LOC,5
+Leonel Calderón,PER,5
+Pimpinela,PER,5
+Gran Carpa,LOC,5
+Aeropuerto Internacional de Tulum,LOC,5
+Tex-Mex,PER,5
+Radiodifusión,ORG,5
+Universidad de Georgetown,ORG,5
+Mar-a-Lago,LOC,5
+Nina Dobrev,PER,5
+Flavio,PER,5
+Llave,LOC,5
+Mónica Vergara,PER,5
+Fiscalía del Edomex,ORG,5
+Cartier,PER,5
+Paquita la del,PER,5
+Scream,ORG,5
+Abraham González,PER,5
+Rafael Pérez Gay,PER,5
+Rush,PER,5
+Pedro Pascal,PER,5
+Jeep,ORG,5
+Capital,LOC,5
+Ben Griffin,PER,5
+field,LOC,5
+Ludivina Olivas,PER,5
+COI,ORG,5
+Puma,ORG,5
+Olympique de Lyon,ORG,5
+Centro Penitenciario,LOC,5
+Central de Abastos,LOC,5
+Mónica Nepote,PER,5
+Hogares,LOC,5
+Nacional Monte de Piedad,ORG,5
+Son Rompe Pera,PER,5
+Alegres de la Sierra,LOC,5
+Montana,LOC,5
+Melanie,PER,5
+Dominica,LOC,5
+Sergio Sarmiento,PER,5
+Estadio de Monterrey,LOC,5
+Marco Asensio,PER,5
+Cortés,LOC,5
+Gobierno de Guanajuato,LOC,5
+Equipos,ORG,5
+Centro Histórico de Puebla,LOC,5
+Drake Maye,PER,5
+Fiscalía del,ORG,5
+Grey's Anatomy,PER,5
+Alameda Oriente,LOC,5
+Arias,PER,5
+Pierna de Cerdo,LOC,5
+"Óscar Adrián ""N",PER,5
+Bertha Alcalde Luján,PER,5
+Santa Martha Acatitla,LOC,5
+Obrera,LOC,5
+Trampolín,LOC,5
+Michel,PER,5
+Kimi,PER,5
+Rosario Castellanos,PER,5
+Parra,PER,5
+Calle 11,LOC,5
+Tiros,LOC,5
+Orquesta Sinfónica,ORG,5
+ACA,ORG,5
+Lucho Argain,PER,5
+Edu Maruri,PER,5
+Juan Hernández,PER,5
+Eduardo Bauermann,PER,5
+MAJA,PER,5
+Las Américas,LOC,5
+Gilberto 'Torito' García,PER,5
+Hospital General de Mexicali,LOC,5
+Wells Fargo,PER,5
+Carlos Tevez,PER,5
+Kimberly Irene,PER,5
+La Sonora Santanera,LOC,5
+King,PER,5
+Shell,ORG,5
+Holmes,PER,5
+Foro Federico García Lorca,LOC,5
+Vatican News,ORG,5
+Mark Ruffalo,PER,5
+Foro Urbano Mundial,ORG,5
+Imelda Castro Castro,PER,5
+Naked Eyes,ORG,5
+el Perú,LOC,5
+Santa Clara,LOC,5
+José Antonio Rodríguez Subiaur,PER,5
+Policía Municipal de Ojocaliente,ORG,5
+Saint-Denis,LOC,5
+Juan Lecanda,PER,5
+Participar,PER,5
+Allí,PER,5
+Poder Judicial de la Ciudad de México,LOC,5
+FIG,ORG,5
+islas Malvinas,LOC,5
+Mejía,PER,5
+Mario Schjetnan Garduño,PER,5
+Ricardo Prado Núñez,PER,5
+Raymundo Hernández Casillas,PER,5
+Marcela Ortiz,PER,5
+La Luz,LOC,5
+Segura,LOC,5
+Sri Lanka,LOC,5
+Camargo,LOC,5
+Servicio Profesional Electoral Nacional,ORG,5
+José Alberto Pérez de Acha,PER,5
+Unidad Técnica de Servicios de Informática,ORG,5
+Organismos Públicos Locales,ORG,5
+Larissa Riquelme,PER,5
+ISSSTE,ORG,5
+Etiopía,LOC,5
+Estado Mayor Conjunto,LOC,5
+Fitness Federación,PER,5
+Sala Superior,ORG,5
+Selene Zazueta,PER,5
+Hipódromo,LOC,5
+Centro Nacional de Inteligencia,LOC,5
+Douglas,PER,5
+presa de Las Pintas,LOC,5
+Pete,PER,5
+Secretario General,ORG,5
+Sistema Cutzamala,LOC,5
+Ivonne Ortega,PER,5
+Sesma,LOC,5
+José Ramiro,PER,5
+Javier Rojo Gómez,PER,5
+Tigres del Norte,ORG,5
+Lista Nominal de Electores,ORG,5
+DUEÑO,ORG,5
+Pogačar,PER,5
+Lemus Navarro,PER,5
+La Calera,LOC,5
+Anak Krakatau,LOC,5
+Antioquia,LOC,5
+Matías Romero,PER,5
+Margaret Hamilton,PER,5
+ASEAN,ORG,5
+Jorge Jiménez Lona,PER,5
+Secretaría de Seguridad y Paz,ORG,5
+El Mencho,LOC,5
+Autoridad del Centro Histórico,ORG,5
+Informó,PER,5
+"Mario ""N",PER,5
+Fuerza Pública,ORG,5
+Autopista del Sol,LOC,5
+Montaña,LOC,5
+Congreso de Chihuahua,LOC,5
+Costa,LOC,5
+Lerdo,LOC,5
+Alto Comisionado de las Naciones Unidas para los Derechos Humanos,ORG,5
+Dr. Eduardo Liceaga,PER,5
+La Libertad,LOC,5
+Alma Rosa Rojo,PER,5
+Miss Universe México,LOC,5
+Citlalli Hernández Mora,PER,5
+Fiscalía de Investigación,ORG,5
+Materia de Protección Urbana,ORG,5
+Peralta,PER,5
+Corporativo Zeg,ORG,5
+La Secretaría de Marina,LOC,5
+Bernardo Arévalo,PER,5
+Guo Jiakun,PER,5
+Advirtieron,LOC,5
+Marge,PER,5
+Lista Nominal,ORG,5
+IEE,ORG,5
+Dormir,PER,5
+Francisco Garduño Yáñez,PER,5
+Andrés Atayde,PER,5
+Alfredo del Mazo,PER,5
+Tuxtla,LOC,5
+Pompano Beach,LOC,5
+Instituto Electoral del,ORG,5
+Gobierno de Querétaro,LOC,5
+Alejandra Gutiérrez Campos,PER,5
+"Francisco ""N",PER,5
+Policía Municipal de Juchitán,ORG,5
+Canuto Nogueda,PER,5
+"Rafael ""N",PER,5
+Ministerio Público de la Federación,LOC,5
+Fiscalía Especializada para la Investigación y Persecución del Delito de Feminicidio,ORG,5
+Marchas,ORG,5
+Miguel de la Madrid,PER,5
+Nuevo Progreso,LOC,5
+Hospital Universitario,LOC,5
+distrito de Rasuwa,LOC,5
+La Conagua,LOC,5
+Carol Antonio Altamirano,PER,5
+Jiménez Cruz,PER,5
+Portales Norte,LOC,5
+Municipio Libre,LOC,5
+Figueroa Franco,PER,5
+ORIENTA,ORG,5
+José Alberto Couttolenc Buentello,PER,5
+Urbano,LOC,5
+La Marquesa,LOC,5
+Canal de San Juan,LOC,5
+SSC CDMX,ORG,5
+"Gustavo A. Madero
+- Hora",PER,5
+Caravana,LOC,5
+Justicia del Trabajador,ORG,5
+La Pesca,LOC,5
+Francisco García Cabeza de Vaca,PER,5
+Demócratas,ORG,5
+Instituto de Planeación,ORG,5
+Lorenia Valles,PER,5
+Salmonella,LOC,5
+Velas Vallarta,PER,5
+Red Familia,ORG,5
+Alma Rosa Marroquín,PER,5
+Camacho,PER,5
+La Magdalena Contreras,PER,5
+Escuela Normal Rural,ORG,5
+Reforma,ORG,5
+José Narro Céspedes,PER,5
+Elí Martínez,PER,5
+Magdalena,LOC,5
+Fuerzas Militares,ORG,5
+James Hetfield,PER,5
+Poder Judicial del Estado,LOC,5
+Agua Prieta,LOC,5
+Penicilina,LOC,5
+INE,PER,5
+Jan Yunis,PER,5
+Santiago Abascal,PER,5
+Estado de Durango,LOC,5
+Unión,LOC,5
+César Duarte,PER,5
+Santo Padre,PER,5
+Karen Castrejón,PER,5
+Compostela,LOC,5
+Adif,PER,5
+Blanca Cruz,LOC,5
+Comisión de Hacienda,ORG,5
+condado de,LOC,5
+Tabaco,LOC,5
+Vega Rodríguez,PER,5
+en Estados Unidos-,LOC,5
+Sara Carter,PER,5
+Exteriores,PER,5
+Senado de Estados Unidos,ORG,5
+San Cristóbal,LOC,5
+secretario de Salud,ORG,5
+Rollo,ORG,5
+Secretaría de Seguridad Pública del Estado,ORG,5
+Gobierno municipal,LOC,5
+Leona Vicario,LOC,5
+Bend,LOC,5
+Kivu del Sur,LOC,5
+DIF municipal,LOC,5
+Planeación,PER,5
+Felipe de la Mata Pizaña,PER,5
+Arturo Chávez,PER,5
+Secretaría de las Mujeres,LOC,5
+Susana,PER,5
+Carmen,LOC,5
+Gobierno israelí,ORG,5
+Dasha Yunhuet,PER,5
+San José Iturbide,PER,5
+COM Monterrey,ORG,5
+Cabildo,PER,5
+Av. de la República,LOC,5
+Fabián Vázquez,PER,5
+Distrito Sur de California,LOC,5
+Secretaría de Planeación,ORG,5
+Salvador Díaz Mirón,PER,5
+Tecnológico,LOC,5
+CGT,ORG,5
+Ricardo Anaya Cortés,PER,5
+Óscar Cantón Zetina,PER,5
+"Luis Enrique ""N",PER,5
+Samuel García Rivero,PER,5
+Manuel Masalva,PER,5
+República Islámica,LOC,5
+La Fragua,LOC,5
+Vía Atlixcáyotl,LOC,5
+Junta de Gobierno y,ORG,5
+Congreso de Puebla,LOC,5
+Pueblo Nuevo,LOC,5
+El Mirador,LOC,5
+Coordinación General de Protección Civil,ORG,5
+Independencia,LOC,5
+provincia de Misiones,LOC,5
+Protección Ciudadana del Estado,ORG,5
+Misiones,LOC,5
+Angela Davis,PER,5
+Kathy Hochul,PER,5
+San Judas Tadeo,PER,5
+Diócesis,ORG,5
+Kenya Cuevas,PER,5
+Vivas,PER,5
+Cámara Nacional de la Industria de Transformación,ORG,5
+Secretaría de Movilidad,LOC,5
+Viggiano Austria,PER,5
+Gobierno de Hidalgo,LOC,5
+Tianguis del Bienestar,LOC,5
+José Rafael Ojeda Durán,PER,5
+Seguridad Vial,LOC,5
+Kim Yo Yong,PER,5
+Claudia Curiel,PER,5
+Comisión de Educación,ORG,5
+Adrián Rubalcava,PER,5
+Sistema para el Desarrollo Integral de la Familia,LOC,5
+Hermanos al Rescate,ORG,5
+Miguel Díaz-Canel,PER,5
+Hospital Regional de Alta Especialidad,LOC,5
+Alejandra Quintos,PER,5
+Fernando Farías,PER,5
+Jesús Sesma,PER,5
+Jorge Carlos Patrón Wong,PER,5
+Patrón Wong,PER,5
+Transporte de Hidalgo,LOC,5
+Congreso Local,LOC,5
+"Cuauhtémoc
+- Gustavo A. Madero",LOC,5
+Christian Mishel Castro,PER,5
+Calles,PER,5
+Eje 8 Sur,LOC,5
+Publimetro Querétaro,LOC,5
+Virginia Occidental,LOC,5
+Secretaría de Administración y Finanzas,ORG,5
+Byron Donalds,PER,5
+"Samuel ""N",PER,5
+Gobierno de Estados Unidos,LOC,5
+Cuén Ojeda,PER,5
+Huertos del Pedregal,LOC,5
+UAS,ORG,5
+Centro Integral de Servicios,LOC,5
+Francisco Martínez Enríquez,PER,5
+Cruz Verde,ORG,5
+Policía Estatal de Caminos,ORG,5
+Nataly Osma Pinilla,PER,5
+Marco Antonio Moreno Gómez Santelices,PER,5
+Estudios Legislativos Primera,ORG,5
+Consejo Nacional de Morena,ORG,5
+Farías Laguna,ORG,5
+Policía Vial,ORG,5
+Departamento de Justicia de EU,ORG,5
+San Carlos,LOC,5
+Polanco,PER,5
+Salomón Jara Cruz,LOC,5
+Ayuntamiento de Juchitán,LOC,5
+Guillermo Arturo Zuany Portillo,PER,5
+Mary Peltola,PER,5
+Puerto Príncipe,LOC,5
+Unicef,ORG,5
+Guillermo Vega Guerrero,PER,5
+Federación de Periodistas de Acapulco,ORG,5
+Reiteró,PER,5
+Villarreal Anaya,LOC,5
+Pérez Morales,PER,5
+Instituto Nacional de Ciencias Penales,ORG,5
+Carlos Mancilla,PER,5
+Pueblos Unidos,ORG,5
+mercurio,LOC,5
+Balacera,LOC,5
+Data Cívica,PER,5
+Policía Metropolitana,ORG,5
+"Ana Gabriela ""N",PER,5
+Axel Alfredo Cárdenas Rodríguez,PER,5
+Dámaso Castro,PER,5
+Corrales Burgueño,PER,5
+Ricardo Andrés,PER,5
+Marcela Figueroa,PER,5
+Luis Manuel 'N,PER,5
+William Chapman,PER,5
+Grupo Parlamentario,ORG,5
+La Corte,ORG,5
+Agrícola Pantitlán,LOC,5
+Diego Ruzzarin,PER,5
+Nancy Godoy,PER,5
+PREP,ORG,5
+San Pedro Cholula,PER,5
+Alicia Bárcena Ibarra,PER,5
+Presa Solís,LOC,5
+Academia de Policía,ORG,5
+Nataly Osma,PER,5
+Mesa de Paz,LOC,5
+Instituto de Previsión Social,ORG,5
+IPS,ORG,5
+"Ernesto ""N",PER,5
+Miriam Cruz Alpuche,PER,5
+Cártel de los Reyes,LOC,5
+Secretaría de Seguridad de Jalisco,ORG,5
+Nuevo Cártel de Juárez,LOC,5
+Cuarto Tribunal Colegiado,ORG,5
+Auditoría,PER,5
+Luis Armando Melgar,PER,5
+Melgar,LOC,5
+Miguel Ángel Navarro,PER,5
+Plaza de Armas,LOC,5
+Conferencia Internacional para el Control de Drogas,ORG,5
+Bud Antle,PER,5
+El Cuchillo,LOC,5
+Auditoría Superior de la Federación,ORG,5
+Comité Nobel,ORG,5
+Lázaro Cárdenas Batel,PER,5
+RTVE,ORG,5
+Valle de Santiago,LOC,5
+José Luis,PER,5
+Osama bin Laden,PER,5
+Ajuchitlán del Progreso,LOC,5
+IBA,ORG,5
+Bolaños López,PER,5
+González Saravia,PER,5
+Fernando Blumenkron,PER,5
+Doctor José María Vértiz,PER,5
+Cajas Graf,LOC,5
+Américo Villarreal Anaya,ORG,5
+Robinson,PER,5
+Palacio Municipal de Naucalpan,LOC,5
+Noah's Ark Scans,PER,5
+SAN LUIS POTOSÍ,LOC,5
+Instituto Jalisciense de Ciencias Forenses,LOC,5
+Mike Rogers,PER,5
+El Verde,LOC,5
+Gabriel Nicolás Martínez Larios,PER,5
+"Rodolfo ""N",PER,5
+Fiscalía Ambiental,ORG,5
+Valle de Guadalupe,LOC,5
+Chaparral,LOC,5
+Secretario de Estado,ORG,5
+Grupo Tomza,ORG,5
+Fernando Margáin Sada,PER,5
+Robles,PER,5
+San Miguel,LOC,5
+Lara Merling,PER,5
+Estado de Baja California,LOC,5
+Consejo de Europa,ORG,5
+Comando,PER,5
+Ryan Wedding,PER,5
+Juan Carlos Padilla,PER,5
+González Yáñez,PER,5
+Santa Cruz Atoyac,LOC,5
+Axel Alfredo,PER,5
+N.L.,LOC,5
+Jonathan Navarrete Torres,PER,5
+PURPOSE,LOC,5
+Samuel Adrian,PER,5
+Sumar,LOC,5
+Expo Coahuila,LOC,5
+FPV,ORG,5
+Luz de Esperanza,PER,5
+Home Port,LOC,5
+"Ilhan Omar?
+Ilhan Omar",PER,5
+"Andrés ""N",PER,5
+Punta Eugenia,LOC,5
+Pedro Oseguera,PER,5
+Canal de Miramontes,LOC,5
+Universidad Autónoma del Estado de México,ORG,5
+Ulises Mejía Haro,PER,5
+México-Cuernavaca,LOC,5
+Medtronic Spark Scholarship,ORG,5
+Campos Sánchez,LOC,5
+Real de Catorce,LOC,5
+Plan de Ayala,PER,5
+"Armando ""N",PER,5
+Dr. Olivos,PER,5
+Alerta Naranja,ORG,5
+Lozoya,LOC,5
+Zuany Portillo,PER,5
+Itzel Díaz González,PER,5
+Power,ORG,5
+Estefani Daniela,PER,5
+Palermo,LOC,5
+Gobierno de EU,ORG,5
+Zac Howells,PER,5
+Big Bend,LOC,5
+Loco,PER,5
+Guadalupe Victoria,PER,5
+Gallo Tagle,PER,5
+Sergio Carmona,PER,5
+Fiscalía Estatal,ORG,5
+María Elena Ríos,PER,5
+Vera Carrizal,PER,5
+Cártel de Guasave,LOC,5
+Jerónimo Sánchez,PER,5
+Juan Manuel,PER,5
+Gómez-Mont Arena,LOC,5
+Metrópolis,LOC,5
+Santiago Peña Palacios,PER,5
+Tom Homan,PER,5
+Lomas Estrella,LOC,5
+Blanche Petrich,PER,5
+Seguridad Pública de Sinaloa,LOC,5
+Unidad Técnica de Igualdad de Género,ORG,5
+Sendero Seguro,LOC,5
+Puerto de Matamoros,LOC,5
+Freeman,PER,5
+IMPUNES,ORG,5
+Fiscalía Edomex,ORG,5
+Pueblos Unidos,LOC,5
+huracán 'Rachel,LOC,5
+El Balcón,LOC,5

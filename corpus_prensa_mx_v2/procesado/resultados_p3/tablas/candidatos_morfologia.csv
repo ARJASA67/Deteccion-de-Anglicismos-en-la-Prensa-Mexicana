@@ -1,0 +1,2270 @@
+,forma,frecuencia,pos,pct_propn,origen,detalle
+0,fans,523,NOUN,3.8,lista,lista
+1,influencer,446,VERB,2.0,lista,lista
+2,show,443,NOUN,26.0,lista,lista
+3,reality,365,NOUN,1.6,lista,lista
+4,rock,280,NOUN,30.0,lista,lista
+5,streaming,217,NOUN,3.7,lista,lista
+6,pop,200,NOUN,23.0,lista,lista
+7,ring,181,NOUN,36.5,lista,lista
+8,app,155,PROPN,97.4,lista,lista
+9,software,149,NOUN,8.1,lista,lista
+10,top,148,PROPN,62.8,lista,lista
+11,chips,116,NOUN,6.9,lista,lista
+12,post,107,PROPN,73.8,lista,lista
+13,set,105,NOUN,10.5,lista,lista
+14,chip,93,NOUN,14.0,lista,lista
+15,podcast,93,NOUN,33.3,lista,lista
+16,with,92,PROPN,79.3,patrón,patron:w inicial
+17,country,92,PROPN,51.1,lista,lista
+18,fan,92,NOUN,31.5,lista,lista
+19,ranking,89,NOUN,10.1,lista,lista
+20,influencers,88,NOUN,21.6,lista,lista
+21,rapero,86,NOUN,7.0,lista,lista
+22,online,86,PROPN,40.7,lista,lista
+23,chat,83,NOUN,22.9,lista,lista
+24,marketing,77,NOUN,27.3,lista,lista
+25,gaming,76,NOUN,43.4,lista,lista
+26,home,72,PROPN,94.4,lista,lista
+27,data,70,PROPN,62.9,lista,lista
+28,memes,69,NOUN,5.8,lista,lista
+29,shows,66,NOUN,0.0,lista,lista
+30,trading,63,NOUN,14.3,lista,lista
+31,playoffs,60,NOUN,25.0,lista,lista
+32,chats,58,NOUN,27.6,lista,lista
+33,look,55,NOUN,43.6,lista,lista
+34,baby,55,PROPN,96.4,lista,lista
+35,nearshoring,52,NOUN,9.6,patrón,patron:terminacion -ing
+36,setlist,51,NOUN,3.9,lista,lista
+37,box,51,PROPN,62.7,lista,lista
+38,out,51,PROPN,78.4,lista,lista
+39,streamer,50,NOUN,0.0,lista,lista
+40,fitness,49,PROPN,75.5,lista,lista
+41,coach,49,NOUN,44.9,lista,lista
+42,jazz,48,NOUN,27.1,lista,lista
+43,zoom,46,NOUN,43.5,lista,lista
+44,amateur,45,NOUN,17.8,lista,lista
+45,smartphone,44,NOUN,4.5,lista,lista
+46,hardware,44,PROPN,79.5,lista,lista
+47,punk,43,NOUN,46.5,lista,lista
+48,manager,43,PROPN,48.8,lista,lista
+49,hip,41,PROPN,58.5,lista,lista
+50,hop,41,PROPN,95.1,lista,lista
+51,rap,40,NOUN,15.0,lista,lista
+52,touchdown,39,NOUN,2.6,lista,lista
+53,thriller,39,NOUN,12.8,lista,lista
+54,film,37,PROPN,91.9,lista,lista
+55,tablet,37,PROPN,48.6,lista,lista
+56,jet,37,PROPN,64.9,lista,lista
+57,meme,35,PROPN,45.7,lista,lista
+58,apps,35,PROPN,88.6,lista,lista
+59,remake,34,NOUN,20.6,lista,lista
+60,ace,34,PROPN,91.2,lista,lista
+61,back,33,PROPN,97.0,lista,lista
+62,spa,33,NOUN,36.4,lista,lista
+63,core,33,PROPN,78.8,lista,lista
+64,round,32,NOUN,34.4,lista,lista
+65,roles,32,NOUN,0.0,lista,lista
+66,smartphones,32,NOUN,0.0,lista,lista
+67,rally,32,PROPN,65.6,lista,lista
+68,gamer,31,ADJ,12.9,lista,lista
+69,link,30,PROPN,73.3,lista,lista
+70,hackeo,30,NOUN,3.3,patrón,patron:digrafo ck
+71,quarterback,29,NOUN,10.3,lista,lista
+72,stop,29,PROPN,100.0,lista,lista
+73,trend,29,NOUN,10.3,lista,lista
+74,shock,28,NOUN,10.7,lista,lista
+75,soul,28,NOUN,42.9,lista,lista
+76,surf,27,NOUN,29.6,lista,lista
+77,full,27,PROPN,85.2,lista,lista
+78,was,27,PROPN,92.6,patrón,patron:w inicial
+79,performance,26,NOUN,26.9,lista,lista
+80,hits,26,NOUN,23.1,lista,lista
+81,sheriff,26,NOUN,38.5,patrón,patron:digrafo sh
+82,clip,26,NOUN,7.7,lista,lista
+83,gay,25,PROPN,96.0,lista,lista
+84,boom,25,NOUN,24.0,lista,lista
+85,partners,25,PROPN,96.0,lista,lista
+86,laptop,25,PROPN,56.0,lista,lista
+87,sets,25,NOUN,8.0,lista,lista
+88,hit,24,NOUN,37.5,lista,lista
+89,good,24,PROPN,95.8,patrón,patron:vocal doble oo
+90,sprint,24,PROPN,62.5,lista,lista
+91,after,24,PROPN,87.5,lista,lista
+92,across,24,PROPN,95.8,patrón,patron:doble s final
+93,paddock,23,PROPN,60.9,patrón,patron:digrafo ck
+94,kit,23,PROPN,95.7,lista,lista
+95,prompt,23,NOUN,21.7,lista,lista
+96,stickers,23,NOUN,0.0,patrón,patron:digrafo ck
+97,retail,23,PROPN,82.6,lista,lista
+98,touchdowns,23,PROPN,69.6,lista,lista
+99,gamers,23,NOUN,8.7,lista,lista
+100,casual,22,ADJ,0.0,lista,lista
+101,match,21,PROPN,57.1,lista,lista
+102,how,21,PROPN,85.7,patrón,patron:w final
+103,blog,21,NOUN,9.5,lista,lista
+104,staff,20,PROPN,75.0,lista,lista
+105,casting,20,NOUN,10.0,lista,lista
+106,hackers,20,NOUN,30.0,lista,lista
+107,fracking,20,NOUN,0.0,patrón,patron:terminacion -ing
+108,vintage,19,PROPN,63.2,lista,lista
+109,spoilers,19,NOUN,5.3,lista,lista
+110,indie,19,NOUN,31.6,lista,lista
+111,free,19,PROPN,73.7,lista,lista
+112,click,19,NOUN,15.8,lista,lista
+113,bots,19,NOUN,5.3,lista,lista
+114,fair,19,PROPN,78.9,lista,lista
+115,crack,18,PROPN,77.8,lista,lista
+116,know,18,PROPN,100.0,lista,lista
+117,kits,18,NOUN,11.1,lista,lista
+118,clips,18,NOUN,5.6,lista,lista
+119,stand,18,PROPN,88.9,lista,lista
+120,boxes,18,NOUN,0.0,lista,lista
+121,pitcheo,18,PROPN,61.1,lista,lista
+122,malware,18,PROPN,88.9,lista,lista
+123,best,17,PROPN,94.1,lista,lista
+124,yoga,17,NOUN,35.3,lista,lista
+125,prompts,17,NOUN,23.5,lista,lista
+126,off,17,PROPN,70.6,lista,lista
+127,youtuber,17,NOUN,0.0,lista,lista
+128,pitcher,17,PROPN,52.9,lista,lista
+129,win,16,PROPN,100.0,patrón,patron:w inicial
+130,suite,16,NOUN,43.8,lista,lista
+131,ksh,16,ADJ,37.5,patrón,patron:digrafo sh
+132,fandom,16,NOUN,6.2,lista,lista
+133,premiere,16,NOUN,12.5,lista,lista
+134,cashback,16,NOUN,0.0,patrón,patron:digrafo sh
+135,rugby,16,NOUN,18.8,lista,lista
+136,tweet,16,PROPN,93.8,lista,lista
+137,singles,15,NOUN,0.0,lista,lista
+138,cosplay,15,NOUN,20.0,lista,lista
+139,scooters,15,NOUN,6.7,lista,lista
+140,phishing,15,NOUN,20.0,lista,lista
+141,wave,15,PROPN,73.3,patrón,patron:w inicial
+142,soundtrack,15,PROPN,66.7,lista,lista
+143,rick,14,PROPN,100.0,patrón,patron:digrafo ck
+144,rights,14,PROPN,78.6,patrón,patron:grupo ght
+145,vedette,14,NOUN,7.1,patrón,patron:consonante doble tt
+146,boutique,14,ADJ,21.4,lista,lista
+147,funk,14,NOUN,28.6,lista,lista
+148,boxing,13,PROPN,92.3,patrón,patron:terminacion -ing
+149,videoclip,13,NOUN,30.8,lista,lista
+150,pool,13,NOUN,38.5,patrón,patron:vocal doble oo
+151,sexy,13,PROPN,53.8,lista,lista
+152,marketplace,13,PROPN,53.8,lista,lista
+153,bugs,13,PROPN,84.6,lista,lista
+154,draft,13,PROPN,61.5,lista,lista
+155,cookies,13,PROPN,69.2,lista,lista
+156,streamers,13,NOUN,0.0,lista,lista
+157,bullying,13,NOUN,0.0,lista,lista
+158,blockchain,13,NOUN,0.0,patrón,patron:digrafo ck
+159,deshacer,12,VERB,16.7,patrón,patron:digrafo sh
+160,bypass,12,NOUN,8.3,lista,lista
+161,looks,12,NOUN,8.3,lista,lista
+162,karting,12,PROPN,100.0,patrón,patron:terminacion -ing
+163,pick,12,PROPN,41.7,patrón,patron:digrafo ck
+164,trailer,12,PROPN,41.7,lista,lista
+165,traders,12,NOUN,0.0,lista,lista
+166,antidoping,12,PROPN,50.0,patrón,patron:terminacion -ing
+167,suites,11,NOUN,45.5,lista,lista
+168,demo,11,NOUN,0.0,lista,lista
+169,startup,11,PROPN,63.6,lista,lista
+170,tickets,11,NOUN,18.2,lista,lista
+171,driver,11,PROPN,72.7,lista,lista
+172,wallet,11,PROPN,90.9,patrón,patron:w inicial
+173,running,11,NOUN,0.0,lista,lista
+174,antidumping,11,PROPN,54.5,patrón,patron:terminacion -ing
+175,asha,10,PROPN,100.0,patrón,patron:digrafo sh
+176,laptops,10,NOUN,30.0,lista,lista
+177,tours,10,NOUN,20.0,lista,lista
+178,rankings,10,NOUN,10.0,lista,lista
+179,ticket,10,NOUN,30.0,lista,lista
+180,selfies,10,NOUN,0.0,lista,lista
+181,witch,10,PROPN,100.0,patrón,patron:w inicial
+182,loop,10,PROPN,60.0,patrón,patron:vocal doble oo
+183,flash,10,PROPN,70.0,lista,lista
+184,playlist,10,NOUN,10.0,lista,lista
+185,player,10,PROPN,70.0,lista,lista
+186,inning,10,NOUN,0.0,lista,lista
+187,grooming,10,NOUN,20.0,patrón,patron:terminacion -ing
+188,networking,10,NOUN,20.0,lista,lista
+189,stock,9,NOUN,22.2,lista,lista
+190,selfie,9,NOUN,11.1,lista,lista
+191,work,9,PROPN,100.0,patrón,patron:w inicial
+192,wire,9,PROPN,77.8,patrón,patron:w inicial
+193,coaching,9,NOUN,22.2,lista,lista
+194,players,9,PROPN,88.9,lista,lista
+195,geek,9,PROPN,100.0,lista,lista
+196,book,9,PROPN,100.0,patrón,patron:vocal doble oo
+197,feed,9,NOUN,0.0,lista,lista
+198,word,9,PROPN,88.9,patrón,patron:w inicial
+199,ransomware,9,NOUN,33.3,lista,lista
+200,wuuu,9,PROPN,100.0,patrón,patron:w inicial
+201,track,9,PROPN,66.7,patrón,patron:digrafo ck
+202,morning,8,PROPN,75.0,patrón,patron:terminacion -ing
+203,skate,8,PROPN,75.0,lista,lista
+204,umpire,8,NOUN,37.5,lista,lista
+205,birdies,8,NOUN,0.0,lista,lista
+206,during,8,NOUN,37.5,patrón,patron:terminacion -ing
+207,rounds,8,PROPN,62.5,lista,lista
+208,break,8,NOUN,37.5,lista,lista
+209,tablets,8,NOUN,0.0,lista,lista
+210,jerseys,8,NOUN,37.5,lista,lista
+211,fight,8,PROPN,100.0,patrón,patron:grupo ght
+212,mouse,8,PROPN,62.5,lista,lista
+213,matter,8,PROPN,100.0,patrón,patron:consonante doble tt
+214,shorts,8,PROPN,100.0,lista,lista
+215,delivery,8,NOUN,12.5,lista,lista
+216,smartwatch,8,NOUN,0.0,lista,lista
+217,demos,8,NOUN,0.0,lista,lista
+218,without,8,PROPN,100.0,patrón,patron:w inicial
+219,podcasts,8,NOUN,25.0,lista,lista
+220,dumping,8,NOUN,0.0,lista,lista
+221,wey,8,PROPN,100.0,patrón,patron:w inicial
+222,hockey,8,NOUN,12.5,lista,lista
+223,woofer,8,NOUN,25.0,patrón,patron:w inicial
+224,lobby,8,PROPN,75.0,lista,lista
+225,block,8,PROPN,62.5,patrón,patron:digrafo ck
+226,istock,7,INTJ,0.0,patrón,patron:digrafo ck
+227,comics,7,PROPN,85.7,lista,lista
+228,board,7,PROPN,100.0,lista,lista
+229,router,7,NOUN,14.3,lista,lista
+230,birdie,7,NOUN,28.6,lista,lista
+231,trader,7,PROPN,42.9,lista,lista
+232,tips,7,NOUN,14.3,lista,lista
+233,push,7,PROPN,100.0,patrón,patron:digrafo sh
+234,sketch,7,NOUN,42.9,lista,lista
+235,score,7,VERB,14.3,lista,lista
+236,resorts,7,PROPN,71.4,lista,lista
+237,spot,7,NOUN,42.9,lista,lista
+238,landing,7,PROPN,71.4,patrón,patron:terminacion -ing
+239,display,7,PROPN,71.4,lista,lista
+240,short,7,PROPN,85.7,lista,lista
+241,deepfakes,7,NOUN,14.3,lista,lista
+242,fandoms,7,NOUN,0.0,lista,lista
+243,deshacerse,7,VERB,0.0,patrón,patron:digrafo sh
+244,lifestyle,7,PROPN,42.9,lista,lista
+245,backend,7,NOUN,42.9,patrón,patron:digrafo ck
+246,penthouse,6,NOUN,33.3,lista,lista
+247,umpires,6,NOUN,16.7,lista,lista
+248,were,6,PROPN,83.3,patrón,patron:w inicial
+249,celebrity,6,PROPN,100.0,lista,lista
+250,roaming,6,NOUN,16.7,lista,lista
+251,making,6,PROPN,83.3,lista,lista
+252,offshore,6,VERB,0.0,lista,lista
+253,western,6,PROPN,100.0,lista,lista
+254,ping,6,PROPN,83.3,lista,lista
+255,glam,6,PROPN,100.0,lista,lista
+256,pickup,6,PROPN,66.7,patrón,patron:digrafo ck
+257,hackear,6,VERB,0.0,patrón,patron:digrafo ck
+258,outs,6,NOUN,0.0,lista,lista
+259,rockera,6,ADJ,33.3,patrón,patron:digrafo ck
+260,would,6,PROPN,83.3,patrón,patron:w inicial
+261,she,6,PROPN,100.0,patrón,patron:digrafo sh
+262,feeling,6,PROPN,83.3,lista,lista
+263,books,6,PROPN,100.0,patrón,patron:vocal doble oo
+264,hobby,6,NOUN,50.0,lista,lista
+265,talking,6,PROPN,83.3,patrón,patron:terminacion -ing
+266,shooter,6,NOUN,16.7,patrón,patron:digrafo sh
+267,hackeos,6,NOUN,16.7,patrón,patron:digrafo ck
+268,crash,6,PROPN,66.7,lista,lista
+269,rating,6,NOUN,16.7,lista,lista
+270,stack,6,PROPN,66.7,patrón,patron:digrafo ck
+271,rickettsiosis,6,NOUN,0.0,patrón,patron:digrafo ck
+272,hashtag,6,NOUN,0.0,lista,lista
+273,booking,6,PROPN,50.0,patrón,patron:terminacion -ing
+274,trends,6,PROPN,100.0,lista,lista
+275,remix,6,PROPN,50.0,lista,lista
+276,clown,6,PROPN,66.7,lista,lista
+277,single,6,PROPN,66.7,lista,lista
+278,test,6,NOUN,33.3,lista,lista
+279,wing,5,PROPN,100.0,patrón,patron:terminacion -ing
+280,jeans,5,PROPN,80.0,lista,lista
+281,plays,5,PROPN,80.0,lista,lista
+282,something,5,PROPN,60.0,patrón,patron:terminacion -ing
+283,offline,5,ADJ,20.0,lista,lista
+284,voting,5,PROPN,80.0,patrón,patron:terminacion -ing
+285,bogeys,5,NOUN,0.0,lista,lista
+286,poster,5,NOUN,0.0,lista,lista
+287,dembow,5,NOUN,0.0,patrón,patron:w final
+288,sportsbook,5,PROPN,80.0,patrón,patron:vocal doble oo
+289,tight,5,VERB,0.0,patrón,patron:grupo ght
+290,tackle,5,VERB,0.0,lista,lista
+291,crossover,5,VERB,0.0,lista,lista
+292,linebacker,5,NOUN,40.0,lista,lista
+293,nocauts,5,NOUN,0.0,lista,lista
+294,shot,5,PROPN,40.0,patrón,patron:digrafo sh
+295,dock,5,PROPN,80.0,patrón,patron:digrafo ck
+296,premieres,5,NOUN,0.0,lista,lista
+297,cameo,5,NOUN,20.0,lista,lista
+298,posts,5,NOUN,0.0,lista,lista
+299,covers,5,NOUN,0.0,lista,lista
+300,gadgets,5,NOUN,0.0,lista,lista
+301,skateboarding,5,NOUN,20.0,patrón,patron:terminacion -ing
+302,bettyna,5,PROPN,100.0,patrón,patron:consonante doble tt
+303,default,5,PROPN,60.0,lista,lista
+304,stands,5,PROPN,80.0,lista,lista
+305,partner,5,PROPN,60.0,lista,lista
+306,right,5,PROPN,60.0,patrón,patron:grupo ght
+307,checking,5,NOUN,40.0,patrón,patron:terminacion -ing
+308,tracks,5,PROPN,80.0,patrón,patron:digrafo ck
+309,tests,5,NOUN,20.0,lista,lista
+310,spoiler,5,PROPN,60.0,lista,lista
+311,attack,5,PROPN,80.0,patrón,patron:digrafo ck
+312,ecommerce,5,NOUN,20.0,lista,lista
+313,playing,5,PROPN,60.0,patrón,patron:terminacion -ing
+314,flashes,5,NOUN,0.0,lista,lista
+315,parking,5,NOUN,40.0,lista,lista
+316,outfits,5,NOUN,0.0,lista,lista
+317,foul,5,ADJ,0.0,lista,lista
+318,pitch,5,PROPN,100.0,lista,lista
+319,cast,5,NOUN,0.0,lista,lista
+320,workplace,5,PROPN,80.0,patrón,patron:w inicial
+321,amateurs,5,NOUN,20.0,lista,lista
+322,leadership,5,PROPN,80.0,patrón,patron:digrafo sh
+323,package,5,PROPN,60.0,patrón,patron:digrafo ck
+324,catering,4,NOUN,0.0,lista,lista
+325,quarterbacks,4,NOUN,25.0,lista,lista
+326,being,4,NOUN,25.0,patrón,patron:terminacion -ing
+327,charging,4,PROPN,75.0,patrón,patron:terminacion -ing
+328,derby,4,PROPN,100.0,lista,lista
+329,holding,4,PROPN,75.0,lista,lista
+330,jumping,4,PROPN,100.0,patrón,patron:terminacion -ing
+331,hat,4,PROPN,100.0,lista,lista
+332,waves,4,PROPN,100.0,patrón,patron:w inicial
+333,wellness,4,PROPN,75.0,lista,lista
+334,class,4,PROPN,75.0,patrón,patron:doble s final
+335,showrunner,4,VERB,0.0,patrón,patron:digrafo sh
+336,shekel,4,PROPN,75.0,patrón,patron:digrafo sh
+337,deshielo,4,NOUN,25.0,patrón,patron:digrafo sh
+338,driving,4,PROPN,100.0,patrón,patron:terminacion -ing
+339,sloowtrack,4,PROPN,100.0,patrón,patron:digrafo ck
+340,brokers,4,PROPN,75.0,lista,lista
+341,slogan,4,NOUN,0.0,lista,lista
+342,wife,4,PROPN,100.0,patrón,patron:w inicial
+343,window,4,PROPN,100.0,patrón,patron:w inicial
+344,blackface,4,NOUN,0.0,patrón,patron:digrafo ck
+345,partnership,4,PROPN,75.0,patrón,patron:digrafo sh
+346,polling,4,PROPN,100.0,patrón,patron:terminacion -ing
+347,spots,4,NOUN,25.0,lista,lista
+348,brackets,4,NOUN,0.0,patrón,patron:digrafo ck
+349,playoff,4,NOUN,0.0,lista,lista
+350,boshintang,4,NOUN,0.0,patrón,patron:digrafo sh
+351,rikishi,4,PROPN,75.0,patrón,patron:digrafo sh
+352,woofers,4,PROPN,50.0,patrón,patron:w inicial
+353,softwares,4,NOUN,0.0,lista,lista
+354,cover,4,VERB,25.0,lista,lista
+355,cool,4,PROPN,50.0,lista,lista
+356,bullpen,4,NOUN,0.0,lista,lista
+357,well,4,PROPN,100.0,patrón,patron:w inicial
+358,deshabilitar,4,VERB,0.0,patrón,patron:digrafo sh
+359,merchandising,4,NOUN,0.0,lista,lista
+360,floor,4,PROPN,50.0,patrón,patron:vocal doble oo
+361,might,4,PROPN,75.0,patrón,patron:grupo ght
+362,spam,4,ADJ,0.0,lista,lista
+363,outfit,4,NOUN,25.0,lista,lista
+364,beginning,4,PROPN,100.0,patrón,patron:terminacion -ing
+365,shake,4,PROPN,75.0,patrón,patron:digrafo sh
+366,backstage,4,NOUN,50.0,lista,lista
+367,body,4,PROPN,75.0,lista,lista
+368,deal,4,NOUN,25.0,lista,lista
+369,souls,4,PROPN,75.0,lista,lista
+370,sketches,4,NOUN,0.0,lista,lista
+371,hacker,4,NOUN,0.0,lista,lista
+372,including,4,NOUN,25.0,patrón,patron:terminacion -ing
+373,reaping,4,PROPN,100.0,patrón,patron:terminacion -ing
+374,mosh,4,PROPN,100.0,patrón,patron:digrafo sh
+375,rowling,4,PROPN,100.0,patrón,patron:terminacion -ing
+376,interview,4,PROPN,100.0,patrón,patron:w final
+377,featuring,4,NOUN,25.0,patrón,patron:terminacion -ing
+378,youtubers,4,PROPN,75.0,lista,lista
+379,underground,4,PROPN,100.0,lista,lista
+380,sushi,4,PROPN,50.0,patrón,patron:digrafo sh
+381,swing,4,NOUN,0.0,lista,lista
+382,wait,4,PROPN,100.0,patrón,patron:w inicial
+383,knock,4,PROPN,100.0,patrón,patron:digrafo ck
+384,kickoff,4,PROPN,100.0,patrón,patron:digrafo ck
+385,whisky,4,NOUN,50.0,lista,lista
+386,slasher,4,NOUN,25.0,patrón,patron:digrafo sh
+387,links,4,NOUN,25.0,lista,lista
+388,shigellosis,3,NOUN,33.3,patrón,patron:digrafo sh
+389,nothing,3,PROPN,100.0,patrón,patron:terminacion -ing
+390,workshop,3,NOUN,33.3,lista,lista
+391,squash,3,NOUN,0.0,lista,lista
+392,shooting,3,PROPN,33.3,patrón,patron:terminacion -ing
+393,ballets,3,NOUN,0.0,lista,lista
+394,shocks,3,NOUN,0.0,lista,lista
+395,speedcubing,3,NOUN,0.0,patrón,patron:terminacion -ing
+396,itti,3,PROPN,66.7,patrón,patron:consonante doble tt
+397,deshierbe,3,PROPN,66.7,patrón,patron:digrafo sh
+398,looking,3,NOUN,33.3,patrón,patron:terminacion -ing
+399,calling,3,NOUN,0.0,patrón,patron:terminacion -ing
+400,riffs,3,NOUN,0.0,patrón,patron:consonante doble ff
+401,workshops,3,PROPN,100.0,lista,lista
+402,wearables,3,NOUN,33.3,lista,lista
+403,motocross,3,NOUN,33.3,patrón,patron:doble s final
+404,wanted,3,PROPN,100.0,patrón,patron:w inicial
+405,trafficking,3,PROPN,66.7,patrón,patron:terminacion -ing
+406,rakoff,3,PROPN,100.0,patrón,patron:consonante doble ff
+407,want,3,PROPN,100.0,patrón,patron:w inicial
+408,standards,3,PROPN,66.7,lista,lista
+409,eticket,3,NOUN,0.0,patrón,patron:digrafo ck
+410,blockbusters,3,NOUN,0.0,lista,lista
+411,tracing,3,NOUN,33.3,patrón,patron:terminacion -ing
+412,share,3,PROPN,66.7,lista,lista
+413,following,3,PROPN,66.7,patrón,patron:terminacion -ing
+414,cartoon,3,PROPN,66.7,patrón,patron:vocal doble oo
+415,hackeaban,3,VERB,0.0,patrón,patron:digrafo ck
+416,starting,3,PROPN,100.0,patrón,patron:terminacion -ing
+417,joysticks,3,PROPN,66.7,lista,lista
+418,looksmaxxing,3,NOUN,33.3,patrón,patron:terminacion -ing
+419,scooter,3,NOUN,0.0,lista,lista
+420,sampling,3,NOUN,0.0,patrón,patron:terminacion -ing
+421,remakes,3,NOUN,0.0,lista,lista
+422,glitter,3,PROPN,100.0,patrón,patron:consonante doble tt
+423,scouting,3,NOUN,0.0,lista,lista
+424,videoclips,3,PROPN,100.0,lista,lista
+425,coworking,3,NOUN,0.0,lista,lista
+426,trainer,3,VERB,33.3,lista,lista
+427,noise,3,PROPN,66.7,lista,lista
+428,working,3,PROPN,100.0,patrón,patron:terminacion -ing
+429,becoming,3,PROPN,66.7,patrón,patron:terminacion -ing
+430,unicornio,3,NOUN,0.0,lista,lista
+431,overol,3,NOUN,0.0,lista,lista
+432,ching,3,NOUN,33.3,patrón,patron:terminacion -ing
+433,realitys,3,NOUN,0.0,lista,lista
+434,unicornios,3,NOUN,0.0,lista,lista
+435,watchos,3,PROPN,66.7,patrón,patron:w inicial
+436,hack,3,NOUN,0.0,patrón,patron:digrafo ck
+437,eshop,3,NOUN,33.3,patrón,patron:digrafo sh
+438,gathering,3,PROPN,100.0,patrón,patron:terminacion -ing
+439,hollywoodense,3,ADJ,33.3,patrón,patron:vocal doble oo
+440,shower,3,NUM,0.0,patrón,patron:digrafo sh
+441,going,3,PROPN,100.0,patrón,patron:terminacion -ing
+442,scroll,3,NOUN,0.0,lista,lista
+443,feeds,3,PROPN,66.7,lista,lista
+444,spaghetti,3,PROPN,66.7,patrón,patron:consonante doble tt
+445,spinning,3,PROPN,66.7,patrón,patron:terminacion -ing
+446,webinar,3,NOUN,0.0,lista,lista
+447,trick,3,PROPN,100.0,lista,lista
+448,too,3,PROPN,100.0,patrón,patron:vocal doble oo
+449,marshalls,3,NOUN,33.3,patrón,patron:digrafo sh
+450,notte,3,ADJ,0.0,patrón,patron:consonante doble tt
+451,according,3,PROPN,100.0,patrón,patron:terminacion -ing
+452,bittersweet,3,PROPN,100.0,patrón,patron:consonante doble tt
+453,rockeros,3,NOUN,0.0,patrón,patron:digrafo ck
+454,preshow,3,NOUN,0.0,patrón,patron:digrafo sh
+455,deshidratada,3,ADJ,0.0,patrón,patron:digrafo sh
+456,trying,3,PROPN,100.0,patrón,patron:terminacion -ing
+457,soon,3,PROPN,66.7,patrón,patron:vocal doble oo
+458,drag,3,PROPN,66.7,lista,lista
+459,publishing,3,PROPN,100.0,patrón,patron:terminacion -ing
+460,reboot,3,NOUN,0.0,patrón,patron:vocal doble oo
+461,using,3,PROPN,66.7,patrón,patron:terminacion -ing
+462,deshizo,3,VERB,0.0,patrón,patron:digrafo sh
+463,choose,3,PROPN,66.7,patrón,patron:vocal doble oo
+464,smoking,3,PROPN,66.7,lista,lista
+465,setlists,3,ADJ,0.0,lista,lista
+466,aces,3,PROPN,100.0,lista,lista
+467,acting,3,PROPN,100.0,patrón,patron:terminacion -ing
+468,button,3,PROPN,100.0,patrón,patron:consonante doble tt
+469,pricing,3,PROPN,66.7,lista,lista
+470,webos,3,PROPN,100.0,patrón,patron:w inicial
+471,engineering,3,PROPN,100.0,patrón,patron:terminacion -ing
+472,stocker,3,PROPN,100.0,patrón,patron:digrafo ck
+473,shigelosis,3,NOUN,0.0,patrón,patron:digrafo sh
+474,below,3,PROPN,100.0,patrón,patron:w final
+475,drivers,3,NOUN,33.3,lista,lista
+476,irishman,3,PROPN,100.0,patrón,patron:digrafo sh
+477,widgets,3,NOUN,0.0,lista,lista
+478,affair,3,NOUN,33.3,patrón,patron:consonante doble ff
+479,showroom,3,NOUN,33.3,lista,lista
+480,offer,3,PROPN,66.7,patrón,patron:consonante doble ff
+481,flagship,3,NOUN,0.0,patrón,patron:digrafo sh
+482,łęcki,3,PROPN,100.0,patrón,patron:digrafo ck
+483,showcase,3,PROPN,66.7,patrón,patron:digrafo sh
+484,went,3,PROPN,100.0,patrón,patron:w inicial
+485,ways,3,PROPN,66.7,patrón,patron:w inicial
+486,benchmark,3,PROPN,66.7,lista,lista
+487,truck,2,PROPN,50.0,patrón,patron:digrafo ck
+488,spas,2,NOUN,0.0,lista,lista
+489,fairways,2,ADJ,0.0,lista,lista
+490,wushu,2,PROPN,100.0,patrón,patron:digrafo sh
+491,shahed,2,PROPN,100.0,patrón,patron:digrafo sh
+492,shown,2,VERB,0.0,patrón,patron:digrafo sh
+493,shakespeariano,2,ADJ,0.0,patrón,patron:digrafo sh
+494,seeking,2,NOUN,50.0,patrón,patron:terminacion -ing
+495,citizenship,2,NOUN,50.0,patrón,patron:digrafo sh
+496,daughter,2,PROPN,100.0,patrón,patron:grupo ght
+497,yoss,2,PROPN,100.0,patrón,patron:doble s final
+498,flatbush,2,PROPN,100.0,patrón,patron:digrafo sh
+499,kameshwar,2,PROPN,100.0,patrón,patron:digrafo sh
+500,wissam,2,PROPN,100.0,patrón,patron:w inicial
+501,poor,2,PROPN,100.0,patrón,patron:vocal doble oo
+502,officers,2,PROPN,100.0,patrón,patron:consonante doble ff
+503,setting,2,NOUN,50.0,patrón,patron:terminacion -ing
+504,waffles,2,PROPN,100.0,lista,lista
+505,healing,2,PROPN,100.0,patrón,patron:terminacion -ing
+506,praying,2,NOUN,0.0,patrón,patron:terminacion -ing
+507,shoa,2,PROPN,100.0,patrón,patron:digrafo sh
+508,brentwunderwood,2,PROPN,100.0,patrón,patron:vocal doble oo
+509,shaheen,2,PROPN,100.0,patrón,patron:digrafo sh
+510,deshabitadas,2,ADJ,0.0,patrón,patron:digrafo sh
+511,upcoming,2,PROPN,100.0,patrón,patron:terminacion -ing
+512,shygirl,2,PROPN,100.0,patrón,patron:digrafo sh
+513,parastoo,2,PROPN,100.0,patrón,patron:vocal doble oo
+514,yoshua,2,PROPN,100.0,patrón,patron:digrafo sh
+515,monitoring,2,PROPN,100.0,patrón,patron:terminacion -ing
+516,trashumante,2,PROPN,50.0,patrón,patron:digrafo sh
+517,dashboards,2,NOUN,0.0,lista,lista
+518,netgrowing,2,PROPN,50.0,patrón,patron:terminacion -ing
+519,exciting,2,PROPN,100.0,patrón,patron:terminacion -ing
+520,doors,2,PROPN,100.0,patrón,patron:vocal doble oo
+521,copyright,2,PROPN,50.0,lista,lista
+522,catcher,2,NOUN,50.0,lista,lista
+523,photobooth,2,NOUN,0.0,patrón,patron:vocal doble oo
+524,deshabilita,2,VERB,0.0,patrón,patron:digrafo sh
+525,managing,2,NOUN,50.0,patrón,patron:terminacion -ing
+526,deshicieran,2,VERB,0.0,patrón,patron:digrafo sh
+527,bottle,2,PROPN,100.0,patrón,patron:consonante doble tt
+528,booz,2,PROPN,100.0,patrón,patron:vocal doble oo
+529,thrash,2,NOUN,0.0,patrón,patron:digrafo sh
+530,hookshot,2,PROPN,50.0,patrón,patron:digrafo sh
+531,wellens,2,PROPN,100.0,patrón,patron:w inicial
+532,steffon,2,PROPN,100.0,patrón,patron:consonante doble ff
+533,ciberbullying,2,NOUN,0.0,patrón,patron:terminacion -ing
+534,anything,2,PROPN,50.0,patrón,patron:terminacion -ing
+535,klitscko,2,PROPN,100.0,patrón,patron:digrafo ck
+536,woodbine,2,PROPN,100.0,patrón,patron:w inicial
+537,fastback,2,PROPN,100.0,patrón,patron:digrafo ck
+538,wishes,2,PROPN,100.0,patrón,patron:digrafo sh
+539,bucky,2,PROPN,100.0,patrón,patron:digrafo ck
+540,finishers,2,NOUN,50.0,patrón,patron:digrafo sh
+541,kaboom,2,PROPN,100.0,patrón,patron:vocal doble oo
+542,outdoor,2,PROPN,100.0,patrón,patron:vocal doble oo
+543,rallys,2,NOUN,0.0,lista,lista
+544,basilashvili,2,PROPN,100.0,patrón,patron:digrafo sh
+545,jockey,2,NOUN,0.0,patrón,patron:digrafo ck
+546,blazers,2,PROPN,100.0,lista,lista
+547,highlights,2,PROPN,100.0,patrón,patron:grupo ght
+548,deshabitada,2,ADJ,0.0,patrón,patron:digrafo sh
+549,cameos,2,NOUN,0.0,lista,lista
+550,knows,2,NOUN,50.0,lista,lista
+551,crush,2,NOUN,0.0,patrón,patron:digrafo sh
+552,cittadini,2,PROPN,100.0,patrón,patron:consonante doble tt
+553,woke,2,PROPN,100.0,patrón,patron:w inicial
+554,deshonesta,2,ADJ,0.0,patrón,patron:digrafo sh
+555,wanjun,2,PROPN,100.0,patrón,patron:w inicial
+556,oootra,2,VERB,0.0,patrón,patron:vocal doble oo
+557,rett,2,PROPN,100.0,patrón,patron:consonante doble tt
+558,rings,2,PROPN,100.0,lista,lista
+559,popping,2,NOUN,0.0,patrón,patron:terminacion -ing
+560,killing,2,PROPN,100.0,patrón,patron:terminacion -ing
+561,offered,2,VERB,0.0,patrón,patron:consonante doble ff
+562,getting,2,PROPN,100.0,patrón,patron:terminacion -ing
+563,shots,2,NOUN,50.0,patrón,patron:digrafo sh
+564,janett,2,PROPN,100.0,patrón,patron:consonante doble tt
+565,deshace,2,VERB,0.0,patrón,patron:digrafo sh
+566,shrem,2,PROPN,100.0,patrón,patron:digrafo sh
+567,boomers,2,PROPN,100.0,patrón,patron:vocal doble oo
+568,staging,2,PROPN,50.0,patrón,patron:terminacion -ing
+569,matthieu,2,PROPN,100.0,patrón,patron:consonante doble tt
+570,mix,2,NOUN,50.0,lista,lista
+571,jinshi,2,PROPN,100.0,patrón,patron:digrafo sh
+572,trial,2,PROPN,50.0,lista,lista
+573,caught,2,PROPN,100.0,patrón,patron:grupo ght
+574,smishing,2,NOUN,0.0,patrón,patron:terminacion -ing
+575,hachette,2,PROPN,100.0,patrón,patron:consonante doble tt
+576,hibakusha,2,NOUN,50.0,patrón,patron:digrafo sh
+577,bogey,2,NOUN,0.0,lista,lista
+578,stops,2,PROPN,100.0,lista,lista
+579,troll,2,NOUN,0.0,lista,lista
+580,felipeless,2,PROPN,100.0,patrón,patron:doble s final
+581,showcases,2,NOUN,0.0,patrón,patron:digrafo sh
+582,snacks,2,PROPN,50.0,lista,lista
+583,carpool,2,PROPN,50.0,patrón,patron:vocal doble oo
+584,spray,2,ADJ,0.0,lista,lista
+585,speaking,2,NOUN,0.0,patrón,patron:terminacion -ing
+586,wobbly,2,PROPN,100.0,patrón,patron:w inicial
+587,shoe,2,NOUN,50.0,patrón,patron:digrafo sh
+588,sitcoms,2,PROPN,50.0,lista,lista
+589,aquaplaning,2,NOUN,0.0,patrón,patron:terminacion -ing
+590,styling,2,NOUN,0.0,patrón,patron:terminacion -ing
+591,operating,2,VERB,50.0,patrón,patron:terminacion -ing
+592,representing,2,ADJ,50.0,patrón,patron:terminacion -ing
+593,managers,2,NOUN,50.0,lista,lista
+594,callback,2,NOUN,0.0,patrón,patron:digrafo ck
+595,choom,2,PROPN,100.0,patrón,patron:vocal doble oo
+596,hendershot,2,PROPN,100.0,patrón,patron:digrafo sh
+597,emerging,2,PROPN,100.0,patrón,patron:terminacion -ing
+598,zwilling,2,PROPN,100.0,patrón,patron:terminacion -ing
+599,sharing,2,PROPN,50.0,patrón,patron:terminacion -ing
+600,boutiques,2,NOUN,0.0,lista,lista
+601,sprays,2,NOUN,0.0,lista,lista
+602,brought,2,VERB,0.0,patrón,patron:grupo ght
+603,ishop,2,PROPN,100.0,patrón,patron:digrafo sh
+604,hoon,2,PROPN,100.0,patrón,patron:vocal doble oo
+605,ship,2,PROPN,50.0,patrón,patron:digrafo sh
+606,cracks,2,NOUN,50.0,lista,lista
+607,kilowatt,2,NOUN,50.0,patrón,patron:consonante doble tt
+608,words,2,PROPN,100.0,patrón,patron:w inicial
+609,hackearon,2,VERB,0.0,patrón,patron:digrafo ck
+610,loss,2,ADJ,0.0,patrón,patron:doble s final
+611,shulamit,2,PROPN,100.0,patrón,patron:digrafo sh
+612,fucking,2,NOUN,0.0,patrón,patron:terminacion -ing
+613,doing,2,PROPN,100.0,patrón,patron:terminacion -ing
+614,setup,2,NOUN,50.0,lista,lista
+615,mew,2,PROPN,100.0,patrón,patron:w final
+616,endrick,2,PROPN,100.0,patrón,patron:digrafo ck
+617,thoughts,2,PROPN,100.0,patrón,patron:grupo ght
+618,within,2,NOUN,50.0,patrón,patron:w inicial
+619,worked,2,PROPN,100.0,patrón,patron:w inicial
+620,reset,2,NOUN,0.0,lista,lista
+621,hackeado,2,VERB,0.0,patrón,patron:digrafo ck
+622,kickboxing,2,PROPN,100.0,lista,lista
+623,walking,2,PROPN,100.0,patrón,patron:terminacion -ing
+624,indoor,2,PROPN,100.0,patrón,patron:vocal doble oo
+625,cycling,2,NOUN,0.0,patrón,patron:terminacion -ing
+626,cassette,2,NOUN,0.0,patrón,patron:consonante doble tt
+627,ownership,2,NOUN,0.0,patrón,patron:digrafo sh
+628,shakespeariana,2,ADJ,0.0,patrón,patron:digrafo sh
+629,growing,2,PROPN,100.0,patrón,patron:terminacion -ing
+630,footage,2,PROPN,50.0,patrón,patron:vocal doble oo
+631,doomscrolling,2,NOUN,0.0,patrón,patron:terminacion -ing
+632,runners,2,PROPN,50.0,lista,lista
+633,putt,2,NOUN,0.0,lista,lista
+634,packaging,2,VERB,0.0,patrón,patron:terminacion -ing
+635,ghosting,2,NOUN,0.0,lista,lista
+636,photoshoot,2,PROPN,50.0,patrón,patron:digrafo sh
+637,homebrew,2,PROPN,50.0,patrón,patron:w final
+638,łęcka,2,PROPN,100.0,patrón,patron:digrafo ck
+639,bracket,2,NOUN,0.0,patrón,patron:digrafo ck
+640,schools,2,PROPN,100.0,patrón,patron:vocal doble oo
+641,corners,2,NOUN,50.0,lista,lista
+642,sting,2,PROPN,100.0,patrón,patron:terminacion -ing
+643,weapons,2,PROPN,100.0,patrón,patron:w inicial
+644,glassdoor,1,PROPN,100.0,patrón,patron:vocal doble oo
+645,cetto,1,PROPN,100.0,patrón,patron:consonante doble tt
+646,nightingale,1,PROPN,100.0,patrón,patron:grupo ght
+647,tights,1,PROPN,100.0,patrón,patron:grupo ght
+648,shampoos,1,VERB,0.0,lista,lista
+649,vickie,1,PROPN,100.0,patrón,patron:digrafo ck
+650,shops,1,PROPN,100.0,patrón,patron:digrafo sh
+651,arrow,1,PROPN,100.0,patrón,patron:w final
+652,havering,1,PROPN,100.0,patrón,patron:terminacion -ing
+653,strickland,1,PROPN,100.0,patrón,patron:digrafo ck
+654,tweets,1,NOUN,0.0,lista,lista
+655,shelejov,1,PROPN,100.0,patrón,patron:digrafo sh
+656,bashar,1,PROPN,100.0,patrón,patron:digrafo sh
+657,ishikawa,1,PROPN,100.0,patrón,patron:digrafo sh
+658,mushamukas,1,PROPN,100.0,patrón,patron:digrafo sh
+659,lockheed,1,PROPN,100.0,patrón,patron:digrafo ck
+660,blooded,1,PROPN,100.0,patrón,patron:vocal doble oo
+661,affer,1,PROPN,100.0,patrón,patron:consonante doble ff
+662,partynextdoor,1,VERB,0.0,patrón,patron:vocal doble oo
+663,sheet,1,PROPN,100.0,patrón,patron:digrafo sh
+664,appearing,1,PROPN,100.0,patrón,patron:terminacion -ing
+665,gatwick,1,PROPN,100.0,patrón,patron:digrafo ck
+666,fmff,1,PROPN,100.0,patrón,patron:consonante doble ff
+667,lysette,1,PROPN,100.0,patrón,patron:consonante doble tt
+668,kindness,1,PROPN,100.0,patrón,patron:doble s final
+669,wooden,1,PROPN,100.0,patrón,patron:w inicial
+670,taming,1,PROPN,100.0,patrón,patron:terminacion -ing
+671,shrew,1,PROPN,100.0,patrón,patron:digrafo sh
+672,rennick,1,PROPN,100.0,patrón,patron:digrafo ck
+673,distilling,1,PROPN,100.0,patrón,patron:terminacion -ing
+674,tribute,1,PROPN,100.0,lista,lista
+675,souffrances,1,VERB,0.0,patrón,patron:consonante doble ff
+676,widget,1,NOUN,0.0,lista,lista
+677,scatter,1,PROPN,100.0,patrón,patron:consonante doble tt
+678,vanish,1,PROPN,100.0,patrón,patron:digrafo sh
+679,shaving,1,NOUN,0.0,patrón,patron:terminacion -ing
+680,assess,1,PROPN,100.0,patrón,patron:doble s final
+681,muzaffarpur,1,PROPN,100.0,patrón,patron:consonante doble ff
+682,wogn,1,PROPN,100.0,patrón,patron:w inicial
+683,wixaritari,1,PROPN,100.0,patrón,patron:w inicial
+684,wakeboard,1,PROPN,100.0,patrón,patron:w inicial
+685,hoodies,1,PROPN,100.0,patrón,patron:vocal doble oo
+686,loons,1,PROPN,100.0,patrón,patron:vocal doble oo
+687,fanmeeting,1,ADJ,0.0,patrón,patron:terminacion -ing
+688,hff,1,PROPN,100.0,patrón,patron:consonante doble ff
+689,bierhoff,1,PROPN,100.0,patrón,patron:consonante doble ff
+690,freshly,1,PROPN,100.0,patrón,patron:digrafo sh
+691,racks,1,VERB,0.0,patrón,patron:digrafo ck
+692,buffetich,1,PROPN,100.0,patrón,patron:consonante doble ff
+693,wollis,1,PROPN,100.0,patrón,patron:w inicial
+694,paltrow,1,PROPN,100.0,patrón,patron:w final
+695,abyss,1,PROPN,100.0,patrón,patron:doble s final
+696,daylight,1,PROPN,100.0,patrón,patron:grupo ght
+697,janeishka,1,PROPN,100.0,patrón,patron:digrafo sh
+698,goodwin,1,PROPN,100.0,patrón,patron:vocal doble oo
+699,ending,1,PROPN,100.0,patrón,patron:terminacion -ing
+700,discussing,1,PROPN,100.0,patrón,patron:terminacion -ing
+701,deshabilitada,1,ADJ,0.0,patrón,patron:digrafo sh
+702,bolesław,1,PROPN,100.0,patrón,patron:w final
+703,chojnacki,1,PROPN,100.0,patrón,patron:digrafo ck
+704,rzecki,1,PROPN,100.0,patrón,patron:digrafo ck
+705,ettiene,1,PROPN,100.0,patrón,patron:consonante doble tt
+706,firmware,1,PROPN,100.0,lista,lista
+707,wookies,1,PROPN,100.0,patrón,patron:w inicial
+708,marvick,1,PROPN,100.0,patrón,patron:digrafo ck
+709,werner,1,PROPN,100.0,patrón,patron:w inicial
+710,deshacen,1,VERB,0.0,patrón,patron:digrafo sh
+711,distressing,1,PROPN,100.0,patrón,patron:terminacion -ing
+712,pushing,1,PROPN,100.0,patrón,patron:terminacion -ing
+713,wives,1,PROPN,100.0,patrón,patron:w inicial
+714,enlightened,1,PROPN,100.0,patrón,patron:grupo ght
+715,zoox,1,PROPN,100.0,patrón,patron:vocal doble oo
+716,aniitters,1,PROPN,100.0,patrón,patron:consonante doble tt
+717,dickey,1,PROPN,100.0,patrón,patron:digrafo ck
+718,jerryrigeverything,1,PROPN,100.0,patrón,patron:terminacion -ing
+719,wonka,1,PROPN,100.0,patrón,patron:w inicial
+720,doo,1,PROPN,100.0,patrón,patron:vocal doble oo
+721,referee,1,PROPN,100.0,lista,lista
+722,sucker,1,PROPN,100.0,patrón,patron:digrafo ck
+723,shough,1,PROPN,100.0,patrón,patron:digrafo sh
+724,jingles,1,NOUN,0.0,lista,lista
+725,cores,1,PROPN,100.0,lista,lista
+726,hooker,1,PROPN,100.0,patrón,patron:vocal doble oo
+727,string,1,PROPN,100.0,patrón,patron:terminacion -ing
+728,huevocartoon,1,PROPN,100.0,patrón,patron:vocal doble oo
+729,ashlynn,1,PROPN,100.0,patrón,patron:digrafo sh
+730,sleeping,1,PROPN,100.0,patrón,patron:terminacion -ing
+731,weeks,1,PROPN,100.0,patrón,patron:w inicial
+732,regarding,1,NOUN,0.0,patrón,patron:terminacion -ing
+733,knuckle,1,PROPN,100.0,patrón,patron:digrafo ck
+734,shein,1,PROPN,100.0,patrón,patron:digrafo sh
+735,walkman,1,PROPN,100.0,lista,lista
+736,suffering,1,PROPN,100.0,patrón,patron:terminacion -ing
+737,dimming,1,NOUN,0.0,patrón,patron:terminacion -ing
+738,looser,1,NOUN,0.0,patrón,patron:vocal doble oo
+739,kholood,1,PROPN,100.0,patrón,patron:vocal doble oo
+740,dreaming,1,PROPN,100.0,patrón,patron:terminacion -ing
+741,pirouettes,1,NOUN,0.0,patrón,patron:consonante doble tt
+742,toss,1,PROPN,100.0,patrón,patron:doble s final
+743,raising,1,PROPN,100.0,patrón,patron:terminacion -ing
+744,shibata,1,PROPN,100.0,patrón,patron:digrafo sh
+745,vow,1,PROPN,100.0,patrón,patron:w final
+746,apparentlyjack,1,PROPN,100.0,patrón,patron:digrafo ck
+747,showmatch,1,NOUN,0.0,patrón,patron:digrafo sh
+748,southwick,1,PROPN,100.0,patrón,patron:digrafo ck
+749,bracken,1,PROPN,100.0,patrón,patron:digrafo ck
+750,framewright,1,PROPN,100.0,patrón,patron:grupo ght
+751,wake,1,PROPN,100.0,patrón,patron:w inicial
+752,emmett,1,PROPN,100.0,patrón,patron:consonante doble tt
+753,ruffles,1,PROPN,100.0,patrón,patron:consonante doble ff
+754,affaire,1,PROPN,100.0,patrón,patron:consonante doble ff
+755,headbanging,1,NOUN,0.0,patrón,patron:terminacion -ing
+756,cashmax,1,PROPN,100.0,patrón,patron:digrafo sh
+757,wifinanzas,1,PROPN,100.0,patrón,patron:w inicial
+758,shu,1,PROPN,100.0,patrón,patron:digrafo sh
+759,testing,1,NOUN,0.0,patrón,patron:terminacion -ing
+760,tatool,1,PROPN,100.0,patrón,patron:vocal doble oo
+761,paganotto,1,PROPN,100.0,patrón,patron:consonante doble tt
+762,wiechers,1,PROPN,100.0,patrón,patron:w inicial
+763,speckman,1,PROPN,100.0,patrón,patron:digrafo ck
+764,butt,1,PROPN,100.0,patrón,patron:consonante doble tt
+765,loojan,1,PROPN,100.0,patrón,patron:vocal doble oo
+766,nghtmre,1,PROPN,100.0,patrón,patron:grupo ght
+767,øtta,1,PROPN,100.0,patrón,patron:consonante doble tt
+768,barnett,1,PROPN,100.0,patrón,patron:consonante doble tt
+769,lashista,1,ADJ,0.0,patrón,patron:digrafo sh
+770,tools,1,PROPN,100.0,patrón,patron:vocal doble oo
+771,vercetti,1,PROPN,100.0,patrón,patron:consonante doble tt
+772,visionboost,1,PROPN,100.0,patrón,patron:vocal doble oo
+773,wildboost,1,PROPN,100.0,patrón,patron:w inicial
+774,iceloop,1,NOUN,0.0,patrón,patron:vocal doble oo
+775,rudow,1,PROPN,100.0,patrón,patron:w final
+776,awareness,1,PROPN,100.0,patrón,patron:doble s final
+777,wuji,1,PROPN,100.0,patrón,patron:w inicial
+778,warhorse,1,PROPN,100.0,patrón,patron:w inicial
+779,ashirbay,1,PROPN,100.0,patrón,patron:digrafo sh
+780,rosette,1,PROPN,100.0,patrón,patron:consonante doble tt
+781,blackfriday,1,PROPN,100.0,patrón,patron:digrafo ck
+782,pretraining,1,PROPN,100.0,patrón,patron:terminacion -ing
+783,feedback,1,NOUN,0.0,lista,lista
+784,goosebumps,1,PROPN,100.0,patrón,patron:vocal doble oo
+785,tishman,1,PROPN,100.0,patrón,patron:digrafo sh
+786,kardashianshan,1,PROPN,100.0,patrón,patron:digrafo sh
+787,kardashians,1,PROPN,100.0,patrón,patron:digrafo sh
+788,cielecka,1,PROPN,100.0,patrón,patron:digrafo ck
+789,ochocki,1,PROPN,100.0,patrón,patron:digrafo ck
+790,lightspray,1,PROPN,100.0,patrón,patron:grupo ght
+791,gross,1,NOUN,0.0,patrón,patron:doble s final
+792,wearable,1,ADJ,0.0,lista,lista
+793,askew,1,PROPN,100.0,patrón,patron:w final
+794,kettama,1,PROPN,100.0,patrón,patron:consonante doble tt
+795,knolldoll,1,PROPN,100.0,patrón,patron:grupo kn
+796,supergloss,1,PROPN,100.0,patrón,patron:doble s final
+797,founding,1,VERB,0.0,patrón,patron:terminacion -ing
+798,selling,1,NOUN,0.0,patrón,patron:terminacion -ing
+799,spying,1,NOUN,0.0,patrón,patron:terminacion -ing
+800,watched,1,PROPN,100.0,patrón,patron:w inicial
+801,kitt,1,PROPN,100.0,patrón,patron:consonante doble tt
+802,scrolls,1,PROPN,100.0,lista,lista
+803,darling,1,PROPN,100.0,patrón,patron:terminacion -ing
+804,subwoofer,1,NOUN,0.0,patrón,patron:vocal doble oo
+805,mishka,1,PROPN,100.0,patrón,patron:digrafo sh
+806,ntt,1,PROPN,100.0,patrón,patron:consonante doble tt
+807,wasted,1,PROPN,100.0,patrón,patron:w inicial
+808,ticking,1,PROPN,100.0,patrón,patron:terminacion -ing
+809,picnics,1,PROPN,100.0,lista,lista
+810,chaffin,1,PROPN,100.0,patrón,patron:consonante doble ff
+811,debicki,1,PROPN,100.0,patrón,patron:digrafo ck
+812,weller,1,PROPN,100.0,patrón,patron:w inicial
+813,roshfans,1,PROPN,100.0,patrón,patron:digrafo sh
+814,onetti,1,PROPN,100.0,patrón,patron:consonante doble tt
+815,dashiell,1,PROPN,100.0,patrón,patron:digrafo sh
+816,hammett,1,PROPN,100.0,patrón,patron:consonante doble tt
+817,hacktivismo,1,NOUN,0.0,patrón,patron:digrafo ck
+818,flightradar,1,PROPN,100.0,patrón,patron:grupo ght
+819,gatti,1,PROPN,100.0,patrón,patron:consonante doble tt
+820,settings,1,PROPN,100.0,patrón,patron:consonante doble tt
+821,hackeando,1,VERB,0.0,patrón,patron:digrafo ck
+822,deryck,1,PROPN,100.0,patrón,patron:digrafo ck
+823,nickelback,1,PROPN,100.0,patrón,patron:digrafo ck
+824,carving,1,PROPN,100.0,patrón,patron:terminacion -ing
+825,remaining,1,VERB,0.0,patrón,patron:terminacion -ing
+826,gambling,1,PROPN,100.0,patrón,patron:terminacion -ing
+827,pachocki,1,PROPN,100.0,patrón,patron:digrafo ck
+828,wolfe,1,PROPN,100.0,patrón,patron:w inicial
+829,xticket,1,PROPN,100.0,patrón,patron:digrafo ck
+830,shamaka,1,PROPN,100.0,patrón,patron:digrafo sh
+831,offset,1,PROPN,100.0,patrón,patron:consonante doble ff
+832,fengshen,1,PROPN,100.0,patrón,patron:digrafo sh
+833,shang,1,PROPN,100.0,patrón,patron:digrafo sh
+834,videomapping,1,NOUN,0.0,patrón,patron:terminacion -ing
+835,blacky,1,PROPN,100.0,patrón,patron:digrafo ck
+836,rocketman,1,PROPN,100.0,patrón,patron:digrafo ck
+837,vtss,1,NOUN,0.0,patrón,patron:doble s final
+838,wooli,1,PROPN,100.0,patrón,patron:w inicial
+839,yosoymatt,1,PROPN,100.0,patrón,patron:consonante doble tt
+840,trackpad,1,NOUN,0.0,patrón,patron:digrafo ck
+841,sunwoo,1,PROPN,100.0,patrón,patron:vocal doble oo
+842,steinback,1,PROPN,100.0,patrón,patron:digrafo ck
+843,thrillers,1,NOUN,0.0,lista,lista
+844,shumacher,1,PROPN,100.0,patrón,patron:digrafo sh
+845,shueisha,1,PROPN,100.0,patrón,patron:digrafo sh
+846,quick,1,PROPN,100.0,patrón,patron:digrafo ck
+847,booby,1,PROPN,100.0,patrón,patron:vocal doble oo
+848,shinn,1,PROPN,100.0,patrón,patron:digrafo sh
+849,wttt,1,PROPN,100.0,patrón,patron:consonante doble tt
+850,ferriss,1,PROPN,100.0,patrón,patron:doble s final
+851,broadcasting,1,PROPN,100.0,patrón,patron:terminacion -ing
+852,jess,1,PROPN,100.0,patrón,patron:doble s final
+853,wenjie,1,PROPN,100.0,patrón,patron:w inicial
+854,shimooka,1,PROPN,100.0,patrón,patron:digrafo sh
+855,aisha,1,PROPN,100.0,patrón,patron:digrafo sh
+856,bunkers,1,PROPN,100.0,lista,lista
+857,geoffroy,1,PROPN,100.0,patrón,patron:consonante doble ff
+858,punks,1,PROPN,100.0,lista,lista
+859,hollywoodsuele,1,PROPN,100.0,patrón,patron:vocal doble oo
+860,sheyband,1,PROPN,100.0,patrón,patron:digrafo sh
+861,multitasking,1,NOUN,0.0,patrón,patron:terminacion -ing
+862,username,1,NOUN,0.0,lista,lista
+863,sabretooth,1,PROPN,100.0,patrón,patron:vocal doble oo
+864,jjoo,1,PROPN,100.0,patrón,patron:vocal doble oo
+865,waypoint,1,PROPN,100.0,patrón,patron:w inicial
+866,skyship,1,PROPN,100.0,patrón,patron:digrafo sh
+867,moonbox,1,PROPN,100.0,patrón,patron:vocal doble oo
+868,golshifteh,1,PROPN,100.0,patrón,patron:digrafo sh
+869,try,1,PROPN,100.0,lista,lista
+870,willimon,1,PROPN,100.0,patrón,patron:w inicial
+871,surfshark,1,PROPN,100.0,patrón,patron:digrafo sh
+872,deloitte,1,PROPN,100.0,patrón,patron:consonante doble tt
+873,wireguard,1,PROPN,100.0,patrón,patron:w inicial
+874,steffi,1,PROPN,100.0,patrón,patron:consonante doble ff
+875,raemdonck,1,PROPN,100.0,patrón,patron:digrafo ck
+876,mackenyu,1,PROPN,100.0,patrón,patron:digrafo ck
+877,sandrushka,1,PROPN,100.0,patrón,patron:digrafo sh
+878,mood,1,NOUN,0.0,patrón,patron:vocal doble oo
+879,ashleigh,1,PROPN,100.0,patrón,patron:digrafo sh
+880,oshaquie,1,PROPN,100.0,patrón,patron:digrafo sh
+881,miaw,1,PROPN,100.0,patrón,patron:w final
+882,ashly,1,PROPN,100.0,patrón,patron:digrafo sh
+883,showman,1,NOUN,0.0,lista,lista
+884,cassettes,1,NOUN,0.0,patrón,patron:consonante doble tt
+885,sheinbaim,1,PROPN,100.0,patrón,patron:digrafo sh
+886,startups,1,PROPN,100.0,lista,lista
+887,sheshan,1,PROPN,100.0,patrón,patron:digrafo sh
+888,liangshan,1,PROPN,100.0,patrón,patron:digrafo sh
+889,goong,1,PROPN,100.0,patrón,patron:vocal doble oo
+890,watermark,1,PROPN,100.0,patrón,patron:w inicial
+891,winehouse,1,PROPN,100.0,patrón,patron:w inicial
+892,winds,1,PROPN,100.0,patrón,patron:w inicial
+893,eoo,1,PROPN,100.0,patrón,patron:vocal doble oo
+894,lettterboxd,1,PROPN,100.0,patrón,patron:consonante doble tt
+895,randow,1,PROPN,100.0,patrón,patron:w final
+896,wordle,1,PROPN,100.0,patrón,patron:w inicial
+897,wayfarer,1,PROPN,100.0,patrón,patron:w inicial
+898,essilorluxottica,1,PROPN,100.0,patrón,patron:consonante doble tt
+899,shibamoto,1,PROPN,100.0,patrón,patron:digrafo sh
+900,mellow,1,PROPN,100.0,patrón,patron:w final
+901,packs,1,NOUN,0.0,patrón,patron:digrafo ck
+902,yeidckol,1,PROPN,100.0,patrón,patron:digrafo ck
+903,wozniak,1,PROPN,100.0,patrón,patron:w inicial
+904,noo,1,PROPN,100.0,patrón,patron:vocal doble oo
+905,wallis,1,PROPN,100.0,patrón,patron:w inicial
+906,backtothebeginning,1,PROPN,100.0,patrón,patron:terminacion -ing
+907,wisena,1,PROPN,100.0,patrón,patron:w inicial
+908,romoo,1,PROPN,100.0,patrón,patron:vocal doble oo
+909,winder,1,PROPN,100.0,patrón,patron:w inicial
+910,throw,1,PROPN,100.0,patrón,patron:w final
+911,shinyhunterl,1,PROPN,100.0,patrón,patron:digrafo sh
+912,andress,1,PROPN,100.0,patrón,patron:doble s final
+913,waco,1,PROPN,100.0,patrón,patron:w inicial
+914,nirdosh,1,PROPN,100.0,patrón,patron:digrafo sh
+915,williamsport,1,PROPN,100.0,patrón,patron:w inicial
+916,nudes,1,NOUN,0.0,lista,lista
+917,angelotti,1,PROPN,100.0,patrón,patron:consonante doble tt
+918,childhood,1,PROPN,100.0,patrón,patron:vocal doble oo
+919,relationships,1,PROPN,100.0,patrón,patron:digrafo sh
+920,liftoffs,1,PROPN,100.0,patrón,patron:consonante doble ff
+921,roshn,1,PROPN,100.0,patrón,patron:digrafo sh
+922,brack,1,PROPN,100.0,patrón,patron:digrafo ck
+923,alhabishi,1,PROPN,100.0,patrón,patron:digrafo sh
+924,aldahamsheh,1,PROPN,100.0,patrón,patron:digrafo sh
+925,masha,1,PROPN,100.0,patrón,patron:digrafo sh
+926,nicklin,1,PROPN,100.0,patrón,patron:digrafo ck
+927,goooooooooooool,1,PROPN,100.0,patrón,patron:vocal doble oo
+928,toretto,1,PROPN,100.0,patrón,patron:consonante doble tt
+929,schöffer,1,PROPN,100.0,patrón,patron:consonante doble ff
+930,butterworth,1,PROPN,100.0,patrón,patron:consonante doble tt
+931,politt,1,PROPN,100.0,patrón,patron:consonante doble tt
+932,boombox,1,PROPN,100.0,patrón,patron:vocal doble oo
+933,bassrush,1,PROPN,100.0,patrón,patron:digrafo sh
+934,klock,1,PROPN,100.0,patrón,patron:digrafo ck
+935,shdw,1,PROPN,100.0,patrón,patron:digrafo sh
+936,ish,1,PROPN,100.0,patrón,patron:digrafo sh
+937,easttown,1,PROPN,100.0,patrón,patron:consonante doble tt
+938,mittelstädt,1,PROPN,100.0,patrón,patron:consonante doble tt
+939,malick,1,PROPN,100.0,patrón,patron:digrafo ck
+940,thiaw,1,PROPN,100.0,patrón,patron:w final
+941,wisdom,1,PROPN,100.0,patrón,patron:w inicial
+942,waker,1,PROPN,100.0,patrón,patron:w inicial
+943,spoletta,1,PROPN,100.0,patrón,patron:consonante doble tt
+944,gottfried,1,PROPN,100.0,patrón,patron:consonante doble tt
+945,picked,1,ADJ,0.0,patrón,patron:digrafo ck
+946,writing,1,PROPN,100.0,patrón,patron:terminacion -ing
+947,patt,1,PROPN,100.0,patrón,patron:consonante doble tt
+948,workhorse,1,PROPN,100.0,patrón,patron:w inicial
+949,didifood,1,PROPN,100.0,patrón,patron:vocal doble oo
+950,warkentin,1,PROPN,100.0,patrón,patron:w inicial
+951,griff,1,PROPN,100.0,patrón,patron:consonante doble ff
+952,ewing,1,PROPN,100.0,patrón,patron:terminacion -ing
+953,wilkerson,1,PROPN,100.0,patrón,patron:w inicial
+954,cutting,1,PROPN,100.0,patrón,patron:terminacion -ing
+955,locket,1,PROPN,100.0,patrón,patron:digrafo ck
+956,easycross,1,PROPN,100.0,patrón,patron:doble s final
+957,petty,1,PROPN,100.0,patrón,patron:consonante doble tt
+958,fullback,1,PROPN,100.0,lista,lista
+959,toone,1,PROPN,100.0,patrón,patron:vocal doble oo
+960,everette,1,PROPN,100.0,patrón,patron:consonante doble tt
+961,vandross,1,PROPN,100.0,patrón,patron:doble s final
+962,balew,1,PROPN,100.0,patrón,patron:w final
+963,mekashu,1,PROPN,100.0,patrón,patron:digrafo sh
+964,deals,1,NOUN,0.0,lista,lista
+965,boyband,1,PROPN,100.0,lista,lista
+966,weverse,1,PROPN,100.0,patrón,patron:w inicial
+967,fitzpatrick,1,PROPN,100.0,patrón,patron:digrafo ck
+968,showing,1,PROPN,100.0,patrón,patron:terminacion -ing
+969,cretton,1,PROPN,100.0,patrón,patron:consonante doble tt
+970,shnaider,1,PROPN,100.0,patrón,patron:digrafo sh
+971,radioshack,1,PROPN,100.0,patrón,patron:digrafo sh
+972,fujibayashi,1,PROPN,100.0,patrón,patron:digrafo sh
+973,sassoon,1,PROPN,100.0,patrón,patron:vocal doble oo
+974,benetton,1,PROPN,100.0,patrón,patron:consonante doble tt
+975,skinglow,1,PROPN,100.0,patrón,patron:w final
+976,seow,1,PROPN,100.0,patrón,patron:w final
+977,backstedt,1,PROPN,100.0,patrón,patron:digrafo ck
+978,giraffe,1,PROPN,100.0,patrón,patron:consonante doble ff
+979,oishinbo,1,PROPN,100.0,patrón,patron:digrafo sh
+980,kenshin,1,PROPN,100.0,patrón,patron:digrafo sh
+981,affinity,1,PROPN,100.0,patrón,patron:consonante doble ff
+982,blackwell,1,PROPN,100.0,patrón,patron:digrafo ck
+983,shocker,1,PROPN,100.0,patrón,patron:digrafo sh
+984,meetings,1,NUM,0.0,lista,lista
+985,bookers,1,NOUN,0.0,patrón,patron:vocal doble oo
+986,ditto,1,PROPN,100.0,patrón,patron:consonante doble tt
+987,stakeholder,1,VERB,0.0,lista,lista
+988,playlists,1,NOUN,0.0,lista,lista
+989,workflow,1,PROPN,100.0,patrón,patron:w inicial
+990,empowering,1,PROPN,100.0,patrón,patron:terminacion -ing
+991,cuccittini,1,PROPN,100.0,patrón,patron:consonante doble tt
+992,affiche,1,VERB,0.0,patrón,patron:consonante doble ff
+993,valtter,1,PROPN,100.0,patrón,patron:consonante doble tt
+994,aliexpress,1,PROPN,100.0,patrón,patron:doble s final
+995,ettifaq,1,PROPN,100.0,patrón,patron:consonante doble tt
+996,shutterstock,1,PROPN,100.0,patrón,patron:digrafo sh
+997,vitto,1,PROPN,100.0,patrón,patron:consonante doble tt
+998,starling,1,PROPN,100.0,patrón,patron:terminacion -ing
+999,joost,1,PROPN,100.0,patrón,patron:vocal doble oo
+1000,schott,1,PROPN,100.0,patrón,patron:consonante doble tt
+1001,warenskjold,1,PROPN,100.0,patrón,patron:w inicial
+1002,moonraker,1,PROPN,100.0,patrón,patron:vocal doble oo
+1003,wilkinsburg,1,PROPN,100.0,patrón,patron:w inicial
+1004,chick,1,PROPN,100.0,patrón,patron:digrafo ck
+1005,fushigi,1,PROPN,100.0,patrón,patron:digrafo sh
+1006,known,1,PROPN,100.0,patrón,patron:grupo kn
+1007,inuyasha,1,PROPN,100.0,patrón,patron:digrafo sh
+1008,sockers,1,PROPN,100.0,patrón,patron:digrafo ck
+1009,hacktivistas,1,NOUN,0.0,patrón,patron:digrafo ck
+1010,schaeffer,1,PROPN,100.0,patrón,patron:consonante doble ff
+1011,awardsha,1,PROPN,100.0,patrón,patron:digrafo sh
+1012,zelnick,1,PROPN,100.0,patrón,patron:digrafo ck
+1013,newzoo,1,PROPN,100.0,patrón,patron:vocal doble oo
+1014,deepstack,1,PROPN,100.0,patrón,patron:digrafo ck
+1015,gesha,1,PROPN,100.0,patrón,patron:digrafo sh
+1016,buttons,1,PROPN,100.0,patrón,patron:consonante doble tt
+1017,redick,1,PROPN,100.0,patrón,patron:digrafo ck
+1018,adrew,1,PROPN,100.0,patrón,patron:w final
+1019,moojo,1,PROPN,100.0,patrón,patron:vocal doble oo
+1020,kashovski,1,PROPN,100.0,patrón,patron:digrafo sh
+1021,greens,1,NOUN,0.0,lista,lista
+1022,yorick,1,PROPN,100.0,patrón,patron:digrafo ck
+1023,server,1,PROPN,100.0,lista,lista
+1024,backstreet,1,PROPN,100.0,patrón,patron:digrafo ck
+1025,sitting,1,NOUN,0.0,patrón,patron:terminacion -ing
+1026,dbacks,1,PROPN,100.0,patrón,patron:digrafo ck
+1027,burnett,1,PROPN,100.0,patrón,patron:consonante doble tt
+1028,juxtaposing,1,PROPN,100.0,patrón,patron:terminacion -ing
+1029,shaman,1,PROPN,100.0,patrón,patron:digrafo sh
+1030,soonho,1,PROPN,100.0,patrón,patron:vocal doble oo
+1031,homecoming,1,PROPN,100.0,patrón,patron:terminacion -ing
+1032,shelao,1,PROPN,100.0,patrón,patron:digrafo sh
+1033,wegotkicks,1,PROPN,100.0,patrón,patron:digrafo ck
+1034,xring,1,PROPN,100.0,patrón,patron:terminacion -ing
+1035,battahl,1,PROPN,100.0,patrón,patron:consonante doble tt
+1036,musicals,1,PROPN,100.0,lista,lista
+1037,tarling,1,PROPN,100.0,patrón,patron:terminacion -ing
+1038,gadget,1,NOUN,0.0,lista,lista
+1039,patten,1,PROPN,100.0,patrón,patron:consonante doble tt
+1040,blackwidow,1,PROPN,100.0,patrón,patron:digrafo ck
+1041,balls,1,PROPN,100.0,lista,lista
+1042,bash,1,PROPN,100.0,patrón,patron:digrafo sh
+1043,taboo,1,PROPN,100.0,patrón,patron:vocal doble oo
+1044,punishment,1,PROPN,100.0,patrón,patron:digrafo sh
+1045,sheamus,1,PROPN,100.0,patrón,patron:digrafo sh
+1046,splitter,1,PROPN,100.0,patrón,patron:consonante doble tt
+1047,mccracken,1,PROPN,100.0,patrón,patron:digrafo ck
+1048,sherrard,1,PROPN,100.0,patrón,patron:digrafo sh
+1049,gleaming,1,PROPN,100.0,patrón,patron:terminacion -ing
+1050,naoshima,1,PROPN,100.0,patrón,patron:digrafo sh
+1051,eight,1,PROPN,100.0,patrón,patron:grupo ght
+1052,shimada,1,PROPN,100.0,patrón,patron:digrafo sh
+1053,daryoush,1,PROPN,100.0,patrón,patron:digrafo sh
+1054,slogans,1,NOUN,0.0,lista,lista
+1055,crowding,1,NOUN,0.0,patrón,patron:terminacion -ing
+1056,toshio,1,PROPN,100.0,patrón,patron:digrafo sh
+1057,knew,1,PROPN,100.0,patrón,patron:grupo kn
+1058,yoshimatt,1,PROPN,100.0,patrón,patron:digrafo sh
+1059,lodging,1,PROPN,100.0,patrón,patron:terminacion -ing
+1060,airing,1,PROPN,100.0,patrón,patron:terminacion -ing
+1061,vidalett,1,PROPN,100.0,patrón,patron:consonante doble tt
+1062,mccandless,1,PROPN,100.0,patrón,patron:doble s final
+1063,duffield,1,PROPN,100.0,patrón,patron:consonante doble ff
+1064,shue,1,PROPN,100.0,patrón,patron:digrafo sh
+1065,biopic,1,NOUN,0.0,lista,lista
+1066,weimer,1,PROPN,100.0,patrón,patron:w inicial
+1067,motto,1,PROPN,100.0,patrón,patron:consonante doble tt
+1068,merckx,1,PROPN,100.0,patrón,patron:digrafo ck
+1069,hellow,1,PROPN,100.0,patrón,patron:w final
+1070,iceshield,1,ADJ,0.0,patrón,patron:digrafo sh
+1071,sattvica,1,PROPN,100.0,patrón,patron:consonante doble tt
+1072,wintour,1,PROPN,100.0,patrón,patron:w inicial
+1073,clow,1,PROPN,100.0,patrón,patron:w final
+1074,mackey,1,PROPN,100.0,patrón,patron:digrafo ck
+1075,criticising,1,NOUN,0.0,patrón,patron:terminacion -ing
+1076,wattpad,1,PROPN,100.0,patrón,patron:w inicial
+1077,sling,1,PROPN,100.0,patrón,patron:terminacion -ing
+1078,journaling,1,NOUN,0.0,patrón,patron:terminacion -ing
+1079,shepard,1,PROPN,100.0,patrón,patron:digrafo sh
+1080,trapdoor,1,PROPN,100.0,patrón,patron:vocal doble oo
+1081,ticketmaser,1,PROPN,100.0,patrón,patron:digrafo ck
+1082,trisha,1,PROPN,100.0,patrón,patron:digrafo sh
+1083,ziff,1,PROPN,100.0,patrón,patron:consonante doble ff
+1084,rishi,1,PROPN,100.0,patrón,patron:digrafo sh
+1085,cupcake,1,NOUN,0.0,lista,lista
+1086,wirlpool,1,PROPN,100.0,patrón,patron:w inicial
+1087,ffp,1,PROPN,100.0,patrón,patron:consonante doble ff
+1088,himesh,1,PROPN,100.0,patrón,patron:digrafo sh
+1089,melzack,1,PROPN,100.0,patrón,patron:digrafo ck
+1090,shogun,1,PROPN,100.0,patrón,patron:digrafo sh
+1091,yashin,1,PROPN,100.0,patrón,patron:digrafo sh
+1092,henckels,1,PROPN,100.0,patrón,patron:digrafo ck
+1093,bisseck,1,PROPN,100.0,patrón,patron:digrafo ck
+1094,josha,1,PROPN,100.0,patrón,patron:digrafo sh
+1095,hoffenheim,1,PROPN,100.0,patrón,patron:consonante doble ff
+1096,flitwick,1,PROPN,100.0,patrón,patron:digrafo ck
+1097,endless,1,VERB,0.0,patrón,patron:doble s final
+1098,blazer,1,PROPN,100.0,lista,lista
+1099,gameshare,1,PROPN,100.0,patrón,patron:digrafo sh
+1100,doxxing,1,VERB,0.0,patrón,patron:terminacion -ing
+1101,runway,1,PROPN,100.0,lista,lista
+1102,mook,1,PROPN,100.0,patrón,patron:vocal doble oo
+1103,notting,1,PROPN,100.0,patrón,patron:terminacion -ing
+1104,sweetness,1,PROPN,100.0,patrón,patron:doble s final
+1105,shaky,1,PROPN,100.0,patrón,patron:digrafo sh
+1106,knees,1,PROPN,100.0,patrón,patron:grupo kn
+1107,macduff,1,PROPN,100.0,patrón,patron:consonante doble ff
+1108,punching,1,PROPN,100.0,patrón,patron:terminacion -ing
+1109,dinesh,1,PROPN,100.0,patrón,patron:digrafo sh
+1110,bushmills,1,PROPN,100.0,patrón,patron:digrafo sh
+1111,barefoot,1,PROPN,100.0,patrón,patron:vocal doble oo
+1112,hollywoodesca,1,ADJ,0.0,patrón,patron:vocal doble oo
+1113,shogakukan,1,PROPN,100.0,patrón,patron:digrafo sh
+1114,mushoku,1,PROPN,100.0,patrón,patron:digrafo sh
+1115,posscass,1,PROPN,100.0,patrón,patron:doble s final
+1116,withered,1,VERB,0.0,patrón,patron:w inicial
+1117,bartilotti,1,PROPN,100.0,patrón,patron:consonante doble tt
+1118,waf,1,PROPN,100.0,patrón,patron:w inicial
+1119,rosh,1,PROPN,100.0,patrón,patron:digrafo sh
+1120,ratleliff,1,PROPN,100.0,patrón,patron:consonante doble ff
+1121,rockin,1,PROPN,100.0,patrón,patron:digrafo ck
+1122,daviss,1,PROPN,100.0,patrón,patron:doble s final
+1123,sholotan,1,PROPN,100.0,patrón,patron:digrafo sh
+1124,showcito,1,NOUN,0.0,patrón,patron:digrafo sh
+1125,woolworth,1,PROPN,100.0,patrón,patron:w inicial
+1126,waterman,1,PROPN,100.0,patrón,patron:w inicial
+1127,mattew,1,PROPN,100.0,patrón,patron:consonante doble tt
+1128,yack,1,PROPN,100.0,patrón,patron:digrafo ck
+1129,xoom,1,PROPN,100.0,patrón,patron:vocal doble oo
+1130,mamukelashvili,1,PROPN,100.0,patrón,patron:digrafo sh
+1131,mott,1,PROPN,100.0,patrón,patron:consonante doble tt
+1132,moonlit,1,PROPN,100.0,patrón,patron:vocal doble oo
+1133,shanks,1,PROPN,100.0,patrón,patron:digrafo sh
+1134,jarrett,1,PROPN,100.0,patrón,patron:consonante doble tt
+1135,neckwav,1,PROPN,100.0,patrón,patron:digrafo ck
+1136,bishoda,1,PROPN,100.0,patrón,patron:digrafo sh
+1137,coaches,1,NOUN,0.0,lista,lista
+1138,wikimedia,1,PROPN,100.0,patrón,patron:w inicial
+1139,wikipedia,1,PROPN,100.0,patrón,patron:w inicial
+1140,rigoletto,1,PROPN,100.0,patrón,patron:consonante doble tt
+1141,traviatta,1,PROPN,100.0,patrón,patron:consonante doble tt
+1142,nienow,1,PROPN,100.0,patrón,patron:w final
+1143,ceos,1,PROPN,100.0,lista,lista
+1144,deshonesto,1,ADJ,0.0,patrón,patron:digrafo sh
+1145,playbook,1,PROPN,100.0,patrón,patron:vocal doble oo
+1146,lichess,1,PROPN,100.0,patrón,patron:doble s final
+1147,stockfish,1,PROPN,100.0,patrón,patron:digrafo sh
+1148,shereshevsky,1,PROPN,100.0,patrón,patron:digrafo sh
+1149,lewicki,1,PROPN,100.0,patrón,patron:digrafo ck
+1150,login,1,PROPN,100.0,lista,lista
+1151,maloof,1,PROPN,100.0,patrón,patron:vocal doble oo
+1152,shulman,1,PROPN,100.0,patrón,patron:digrafo sh
+1153,outing,1,PROPN,100.0,patrón,patron:terminacion -ing
+1154,finishing,1,NOUN,0.0,patrón,patron:terminacion -ing
+1155,doohan,1,PROPN,100.0,patrón,patron:vocal doble oo
+1156,backplane,1,NOUN,0.0,patrón,patron:digrafo ck
+1157,hershel,1,PROPN,100.0,patrón,patron:digrafo sh
+1158,raperos,1,NOUN,0.0,lista,lista
+1159,resulting,1,NOUN,0.0,patrón,patron:terminacion -ing
+1160,kidulthood,1,PROPN,100.0,patrón,patron:vocal doble oo
+1161,shearer,1,PROPN,100.0,patrón,patron:digrafo sh
+1162,platt,1,PROPN,100.0,patrón,patron:consonante doble tt
+1163,battaner,1,PROPN,100.0,patrón,patron:consonante doble tt
+1164,tokashiki,1,PROPN,100.0,patrón,patron:digrafo sh
+1165,oishi,1,PROPN,100.0,patrón,patron:digrafo sh
+1166,ishirō,1,PROPN,100.0,patrón,patron:digrafo sh
+1167,slow,1,PROPN,100.0,patrón,patron:w final
+1168,onew,1,PROPN,100.0,patrón,patron:w final
+1169,kickflip,1,PROPN,100.0,patrón,patron:digrafo ck
+1170,heycock,1,PROPN,100.0,patrón,patron:digrafo ck
+1171,holness,1,PROPN,100.0,patrón,patron:doble s final
+1172,wournos,1,PROPN,100.0,patrón,patron:w inicial
+1173,mckean,1,PROPN,100.0,patrón,patron:digrafo ck
+1174,sittingbourne,1,PROPN,100.0,patrón,patron:consonante doble tt
+1175,ishiwara,1,PROPN,100.0,patrón,patron:digrafo sh
+1176,blendboss,1,PROPN,100.0,patrón,patron:doble s final
+1177,slushi,1,ADP,0.0,patrón,patron:digrafo sh
+1178,cryoglow,1,PROPN,100.0,patrón,patron:w final
+1179,hashtags,1,NOUN,0.0,lista,lista
+1180,bruckheimer,1,PROPN,100.0,patrón,patron:digrafo ck
+1181,kikosho,1,PROPN,100.0,patrón,patron:digrafo sh
+1182,grinding,1,NOUN,0.0,patrón,patron:terminacion -ing
+1183,foodservice,1,PROPN,100.0,patrón,patron:vocal doble oo
+1184,gillett,1,PROPN,100.0,patrón,patron:consonante doble tt
+1185,less,1,PROPN,100.0,patrón,patron:doble s final
+1186,anyhow,1,VERB,0.0,patrón,patron:w final
+1187,sullyoon,1,PROPN,100.0,patrón,patron:vocal doble oo
+1188,lightmaster,1,PROPN,100.0,patrón,patron:grupo ght
+1189,cartoonification,1,NOUN,0.0,patrón,patron:vocal doble oo
+1190,buttowski,1,PROPN,100.0,patrón,patron:consonante doble tt
+1191,cashi,1,PROPN,100.0,patrón,patron:digrafo sh
+1192,perrette,1,PROPN,100.0,patrón,patron:consonante doble tt
+1193,weiss,1,PROPN,100.0,patrón,patron:w inicial
+1194,preparing,1,PROPN,100.0,patrón,patron:terminacion -ing
+1195,riff,1,NOUN,0.0,patrón,patron:consonante doble ff
+1196,shikishima,1,PROPN,100.0,patrón,patron:digrafo sh
+1197,slosh,1,PROPN,100.0,patrón,patron:digrafo sh
+1198,wirikuta,1,PROPN,100.0,patrón,patron:w inicial
+1199,vishing,1,NOUN,0.0,patrón,patron:terminacion -ing
+1200,leweling,1,PROPN,100.0,patrón,patron:terminacion -ing
+1201,fleetwood,1,PROPN,100.0,patrón,patron:vocal doble oo
+1202,headlights,1,PROPN,100.0,patrón,patron:grupo ght
+1203,blacklist,1,PROPN,100.0,patrón,patron:digrafo ck
+1204,bloods,1,PROPN,100.0,patrón,patron:vocal doble oo
+1205,lollapalooza,1,PROPN,100.0,patrón,patron:vocal doble oo
+1206,truffert,1,PROPN,100.0,patrón,patron:consonante doble ff
+1207,parish,1,PROPN,100.0,patrón,patron:digrafo sh
+1208,tuzashicieron,1,VERB,0.0,patrón,patron:digrafo sh
+1209,westhampton,1,PROPN,100.0,patrón,patron:w inicial
+1210,filmaffinity,1,PROPN,100.0,patrón,patron:consonante doble ff
+1211,myrick,1,PROPN,100.0,patrón,patron:digrafo ck
+1212,burkittsville,1,PROPN,100.0,patrón,patron:consonante doble tt
+1213,shigeru,1,PROPN,100.0,patrón,patron:digrafo sh
+1214,wenses,1,PROPN,100.0,patrón,patron:w inicial
+1215,hätte,1,PROPN,100.0,patrón,patron:consonante doble tt
+1216,loose,1,VERB,0.0,patrón,patron:vocal doble oo
+1217,foodtech,1,PROPN,100.0,patrón,patron:vocal doble oo
+1218,slicks,1,NOUN,0.0,patrón,patron:digrafo ck
+1219,wigglesworth,1,PROPN,100.0,patrón,patron:w inicial
+1220,blackstone,1,PROPN,100.0,patrón,patron:digrafo ck
+1221,betting,1,ADJ,0.0,patrón,patron:terminacion -ing
+1222,charette,1,PROPN,100.0,patrón,patron:consonante doble tt
+1223,woooow,1,PROPN,100.0,patrón,patron:w inicial
+1224,wec,1,PROPN,100.0,patrón,patron:w inicial
+1225,strengthening,1,PROPN,100.0,patrón,patron:terminacion -ing
+1226,ensuring,1,ADJ,0.0,patrón,patron:terminacion -ing
+1227,dtto,1,PROPN,100.0,patrón,patron:consonante doble tt
+1228,shimon,1,PROPN,100.0,patrón,patron:digrafo sh
+1229,stood,1,PROPN,100.0,patrón,patron:vocal doble oo
+1230,affection,1,PROPN,100.0,patrón,patron:consonante doble ff
+1231,somehow,1,PROPN,100.0,patrón,patron:w final
+1232,smartnership,1,PROPN,100.0,patrón,patron:digrafo sh
+1233,relooted,1,PROPN,100.0,patrón,patron:vocal doble oo
+1234,wendyguevara,1,PROPN,100.0,patrón,patron:w inicial
+1235,actress,1,PROPN,100.0,patrón,patron:doble s final
+1236,suffered,1,NOUN,0.0,patrón,patron:consonante doble ff
+1237,merrick,1,PROPN,100.0,patrón,patron:digrafo ck
+1238,shares,1,PROPN,100.0,lista,lista
+1239,shiloh,1,PROPN,100.0,patrón,patron:digrafo sh
+1240,playmaking,1,PROPN,100.0,patrón,patron:terminacion -ing
+1241,showa,1,VERB,0.0,patrón,patron:digrafo sh
+1242,friendship,1,NOUN,0.0,patrón,patron:digrafo sh
+1243,showbiz,1,NOUN,0.0,patrón,patron:digrafo sh
+1244,banners,1,NOUN,0.0,lista,lista
+1245,proraw,1,PROPN,100.0,patrón,patron:w final
+1246,knightley,1,PROPN,100.0,patrón,patron:grupo kn
+1247,caddie,1,NOUN,0.0,lista,lista
+1248,checklist,1,NOUN,0.0,patrón,patron:digrafo ck
+1249,wiktoria,1,PROPN,100.0,patrón,patron:w inicial
+1250,winant,1,PROPN,100.0,patrón,patron:w inicial
+1251,wilmot,1,PROPN,100.0,patrón,patron:w inicial
+1252,longbottom,1,PROPN,100.0,patrón,patron:consonante doble tt
+1253,oshin,1,PROPN,100.0,patrón,patron:digrafo sh
+1254,spooner,1,PROPN,100.0,patrón,patron:vocal doble oo
+1255,moosah,1,PROPN,100.0,patrón,patron:vocal doble oo
+1256,nash,1,PROPN,100.0,patrón,patron:digrafo sh
+1257,warwick,1,PROPN,100.0,patrón,patron:digrafo ck
+1258,lockwood,1,PROPN,100.0,patrón,patron:digrafo ck
+1259,bezvershenko,1,PROPN,100.0,patrón,patron:digrafo sh
+1260,heartbreaking,1,NOUN,0.0,patrón,patron:terminacion -ing
+1261,hunting,1,PROPN,100.0,patrón,patron:terminacion -ing
+1262,quacker,1,PROPN,100.0,patrón,patron:digrafo ck
+1263,disrupting,1,PROPN,100.0,patrón,patron:terminacion -ing
+1264,worthington,1,PROPN,100.0,patrón,patron:w inicial
+1265,marketplaces,1,NOUN,0.0,lista,lista
+1266,shatterverse,1,VERB,0.0,patrón,patron:digrafo sh
+1267,shayr,1,PROPN,100.0,patrón,patron:digrafo sh
+1268,revisiting,1,PROPN,100.0,patrón,patron:terminacion -ing
+1269,sock,1,PROPN,100.0,patrón,patron:digrafo ck
+1270,quattro,1,ADJ,0.0,patrón,patron:consonante doble tt
+1271,ahss,1,PROPN,100.0,patrón,patron:doble s final
+1272,sniffin,1,PROPN,100.0,patrón,patron:consonante doble ff
+1273,isherwood,1,PROPN,100.0,patrón,patron:digrafo sh
+1274,buckett,1,PROPN,100.0,patrón,patron:digrafo ck
+1275,shinhwa,1,PROPN,100.0,patrón,patron:digrafo sh
+1276,lightsticks,1,VERB,0.0,patrón,patron:digrafo ck
+1277,tracker,1,PROPN,100.0,patrón,patron:digrafo ck
+1278,britto,1,PROPN,100.0,patrón,patron:consonante doble tt
+1279,moratti,1,PROPN,100.0,patrón,patron:consonante doble tt
+1280,watanabe,1,PROPN,100.0,patrón,patron:w inicial
+1281,jeffers,1,PROPN,100.0,patrón,patron:consonante doble ff
+1282,picks,1,PROPN,100.0,patrón,patron:digrafo ck
+1283,iteshu,1,PROPN,100.0,patrón,patron:digrafo sh
+1284,wentz,1,PROPN,100.0,patrón,patron:w inicial
+1285,letters,1,PROPN,100.0,patrón,patron:consonante doble tt
+1286,grunge,1,PROPN,100.0,lista,lista
+1287,tottenhamvs,1,PROPN,100.0,patrón,patron:consonante doble tt
+1288,shangcheng,1,PROPN,100.0,patrón,patron:digrafo sh
+1289,noodle,1,PROPN,100.0,patrón,patron:vocal doble oo
+1290,lisette,1,PROPN,100.0,patrón,patron:consonante doble tt
+1291,streetfightermovie,1,PROPN,100.0,patrón,patron:grupo ght
+1292,thicke,1,PROPN,100.0,patrón,patron:digrafo ck
+1293,shoah,1,PROPN,100.0,patrón,patron:digrafo sh
+1294,deshabilitarse,1,VERB,0.0,patrón,patron:digrafo sh
+1295,eastwood,1,PROPN,100.0,patrón,patron:vocal doble oo
+1296,hewlett,1,PROPN,100.0,patrón,patron:consonante doble tt
+1297,wishmaster,1,PROPN,100.0,patrón,patron:digrafo sh
+1298,moonlighting,1,PROPN,100.0,patrón,patron:terminacion -ing
+1299,pizzolatto,1,PROPN,100.0,patrón,patron:consonante doble tt
+1300,shakr,1,PROPN,100.0,patrón,patron:digrafo sh
+1301,fits,1,PROPN,100.0,lista,lista
+1302,dragoon,1,PROPN,100.0,patrón,patron:vocal doble oo
+1303,iannotta,1,PROPN,100.0,patrón,patron:consonante doble tt
+1304,waist,1,NOUN,0.0,patrón,patron:w inicial
+1305,walshe,1,PROPN,100.0,patrón,patron:digrafo sh
+1306,fronckowiak,1,PROPN,100.0,patrón,patron:digrafo ck
+1307,masterclass,1,NOUN,0.0,patrón,patron:doble s final
+1308,targets,1,PROPN,100.0,lista,lista
+1309,wirescreen,1,PROPN,100.0,patrón,patron:w inicial
+1310,wilmington,1,PROPN,100.0,patrón,patron:w inicial
+1311,reheating,1,NOUN,0.0,patrón,patron:terminacion -ing
+1312,folding,1,NOUN,0.0,patrón,patron:terminacion -ing
+1313,gosh,1,PROPN,100.0,patrón,patron:digrafo sh
+1314,wishlists,1,PROPN,100.0,patrón,patron:digrafo sh
+1315,kickstarter,1,PROPN,100.0,patrón,patron:digrafo ck
+1316,madicken,1,PROPN,100.0,patrón,patron:digrafo ck
+1317,gersh,1,PROPN,100.0,patrón,patron:digrafo sh
+1318,sebring,1,PROPN,100.0,patrón,patron:terminacion -ing
+1319,zinckernagel,1,PROPN,100.0,patrón,patron:digrafo ck
+1320,claight,1,PROPN,100.0,patrón,patron:grupo ght
+1321,detecting,1,PROPN,100.0,patrón,patron:terminacion -ing
+1322,sha,1,PROPN,100.0,patrón,patron:digrafo sh
+1323,germanotta,1,PROPN,100.0,patrón,patron:consonante doble tt
+1324,peeling,1,PROPN,100.0,patrón,patron:terminacion -ing
+1325,rosewood,1,PROPN,100.0,patrón,patron:vocal doble oo
+1326,mixes,1,NOUN,0.0,lista,lista
+1327,henning,1,PROPN,100.0,patrón,patron:terminacion -ing
+1328,wallander,1,PROPN,100.0,patrón,patron:w inicial
+1329,boobs,1,PROPN,100.0,patrón,patron:vocal doble oo
+1330,oop,1,NOUN,0.0,patrón,patron:vocal doble oo
+1331,spike,1,PROPN,100.0,lista,lista
+1332,alashik,1,PROPN,100.0,patrón,patron:digrafo sh
+1333,att,1,PROPN,100.0,patrón,patron:consonante doble tt
+1334,chisholm,1,PROPN,100.0,patrón,patron:digrafo sh
+1335,cruijff,1,PROPN,100.0,patrón,patron:consonante doble ff
+1336,toones,1,PROPN,100.0,patrón,patron:vocal doble oo
+1337,deshuesar,1,VERB,0.0,patrón,patron:digrafo sh
+1338,kosher,1,PROPN,100.0,patrón,patron:digrafo sh
+1339,goool,1,NOUN,0.0,patrón,patron:vocal doble oo
+1340,uff,1,PROPN,100.0,patrón,patron:consonante doble ff
+1341,bunker,1,NOUN,0.0,lista,lista
+1342,kristoffer,1,PROPN,100.0,patrón,patron:consonante doble ff
+1343,forgetting,1,PROPN,100.0,patrón,patron:terminacion -ing
+1344,laisha,1,PROPN,100.0,patrón,patron:digrafo sh
+1345,wilkins,1,PROPN,100.0,patrón,patron:w inicial
+1346,striking,1,NOUN,0.0,patrón,patron:terminacion -ing
+1347,rebranding,1,NOUN,0.0,patrón,patron:terminacion -ing
+1348,ufffffffffff,1,PROPN,100.0,patrón,patron:consonante doble ff
+1349,uckermann,1,PROPN,100.0,patrón,patron:digrafo ck
+1350,trocks,1,PROPN,100.0,patrón,patron:digrafo ck
+1351,hancko,1,PROPN,100.0,patrón,patron:digrafo ck
+1352,walther,1,PROPN,100.0,patrón,patron:w inicial
+1353,schloss,1,PROPN,100.0,patrón,patron:doble s final
+1354,cataloochee,1,PROPN,100.0,patrón,patron:vocal doble oo
+1355,graff,1,PROPN,100.0,patrón,patron:consonante doble ff
+1356,shinta,1,PROPN,100.0,patrón,patron:digrafo sh
+1357,woodroffe,1,PROPN,100.0,patrón,patron:w inicial
+1358,kullick,1,PROPN,100.0,patrón,patron:digrafo ck
+1359,wenhammar,1,PROPN,100.0,patrón,patron:w inicial
+1360,attackive,1,PROPN,100.0,patrón,patron:digrafo ck
+1361,finisher,1,PROPN,100.0,patrón,patron:digrafo sh
+1362,mengesha,1,PROPN,100.0,patrón,patron:digrafo sh
+1363,nuthing,1,PROPN,100.0,patrón,patron:terminacion -ing
+1364,shai,1,PROPN,100.0,patrón,patron:digrafo sh
+1365,shultz,1,PROPN,100.0,patrón,patron:digrafo sh
+1366,shiro,1,PROPN,100.0,patrón,patron:digrafo sh
+1367,difficile,1,PROPN,100.0,patrón,patron:consonante doble ff
+1368,favaretto,1,PROPN,100.0,patrón,patron:consonante doble tt
+1369,performances,1,NOUN,0.0,lista,lista
+1370,auckand,1,PROPN,100.0,patrón,patron:digrafo ck
+1371,wifredo,1,PROPN,100.0,patrón,patron:w inicial
+1372,swedish,1,PROPN,100.0,patrón,patron:digrafo sh
+1373,shiny,1,PROPN,100.0,patrón,patron:digrafo sh
+1374,impasse,1,NOUN,0.0,lista,lista
+1375,shira,1,PROPN,100.0,patrón,patron:digrafo sh
+1376,deepfake,1,VERB,0.0,lista,lista
+1377,snapshot,1,PROPN,100.0,patrón,patron:digrafo sh
+1378,hostess,1,PROPN,100.0,patrón,patron:doble s final
+1379,freight,1,ADJ,0.0,patrón,patron:grupo ght
+1380,ackermann,1,PROPN,100.0,patrón,patron:digrafo ck
+1381,ishar,1,PROPN,100.0,patrón,patron:digrafo sh
+1382,esgtools,1,PROPN,100.0,patrón,patron:vocal doble oo
+1383,grctools,1,PROPN,100.0,patrón,patron:vocal doble oo
+1384,isotools,1,PROPN,100.0,patrón,patron:vocal doble oo
+1385,hsetools,1,PROPN,100.0,patrón,patron:vocal doble oo
+1386,truss,1,PROPN,100.0,patrón,patron:doble s final
+1387,toons,1,PROPN,100.0,patrón,patron:vocal doble oo
+1388,shortstop,1,PROPN,100.0,patrón,patron:digrafo sh
+1389,orishas,1,PROPN,100.0,patrón,patron:digrafo sh
+1390,goofy,1,PROPN,100.0,patrón,patron:vocal doble oo
+1391,smash,1,PROPN,100.0,lista,lista
+1392,boomdog,1,PROPN,100.0,patrón,patron:vocal doble oo
+1393,battlefront,1,PROPN,100.0,patrón,patron:consonante doble tt
+1394,letter,1,PROPN,100.0,patrón,patron:consonante doble tt
+1395,took,1,PROPN,100.0,patrón,patron:vocal doble oo
+1396,grew,1,NOUN,0.0,patrón,patron:w final
+1397,exchanging,1,NOUN,0.0,patrón,patron:terminacion -ing
+1398,walked,1,ADJ,0.0,patrón,patron:w inicial
+1399,ashanti,1,PROPN,100.0,patrón,patron:digrafo sh
+1400,yoshida,1,PROPN,100.0,patrón,patron:digrafo sh
+1401,plotter,1,PROPN,100.0,patrón,patron:consonante doble tt
+1402,winstead,1,PROPN,100.0,patrón,patron:w inicial
+1403,luiss,1,PROPN,100.0,patrón,patron:doble s final
+1404,mishkin,1,PROPN,100.0,patrón,patron:digrafo sh
+1405,megawatt,1,NOUN,0.0,patrón,patron:consonante doble tt
+1406,selick,1,PROPN,100.0,patrón,patron:digrafo ck
+1407,wisborg,1,PROPN,100.0,patrón,patron:w inicial
+1408,meaning,1,PROPN,100.0,patrón,patron:terminacion -ing
+1409,jaffe,1,PROPN,100.0,patrón,patron:consonante doble ff
+1410,rockabilly,1,NOUN,0.0,patrón,patron:digrafo ck
+1411,duffer,1,PROPN,100.0,patrón,patron:consonante doble ff
+1412,sidekick,1,PROPN,100.0,patrón,patron:digrafo ck
+1413,whiplash,1,PROPN,100.0,patrón,patron:digrafo sh
+1414,shuter,1,PROPN,100.0,patrón,patron:digrafo sh
+1415,wielicki,1,PROPN,100.0,patrón,patron:digrafo ck
+1416,blacks,1,PROPN,100.0,patrón,patron:digrafo ck
+1417,flashcards,1,ADJ,0.0,patrón,patron:digrafo sh
+1418,walters,1,PROPN,100.0,patrón,patron:w inicial
+1419,upskilling,1,PROPN,100.0,patrón,patron:terminacion -ing
+1420,reskilling,1,NOUN,0.0,patrón,patron:terminacion -ing
+1421,wolfson,1,PROPN,100.0,patrón,patron:w inicial
+1422,fettuccine,1,NOUN,0.0,patrón,patron:consonante doble tt
+1423,waha,1,PROPN,100.0,patrón,patron:w inicial
+1424,minutti,1,PROPN,100.0,patrón,patron:consonante doble tt
+1425,testflight,1,PROPN,100.0,patrón,patron:grupo ght
+1426,andatti,1,NOUN,0.0,patrón,patron:consonante doble tt
+1427,toppenish,1,PROPN,100.0,patrón,patron:digrafo sh
+1428,shailene,1,PROPN,100.0,patrón,patron:digrafo sh
+1429,woodley,1,PROPN,100.0,patrón,patron:w inicial
+1430,waters,1,PROPN,100.0,patrón,patron:w inicial
+1431,wolrd,1,PROPN,100.0,patrón,patron:w inicial
+1432,dewitt,1,PROPN,100.0,patrón,patron:consonante doble tt
+1433,schiffer,1,PROPN,100.0,patrón,patron:consonante doble ff
+1434,wasl,1,PROPN,100.0,patrón,patron:w inicial
+1435,morissette,1,PROPN,100.0,patrón,patron:consonante doble tt
+1436,lasting,1,PROPN,100.0,patrón,patron:terminacion -ing
+1437,shippeo,1,NOUN,0.0,patrón,patron:digrafo sh
+1438,inverness,1,PROPN,100.0,patrón,patron:doble s final
+1439,rashord,1,PROPN,100.0,patrón,patron:digrafo sh
+1440,shenka,1,PROPN,100.0,patrón,patron:digrafo sh
+1441,tracksuits,1,PROPN,100.0,patrón,patron:digrafo ck
+1442,upgrade,1,NOUN,0.0,lista,lista
+1443,pickard,1,PROPN,100.0,patrón,patron:digrafo ck
+1444,freelancers,1,NOUN,0.0,lista,lista
+1445,surratt,1,PROPN,100.0,patrón,patron:consonante doble tt
+1446,jeffry,1,PROPN,100.0,patrón,patron:consonante doble ff
+1447,waalwijk,1,PROPN,100.0,patrón,patron:w inicial
+1448,luhnow,1,PROPN,100.0,patrón,patron:w final
+1449,weghorst,1,PROPN,100.0,patrón,patron:w inicial
+1450,lutsharel,1,PROPN,100.0,patrón,patron:digrafo sh
+1451,celebrating,1,PROPN,100.0,patrón,patron:terminacion -ing
+1452,attitude,1,PROPN,100.0,patrón,patron:consonante doble tt
+1453,gotta,1,PROPN,100.0,patrón,patron:consonante doble tt
+1454,sherif,1,PROPN,100.0,patrón,patron:digrafo sh
+1455,ashlyn,1,PROPN,100.0,patrón,patron:digrafo sh
+1456,datashake,1,PROPN,100.0,patrón,patron:digrafo sh
+1457,worldcup,1,PROPN,100.0,patrón,patron:w inicial
+1458,zooey,1,PROPN,100.0,patrón,patron:vocal doble oo
+1459,shinji,1,PROPN,100.0,patrón,patron:digrafo sh
+1460,highlight,1,PROPN,100.0,patrón,patron:grupo ght
+1461,holeshot,1,NOUN,0.0,patrón,patron:digrafo sh
+1462,reaffirming,1,PROPN,100.0,patrón,patron:terminacion -ing
+1463,smooth,1,ADJ,0.0,patrón,patron:vocal doble oo
+1464,wetpaint,1,PROPN,100.0,patrón,patron:w inicial
+1465,woltemade,1,PROPN,100.0,patrón,patron:w inicial
+1466,wirecutter,1,PROPN,100.0,patrón,patron:w inicial
+1467,weightless,1,PROPN,100.0,patrón,patron:w inicial
+1468,fansigning,1,NOUN,0.0,patrón,patron:terminacion -ing
+1469,hoods,1,PROPN,100.0,patrón,patron:vocal doble oo
+1470,brightside,1,PROPN,100.0,patrón,patron:grupo ght
+1471,dancefloor,1,PROPN,100.0,patrón,patron:vocal doble oo
+1472,wilco,1,PROPN,100.0,patrón,patron:w inicial
+1473,bliss,1,PROPN,100.0,patrón,patron:doble s final
+1474,wrapping,1,PROPN,100.0,patrón,patron:terminacion -ing
+1475,watchdogs,1,PROPN,100.0,patrón,patron:w inicial
+1476,pritchett,1,PROPN,100.0,patrón,patron:consonante doble tt
+1477,vivobook,1,PROPN,100.0,patrón,patron:vocal doble oo
+1478,weighs,1,PROPN,100.0,patrón,patron:w inicial
+1479,pinewood,1,PROPN,100.0,patrón,patron:vocal doble oo
+1480,onslaught,1,PROPN,100.0,patrón,patron:grupo ght
+1481,privacy,1,PROPN,100.0,lista,lista
+1482,logicfolding,1,PROPN,100.0,patrón,patron:terminacion -ing
+1483,showdy,1,PROPN,100.0,patrón,patron:digrafo sh
+1484,shougei,1,PROPN,100.0,patrón,patron:digrafo sh
+1485,cookie,1,NOUN,0.0,lista,lista
+1486,stuffing,1,PROPN,100.0,patrón,patron:terminacion -ing
+1487,warnermount,1,PROPN,100.0,patrón,patron:w inicial
+1488,sticker,1,NOUN,0.0,patrón,patron:digrafo ck
+1489,drifting,1,NOUN,0.0,patrón,patron:terminacion -ing
+1490,abdusattorov,1,PROPN,100.0,patrón,patron:consonante doble tt
+1491,shakhriyar,1,PROPN,100.0,patrón,patron:digrafo sh
+1492,shareholder,1,VERB,0.0,patrón,patron:digrafo sh
+1493,shire,1,PROPN,100.0,patrón,patron:digrafo sh
+1494,marnoo,1,PROPN,100.0,patrón,patron:vocal doble oo
+1495,wil,1,PROPN,100.0,patrón,patron:w inicial
+1496,shortlist,1,NOUN,0.0,patrón,patron:digrafo sh
+1497,choshu,1,PROPN,100.0,patrón,patron:digrafo sh
+1498,gooooooool,1,PROPN,100.0,patrón,patron:vocal doble oo
+1499,deshebrar,1,VERB,0.0,patrón,patron:digrafo sh
+1500,koonings,1,PROPN,100.0,patrón,patron:vocal doble oo
+1501,fools,1,PROPN,100.0,patrón,patron:vocal doble oo
+1502,sicko,1,PROPN,100.0,patrón,patron:digrafo ck
+1503,mattheiu,1,PROPN,100.0,patrón,patron:consonante doble tt
+1504,mackensie,1,PROPN,100.0,patrón,patron:digrafo ck
+1505,garrick,1,PROPN,100.0,patrón,patron:digrafo ck
+1506,shearman,1,PROPN,100.0,patrón,patron:digrafo sh
+1507,raffaella,1,PROPN,100.0,patrón,patron:consonante doble ff
+1508,winters,1,PROPN,100.0,patrón,patron:w inicial
+1509,gattuso,1,PROPN,100.0,patrón,patron:consonante doble tt
+1510,frattesi,1,PROPN,100.0,patrón,patron:consonante doble tt
+1511,pinkett,1,PROPN,100.0,patrón,patron:consonante doble tt
+1512,schlittler,1,PROPN,100.0,patrón,patron:consonante doble tt
+1513,schlitter,1,PROPN,100.0,patrón,patron:consonante doble tt
+1514,sparring,1,NOUN,0.0,patrón,patron:terminacion -ing
+1515,shaye,1,PROPN,100.0,patrón,patron:digrafo sh
+1516,ishiguro,1,PROPN,100.0,patrón,patron:digrafo sh
+1517,bollywood,1,PROPN,100.0,patrón,patron:vocal doble oo
+1518,muldoonactor,1,PROPN,100.0,patrón,patron:vocal doble oo
+1519,ronettes,1,PROPN,100.0,patrón,patron:consonante doble tt
+1520,shalit,1,PROPN,100.0,patrón,patron:digrafo sh
+1521,nightcall,1,PROPN,100.0,patrón,patron:grupo ght
+1522,ashford,1,PROPN,100.0,patrón,patron:digrafo sh
+1523,sheik,1,PROPN,100.0,patrón,patron:digrafo sh
+1524,breathing,1,PROPN,100.0,patrón,patron:terminacion -ing
+1525,kadosh,1,PROPN,100.0,patrón,patron:digrafo sh
+1526,tracking,1,PROPN,100.0,patrón,patron:terminacion -ing
+1527,foot,1,PROPN,100.0,patrón,patron:vocal doble oo
+1528,ashenfelter,1,PROPN,100.0,patrón,patron:digrafo sh
+1529,shadaloo,1,PROPN,100.0,patrón,patron:digrafo sh
+1530,peck,1,PROPN,100.0,patrón,patron:digrafo ck
+1531,bleeding,1,PROPN,100.0,patrón,patron:terminacion -ing
+1532,guess,1,PROPN,100.0,patrón,patron:doble s final
+1533,shetty,1,PROPN,100.0,patrón,patron:digrafo sh
+1534,wainer,1,PROPN,100.0,patrón,patron:w inicial
+1535,shaboozey,1,PROPN,100.0,patrón,patron:digrafo sh
+1536,shay,1,PROPN,100.0,patrón,patron:digrafo sh
+1537,waivers,1,PROPN,100.0,patrón,patron:w inicial
+1538,scripting,1,NOUN,0.0,patrón,patron:terminacion -ing
+1539,leveling,1,PROPN,100.0,patrón,patron:terminacion -ing
+1540,kicker,1,PROPN,100.0,patrón,patron:digrafo ck
+1541,shaddix,1,PROPN,100.0,patrón,patron:digrafo sh
+1542,wetmore,1,PROPN,100.0,patrón,patron:w inicial
+1543,faithless,1,PROPN,100.0,patrón,patron:doble s final
+1544,weircantante,1,PROPN,100.0,patrón,patron:w inicial
+1545,peluffo,1,PROPN,100.0,patrón,patron:consonante doble ff
+1546,shibayamadirector,1,PROPN,100.0,patrón,patron:digrafo sh
+1547,buffy,1,PROPN,100.0,patrón,patron:consonante doble ff
+1548,krofftproductor,1,PROPN,100.0,patrón,patron:consonante doble ff
+1549,mishelle,1,PROPN,100.0,patrón,patron:digrafo sh
+1550,dancing,1,PROPN,100.0,patrón,patron:terminacion -ing
+1551,delighted,1,PROPN,100.0,patrón,patron:grupo ght
+1552,meldrick,1,PROPN,100.0,patrón,patron:digrafo ck
+1553,mitsubishi,1,PROPN,100.0,patrón,patron:digrafo sh
+1554,merenglass,1,PROPN,100.0,patrón,patron:doble s final
+1555,toshiro,1,PROPN,100.0,patrón,patron:digrafo sh
+1556,weak,1,PROPN,100.0,patrón,patron:w inicial
+1557,aoashi,1,PROPN,100.0,patrón,patron:digrafo sh
+1558,wweraw,1,PROPN,100.0,patrón,patron:w final
+1559,awakening,1,PROPN,100.0,patrón,patron:terminacion -ing
+1560,sass,1,PROPN,100.0,patrón,patron:doble s final
+1561,jacksoncantante,1,ADV,0.0,patrón,patron:digrafo ck
+1562,waterfront,1,PROPN,100.0,patrón,patron:w inicial
+1563,whoop,1,PROPN,100.0,patrón,patron:vocal doble oo
+1564,welly,1,PROPN,100.0,patrón,patron:w inicial
+1565,overnight,1,NOUN,0.0,patrón,patron:grupo ght
+1566,sorceress,1,PROPN,100.0,patrón,patron:doble s final
+1567,donizetti,1,PROPN,100.0,patrón,patron:consonante doble tt
+1568,homeless,1,PROPN,100.0,patrón,patron:doble s final
+1569,nightcrawler,1,PROPN,100.0,patrón,patron:grupo ght
+1570,parrott,1,PROPN,100.0,patrón,patron:consonante doble tt
+1571,knockout,1,PROPN,100.0,lista,lista
+1572,leaving,1,VERB,0.0,patrón,patron:terminacion -ing
+1573,challenging,1,NOUN,0.0,patrón,patron:terminacion -ing
+1574,finish,1,VERB,0.0,patrón,patron:digrafo sh
+1575,supervooc,1,PROPN,100.0,patrón,patron:vocal doble oo
+1576,airvooc,1,PROPN,100.0,patrón,patron:vocal doble oo
+1577,treffers,1,PROPN,100.0,patrón,patron:consonante doble ff
+1578,cancelling,1,PROPN,100.0,patrón,patron:terminacion -ing
+1579,stenshorne,1,PROPN,100.0,patrón,patron:digrafo sh
+1580,bigalow,1,PROPN,100.0,patrón,patron:w final
+1581,città,1,NOUN,0.0,patrón,patron:consonante doble tt
+1582,mattarella,1,PROPN,100.0,patrón,patron:consonante doble tt
+1583,cejasssss,1,NOUN,0.0,patrón,patron:doble s final
+1584,kitten,1,PROPN,100.0,patrón,patron:consonante doble tt
+1585,cashat,1,PROPN,100.0,patrón,patron:digrafo sh
+1586,asher,1,PROPN,100.0,patrón,patron:digrafo sh
+1587,webterminal,1,PROPN,100.0,patrón,patron:w inicial
+1588,afterwork,1,PROPN,100.0,lista,lista
+1589,herring,1,PROPN,100.0,patrón,patron:terminacion -ing
+1590,wirth,1,PROPN,100.0,patrón,patron:w inicial
+1591,pickups,1,VERB,0.0,patrón,patron:digrafo ck
+1592,camping,1,PROPN,100.0,lista,lista
+1593,rasuwagashi,1,PROPN,100.0,patrón,patron:digrafo sh
+1594,slaughter,1,PROPN,100.0,patrón,patron:grupo ght
+1595,hips,1,PROPN,100.0,lista,lista
+1596,everett,1,PROPN,100.0,patrón,patron:consonante doble tt
+1597,nollywood,1,PROPN,100.0,patrón,patron:vocal doble oo
+1598,beette,1,PROPN,100.0,patrón,patron:consonante doble tt
+1599,finnick,1,PROPN,100.0,patrón,patron:digrafo ck
+1600,buckley,1,PROPN,100.0,patrón,patron:digrafo ck
+1601,tipling,1,NOUN,0.0,patrón,patron:terminacion -ing
+1602,gush,1,PROPN,100.0,patrón,patron:digrafo sh
+1603,bloodline,1,PROPN,100.0,patrón,patron:vocal doble oo
+1604,nominees,1,PROPN,100.0,lista,lista
+1605,pavarotti,1,PROPN,100.0,patrón,patron:consonante doble tt
+1606,steffano,1,PROPN,100.0,patrón,patron:consonante doble ff
+1607,flattering,1,NOUN,0.0,patrón,patron:terminacion -ing
+1608,grushka,1,PROPN,100.0,patrón,patron:digrafo sh
+1609,saying,1,NOUN,0.0,patrón,patron:terminacion -ing
+1610,sugarbush,1,PROPN,100.0,patrón,patron:digrafo sh
+1611,manufacturing,1,PROPN,100.0,patrón,patron:terminacion -ing
+1612,diritto,1,NOUN,0.0,patrón,patron:consonante doble tt
+1613,rockalternativo,1,ADJ,0.0,patrón,patron:digrafo ck
+1614,montabetti,1,PROPN,100.0,patrón,patron:consonante doble tt
+1615,wrack,1,PROPN,100.0,patrón,patron:digrafo ck
+1616,youcanseeeverything,1,PROPN,100.0,patrón,patron:terminacion -ing
+1617,fernanfloo,1,PROPN,100.0,patrón,patron:vocal doble oo
+1618,sheva,1,PROPN,100.0,patrón,patron:digrafo sh
+1619,bolooki,1,PROPN,100.0,patrón,patron:vocal doble oo
+1620,panettiete,1,PROPN,100.0,patrón,patron:consonante doble tt
+1621,boomerang,1,PROPN,100.0,patrón,patron:vocal doble oo
+1622,pickford,1,PROPN,100.0,patrón,patron:digrafo ck
+1623,weir,1,PROPN,100.0,patrón,patron:w inicial
+1624,wullaert,1,PROPN,100.0,patrón,patron:w inicial
+1625,mattia,1,PROPN,100.0,patrón,patron:consonante doble tt
+1626,lewitt,1,PROPN,100.0,patrón,patron:consonante doble tt
+1627,jarmush,1,PROPN,100.0,patrón,patron:digrafo sh
+1628,rashida,1,PROPN,100.0,patrón,patron:digrafo sh
+1629,locke,1,PROPN,100.0,patrón,patron:digrafo ck
+1630,gnss,1,PROPN,100.0,patrón,patron:doble s final
+1631,gshow,1,PROPN,100.0,patrón,patron:digrafo sh
+1632,hendrickson,1,PROPN,100.0,patrón,patron:digrafo ck
+1633,wayuu,1,PROPN,100.0,patrón,patron:w inicial
+1634,warao,1,PROPN,100.0,patrón,patron:w inicial
+1635,modem,1,NOUN,0.0,lista,lista
+1636,werewulf,1,PROPN,100.0,patrón,patron:w inicial
+1637,rameshbabu,1,PROPN,100.0,patrón,patron:digrafo sh
+1638,smalling,1,PROPN,100.0,patrón,patron:terminacion -ing
+1639,attacking,1,PROPN,100.0,patrón,patron:terminacion -ing
+1640,oerding,1,PROPN,100.0,patrón,patron:terminacion -ing
+1641,seeing,1,NOUN,0.0,patrón,patron:terminacion -ing
+1642,hamish,1,PROPN,100.0,patrón,patron:digrafo sh
+1643,neckarsulm,1,PROPN,100.0,patrón,patron:digrafo ck
+1644,catterall,1,PROPN,100.0,patrón,patron:consonante doble tt
+1645,listening,1,NOUN,0.0,patrón,patron:terminacion -ing
+1646,osher,1,PROPN,100.0,patrón,patron:digrafo sh
+1647,fittipaldi,1,PROPN,100.0,patrón,patron:consonante doble tt
+1648,highlighting,1,PROPN,100.0,patrón,patron:terminacion -ing
+1649,mickiewicz,1,PROPN,100.0,patrón,patron:digrafo ck
+1650,haslett,1,PROPN,100.0,patrón,patron:consonante doble tt
+1651,woong,1,PROPN,100.0,patrón,patron:w inicial
+1652,benvenutti,1,PROPN,100.0,patrón,patron:consonante doble tt
+1653,weegree,1,PROPN,100.0,patrón,patron:w inicial
+1654,taking,1,PROPN,100.0,patrón,patron:terminacion -ing
+1655,loathing,1,PROPN,100.0,patrón,patron:terminacion -ing
+1656,waterpolista,1,NOUN,0.0,patrón,patron:w inicial
+1657,bushiribana,1,PROPN,100.0,patrón,patron:digrafo sh
+1658,kasherov,1,PROPN,100.0,patrón,patron:digrafo sh
+1659,unfollow,1,PROPN,100.0,patrón,patron:w final
+1660,brass,1,PROPN,100.0,patrón,patron:doble s final
+1661,wailk,1,PROPN,100.0,patrón,patron:w inicial
+1662,mckinley,1,PROPN,100.0,patrón,patron:digrafo ck
+1663,gorakshep,1,PROPN,100.0,patrón,patron:digrafo sh
+1664,shailesh,1,PROPN,100.0,patrón,patron:digrafo sh
+1665,krishna,1,PROPN,100.0,patrón,patron:digrafo sh
+1666,wat,1,PROPN,100.0,patrón,patron:w inicial
+1667,photoshoots,1,NOUN,0.0,patrón,patron:digrafo sh
+1668,knäbel,1,PROPN,100.0,patrón,patron:grupo kn
+1669,rashee,1,PROPN,100.0,patrón,patron:digrafo sh
+1670,thurgood,1,PROPN,100.0,patrón,patron:vocal doble oo
+1671,reckell,1,PROPN,100.0,patrón,patron:digrafo ck
+1672,jacks,1,PROPN,100.0,patrón,patron:digrafo ck
+1673,attilio,1,PROPN,100.0,patrón,patron:consonante doble tt
+1674,deshabiliten,1,VERB,0.0,patrón,patron:digrafo sh
+1675,iffhs,1,PROPN,100.0,patrón,patron:consonante doble ff
+1676,ishmael,1,PROPN,100.0,patrón,patron:digrafo sh
+1677,backa,1,PROPN,100.0,patrón,patron:digrafo ck
+1678,browning,1,PROPN,100.0,patrón,patron:terminacion -ing
+1679,sheenba,1,PROPN,100.0,patrón,patron:digrafo sh
+1680,betraying,1,PROPN,100.0,patrón,patron:terminacion -ing
+1681,songwriting,1,PROPN,100.0,patrón,patron:terminacion -ing
+1682,wechsler,1,PROPN,100.0,patrón,patron:w inicial
+1683,beckett,1,PROPN,100.0,patrón,patron:digrafo ck
+1684,sow,1,PROPN,100.0,patrón,patron:w final
+1685,morrish,1,PROPN,100.0,patrón,patron:digrafo sh
+1686,rattler,1,PROPN,100.0,patrón,patron:consonante doble tt
+1687,rushville,1,PROPN,100.0,patrón,patron:digrafo sh
+1688,trotters,1,PROPN,100.0,patrón,patron:consonante doble tt
+1689,wojtuszek,1,PROPN,100.0,patrón,patron:w inicial
+1690,wuppertal,1,PROPN,100.0,patrón,patron:w inicial
+1691,matthias,1,PROPN,100.0,patrón,patron:consonante doble tt
+1692,nicks,1,PROPN,100.0,patrón,patron:digrafo ck
+1693,distinguished,1,PROPN,100.0,patrón,patron:digrafo sh
+1694,venture,1,NOUN,0.0,lista,lista
+1695,mobilizing,1,PROPN,100.0,patrón,patron:terminacion -ing
+1696,sutton,1,PROPN,100.0,patrón,patron:consonante doble tt
+1697,smashing,1,PROPN,100.0,patrón,patron:terminacion -ing
+1698,kurimanzutto,1,ADJ,0.0,patrón,patron:consonante doble tt
+1699,follow,1,PROPN,100.0,patrón,patron:w final
+1700,semirring,1,NOUN,0.0,patrón,patron:terminacion -ing
+1701,onepass,1,PROPN,100.0,patrón,patron:doble s final
+1702,deleting,1,NOUN,0.0,patrón,patron:terminacion -ing
+1703,escorting,1,PROPN,100.0,patrón,patron:terminacion -ing
+1704,rette,1,PROPN,100.0,patrón,patron:consonante doble tt
+1705,janick,1,PROPN,100.0,patrón,patron:digrafo ck
+1706,nicko,1,PROPN,100.0,patrón,patron:digrafo ck
+1707,woltke,1,PROPN,100.0,patrón,patron:w inicial
+1708,withdrawn,1,NOUN,0.0,patrón,patron:w inicial
+1709,wuf,1,PROPN,100.0,patrón,patron:w inicial
+1710,eyeliner,1,NOUN,0.0,lista,lista
+1711,deshoras,1,NOUN,0.0,patrón,patron:digrafo sh
+1712,mindfulness,1,NOUN,0.0,patrón,patron:doble s final
+1713,tracklist,1,PROPN,100.0,lista,lista
+1714,afternoon,1,ADJ,0.0,patrón,patron:vocal doble oo
+1715,innings,1,PROPN,100.0,lista,lista
+1716,chuckyy,1,PROPN,100.0,patrón,patron:digrafo ck
+1717,nightmare,1,PROPN,100.0,patrón,patron:grupo ght
+1718,traffickers,1,PROPN,100.0,patrón,patron:digrafo ck
+1719,affiliated,1,NOUN,0.0,patrón,patron:consonante doble ff
+1720,gatto,1,PROPN,100.0,patrón,patron:consonante doble tt
+1721,starfighter,1,PROPN,100.0,patrón,patron:grupo ght
+1722,gosling,1,PROPN,100.0,patrón,patron:terminacion -ing
+1723,kristoff,1,PROPN,100.0,patrón,patron:consonante doble ff
+1724,fellowship,1,PROPN,100.0,patrón,patron:digrafo sh
+1725,elring,1,PROPN,100.0,patrón,patron:terminacion -ing
+1726,hash,1,PROPN,100.0,patrón,patron:digrafo sh
+1727,westfield,1,PROPN,100.0,patrón,patron:w inicial
+1728,sailing,1,PROPN,100.0,patrón,patron:terminacion -ing
+1729,freckles,1,PROPN,100.0,patrón,patron:digrafo ck
+1730,wits,1,PROPN,100.0,patrón,patron:w inicial
+1731,gays,1,NOUN,0.0,lista,lista
+1732,improving,1,PROPN,100.0,patrón,patron:terminacion -ing
+1733,restricting,1,PROPN,100.0,patrón,patron:terminacion -ing
+1734,spanish,1,PROPN,100.0,patrón,patron:digrafo sh
+1735,wagoner,1,PROPN,100.0,patrón,patron:w inicial
+1736,flashcharge,1,PROPN,100.0,patrón,patron:digrafo sh
+1737,manning,1,PROPN,100.0,patrón,patron:terminacion -ing
+1738,wasta,1,PROPN,100.0,patrón,patron:w inicial
+1739,ghaffar,1,PROPN,100.0,patrón,patron:consonante doble ff
+1740,fought,1,PROPN,100.0,patrón,patron:grupo ght
+1741,agroboom,1,PROPN,100.0,patrón,patron:vocal doble oo
+1742,caffenio,1,PROPN,100.0,patrón,patron:consonante doble ff
+1743,hormigooooooooooooolll,1,PROPN,100.0,patrón,patron:vocal doble oo
+1744,shav,1,PROPN,100.0,patrón,patron:digrafo sh
+1745,emitter,1,PROPN,100.0,patrón,patron:consonante doble tt
+1746,hoosiers,1,PROPN,100.0,patrón,patron:vocal doble oo
+1747,blackberry,1,PROPN,100.0,patrón,patron:digrafo ck
+1748,mckibbin,1,PROPN,100.0,patrón,patron:digrafo ck
+1749,oosthuizen,1,PROPN,100.0,patrón,patron:vocal doble oo
+1750,maletti,1,PROPN,100.0,patrón,patron:consonante doble tt
+1751,sosnick,1,PROPN,100.0,patrón,patron:digrafo ck
+1752,wurzdesign,1,PROPN,100.0,patrón,patron:w inicial
+1753,wurz,1,PROPN,100.0,patrón,patron:w inicial
+1754,attac,1,PROPN,100.0,patrón,patron:consonante doble tt
+1755,brumlow,1,PROPN,100.0,patrón,patron:w final
+1756,krishney,1,PROPN,100.0,patrón,patron:digrafo sh
+1757,uttarakhand,1,PROPN,100.0,patrón,patron:consonante doble tt
+1758,daishoho,1,PROPN,100.0,patrón,patron:digrafo sh
+1759,takeshi,1,PROPN,100.0,patrón,patron:digrafo sh
+1760,masashi,1,PROPN,100.0,patrón,patron:digrafo sh
+1761,yokoshuho,1,PROPN,100.0,patrón,patron:digrafo sh
+1762,shuki,1,PROPN,100.0,patrón,patron:digrafo sh
+1763,toshiki,1,PROPN,100.0,patrón,patron:digrafo sh
+1764,boing,1,PROPN,100.0,patrón,patron:terminacion -ing
+1765,mccormick,1,PROPN,100.0,patrón,patron:digrafo ck
+1766,shiko,1,PROPN,100.0,patrón,patron:digrafo sh
+1767,kool,1,PROPN,100.0,patrón,patron:vocal doble oo
+1768,roffe,1,PROPN,100.0,patrón,patron:consonante doble ff
+1769,shoukai,1,PROPN,100.0,patrón,patron:digrafo sh
+1770,shilanmu,1,PROPN,100.0,patrón,patron:digrafo sh
+1771,foresight,1,PROPN,100.0,patrón,patron:grupo ght
+1772,balluff,1,PROPN,100.0,patrón,patron:consonante doble ff
+1773,romancing,1,PROPN,100.0,patrón,patron:terminacion -ing
+1774,flew,1,PROPN,100.0,patrón,patron:w final
+1775,welter,1,PROPN,100.0,patrón,patron:w inicial
+1776,fayette,1,PROPN,100.0,patrón,patron:consonante doble tt
+1777,sneakers,1,PROPN,100.0,lista,lista
+1778,hyperloop,1,PROPN,100.0,patrón,patron:vocal doble oo
+1779,moo,1,PROPN,100.0,patrón,patron:vocal doble oo
+1780,madripoor,1,PROPN,100.0,patrón,patron:vocal doble oo
+1781,soctt,1,PROPN,100.0,patrón,patron:consonante doble tt
+1782,pizzetti,1,PROPN,100.0,patrón,patron:consonante doble tt
+1783,poole,1,PROPN,100.0,patrón,patron:vocal doble oo
+1784,petter,1,PROPN,100.0,patrón,patron:consonante doble tt
+1785,shrunk,1,PROPN,100.0,patrón,patron:digrafo sh
+1786,detailing,1,NOUN,0.0,patrón,patron:terminacion -ing
+1787,sheij,1,PROPN,100.0,patrón,patron:digrafo sh
+1788,diosmiooo,1,PROPN,100.0,patrón,patron:vocal doble oo
+1789,wann,1,PROPN,100.0,patrón,patron:w inicial
+1790,daneshvar,1,PROPN,100.0,patrón,patron:digrafo sh
+1791,westfalenstadion,1,PROPN,100.0,patrón,patron:w inicial
+1792,happiness,1,PROPN,100.0,patrón,patron:doble s final
+1793,smiling,1,PROPN,100.0,patrón,patron:terminacion -ing
+1794,lockers,1,PROPN,100.0,patrón,patron:digrafo ck
+1795,missing,1,PROPN,100.0,patrón,patron:terminacion -ing
+1796,filashkin,1,PROPN,100.0,patrón,patron:digrafo sh
+1797,shockeante,1,ADV,0.0,patrón,patron:digrafo sh
+1798,businesses,1,ADJ,0.0,lista,lista
+1799,wafa,1,PROPN,100.0,patrón,patron:w inicial
+1800,ashtiyeh,1,PROPN,100.0,patrón,patron:digrafo sh
+1801,statehood,1,PROPN,100.0,patrón,patron:vocal doble oo
+1802,pickleball,1,NOUN,0.0,patrón,patron:digrafo ck
+1803,recapturing,1,PROPN,100.0,patrón,patron:terminacion -ing
+1804,shrine,1,PROPN,100.0,patrón,patron:digrafo sh
+1805,boarding,1,PROPN,100.0,patrón,patron:terminacion -ing
+1806,shrugged,1,PROPN,100.0,patrón,patron:digrafo sh
+1807,footsteps,1,PROPN,100.0,patrón,patron:vocal doble oo
+1808,mckeesport,1,PROPN,100.0,patrón,patron:digrafo ck
+1809,unwavering,1,PROPN,100.0,patrón,patron:terminacion -ing
+1810,effective,1,PROPN,100.0,patrón,patron:consonante doble ff
+1811,shawshank,1,PROPN,100.0,patrón,patron:digrafo sh
+1812,wenger,1,PROPN,100.0,patrón,patron:w inicial
+1813,worst,1,PROPN,100.0,patrón,patron:w inicial
+1814,frelick,1,PROPN,100.0,patrón,patron:digrafo ck
+1815,marriott,1,PROPN,100.0,patrón,patron:consonante doble tt
+1816,shakespearianos,1,ADJ,0.0,patrón,patron:digrafo sh
+1817,latte,1,PROPN,100.0,patrón,patron:consonante doble tt
+1818,womack,1,PROPN,100.0,patrón,patron:digrafo ck
+1819,harsher,1,PROPN,100.0,patrón,patron:digrafo sh
+1820,teens,1,PROPN,100.0,lista,lista
+1821,trunking,1,NOUN,0.0,patrón,patron:terminacion -ing
+1822,wool,1,PROPN,100.0,patrón,patron:w inicial
+1823,shift,1,PROPN,100.0,patrón,patron:digrafo sh
+1824,widowmaker,1,PROPN,100.0,patrón,patron:w inicial
+1825,wildsmith,1,PROPN,100.0,patrón,patron:w inicial
+1826,circulating,1,PROPN,100.0,patrón,patron:terminacion -ing
+1827,westjet,1,NOUN,0.0,patrón,patron:w inicial
+1828,waterline,1,PROPN,100.0,patrón,patron:w inicial
+1829,jetten,1,PROPN,100.0,patrón,patron:consonante doble tt
+1830,flashazos,1,NOUN,0.0,patrón,patron:digrafo sh
+1831,flashbacks,1,NOUN,0.0,lista,lista
+1832,pockets,1,PROPN,100.0,patrón,patron:digrafo ck
+1833,scraping,1,PROPN,100.0,patrón,patron:terminacion -ing
+1834,deshumanizante,1,ADV,0.0,patrón,patron:digrafo sh
+1835,ruremesha,1,PROPN,100.0,patrón,patron:digrafo sh
+1836,czack,1,PROPN,100.0,patrón,patron:digrafo ck
+1837,weathers,1,PROPN,100.0,patrón,patron:w inicial
+1838,winkler,1,PROPN,100.0,patrón,patron:w inicial
+1839,chartoff,1,PROPN,100.0,patrón,patron:consonante doble ff
+1840,duplass,1,PROPN,100.0,patrón,patron:doble s final
+1841,quinshon,1,PROPN,100.0,patrón,patron:digrafo sh
+1842,offaly,1,PROPN,100.0,patrón,patron:consonante doble ff
+1843,kluck,1,PROPN,100.0,patrón,patron:digrafo ck
+1844,wareham,1,PROPN,100.0,patrón,patron:w inicial
+1845,widmyer,1,PROPN,100.0,patrón,patron:w inicial
+1846,bloodlines,1,PROPN,100.0,patrón,patron:vocal doble oo
+1847,fetting,1,PROPN,100.0,patrón,patron:terminacion -ing
+1848,rockbridge,1,PROPN,100.0,patrón,patron:digrafo ck
+1849,craving,1,NOUN,0.0,patrón,patron:terminacion -ing
+1850,shrek,1,PROPN,100.0,patrón,patron:digrafo sh
+1851,deshabilitando,1,VERB,0.0,patrón,patron:digrafo sh
+1852,goola,1,PROPN,100.0,patrón,patron:vocal doble oo
+1853,wassup,1,PROPN,100.0,patrón,patron:w inicial
+1854,ancash,1,PROPN,100.0,patrón,patron:digrafo sh
+1855,huettig,1,PROPN,100.0,patrón,patron:consonante doble tt
+1856,readiness,1,PROPN,100.0,patrón,patron:doble s final
+1857,wagenknecht,1,PROPN,100.0,patrón,patron:w inicial
+1858,discuss,1,ADJ,0.0,patrón,patron:doble s final
+1859,saffir,1,PROPN,100.0,patrón,patron:consonante doble ff
+1860,souling,1,PROPN,100.0,patrón,patron:terminacion -ing
+1861,watne,1,PROPN,100.0,patrón,patron:w inicial
+1862,stirling,1,PROPN,100.0,patrón,patron:terminacion -ing
+1863,baish,1,PROPN,100.0,patrón,patron:digrafo sh
+1864,watersheds,1,PROPN,100.0,patrón,patron:digrafo sh
+1865,upgrades,1,NOUN,0.0,lista,lista
+1866,wanderlust,1,PROPN,100.0,patrón,patron:w inicial
+1867,nishizawa,1,PROPN,100.0,patrón,patron:digrafo sh
+1868,rockero,1,NOUN,0.0,patrón,patron:digrafo ck
+1869,mishiev,1,PROPN,100.0,patrón,patron:digrafo sh
+1870,sickle,1,PROPN,100.0,patrón,patron:digrafo ck
+1871,mckinne,1,PROPN,100.0,patrón,patron:digrafo ck
+1872,jettly,1,PROPN,100.0,patrón,patron:consonante doble tt
+1873,marciniw,1,PROPN,100.0,patrón,patron:w final
+1874,shirel,1,PROPN,100.0,patrón,patron:digrafo sh
+1875,roshen,1,PROPN,100.0,patrón,patron:digrafo sh
+1876,poroshenko,1,PROPN,100.0,patrón,patron:digrafo sh
+1877,wildberries,1,PROPN,100.0,patrón,patron:w inicial
+1878,gnasher,1,PROPN,100.0,patrón,patron:digrafo sh
+1879,hirshhorn,1,PROPN,100.0,patrón,patron:digrafo sh
+1880,kettenhofen,1,PROPN,100.0,patrón,patron:consonante doble tt
+1881,jacknife,1,PROPN,100.0,patrón,patron:digrafo ck
+1882,clickear,1,VERB,0.0,patrón,patron:digrafo ck
+1883,zemeckis,1,PROPN,100.0,patrón,patron:digrafo ck
+1884,wiggy,1,PROPN,100.0,patrón,patron:w inicial
+1885,shih,1,PROPN,100.0,patrón,patron:digrafo sh
+1886,oleshki,1,PROPN,100.0,patrón,patron:digrafo sh
+1887,walle,1,PROPN,100.0,patrón,patron:w inicial
+1888,voiceless,1,PROPN,100.0,patrón,patron:doble s final
+1889,aging,1,PROPN,100.0,patrón,patron:terminacion -ing
+1890,loo,1,PROPN,100.0,patrón,patron:vocal doble oo
+1891,clash,1,PROPN,100.0,patrón,patron:digrafo sh
+1892,wachholz,1,PROPN,100.0,patrón,patron:w inicial
+1893,sticks,1,NOUN,0.0,patrón,patron:digrafo ck
+1894,videomaping,1,NOUN,0.0,patrón,patron:terminacion -ing
+1895,transhipment,1,ADJ,0.0,patrón,patron:digrafo sh
+1896,petta,1,PROPN,100.0,patrón,patron:consonante doble tt
+1897,callow,1,PROPN,100.0,patrón,patron:w final
+1898,maritte,1,PROPN,100.0,patrón,patron:consonante doble tt
+1899,wellie,1,PROPN,100.0,patrón,patron:w inicial
+1900,buffonge,1,PROPN,100.0,patrón,patron:consonante doble ff
+1901,lifting,1,NOUN,0.0,lista,lista
+1902,nishtar,1,PROPN,100.0,patrón,patron:digrafo sh
+1903,nawabshah,1,PROPN,100.0,patrón,patron:digrafo sh
+1904,heckman,1,PROPN,100.0,patrón,patron:digrafo ck
+1905,pigott,1,PROPN,100.0,patrón,patron:consonante doble tt
+1906,shaybah,1,PROPN,100.0,patrón,patron:digrafo sh
+1907,sheuinbaum,1,PROPN,100.0,patrón,patron:digrafo sh
+1908,graffiti,1,NOUN,0.0,patrón,patron:consonante doble ff
+1909,robinhood,1,PROPN,100.0,patrón,patron:vocal doble oo
+1910,winklevoss,1,PROPN,100.0,patrón,patron:w inicial
+1911,officials,1,NOUN,0.0,patrón,patron:consonante doble ff
+1912,neck,1,PROPN,100.0,patrón,patron:digrafo ck
+1913,sheldon,1,PROPN,100.0,patrón,patron:digrafo sh
+1914,baffles,1,ADJ,0.0,patrón,patron:consonante doble ff
+1915,werder,1,PROPN,100.0,patrón,patron:w inicial
+1916,waqas,1,PROPN,100.0,patrón,patron:w inicial
+1917,trishul,1,PROPN,100.0,patrón,patron:digrafo sh
+1918,kettling,1,PROPN,100.0,patrón,patron:terminacion -ing
+1919,smoot,1,PROPN,100.0,patrón,patron:vocal doble oo
+1920,sheree,1,PROPN,100.0,patrón,patron:digrafo sh
+1921,fishburn,1,PROPN,100.0,patrón,patron:digrafo sh
+1922,terashima,1,PROPN,100.0,patrón,patron:digrafo sh
+1923,saffirsimpson,1,PROPN,100.0,patrón,patron:consonante doble ff
+1924,footing,1,NOUN,0.0,patrón,patron:terminacion -ing
+1925,warsaw,1,PROPN,100.0,patrón,patron:w inicial
+1926,waw,1,PROPN,100.0,patrón,patron:w inicial
+1927,bhoekoshi,1,PROPN,100.0,patrón,patron:digrafo sh
+1928,whetten,1,PROPN,100.0,patrón,patron:consonante doble tt
+1929,crushing,1,NOUN,0.0,patrón,patron:terminacion -ing
+1930,crashed,1,NOUN,0.0,patrón,patron:digrafo sh
+1931,chadwick,1,PROPN,100.0,patrón,patron:digrafo ck
+1932,offshoring,1,NOUN,0.0,patrón,patron:terminacion -ing
+1933,heading,1,PROPN,100.0,patrón,patron:terminacion -ing
+1934,vignettes,1,PROPN,100.0,patrón,patron:consonante doble tt
+1935,walton,1,PROPN,100.0,patrón,patron:w inicial
+1936,seashore,1,PROPN,100.0,patrón,patron:digrafo sh
+1937,orshan,1,PROPN,100.0,patrón,patron:digrafo sh
+1938,shugar,1,PROPN,100.0,patrón,patron:digrafo sh
+1939,cyberattack,1,NOUN,0.0,patrón,patron:digrafo ck
+1940,ottensmeyer,1,PROPN,100.0,patrón,patron:consonante doble tt
+1941,asheville,1,PROPN,100.0,patrón,patron:digrafo sh
+1942,zuckerber,1,PROPN,100.0,patrón,patron:digrafo ck
+1943,pezeshkia,1,PROPN,100.0,patrón,patron:digrafo sh
+1944,shane,1,PROPN,100.0,patrón,patron:digrafo sh
+1945,washoe,1,PROPN,100.0,patrón,patron:digrafo sh
+1946,pushkin,1,PROPN,100.0,patrón,patron:digrafo sh
+1947,setter,1,NOUN,0.0,lista,lista
+1948,amazing,1,PROPN,100.0,patrón,patron:terminacion -ing
+1949,wap,1,PROPN,100.0,patrón,patron:w inicial
+1950,boltshauser,1,PROPN,100.0,patrón,patron:digrafo sh
+1951,wigley,1,PROPN,100.0,patrón,patron:w inicial
+1952,thinkbook,1,PROPN,100.0,patrón,patron:vocal doble oo
+1953,hearing,1,PROPN,100.0,patrón,patron:terminacion -ing
+1954,deshumanizada,1,ADJ,0.0,patrón,patron:digrafo sh
+1955,loorns,1,PROPN,100.0,patrón,patron:vocal doble oo
+1956,hartt,1,PROPN,100.0,patrón,patron:consonante doble tt
+1957,worldometers,1,PROPN,100.0,patrón,patron:w inicial
+1958,wine,1,PROPN,100.0,patrón,patron:w inicial
+1959,deshidratadores,1,NOUN,0.0,patrón,patron:digrafo sh
+1960,sanctioning,1,PROPN,100.0,patrón,patron:terminacion -ing
+1961,wachtell,1,PROPN,100.0,patrón,patron:w inicial
+1962,backström,1,PROPN,100.0,patrón,patron:digrafo ck
+1963,rosetta,1,ADJ,0.0,patrón,patron:consonante doble tt
+1964,whoosh,1,PROPN,100.0,patrón,patron:digrafo sh
+1965,waze,1,PROPN,100.0,patrón,patron:w inicial
+1966,mcing,1,PROPN,100.0,patrón,patron:terminacion -ing
+1967,djing,1,PROPN,100.0,patrón,patron:terminacion -ing
+1968,raps,1,NOUN,0.0,lista,lista
+1969,wallets,1,PROPN,100.0,patrón,patron:w inicial
+1970,ordering,1,PROPN,100.0,patrón,patron:terminacion -ing
+1971,miatt,1,NOUN,0.0,patrón,patron:consonante doble tt
+1972,flapjack,1,PROPN,100.0,patrón,patron:digrafo ck
+1973,squiplash,1,PROPN,100.0,patrón,patron:digrafo sh
+1974,xess,1,PROPN,100.0,patrón,patron:doble s final
+1975,wayans,1,PROPN,100.0,patrón,patron:w inicial
+1976,moesha,1,PROPN,100.0,patrón,patron:digrafo sh
+1977,lampoon,1,PROPN,100.0,patrón,patron:vocal doble oo
+1978,hourglass,1,PROPN,100.0,patrón,patron:doble s final
+1979,supercross,1,PROPN,100.0,patrón,patron:doble s final
+1980,fetty,1,PROPN,100.0,patrón,patron:consonante doble tt
+1981,broker,1,PROPN,100.0,lista,lista
+1982,ikoots,1,ADJ,0.0,patrón,patron:vocal doble oo
+1983,pjiekakjoo,1,ADJ,0.0,patrón,patron:vocal doble oo
+1984,shanxi,1,PROPN,100.0,patrón,patron:digrafo sh
+1985,officio,1,NOUN,0.0,patrón,patron:consonante doble ff
+1986,mcintosh,1,PROPN,100.0,patrón,patron:digrafo sh
+1987,wendlandt,1,PROPN,100.0,patrón,patron:w inicial
+1988,resnick,1,PROPN,100.0,patrón,patron:digrafo ck
+1989,bishop,1,PROPN,100.0,patrón,patron:digrafo sh
+1990,sheinman,1,PROPN,100.0,patrón,patron:digrafo sh
+1991,timming,1,NOUN,0.0,patrón,patron:terminacion -ing
+1992,kaushamni,1,PROPN,100.0,patrón,patron:digrafo sh
+1993,keshav,1,PROPN,100.0,patrón,patron:digrafo sh
+1994,deshonra,1,NOUN,0.0,patrón,patron:digrafo sh
+1995,deepening,1,NOUN,0.0,patrón,patron:terminacion -ing
+1996,backing,1,NOUN,0.0,patrón,patron:terminacion -ing
+1997,chongqing,1,PROPN,100.0,patrón,patron:terminacion -ing
+1998,mette,1,PROPN,100.0,patrón,patron:consonante doble tt
+1999,dealing,1,NOUN,0.0,patrón,patron:terminacion -ing
+2000,throwing,1,PROPN,100.0,patrón,patron:terminacion -ing
+2001,shade,1,VERB,0.0,patrón,patron:digrafo sh
+2002,nattai,1,PROPN,100.0,patrón,patron:consonante doble tt
+2003,pending,1,NOUN,0.0,patrón,patron:terminacion -ing
+2004,utt,1,PROPN,100.0,patrón,patron:consonante doble tt
+2005,ruffini,1,PROPN,100.0,patrón,patron:consonante doble ff
+2006,trolls,1,NOUN,0.0,lista,lista
+2007,reporting,1,PROPN,100.0,patrón,patron:terminacion -ing
+2008,sharaa,1,PROPN,100.0,patrón,patron:digrafo sh
+2009,shigatse,1,PROPN,100.0,patrón,patron:digrafo sh
+2010,officially,1,PROPN,100.0,patrón,patron:consonante doble ff
+2011,door,1,PROPN,100.0,patrón,patron:vocal doble oo
+2012,causing,1,NOUN,0.0,patrón,patron:terminacion -ing
+2013,wolframio,1,NOUN,0.0,patrón,patron:w inicial
+2014,deshielos,1,NOUN,0.0,patrón,patron:digrafo sh
+2015,checks,1,NOUN,0.0,lista,lista
+2016,artlett,1,PROPN,100.0,patrón,patron:consonante doble tt
+2017,wortmann,1,PROPN,100.0,patrón,patron:w inicial
+2018,ashish,1,PROPN,100.0,patrón,patron:digrafo sh
+2019,should,1,VERB,0.0,patrón,patron:digrafo sh
+2020,lookout,1,NOUN,0.0,patrón,patron:vocal doble oo
+2021,wearing,1,PROPN,100.0,patrón,patron:terminacion -ing
+2022,investigating,1,PROPN,100.0,patrón,patron:terminacion -ing
+2023,jeshua,1,PROPN,100.0,patrón,patron:digrafo sh
+2024,guzzetti,1,PROPN,100.0,patrón,patron:consonante doble tt
+2025,wildlife,1,PROPN,100.0,patrón,patron:w inicial
+2026,matta,1,PROPN,100.0,patrón,patron:consonante doble tt
+2027,warnock,1,PROPN,100.0,patrón,patron:digrafo ck
+2028,shrink,1,PROPN,100.0,patrón,patron:digrafo sh
+2029,raping,1,VERB,0.0,patrón,patron:terminacion -ing
+2030,molesting,1,PROPN,100.0,patrón,patron:terminacion -ing
+2031,weaponized,1,PROPN,100.0,patrón,patron:w inicial
+2032,honoring,1,PROPN,100.0,patrón,patron:terminacion -ing
+2033,relentless,1,PROPN,100.0,patrón,patron:doble s final
+2034,awarding,1,PROPN,100.0,patrón,patron:terminacion -ing
+2035,weaponization,1,PROPN,100.0,patrón,patron:w inicial
+2036,applauding,1,PROPN,100.0,patrón,patron:terminacion -ing
+2037,fitter,1,PROPN,100.0,patrón,patron:consonante doble tt
+2038,draycott,1,PROPN,100.0,patrón,patron:consonante doble tt
+2039,webex,1,PROPN,100.0,patrón,patron:w inicial
+2040,debanking,1,NOUN,0.0,patrón,patron:terminacion -ing
+2041,rigolettito,1,PROPN,100.0,patrón,patron:consonante doble tt
+2042,hooters,1,PROPN,100.0,patrón,patron:vocal doble oo
+2043,ashburn,1,PROPN,100.0,patrón,patron:digrafo sh
+2044,lumding,1,PROPN,100.0,patrón,patron:terminacion -ing
+2045,battel,1,PROPN,100.0,patrón,patron:consonante doble tt
+2046,scrolling,1,NOUN,0.0,patrón,patron:terminacion -ing
+2047,waddle,1,PROPN,100.0,patrón,patron:w inicial
+2048,sulecki,1,PROPN,100.0,patrón,patron:digrafo ck
+2049,sickened,1,VERB,0.0,patrón,patron:digrafo ck
+2050,troubling,1,NOUN,0.0,patrón,patron:terminacion -ing
+2051,shalom,1,PROPN,100.0,patrón,patron:digrafo sh
+2052,werneck,1,PROPN,100.0,patrón,patron:digrafo ck
+2053,schleuss,1,PROPN,100.0,patrón,patron:doble s final
+2054,gaffoglio,1,PROPN,100.0,patrón,patron:consonante doble ff
+2055,seriousness,1,PROPN,100.0,patrón,patron:doble s final
+2056,showed,1,VERB,0.0,patrón,patron:digrafo sh
+2057,cyberattacks,1,PROPN,100.0,patrón,patron:digrafo ck
+2058,inventing,1,PROPN,100.0,patrón,patron:terminacion -ing
+2059,hoping,1,PROPN,100.0,patrón,patron:terminacion -ing
+2060,joining,1,PROPN,100.0,patrón,patron:terminacion -ing
+2061,kadoorie,1,PROPN,100.0,patrón,patron:vocal doble oo
+2062,kowloon,1,PROPN,100.0,patrón,patron:vocal doble oo
+2063,establishment,1,NOUN,0.0,lista,lista
+2064,woodbridge,1,PROPN,100.0,patrón,patron:w inicial
+2065,shuts,1,PROPN,100.0,patrón,patron:digrafo sh
+2066,attempts,1,PROPN,100.0,patrón,patron:consonante doble tt
+2067,disgusting,1,PROPN,100.0,patrón,patron:terminacion -ing
+2068,goodie,1,ADJ,0.0,patrón,patron:vocal doble oo
+2069,dopamoon,1,NOUN,0.0,patrón,patron:vocal doble oo
+2070,jeunecrack,1,PROPN,100.0,patrón,patron:digrafo ck
+2071,laylow,1,PROPN,100.0,patrón,patron:w final
+2072,lemonsuckkr,1,PROPN,100.0,patrón,patron:digrafo ck
+2073,xross,1,PROPN,100.0,patrón,patron:doble s final
+2074,wagathoni,1,PROPN,100.0,patrón,patron:w inicial
+2075,nettspend,1,PROPN,100.0,patrón,patron:consonante doble tt
+2076,nashieli,1,PROPN,100.0,patrón,patron:digrafo sh
+2077,lakewood,1,PROPN,100.0,patrón,patron:vocal doble oo
+2078,brissette,1,PROPN,100.0,patrón,patron:consonante doble tt
+2079,sidss,1,PROPN,100.0,patrón,patron:doble s final
+2080,moonshot,1,PROPN,100.0,patrón,patron:digrafo sh
+2081,deshidratadas,1,ADJ,0.0,patrón,patron:digrafo sh
+2082,wiwagerardo,1,PROPN,100.0,patrón,patron:w inicial
+2083,xiaoping,1,PROPN,100.0,patrón,patron:terminacion -ing
+2084,etter,1,PROPN,100.0,patrón,patron:consonante doble tt
+2085,klipvoor,1,PROPN,100.0,patrón,patron:vocal doble oo
+2086,introducing,1,PROPN,100.0,patrón,patron:terminacion -ing
+2087,shakkar,1,PROPN,100.0,patrón,patron:digrafo sh
+2088,pattiyan,1,PROPN,100.0,patrón,patron:consonante doble tt
+2089,zeeshan,1,PROPN,100.0,patrón,patron:digrafo sh
+2090,waheed,1,PROPN,100.0,patrón,patron:w inicial
+2091,shafaat,1,PROPN,100.0,patrón,patron:digrafo sh
+2092,kadooria,1,PROPN,100.0,patrón,patron:vocal doble oo
+2093,keeping,1,PROPN,100.0,patrón,patron:terminacion -ing
+2094,deshonestos,1,NOUN,0.0,patrón,patron:digrafo sh
+2095,mynett,1,PROPN,100.0,patrón,patron:consonante doble tt
+2096,wilesel,1,PROPN,100.0,patrón,patron:w inicial
+2097,wences,1,PROPN,100.0,patrón,patron:w inicial
+2098,affordability,1,ADJ,0.0,patrón,patron:consonante doble ff
+2099,vicki,1,PROPN,100.0,patrón,patron:digrafo ck
+2100,hacks,1,PROPN,100.0,patrón,patron:digrafo ck
+2101,sharpe,1,PROPN,100.0,patrón,patron:digrafo sh
+2102,stratton,1,PROPN,100.0,patrón,patron:consonante doble tt
+2103,moody,1,PROPN,100.0,patrón,patron:vocal doble oo
+2104,woldenberg,1,PROPN,100.0,patrón,patron:w inicial
+2105,arnett,1,PROPN,100.0,patrón,patron:consonante doble tt
+2106,lunch,1,NOUN,0.0,lista,lista
+2107,wintraub,1,PROPN,100.0,patrón,patron:w inicial
+2108,walldina,1,PROPN,100.0,patrón,patron:w inicial
+2109,joffre,1,PROPN,100.0,patrón,patron:consonante doble ff
+2110,wahlen,1,PROPN,100.0,patrón,patron:w inicial
+2111,deshonroso,1,ADJ,0.0,patrón,patron:digrafo sh
+2112,bebes,1,NOUN,0.0,lista,lista
+2113,dkiss,1,PROPN,100.0,patrón,patron:doble s final
+2114,meteoalerttampico,1,PROPN,100.0,patrón,patron:consonante doble tt
+2115,loring,1,PROPN,100.0,patrón,patron:terminacion -ing
+2116,walz,1,PROPN,100.0,patrón,patron:w inicial
+2117,roadmap,1,PROPN,100.0,lista,lista
+2118,wirtualna,1,PROPN,100.0,patrón,patron:w inicial
+2119,fellow,1,PROPN,100.0,patrón,patron:w final
+2120,breaks,1,PROPN,100.0,lista,lista
+2121,lizzette,1,PROPN,100.0,patrón,patron:consonante doble tt
+2122,radosław,1,PROPN,100.0,patrón,patron:w final
+2123,sharice,1,PROPN,100.0,patrón,patron:digrafo sh
+2124,defeating,1,NOUN,0.0,patrón,patron:terminacion -ing
+2125,reshaping,1,PROPN,100.0,patrón,patron:terminacion -ing
+2126,laundering,1,PROPN,100.0,patrón,patron:terminacion -ing
+2127,insightcrime,1,ADJ,0.0,patrón,patron:grupo ght
+2128,satoshi,1,PROPN,100.0,patrón,patron:digrafo sh
+2129,snack,1,PROPN,100.0,lista,lista
+2130,ooad,1,PROPN,100.0,patrón,patron:vocal doble oo
+2131,gutted,1,PROPN,100.0,patrón,patron:consonante doble tt
+2132,wats,1,NOUN,0.0,patrón,patron:w inicial
+2133,rushmore,1,PROPN,100.0,patrón,patron:digrafo sh
+2134,toyohashi,1,PROPN,100.0,patrón,patron:digrafo sh
+2135,sharja,1,PROPN,100.0,patrón,patron:digrafo sh
+2136,lucetta,1,PROPN,100.0,patrón,patron:consonante doble tt
+2137,ware,1,PROPN,100.0,patrón,patron:w inicial
+2138,shiva,1,PROPN,100.0,patrón,patron:digrafo sh
+2139,triggering,1,PROPN,100.0,patrón,patron:terminacion -ing
+2140,ashokdham,1,PROPN,100.0,patrón,patron:digrafo sh
+2141,huning,1,PROPN,100.0,patrón,patron:terminacion -ing
+2142,unsealing,1,PROPN,100.0,patrón,patron:terminacion -ing
+2143,hackeadas,1,VERB,0.0,patrón,patron:digrafo ck
+2144,moolenaar,1,PROPN,100.0,patrón,patron:vocal doble oo
+2145,marshals,1,PROPN,100.0,patrón,patron:digrafo sh
+2146,toshimitsu,1,PROPN,100.0,patrón,patron:digrafo sh
+2147,parapowerlifting,1,NOUN,0.0,patrón,patron:terminacion -ing
+2148,stockton,1,PROPN,100.0,patrón,patron:digrafo ck
+2149,piercing,1,PROPN,100.0,lista,lista
+2150,gatoofrece,1,NOUN,0.0,patrón,patron:vocal doble oo
+2151,ffam,1,PROPN,100.0,patrón,patron:consonante doble ff
+2152,mobbing,1,NOUN,0.0,lista,lista
+2153,slattery,1,PROPN,100.0,patrón,patron:consonante doble tt
+2154,compliance,1,NOUN,0.0,lista,lista
+2155,shabin,1,PROPN,100.0,patrón,patron:digrafo sh
+2156,wacky,1,PROPN,100.0,patrón,patron:digrafo ck
+2157,thieffry,1,PROPN,100.0,patrón,patron:consonante doble ff
+2158,knox,1,PROPN,100.0,patrón,patron:grupo kn
+2159,wildenstein,1,PROPN,100.0,patrón,patron:w inicial
+2160,loffredo,1,PROPN,100.0,patrón,patron:consonante doble ff
+2161,sheinbuaum,1,PROPN,100.0,patrón,patron:digrafo sh
+2162,hackeada,1,VERB,0.0,patrón,patron:digrafo ck
+2163,deshonrando,1,VERB,0.0,patrón,patron:digrafo sh
+2164,malafamacycling,1,PROPN,100.0,patrón,patron:terminacion -ing
+2165,skates,1,NOUN,0.0,lista,lista
+2166,shsc,1,PROPN,100.0,patrón,patron:digrafo sh
+2167,weyll,1,PROPN,100.0,patrón,patron:w inicial
+2168,lukashenko,1,PROPN,100.0,patrón,patron:digrafo sh
+2169,bruttin,1,PROPN,100.0,patrón,patron:consonante doble tt
+2170,involving,1,PROPN,100.0,patrón,patron:terminacion -ing
+2171,trainers,1,PROPN,100.0,lista,lista
+2172,beighton,1,PROPN,100.0,patrón,patron:grupo ght
+2173,blackmon,1,PROPN,100.0,patrón,patron:digrafo ck
+2174,blush,1,VERB,0.0,patrón,patron:digrafo sh
+2175,janette,1,PROPN,100.0,patrón,patron:consonante doble tt
+2176,burdett,1,PROPN,100.0,patrón,patron:consonante doble tt
+2177,sherwood,1,PROPN,100.0,patrón,patron:digrafo sh
+2178,warrant,1,PROPN,100.0,patrón,patron:w inicial
+2179,wuamazo,1,PROPN,100.0,patrón,patron:w inicial
+2180,wazir,1,PROPN,100.0,patrón,patron:w inicial
+2181,typhoon,1,PROPN,100.0,patrón,patron:vocal doble oo
+2182,marck,1,PROPN,100.0,patrón,patron:digrafo ck
+2183,flashbang,1,NOUN,0.0,patrón,patron:digrafo sh
+2184,flashbangs,1,NOUN,0.0,patrón,patron:digrafo sh
+2185,howitt,1,PROPN,100.0,patrón,patron:consonante doble tt
+2186,wageningen,1,PROPN,100.0,patrón,patron:w inicial
+2187,attractiveness,1,PROPN,100.0,patrón,patron:consonante doble tt
+2188,catton,1,PROPN,100.0,patrón,patron:consonante doble tt
+2189,lubbock,1,PROPN,100.0,patrón,patron:digrafo ck
+2190,pickaxe,1,PROPN,100.0,patrón,patron:digrafo ck
+2191,koo,1,PROPN,100.0,patrón,patron:vocal doble oo
+2192,sheena,1,PROPN,100.0,patrón,patron:digrafo sh
+2193,routers,1,NOUN,0.0,lista,lista
+2194,pavaff,1,PROPN,100.0,patrón,patron:consonante doble ff
+2195,shlosberg,1,PROPN,100.0,patrón,patron:digrafo sh
+2196,ambrosetti,1,PROPN,100.0,patrón,patron:consonante doble tt
+2197,deshonrar,1,VERB,0.0,patrón,patron:digrafo sh
+2198,straw,1,PROPN,100.0,patrón,patron:w final
+2199,avishai,1,PROPN,100.0,patrón,patron:digrafo sh
+2200,motty,1,PROPN,100.0,patrón,patron:consonante doble tt
+2201,tshopo,1,PROPN,100.0,patrón,patron:digrafo sh
+2202,transhumana,1,ADJ,0.0,patrón,patron:digrafo sh
+2203,attolini,1,PROPN,100.0,patrón,patron:consonante doble tt
+2204,yesh,1,PROPN,100.0,patrón,patron:digrafo sh
+2205,portfolio,1,PROPN,100.0,lista,lista
+2206,oosl,1,PROPN,100.0,patrón,patron:vocal doble oo
+2207,whittel,1,PROPN,100.0,patrón,patron:consonante doble tt
+2208,dookhtegan,1,PROPN,100.0,patrón,patron:vocal doble oo
+2209,hacktivista,1,ADJ,0.0,patrón,patron:digrafo ck
+2210,crosetto,1,PROPN,100.0,patrón,patron:consonante doble tt
+2211,sheriffs,1,NOUN,0.0,patrón,patron:digrafo sh
+2212,hiring,1,PROPN,100.0,patrón,patron:terminacion -ing
+2213,website,1,PROPN,100.0,patrón,patron:w inicial
+2214,lilimoon,1,PROPN,100.0,patrón,patron:vocal doble oo
+2215,wolfsburgo,1,PROPN,100.0,patrón,patron:w inicial
+2216,storting,1,PROPN,100.0,patrón,patron:terminacion -ing
+2217,wladyslaw,1,PROPN,100.0,patrón,patron:w final
+2218,wizz,1,PROPN,100.0,patrón,patron:w inicial
+2219,embarking,1,PROPN,100.0,patrón,patron:terminacion -ing
+2220,ceratto,1,PROPN,100.0,patrón,patron:consonante doble tt
+2221,outpouring,1,NOUN,0.0,patrón,patron:terminacion -ing
+2222,shareholders,1,PROPN,100.0,patrón,patron:digrafo sh
+2223,shared,1,NOUN,0.0,patrón,patron:digrafo sh
+2224,pettigrew,1,PROPN,100.0,patrón,patron:consonante doble tt
+2225,weber,1,PROPN,100.0,patrón,patron:w inicial
+2226,returning,1,NOUN,0.0,patrón,patron:terminacion -ing
+2227,renew,1,VERB,0.0,patrón,patron:w final
+2228,allow,1,PROPN,100.0,patrón,patron:w final
+2229,attest,1,VERB,0.0,patrón,patron:consonante doble tt
+2230,interaccioones,1,NOUN,0.0,patrón,patron:vocal doble oo
+2231,waldenrath,1,PROPN,100.0,patrón,patron:w inicial
+2232,dowing,1,PROPN,100.0,patrón,patron:terminacion -ing
+2233,gullock,1,PROPN,100.0,patrón,patron:digrafo ck
+2234,deshabilitado,1,ADJ,0.0,patrón,patron:digrafo sh
+2235,floating,1,PROPN,100.0,patrón,patron:terminacion -ing
+2236,offloading,1,PROPN,100.0,patrón,patron:terminacion -ing
+2237,sheinbaun,1,PROPN,100.0,patrón,patron:digrafo sh
+2238,wister,1,PROPN,100.0,patrón,patron:w inicial
+2239,review,1,PROPN,100.0,patrón,patron:w final
+2240,rattling,1,PROPN,100.0,patrón,patron:terminacion -ing
+2241,impacting,1,PROPN,100.0,patrón,patron:terminacion -ing
+2242,ringoffire,1,NOUN,0.0,patrón,patron:consonante doble ff
+2243,lissette,1,PROPN,100.0,patrón,patron:consonante doble tt
+2244,blatteodeos,1,NOUN,0.0,patrón,patron:consonante doble tt
+2245,feijoo,1,PROPN,100.0,patrón,patron:vocal doble oo
+2246,sheibuam,1,PROPN,100.0,patrón,patron:digrafo sh
+2247,ludwing,1,PROPN,100.0,patrón,patron:terminacion -ing
+2248,shally,1,PROPN,100.0,patrón,patron:digrafo sh
+2249,shankti,1,PROPN,100.0,patrón,patron:digrafo sh
+2250,tittular,1,NOUN,0.0,patrón,patron:consonante doble tt
+2251,deshabitados,1,ADJ,0.0,patrón,patron:digrafo sh
+2252,snowboard,1,NOUN,0.0,lista,lista
+2253,walfre,1,PROPN,100.0,patrón,patron:w inicial
+2254,background,1,PROPN,100.0,patrón,patron:digrafo ck
+2255,kyushu,1,PROPN,100.0,patrón,patron:digrafo sh
+2256,shilla,1,PROPN,100.0,patrón,patron:digrafo sh
+2257,deshilado,1,ADJ,0.0,patrón,patron:digrafo sh
+2258,moving,1,PROPN,100.0,patrón,patron:terminacion -ing
+2259,hefferon,1,PROPN,100.0,patrón,patron:consonante doble ff
+2260,ghosh,1,PROPN,100.0,patrón,patron:digrafo sh
+2261,tecnooligarcas,1,ADJ,0.0,patrón,patron:vocal doble oo
+2262,worthy,1,PROPN,100.0,patrón,patron:w inicial
+2263,bersheeva,1,PROPN,100.0,patrón,patron:digrafo sh
+2264,webinars,1,NOUN,0.0,lista,lista
+2265,blogs,1,NOUN,0.0,lista,lista
+2266,sanguinetti,1,PROPN,100.0,patrón,patron:consonante doble tt
+2267,cartooning,1,PROPN,100.0,patrón,patron:terminacion -ing
+2268,unlearning,1,PROPN,100.0,patrón,patron:terminacion -ing

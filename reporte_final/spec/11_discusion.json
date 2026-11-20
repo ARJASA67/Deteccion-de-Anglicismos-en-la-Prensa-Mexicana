@@ -1,0 +1,382 @@
+{
+ "titulo": "Discusión",
+ "bloques": [
+  {
+   "tipo": "parrafo",
+   "texto": "Esta sección pone los resultados junto a los de otros trabajos. Primero se hace la comparación con el Observatorio Lázaro punto por punto, porque es el trabajo más cercano a este y el que sirve de referencia desde la hipótesis H1. Después se compara con los demás trabajos sobre el español y el francés, se interpreta la diferencia de densidad, se revisan los patrones por periódico y se cierra con las limitaciones."
+  }
+ ],
+ "subsecciones": [
+  {
+   "titulo": "Comparación con el Observatorio Lázaro",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Lázaro y este proyecto estudian el mismo fenómeno, el anglicismo no asimilado en prensa, pero con escalas y métodos muy distintos {@lazaro}. La tabla siguiente reúne todo lo que se puede comparar, desde el diseño del corpus hasta la forma de la distribución:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Aspecto",
+      "Este proyecto",
+      "Lázaro"
+     ],
+     "anchos": [
+      2.2,
+      3.4,
+      3.4
+     ],
+     "alineacion": "izquierda",
+     "filas": [
+      [
+       "País",
+       "México",
+       "España"
+      ],
+      [
+       "Medios",
+       "12 periódicos nacionales generalistas",
+       "26 medios: diarios, una agencia y revistas como Elle o Rolling Stone (lista completa en Materiales)"
+      ],
+      [
+       "Periodo",
+       "18 de agosto a 17 de noviembre de 2026",
+       "Desde abril de 2020"
+      ],
+      [
+       "Tamaño",
+       "12,000 notas; 6.8 millones de tokens de spaCy",
+       "1,880,377 artículos; 993.4 millones de tokens"
+      ],
+      [
+       "Diseño",
+       "1,000 notas por medio, mitad de alta y mitad de baja expectativa",
+       "Todo lo que publican los feeds de cada medio"
+      ],
+      [
+       "Método",
+       "Lista de 1,052 formas y 11 patrones ortográficos",
+       "BiLSTM-CRF entrenado en COALAS"
+      ],
+      [
+       "Unidad",
+       "Palabra",
+       "Segmento, incluidos los de varias palabras"
+      ],
+      [
+       "Criterio de asimilación",
+       "Ortográfico; los asimilados se reportan aparte",
+       "Lo que el DLE registra en redonda no cuenta"
+      ],
+      [
+       "Auditoría",
+       "300 aciertos, un anotador",
+       "1,000 segmentos; acuerdo κ de 0.91 entre anotadores"
+      ],
+      [
+       "Precisión en bruto",
+       "0.463",
+       "0.68"
+      ],
+      [
+       "Precisión por tokens",
+       "0.546 (0.391 sin asimilados)",
+       "0.87"
+      ],
+      [
+       "Precisión por tipos",
+       "0.235",
+       "0.59"
+      ],
+      [
+       "Error principal",
+       "Nombre propio, 110 de 300",
+       "Idioma equivocado, 79 de 1,000"
+      ],
+      [
+       "Exhaustividad",
+       "≈ 0.59 estimada (0.719 relativa a pylazaro)",
+       "0.82 en el conjunto de prueba"
+      ],
+      [
+       "Densidad según el modelo de Lázaro",
+       "1.00 por mil tokens (muestra de 60,000 oraciones)",
+       "2.02 por mil tokens"
+      ],
+      [
+       "Densidad corregida",
+       "1.00 por mil tokens",
+       "1.76 por mil tokens"
+      ],
+      [
+       "Hapax corregido",
+       "52.3% de los tipos",
+       "53.6% de los tipos"
+      ],
+      [
+       "Top 100 / apariciones",
+       "78.6%",
+       "51%"
+      ],
+      [
+       "Orden de secciones",
+       "Tecnología, espectáculos, deportes, negocios, internacional, nacional",
+       "Tecnología, espectáculos, economía, deporte, internacional, nacional"
+      ],
+      [
+       "Top 20",
+       "10 lemas en común",
+       "10 lemas en común"
+      ]
+     ],
+     "pie": "Comparación punto por punto entre este proyecto y el Observatorio Lázaro."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "La diferencia más grande está en la precisión: 0.546 contra 0.87 ponderada por tokens. Esto se debe sobre todo a los nombres propios, que son el 36.7% de la muestra mexicana (110 de 300) y solo el 5% de la de Lázaro (50 de 1,000). Un modelo secuencial como el de Lázaro ve el contexto de cada palabra y puede saber que un apellido inglés es un apellido; el detector por reglas solo ve la palabra y depende de que el filtro de mayúsculas la haya aprendido antes. La lista sola, en cambio, tiene una precisión en bruto de 0.65, muy cerca del 0.68 de Lázaro. Es decir, el método por reglas no está tan lejos cuando busca préstamos conocidos; lo que hunde la precisión son los patrones ortográficos, que son justo la parte que encuentra los préstamos nuevos."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "De las conclusiones de Lázaro, los datos mexicanos confirman tres. La primera es que el préstamo se comporta como una clase abierta: después de corregir, el 52.3% de los tipos aparece una sola vez, casi lo mismo que el 53.6% de Lázaro. La segunda es que hay préstamos de registro general que aparecen en todas las secciones; en el corpus mexicano *top* está entre las formas frecuentes de deportes y de negocios, y *streaming* en espectáculos, tecnología y negocios. La tercera es que la densidad varía en alrededor de un orden de magnitud entre secciones: la corregida va de 2.60 en tecnología a 0.23 en sociedad, 11.3 veces. La que no se puede comprobar es la estabilidad en el tiempo, que Lázaro reporta en 1.82 por mil entre 2023 y 2025, porque el corpus cubre solo tres meses."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Donde los resultados se separan es en la concentración. Los 100 lemas más frecuentes acumulan el 78.6% de las apariciones corregidas contra el 51% de Lázaro. Hay dos razones probables: un corpus de tres meses no alcanza a juntar la cola larga de préstamos raros que Lázaro acumula en seis años, y un detector basado en lista encuentra con más facilidad las formas que ya conoce. Por sección, las densidades frente a las de Lázaro se ven así:"
+    },
+    {
+     "tipo": "imagen",
+     "ruta": "figuras/r04_secciones_vs_lazaro.png",
+     "ancho_cm": 15,
+     "pie": "Densidad de préstamos por sección, en bruto y corregida, frente a la sección equivalente de Lázaro. Cuando Lázaro tiene varias secciones equivalentes se muestra el rango."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Como se observa en la Figura 12, en bruto las densidades por sección son muy parecidas: tecnología 4.70 contra 5.04, nacional 0.50 contra 0.59 a 0.66, y espectáculos 4.06 dentro del rango de 2.48 a 4.31 de las secciones de televisión, cine, música y famosos. Deportes (2.35) e internacional (1.21) quedan arriba de Lázaro, y negocios (1.33) abajo de su economía (1.98), que es la única inversión en el orden. Ya corregidas, las densidades mexicanas quedan por debajo de las de Lázaro en todas las secciones, desde 0.36 veces su valor en negocios hasta 0.81 en deportes, porque la corrección de este trabajo le quita al conteo casi la mitad y la de Lázaro solo el 13%."
+    }
+   ]
+  },
+  {
+   "titulo": "Comparación con otros trabajos sobre el español",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Hay pocos trabajos con métricas que se puedan poner junto a las de este proyecto, y casi todos son sobre España. Los antecedentes de Rodríguez González, Gerding y colaboradores, Chesley y Serigos, y el F1 de búsqueda en diccionario de Álvarez-Mellado, se reportan según los cita Lázaro {@lazaro}; el de McClelland, según lo cita COALAS {@coalas}. Los datos se resumen así:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Trabajo",
+      "Material",
+      "Medida",
+      "Valor",
+      "Dato comparable de este trabajo"
+     ],
+     "anchos": [
+      2.2,
+      2,
+      2.2,
+      1.4,
+      2.4
+     ],
+     "alineacion": "izquierda",
+     "filas": [
+      [
+       "Rodríguez González (2002)",
+       "El País, 1991",
+       "Anglicismos en el vocabulario",
+       "≈ 2%",
+       "2.4% en bruto (2,526 de 103,899 formas); ≈ 0.5% corregido"
+      ],
+      [
+       "Gerding et al. (2014)",
+       "Prensa chilena",
+       "Préstamos entre los neologismos",
+       "30%, y 80% de ellos anglicismos",
+       "No se miden neologismos"
+      ],
+      [
+       "Chesley (2010)",
+       "Prensa francesa",
+       "Préstamos nuevos",
+       "1 cada mil palabras",
+       "1.18 préstamos por mil palabras, corregido"
+      ],
+      [
+       "Serigos (2017); Álvarez-Mellado (2020)",
+       "Prensa española",
+       "F1 de la búsqueda en diccionario",
+       "0.47 y 0.26",
+       "F1 ≈ 0.57 estimado"
+      ],
+      [
+       "COALAS, CRF de referencia",
+       "Prensa española",
+       "F1 (P, R)",
+       "55.44 (77.89, 43.04)",
+       "P 54.6, R ≈ 59"
+      ],
+      [
+       "COALAS, BiLSTM-CRF",
+       "Prensa española",
+       "F1",
+       "83.63",
+       ""
+      ],
+      [
+       "ADoBo, mejor equipo",
+       "Prensa española",
+       "F1 (P, R)",
+       "85.03 (88.81, 81.56)",
+       ""
+      ],
+      [
+       "Lázaro, modelo desplegado",
+       "Prensa española",
+       "F1 (P, R)",
+       "86 (90, 82)",
+       ""
+      ],
+      [
+       "McClelland (2021)",
+       "Variedades del español",
+       "Uso de anglicismos",
+       "España usaría más",
+       "1.00 contra 2.02 por mil tokens con el mismo modelo"
+      ]
+     ],
+     "pie": "Métricas de trabajos sobre anglicismos en prensa frente a las de este proyecto. Los F1 están en escala de 0 a 100 salvo los de búsqueda en diccionario."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Para poner el detector en la misma escala que los demás, su F1 se estima con la precisión por tokens y la exhaustividad estimada, que se explica en el siguiente apartado:"
+    },
+    {
+     "tipo": "ecuacion",
+     "latex": "F_1 = \\frac{2PR}{P + R} = \\frac{2 (0.546)(0.590)}{0.546 + 0.590} = \\frac{0.644}{1.136} \\approx 0.57"
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Es decir, el detector queda arriba de la búsqueda en diccionario, que según Lázaro da F1 de 0.47 y 0.26, y un poco arriba del CRF de referencia de COALAS {@coalas}, con 55.44. Muy lejos quedan los modelos neuronales: 83.63 en COALAS, 85.03 en la competencia ADoBo {@adobo} y 86 en el modelo desplegado de Lázaro. El CRF de referencia es un buen espejo del detector, porque tiene una precisión alta (77.89) y una exhaustividad baja (43.04), mientras que el detector tiene las dos a media altura. De todos modos, este F1 es una estimación que combina dos mediciones distintas y no una evaluación sobre un conjunto anotado, así que solo sirve como orden de magnitud."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Con los trabajos de densidad la comparación es más débil, porque cada uno mide una cosa distinta. El 2% de Rodríguez González cae entre el 2.4% en bruto y el 0.5% que queda al corregir, y el préstamo nuevo cada mil palabras de Chesley es del mismo orden que la densidad corregida de 1.18 por mil palabras. El 30% de Gerding y colaboradores no se puede contrastar, porque aquí no se separan los neologismos del resto del vocabulario."
+    }
+   ]
+  },
+  {
+   "titulo": "¿Se usan menos anglicismos en México?",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "La lectura directa de la tabla de Lázaro diría que sí: 1.00 préstamos por mil tokens en la prensa mexicana contra 1.76 en la española, poco más de la mitad, lo cual iría con lo que reporta McClelland según COALAS {@coalas}. Pero esa comparación mezcla dos cosas. Lázaro corrige por precisión y por exhaustividad, y la cifra mexicana solo por precisión; además, el criterio principal de este trabajo cuenta los asimilados como *rock* o *chat*, que Lázaro no cuenta. Para separar esos efectos, la comparación se puede hacer de cinco maneras."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Para corregir por exhaustividad hace falta una estimación de la del detector. No hay una medición directa, pero sí una aproximación: en la muestra de 60,000 oraciones el detector cubre el 71.9% de lo que encuentra pylazaro, y pylazaro encuentra el 82% de los préstamos reales según su evaluación, así que:"
+    },
+    {
+     "tipo": "ecuacion",
+     "latex": "R \\approx 0.719 \\times 0.82 = 0.590"
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Con esa estimación, las cinco comparaciones quedan así:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Comparación",
+      "México",
+      "España",
+      "México / España"
+     ],
+     "anchos": [
+      4.2,
+      1.2,
+      1.2,
+      1.4
+     ],
+     "alineacion": "izquierda",
+     "filas": [
+      [
+       "Detector corregido por precisión, criterio principal",
+       "1.00",
+       "1.76",
+       "0.57"
+      ],
+      [
+       "Detector corregido por precisión, sin asimilados",
+       "0.72",
+       "1.76",
+       "0.41"
+      ],
+      [
+       "Detector corregido por precisión y exhaustividad, criterio principal",
+       "1.69",
+       "2.14",
+       "0.79"
+      ],
+      [
+       "Detector corregido por precisión y exhaustividad, sin asimilados",
+       "1.22",
+       "2.14",
+       "0.57"
+      ],
+      [
+       "Modelo de Lázaro en bruto, mismo instrumento en los dos países",
+       "1.00",
+       "2.02",
+       "0.50"
+      ]
+     ],
+     "pie": "Densidad de préstamos por mil tokens en la prensa mexicana y en la española, con cinco formas de comparar."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Las cinco comparaciones apuntan al mismo lado: la prensa mexicana tiene entre 0.41 y 0.79 veces la densidad de la española. La más confiable es la última, porque las dos cifras salen del mismo modelo, con el mismo criterio de asimilación, y no depende de estimar la exhaustividad del detector. El modelo de Lázaro marca 2.02 préstamos por mil tokens en la prensa española y 1.00 en la mexicana, con intervalo de 0.95 a 1.05: la mitad. Además, la diferencia no se explica porque Lázaro incluya revistas de moda y estilo de vida, ya que aparece sección por sección. Según pylazaro, tecnología tiene 3.34 por mil tokens contra 5.04 en Lázaro; negocios 1.01 contra 1.98 de economía; deportes 0.98 contra 1.61; internacional 0.39 contra 0.70; y nacional 0.24 contra 0.59. Es decir, en cada sección comparable la prensa mexicana queda entre 0.41 y 0.66 veces el valor español, y espectáculos, con 2.14, apenas llega al extremo inferior del rango de 2.48 a 4.31 de las secciones españolas de televisión, cine, música y famosos."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Por lo que, con la evidencia disponible, la prensa mexicana usa menos anglicismos no asimilados que la española, alrededor de la mitad. La reserva es que la comparación supone que el modelo de Lázaro funciona en la prensa mexicana tan bien como en la española. Si pierde exhaustividad con préstamos propios del español de México, que no aparecen en la prensa española con la que se entrena, parte de la diferencia sería del modelo y no de la prensa. Los segmentos que encuentra en el corpus mexicano no dan señales de ese problema, porque son el mismo vocabulario general de la prensa española, pero solo una anotación manual de prensa mexicana lo puede confirmar."
+    }
+   ]
+  },
+  {
+   "titulo": "Patrones por periódico",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Como cada periódico aporta la misma cantidad de notas y la misma mitad de alta expectativa, las diferencias entre medios no vienen de la mezcla de secciones sino de la manera de escribir de cada redacción. Corregida por precisión, la densidad forma tres bloques. Arriba están TV Azteca (1.61), SDP Noticias (1.36) y La Crónica (1.34), medios con mucha cobertura de televisión, redes sociales y espectáculos. En medio, con densidades entre 0.95 y 1.12, quedan Milenio, El Heraldo, El Financiero, Excélsior, Publimetro y La Razón. Abajo, Proceso (0.63) y Aristegui Noticias (0.47), los dos medios de análisis político."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Dos detalles matizan este orden. TV Azteca no tiene sección de negocios, que es la de alta expectativa con menos préstamos, así que una parte de su primer lugar es de composición. Y Aristegui cae por debajo de Proceso solo al corregir, porque una mayor parte de sus aciertos son citas en inglés e información internacional. Aun así, la distancia entre el primer y el último periódico es de 1.61 / 0.47 = 3.4 veces, mientras que entre grupos de secciones es de 6.0. El tema pesa más que el medio, como predice H2, pero el medio no es neutral: en el Análisis semántico el periódico de una nota se puede adivinar tres veces mejor que al azar. El modelo de Lázaro confirma el orden de forma independiente, con una correlación de Spearman de 0.89 con la densidad corregida y los mismos dos periódicos en los últimos lugares. La riqueza léxica, en cambio, no explica las diferencias, porque la STTR y la $C$ de Herdan casi no cambian entre periódicos y no se relacionan con la densidad."
+    }
+   ]
+  },
+  {
+   "titulo": "Limitaciones",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Los resultados tienen límites que hay que tener presentes al leerlos:"
+    },
+    {
+     "tipo": "lista",
+     "numerada": true,
+     "items": [
+      "La exhaustividad no se mide contra una anotación humana. La cifra de 0.59 depende de suponer que pylazaro funciona igual en México que en España.",
+      "La comparación con la prensa española usa el modelo de Lázaro sobre una muestra de 60,000 oraciones y no sobre todo el corpus, y supone que el modelo no pierde exhaustividad con el vocabulario mexicano.",
+      "La auditoría la hace un solo anotador, así que no hay acuerdo entre anotadores que medir; Lázaro reporta un κ de 0.91.",
+      "El detector trabaja palabra por palabra y no ve los préstamos de varias palabras, como *prime time*, *kill switch* o *power bank*.",
+      "El texto limpio no conserva la cursiva ni distingue las comillas del resto, y son las dos marcas que el periodista usa para señalar un extranjerismo.",
+      "La etiqueta de asimilado se decide por criterio propio y no se verifica forma por forma contra el DLE ni contra el Diccionario del español de México {@dem}.",
+      "El corpus cubre tres meses. Temas de temporada, como los huracanes que traen *saffir* o las series de béisbol que traen *outs* y *playoffs*, pesan más de lo que pesarían en un año completo.",
+      "spaCy y el tokenizador del detector parten distinto las palabras con guion y apóstrofo, por eso el Análisis morfosintáctico y el sintáctico trabajan con 11,880 aciertos y la Estadística del lenguaje con 12,526."
+     ]
+    }
+   ]
+  }
+ ]
+}

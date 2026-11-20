@@ -1,0 +1,502 @@
+{
+ "titulo": "Métodos",
+ "bloques": [
+  {
+   "tipo": "parrafo",
+   "texto": "Esta sección contesta otra de las preguntas del proyecto: qué métodos y estrategias se usan y por qué. El trabajo está organizado en cinco cuadernos que se corren en orden, porque cada uno lee el archivo que deja el anterior, y en varios programas complementarios que miden la precisión del detector y lo comparan con Lázaro."
+  }
+ ],
+ "subsecciones": [
+  {
+   "titulo": "Recolección del corpus",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Los medios no exponen su contenido de la misma forma, así que una sola estrategia de recolección dejaría fuera a la mitad de ellos. Por eso el recolector, `recolector_v2.py`, combina tres vías y cada periódico entra por la que le funciona. La primera son los canales RSS, que dan la lista de notas recientes con sus metadatos ya separados. La segunda son los *sitemaps* de noticias, que listan direcciones con su fecha y permiten filtrar por periodo. La tercera es recorrer la portada y las páginas de cada sección para extraer los enlaces a notas."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "El recolector trabaja con cuotas. Primero clasifica la sección original de cada dirección en una de las ocho secciones canónicas y en su grupo de expectativa. Después descarga notas hasta llenar 500 de alta y 500 de baja por periódico, dentro de la ventana del 18 de agosto al 17 de noviembre, y descarta duplicados por dirección y por texto. De cada nota extrae el cuerpo con trafilatura en modo de precisión {@trafilatura} y la guarda en JSON por líneas junto con su medio, sección original, sección canónica, grupo y fecha."
+    }
+   ]
+  },
+  {
+   "titulo": "Limpieza y normalización",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "La decisión más importante de la Limpieza del corpus es no producir un solo texto limpio sino tres versiones de cada nota: `texto_crudo`, tal como lo devuelve el extractor; `texto_norm`, con espacios y comillas normalizados pero con mayúsculas y acentos intactos; y `texto_limpio`, en minúsculas y sin puntuación, para los conteos de frecuencia. El detector trabaja sobre `texto_norm`, porque el objeto de estudio vive en la ortografía: bajar todo a minúsculas borra la distinción entre nombre propio y préstamo, y quitar los acentos elimina el rasgo más barato para descartar una palabra, ya que ningún préstamo no asimilado lleva tilde ni eñe."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "La normalización quita apenas el 0.88% de los caracteres, de 37,464,227 a 37,133,757, y ninguna de las 12,000 notas se descarta. Quitar las palabras vacías de la lista de NLTK reduce los tokens de 5,928,859 a 3,289,965, un 44.5% menos. En este mismo cuaderno se aprenden los nombres propios del corpus: un token que aparece con mayúscula inicial al menos en el 80% de sus apariciones, sin contar el inicio de oración, se toma como nombre propio. Con ese criterio el detector aprende 18,913 nombres propios."
+    }
+   ]
+  },
+  {
+   "titulo": "El detector léxico por reglas",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "El detector, en `lexico_anglicismos.py`, es una cascada de tres etapas, y el orden importa porque cada etapa descarta candidatos antes de que la siguiente los vea. Primero se descartan las palabras de menos de tres letras, las que llevan tilde o eñe, una lista de 63 préstamos ya adaptados, los 18,913 nombres propios aprendidos, los fragmentos de direcciones web, 38 marcas comerciales y las palabras que empiezan con un prefijo culto del español. Después se busca la palabra en una lista de 1,052 formas documentadas, repartidas en seis dominios, que se reproduce completa en el Anexo. Por último, si no está en la lista, se prueban 11 patrones ortográficos que el español no produce por sí mismo. La función que decide es la siguiente:"
+    },
+    {
+     "tipo": "codigo",
+     "lenguaje": "python",
+     "titulo": "lexico_anglicismos.py",
+     "codigo": "def clasificar(palabra):\n    w = palabra.lower().strip(\"'-\")\n    if len(w) < 3 or any(c in w for c in \"áéíóúüñ\"):\n        return False, None\n    if w in FALSOS_AMIGOS or w in NOMBRES_PROPIOS:\n        return False, None\n    if w in FRAGMENTOS_URL or w in MARCAS:\n        return False, None\n    if any(w.startswith(p) and len(w) > len(p) + 3 for p in PREFIJOS_ES):\n        if w not in FORMAS:\n            return False, None\n    if w in FORMAS:\n        return True, \"lista\"\n    for rx, nombre in REGEX_PATRONES:\n        if rx.search(w):\n            return True, f\"patron:{nombre}\"\n    return False, None"
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Cada filtro existe para eliminar un tipo concreto de falso positivo. La tabla siguiente muestra la condición de cada uno, ejemplos reales del corpus de lo que descarta y de lo que deja pasar a la siguiente etapa:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Filtro",
+      "Condición",
+      "Descarta (ejemplos)",
+      "Deja pasar (ejemplos)"
+     ],
+     "anchos": [
+      1.8,
+      2.6,
+      2.6,
+      2.4
+     ],
+     "alineacion": "izquierda",
+     "filas": [
+      [
+       "Longitud",
+       "menos de 3 letras",
+       "dj, pc, we, de, la",
+       "app, fan, pop"
+      ],
+      [
+       "Tilde o eñe",
+       "contiene á, é, í, ó, ú, ü o ñ",
+       "deshidratación, zoológico, Shanghái, acción, niño",
+       "show, deshacer"
+      ],
+      [
+       "Préstamos adaptados",
+       "está en la lista de 63 formas",
+       "club, internet, futbol, boxeo, taxi, chef",
+       "fans, reality, rock"
+      ],
+      [
+       "Nombres propios aprendidos",
+       "mayúscula inicial en al menos el 80% de sus apariciones",
+       "Sheinbaum, Washington, IMSS, Google, Liverpool",
+       "influencer, streaming"
+      ],
+      [
+       "Fragmentos de URL",
+       "http, https, www, com, mx, html o php",
+       "www, https",
+       "todas las demás palabras"
+      ],
+      [
+       "Marcas",
+       "está en la lista de 38 marcas y unidades",
+       "twitter, megawatts, will",
+       "trading, software"
+      ],
+      [
+       "Prefijo culto",
+       "empieza con co-, micro-, macro-, bio-, zoo-, proto-, neo- o pro- y no está en la lista",
+       "zoonosis, zoosanitaria, coming, process, biohacking",
+       "country, cosplay, coworking, coaching (están en la lista)"
+      ]
+     ],
+     "pie": "Filtros del detector, en el orden en que se aplican, con ejemplos del corpus."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Los ejemplos muestran también el costo de cada filtro. El de nombres propios elimina a Sheinbaum y a Washington, pero se lleva préstamos reales que aparecen casi siempre en nombres de eventos o empresas: *vip* (398 apariciones), *tour* (363) y *ceo* (210) quedan fuera porque se escriben casi siempre con mayúscula. El de prefijo culto descarta con acierto *zoonosis*, pero también *biohacking*. Las palabras que superan los filtros pasan a la lista y, si no están en ella, a los patrones:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Patrón",
+      "Expresión regular",
+      "Acepta (préstamos)",
+      "Falsos positivos",
+      "Apariciones"
+     ],
+     "anchos": [
+      1.6,
+      2.2,
+      2.4,
+      1.9,
+      1.4
+     ],
+     "alineacion": "izquierda",
+     "filas": [
+      [
+       "Terminación -ing",
+       "`\\w+ing$`",
+       "nearshoring, fracking, grooming, karting",
+       "during, being, morning",
+       "597"
+      ],
+      [
+       "Dígrafo sh",
+       "`sh`",
+       "cashback, crush, push, leadership",
+       "deshacer, deshacerse, ksh",
+       "683"
+      ],
+      [
+       "Dígrafo ck",
+       "`ck`",
+       "stickers, blockchain, paddock, backend",
+       "rick, istock",
+       "500"
+      ],
+      [
+       "w inicial",
+       "`^w[aeiou]`",
+       "wave, wallet, work, witch",
+       "with, was, without",
+       "563"
+      ],
+      [
+       "Doble tt",
+       "`tt`",
+       "kilowatt, glitter, button",
+       "mette, vedette, spaghetti",
+       "301"
+      ],
+      [
+       "Doble ff",
+       "`ff`",
+       "riffs, affair, offer",
+       "saffir, hoffmann, rakoff",
+       "159"
+      ],
+      [
+       "Doble s final",
+       "`ss$`",
+       "class, motocross, supercross",
+       "across, avaloss, kreiss",
+       "105"
+      ],
+      [
+       "Grupo kn",
+       "`^kn`",
+       "known, knees",
+       "knox, knsuj",
+       "11"
+      ],
+      [
+       "Grupo ght",
+       "`ght`",
+       "fight, highlights, flightradar",
+       "rights, right, might",
+       "88"
+      ],
+      [
+       "Vocal doble oo",
+       "`(?<!c)(?<!cr)(?<!r)oo`",
+       "woofer, pool, loop, sportsbook",
+       "good, soon, joong",
+       "321"
+      ],
+      [
+       "w final",
+       "`^\\w*[aeiou]w$`",
+       "unfollow, dembow, interview",
+       "how, below, somehow",
+       "84"
+      ]
+     ],
+     "pie": "Patrones ortográficos del detector, con ejemplos de aciertos y de falsos positivos tomados del corpus. La última columna cuenta las apariciones que entran por cada patrón."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Los falsos positivos tienen dos orígenes. Unos son palabras españolas en las que la secuencia aparece por la unión de un prefijo, como *deshacer*, donde la s del prefijo des- queda junto a la h de *hacer*. Los otros, la mayoría, son palabras inglesas que sí son inglesas pero no son préstamos, como *with*, *during* o *right*, que vienen de citas y títulos completos en inglés, y apellidos que no se escriben siempre con mayúscula, como Saffir en la escala Saffir-Simpson. El patrón de la vocal doble oo lleva tres restricciones hacia atrás para no capturar cooperar, coordinar ni microondas. Tres patrones más se prueban y se descartan porque destruyen la precisión: la terminación -y captura hay, muy, hoy, ley y rey; el dígrafo ee captura leer, creer y proveedores; y ph solo trae nombres propios."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Para saber cuánto pesa cada filtro, el programa `efecto_filtros.py` cuenta en todo el corpus las palabras que cumplirían la lista o algún patrón y registra en qué etapa se descartan:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Etapa",
+      "Apariciones",
+      "Porcentaje"
+     ],
+     "anchos": [
+      3.4,
+      1.4,
+      1.4
+     ],
+     "filas": [
+      [
+       "Candidatos en bruto (lista o patrón)",
+       "41,463",
+       "100.0%"
+      ],
+      [
+       "Descartados por nombre propio aprendido",
+       "23,315",
+       "56.2%"
+      ],
+      [
+       "Descartados por préstamo adaptado",
+       "4,006",
+       "9.7%"
+      ],
+      [
+       "Descartados por marca",
+       "621",
+       "1.5%"
+      ],
+      [
+       "Descartados por fragmento de URL",
+       "407",
+       "1.0%"
+      ],
+      [
+       "Descartados por tener menos de 3 letras",
+       "318",
+       "0.8%"
+      ],
+      [
+       "Descartados por tilde o eñe",
+       "176",
+       "0.4%"
+      ],
+      [
+       "Descartados por prefijo culto",
+       "94",
+       "0.2%"
+      ],
+      [
+       "Aciertos finales",
+       "12,526",
+       "30.2%"
+      ],
+      [
+       "    por la lista",
+       "9,114",
+       "22.0%"
+      ],
+      [
+       "    por los patrones",
+       "3,412",
+       "8.2%"
+      ]
+     ],
+     "pie": "Efecto de cada filtro del detector sobre los candidatos del corpus."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "El filtro de nombres propios hace más de la mitad del trabajo: sin él, más de dos de cada tres candidatos serían nombres de personas, lugares, instituciones y empresas. Los demás filtros juntos descartan menos del 14%. Cada acierto queda etiquetado con la razón por la que entra, lista o patrón, y eso es lo que permite medir la precisión de cada mecanismo por separado en la auditoría."
+    }
+   ]
+  },
+  {
+   "titulo": "Estadística del lenguaje",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "El cuaderno de Estadística del lenguaje describe el corpus con las medidas del marco teórico: la ley de Zipf, la ley de Heaps, la entropía de la distribución de palabras y la entropía condicionada a la palabra anterior, que dice cuánta incertidumbre elimina el contexto inmediato. Para los préstamos calcula la densidad por mil palabras en cada grupo, sección y periódico, y contrasta los dos grupos con el $G^2$ de Dunning. Como control del diseño compara el rango de densidades entre periódicos contra el rango entre grupos: si el periódico separara más que el tema, H2 quedaría en entredicho."
+    }
+   ]
+  },
+  {
+   "titulo": "Análisis morfosintáctico",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "El Análisis morfosintáctico etiqueta el corpus con `es_core_news_sm` de spaCy, que asigna a cada token su categoría gramatical universal, su lema y sus rasgos morfológicos {@spacy}. El etiquetado de los 6,838,620 tokens tarda 394.8 segundos. Con esas etiquetas se pone a prueba H1a desde dos lados: si un préstamo se comporta como un sustantivo cuyo lema coincide con la forma, y si el etiquetador, al no reconocer la palabra, la manda a nombre propio (PROPN). spaCy tokeniza distinto que el detector, sobre todo con guiones y apóstrofos, así que en este análisis y en el siguiente se trabaja con 11,880 apariciones de 2,269 formas, un poco menos que las 12,526 de la Estadística del lenguaje."
+    }
+   ]
+  },
+  {
+   "titulo": "Análisis sintáctico",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "El Análisis sintáctico usa el analizador de dependencias de spaCy, que sigue el esquema de Universal Dependencies {@ud}, para medir en cada una de las 220,542 oraciones su longitud, la profundidad del árbol, la distancia media de dependencia (MDD) y un índice de subordinación. La MDD se calcula así:"
+    },
+    {
+     "tipo": "ecuacion",
+     "latex": "\\bar{d} = \\frac{1}{n-1} \\sum_{i=1}^{n-1} \\left| i - h(i) \\right|"
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Donde $h(i)$ es la posición de la palabra de la que depende la palabra $i$. Es decir, mide qué tan lejos quedan en la oración las palabras que están relacionadas gramaticalmente, y entre más grande, más esfuerzo de memoria pide la oración."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Para la integración sintáctica de los préstamos, que es lo que plantea H1b, se compara qué proporción recibe determinante y adjetivo contra un conjunto de control de sustantivos comunes del mismo corpus con frecuencia comparable. Solo cuentan los préstamos que spaCy etiqueta como sustantivo común y que no están unidos a otra palabra por las relaciones `flat` o `appos`, que son las que arman los nombres propios compuestos. Sin ese filtro, la comparación mediría en realidad cuántos nombres propios se le escapan al detector."
+    }
+   ]
+  },
+  {
+   "titulo": "Análisis semántico",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "El Análisis semántico representa cada palabra como un vector. Sobre 5,431,977 tokens se entrenan dos modelos propios con gensim, Word2Vec skip-gram y FastText, ambos con ventana de 5, 100 dimensiones y frecuencia mínima de 5, lo cual deja un vocabulario de 35,894 formas {@gensim}. El entrenamiento usa un solo hilo, porque con cuatro hilos los resultados cambian de una corrida a otra: el rango de *podcast* entre los vecinos de su equivalente brinca de 20 a 75. Como referencia se usan los vectores preentrenados de `es_core_news_md`, las representaciones de oración de paraphrase-multilingual-MiniLM-L12-v2 {@sbert} y BETO, un modelo BERT entrenado sobre español {@beto}. La cercanía entre dos vectores se mide con la similitud coseno:"
+    },
+    {
+     "tipo": "ecuacion",
+     "latex": "\\cos(\\vec{u}, \\vec{v}) = \\frac{\\vec{u} \\cdot \\vec{v}}{\\lVert \\vec{u} \\rVert \\, \\lVert \\vec{v} \\rVert}"
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Lo que dice es qué tan alineados apuntan los dos vectores, sin importar su magnitud. Vale 1 si apuntan en la misma dirección y 0 si son perpendiculares, de modo que dos palabras que aparecen en los mismos contextos terminan con un coseno alto."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Con estos vectores se hacen tres pruebas. En la primera, una regresión logística con validación cruzada de cinco particiones predice el grupo, el periódico y la sección de cada nota a partir del promedio de sus vectores, y se reporta la ganancia sobre el azar, no la exactitud bruta. En la segunda, que es la de H1c, se comparan 15 pares de préstamo y equivalente, como *app* y aplicación, contra una referencia de pares tomados al azar del mismo vocabulario, y cada par se sitúa en un percentil. En `es_core_news_md` varias palabras comparten la misma fila de vectores, y *marketing* y mercadotecnia dan un coseno de 1.000 que no mide nada, así que esas filas se marcan como no medibles. En la tercera, con BETO, el vector de cada aparición se obtiene promediando sus últimas cuatro capas, se compara el centroide del préstamo con el de su equivalente y el préstamo se pone como `[MASK]` en 40 contextos para ver si el modelo propone el equivalente español. En esta prueba se descartan las apariciones dentro de nombres propios, porque *post* sale casi siempre de “Washington Post” y *tour* de “PGA Tour”."
+    }
+   ]
+  },
+  {
+   "titulo": "Entrenamiento de los modelos",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "El detector por reglas no se entrena: su conocimiento está escrito a mano en la lista, los filtros y los patrones, y lo único que aprende del corpus son los nombres propios. Los modelos que sí aprenden de datos son de dos tipos. Word2Vec y FastText se entrenan sin etiquetas sobre el propio corpus mexicano: cada palabra aprende su vector tratando de predecir las palabras que la rodean en una ventana de cinco a cada lado, y FastText suma además los vectores de sus fragmentos de tres a seis letras, por lo que puede dar un vector aun a palabras que no vio. Ninguno de los dos sabe qué es un préstamo; lo que se mide con ellos es dónde quedan los préstamos en un espacio aprendido solo de la prensa mexicana."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "El modelo de Lázaro, en cambio, es supervisado. Es una red BiLSTM-CRF que recibe cada token representado con vectores bilingües de español e inglés, fragmentos BPE y caracteres, y aprende a asignarle una etiqueta BIO: inicio de préstamo en inglés, continuación, préstamo de otro idioma o nada. Se entrena con la partición de entrenamiento de COALAS, 231,126 tokens anotados a mano, se ajusta con la de desarrollo, de 82,578, y se evalúa con la de prueba, de 58,997. Sus autores reportan una F1 de 0.86 a nivel de segmento, con precisión de 0.90 y exhaustividad de 0.82 {@coalas}, {@lazaro}. En este proyecto el modelo no se vuelve a entrenar: se usa tal como lo distribuye pylazaro, lo cual permite medir qué tanto se sostiene un modelo entrenado con prensa española cuando se aplica a prensa mexicana."
+    }
+   ]
+  },
+  {
+   "titulo": "Auditoría de precisión del detector",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "La auditoría es la parte central de la evaluación, porque es la que permite contrastar H1. Primero se vuelve a correr el detector sobre el corpus con el programa `muestra_precision.py`, esta vez guardando la oración de cada acierto, y se comprueba que el total coincida con el de la Estadística del lenguaje: 12,526 apariciones de 2,526 formas, todas ubicadas en su oración. Después se saca una muestra estratificada que copia el diseño de la auditoría de Lázaro {@lazaro}. Cada forma cae en un estrato según su frecuencia en el corpus, único (1 aparición), bajo (2 a 10), medio (11 a 100) o alto (más de 100), y el estrato se cruza con el origen del acierto, lista o patrón. De cada celda se toma al azar, con semilla fija, una aparición por forma, salvo en el estrato alto, que tiene solo 14 formas y del que se toman dos de cada una. La muestra queda así:"
+    },
+    {
+     "tipo": "tabla",
+     "encabezados": [
+      "Estrato",
+      "Origen",
+      "Formas",
+      "Apariciones",
+      "En la muestra"
+     ],
+     "anchos": [
+      1.6,
+      1.2,
+      1.2,
+      1.4,
+      1.4
+     ],
+     "filas": [
+      [
+       "alto (>100)",
+       "lista",
+       "14",
+       "3,549",
+       "28"
+      ],
+      [
+       "medio (11–100)",
+       "lista",
+       "136",
+       "4,439",
+       "49"
+      ],
+      [
+       "medio (11–100)",
+       "patrón",
+       "27",
+       "628",
+       "27"
+      ],
+      [
+       "bajo (2–10)",
+       "lista",
+       "205",
+       "982",
+       "49"
+      ],
+      [
+       "bajo (2–10)",
+       "patrón",
+       "329",
+       "1,113",
+       "49"
+      ],
+      [
+       "único (1)",
+       "lista",
+       "144",
+       "144",
+       "49"
+      ],
+      [
+       "único (1)",
+       "patrón",
+       "1,671",
+       "1,671",
+       "49"
+      ],
+      [
+       "Total",
+       "",
+       "2,526",
+       "12,526",
+       "300"
+      ]
+     ],
+     "pie": "Diseño de la muestra de precisión. No hay formas de patrón con más de 100 apariciones."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Cada uno de los 300 aciertos se etiqueta leyendo su oración, con las nueve etiquetas de la definición operativa. El procedimiento tiene dos pasos: una primera etiqueta con su justificación escrita y, encima de ella, una revisión completa de las 300 filas en la que cambia la etiqueta de 28, 22 de ellas a la etiqueta nueva “asimilado”. Para cada fila se contestan tres preguntas en orden: si la palabra marcada es una palabra completa y real, si nombra a alguien o algo concreto, y si está dentro de un texto en español o de un pasaje en inglés. Durante la revisión se unifican también casos resueltos de manera distinta, por ejemplo todos los galicismos como otro idioma y todos los pedazos de préstamo con guion como frontera."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Como la muestra no es proporcional, la precisión en bruto, que es la proporción de aciertos verdaderos entre los 300, sobrerrepresenta las formas raras. Para estimar la precisión sobre las 12,526 apariciones reales, cada celda se pondera por su tamaño, igual que en Lázaro:"
+    },
+    {
+     "tipo": "ecuacion",
+     "latex": "P_{tok} = \\sum_{c} \\frac{T_c}{T} \\, p_c"
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Donde $p_c$ es la precisión medida en la celda $c$, $T_c$ el número de apariciones del corpus que caen en esa celda y $T$ = 12,526 el total. Es decir, cada celda pesa lo que pesa en el corpus. La precisión ponderada por tipos es la misma fórmula con el número de formas en lugar de apariciones, y responde a otra pregunta: qué proporción de las formas distintas que encuentra el detector son préstamos. Los intervalos salen de 5,000 remuestras *bootstrap* dentro de cada celda."
+    }
+   ]
+  },
+  {
+   "titulo": "Comparación con pylazaro",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Para tener una segunda opinión independiente, el modelo de Lázaro se corre sobre el corpus mexicano con el programa `correr_pylazaro.py`. Se usa el modelo BiLSTM-CRF que pylazaro trae por defecto, el mismo que alimenta al observatorio desde 2022 {@pylazaro}, {@flair}. La comparación tiene dos lados. Del lado de la precisión, pylazaro recibe las 300 oraciones de la muestra y se registra si marca como inglés el mismo token que marca el detector. Del lado de la exhaustividad, se toman 2,000 oraciones al azar, 1,000 de cada grupo y con al menos cinco palabras, y se cuenta cuántos de los segmentos que pylazaro marca en inglés cubre el detector. Esa exhaustividad es relativa a pylazaro y no a una anotación humana: dice qué tanto encuentra el detector de lo que encuentra el modelo de referencia, no qué tanto encuentra de lo que hay."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Correr pylazaro sobre las 220,542 oraciones del corpus tomaría entre cuatro y cinco horas en el equipo disponible, porque el modelo procesa unas 16 oraciones por segundo. En su lugar se saca una muestra grande con `muestra_pylazaro_grande.py`: de las oraciones con al menos cinco palabras se toman al azar, con semilla 2026, 2,500 de cada una de las 24 combinaciones de periódico y grupo de expectativa. Son 60,000 oraciones y 1,618,342 palabras, el 28% del texto del corpus, y la cuota igual por celda da a cada periódico y a cada grupo una estimación con el mismo número de oraciones. Para cada oración se guardan también los aciertos del detector, de modo que sobre el mismo texto se pueden comparar las dos herramientas. El programa `correr_pylazaro_grande.py` procesa la muestra en bloques de 1,000 oraciones y guarda cada bloque al terminarlo, así que una interrupción no obliga a empezar de nuevo, y `analizar_pylazaro_grande.py` calcula la densidad según pylazaro por grupo, sección y periódico, la exhaustividad relativa del detector y la proporción de sus aciertos que pylazaro confirma."
+    }
+   ]
+  },
+  {
+   "titulo": "Métricas comparables con Lázaro",
+   "bloques": [
+    {
+     "tipo": "parrafo",
+     "texto": "Por último, el programa `metricas_lazaro.py` calcula sobre los 12,526 aciertos todas las medidas de distribución que publica Lázaro: la parte de las apariciones que acumulan los 10 y los 100 lemas más frecuentes, la proporción de hapax, la pendiente de Zipf entre los rangos 10 y 5,000, la $P$ de Baayen, la $C$ de Herdan y la $\\beta$ de Heaps, esta última con los aciertos ordenados por fecha de publicación. Para pasar de forma a lema se juntan los plurales ingleses con su singular cuando el singular también aparece, por ejemplo *fans* con *fan* y *coaches* con *coach*, lo que deja 2,374 lemas."
+    },
+    {
+     "tipo": "parrafo",
+     "texto": "Cada medida se calcula tres veces: en bruto, corregida por la precisión principal y corregida por la precisión sin asimilados. La corrección consiste en que cada aparición deja de valer 1 y pasa a valer la precisión de su celda, que es el mismo descuento que aplica Lázaro a sus cifras. Para que las densidades se puedan comparar con las de Lázaro, que cuenta tokens de spaCy con puntuación, se reportan por mil palabras y por mil tokens de spaCy."
+    }
+   ]
+  }
+ ]
+}

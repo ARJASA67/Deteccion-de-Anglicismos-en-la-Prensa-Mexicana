@@ -1,0 +1,9 @@
+seccion,longitud,profundidad,dependencias,mdd,subordinacion,notas,grupo
+negocios,31.97,5.85,30.97,2.65,0.46,1352,alta
+estados,32.12,5.95,31.12,2.62,0.45,1664,baja
+nacional,31.59,5.84,30.59,2.61,0.45,2667,baja
+deportes,30.12,5.42,29.12,2.59,0.44,1869,alta
+espectaculos,28.97,5.45,27.97,2.57,0.44,2003,alta
+internacional,30.59,5.72,29.59,2.56,0.46,1360,baja
+sociedad,28.17,5.56,27.17,2.48,0.43,309,baja
+tecnologia,27.31,5.46,26.31,2.44,0.45,776,alta

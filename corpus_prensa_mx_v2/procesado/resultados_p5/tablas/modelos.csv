@@ -1,0 +1,4 @@
+modelo,dimensión,vocabulario,entrenado_en,segundos
+Word2Vec (propio),100,35894,"5,431,977 tokens",474.4
+FastText (propio),100,35894,"5,431,977 tokens",1356.3
+es_core_news_md,300,20000,corpus general de español,0.0

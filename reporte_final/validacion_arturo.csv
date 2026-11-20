@@ -1,0 +1,85 @@
+﻿id_muestra,forma,etiqueta_claude,etiqueta_arturo_original,etiqueta_aplicada,ajuste
+P004,gays,TP,adaptado,asimilado,conserva grafia inglesa; Arturo la considera ya integrada (adaptado -> asimilado)
+P009,across,nombre_propio,nombre_propio,nombre_propio,
+P015,country',TP,TP,TP,
+P016,offloading,cambio_codigo,TP,TP,
+P018,chat,TP,adaptado,asimilado,conserva grafia inglesa; Arturo la considera ya integrada (adaptado -> asimilado)
+P019,sets,TP,adaptado,asimilado,conserva grafia inglesa; Arturo la considera ya integrada (adaptado -> asimilado)
+P023,tribute,nombre_propio,nombre_propio,nombre_propio,
+P046,startups,TP,TP,TP,
+P053,'meme',TP,adaptado,asimilado,conserva grafia inglesa; Arturo la considera ya integrada (adaptado -> asimilado)
+P055,axifyclipping,fragmento,nombre_propio,nombre_propio,
+P056,rickettsiosis,palabra_espanola,palabra_espanola,palabra_espanola,
+P057,well,nombre_propio,nombre_propio,nombre_propio,
+P064,hardware,TP,adaptado,asimilado,conserva grafia inglesa; Arturo la considera ya integrada (adaptado -> asimilado)
+P066,rock,TP,adaptado,asimilado,conserva grafia inglesa; Arturo la considera ya integrada (adaptado -> asimilado)
+P068,overol,adaptado,adaptado,adaptado,
+P076,ching,nombre_propio,nombre_propio,nombre_propio,
+P082,set,TP,adaptado,asimilado,conserva grafia inglesa; Arturo la considera ya integrada (adaptado -> asimilado)
+P084,cka,fragmento,nombre_propio,nombre_propio,
+P086,quick,nombre_propio,nombre_propio,nombre_propio,
+P088,software,TP,adaptado,asimilado,conserva grafia inglesa; Arturo la considera ya integrada (adaptado -> asimilado)
+P089,pop,TP,adaptado,asimilado,conserva grafia inglesa; Arturo la considera ya integrada (adaptado -> asimilado)
+P091,went,cambio_codigo,cambio_codigo,cambio_codigo,
+P095,show,TP,TP,TP,
+P096,good,nombre_propio,fragmento,nombre_propio,titulo de serie
+P097,punk,frontera,fragmento,frontera,pedazo de prestamo con guion; mismo criterio que tie-break (P244)
+P099,spoiler,TP,TP,TP,
+P100,punks,TP,adaptado,asimilado,conserva grafia inglesa; Arturo la considera ya integrada (adaptado -> asimilado)
+P103,pick,frontera,fragmento,frontera,pedazo de prestamo con guion; mismo criterio que tie-break (P244)
+P107,set,TP,adaptado,asimilado,conserva grafia inglesa; Arturo la considera ya integrada (adaptado -> asimilado)
+P112,woodbine,nombre_propio,nombre_propio,nombre_propio,
+P115,ittihad,nombre_propio,nombre_propio,nombre_propio,
+P124,off,nombre_propio,nombre_propio,nombre_propio,
+P127,sting,nombre_propio,nombre_propio,nombre_propio,
+P132,casual,palabra_espanola,palabra_espanola,palabra_espanola,
+P137,deshacer,palabra_espanola,palabra_espanola,palabra_espanola,
+P142,hackeo,adaptado,adaptado,adaptado,
+P145,flattering,nombre_propio,nombre_propio,nombre_propio,
+P146,jet,TP,adaptado,asimilado,conserva grafia inglesa; Arturo la considera ya integrada (adaptado -> asimilado)
+P149,waw,fragmento,nombre_propio,nombre_propio,
+P153,boutique,otro_idioma,TP,otro_idioma,galicismo; mismo criterio que vedette (P234)
+P155,knockout',nombre_propio,nombre_propio,nombre_propio,
+P158,saffir,nombre_propio,nombre_propio,nombre_propio,
+P159,sha,nombre_propio,nombre_propio,nombre_propio,
+P167,throwing,cambio_codigo,cambio_codigo,cambio_codigo,
+P168,coach,TP,adaptado,asimilado,conserva grafia inglesa; Arturo la considera ya integrada (adaptado -> asimilado)
+P176,chip,TP,adaptado,asimilado,conserva grafia inglesa; Arturo la considera ya integrada (adaptado -> asimilado)
+P178,ooahgfhj,fragmento,fragmento,fragmento,
+P179,amateur,otro_idioma,TP,otro_idioma,galicismo; mismo criterio que vedette (P234)
+P183,dancing,nombre_propio,cambio_codigo,nombre_propio,titulo de programa
+P190,whisky,TP,adaptado,asimilado,conserva grafia inglesa; Arturo la considera ya integrada (adaptado -> asimilado)
+P195,pop,TP,adaptado,asimilado,conserva grafia inglesa; Arturo la considera ya integrada (adaptado -> asimilado)
+P201,wobbly,nombre_propio,nombre_propio,nombre_propio,
+P209,ace,nombre_propio,nombre_propio,nombre_propio,
+P210,quarterback,TP,TP,TP,
+P216,amateurs,otro_idioma,TP,otro_idioma,galicismo; mismo criterio que vedette (P234)
+P220,booz,nombre_propio,nombre_propio,nombre_propio,
+P224,rock,TP,adaptado,asimilado,conserva grafia inglesa; Arturo la considera ya integrada (adaptado -> asimilado)
+P228,'playlist',nombre_propio,TP,nombre_propio,titulo de la obra de Forsythe
+P231,briefing,nombre_propio,nombre_propio,nombre_propio,
+P232,deshidratadores,palabra_espanola,palabra_espanola,palabra_espanola,
+P234,vedette,otro_idioma,otro_idioma,otro_idioma,
+P235,software,TP,adaptado,asimilado,conserva grafia inglesa; Arturo la considera ya integrada (adaptado -> asimilado)
+P241,win,nombre_propio,nombre_propio,nombre_propio,
+P242,rap,TP,adaptado,asimilado,conserva grafia inglesa; Arturo la considera ya integrada (adaptado -> asimilado)
+P244,break',frontera,frontera,frontera,
+P245,draft,TP,TP,TP,
+P247,businesses,cambio_codigo,cambio_codigo,cambio_codigo,
+P255,landing,nombre_propio,nombre_propio,nombre_propio,
+P257,hackeos,adaptado,adaptado,adaptado,
+P260,hackear,adaptado,adaptado,adaptado,
+P261,skate,TP,TP,TP,
+P262,raps,TP,adaptado,asimilado,conserva grafia inglesa; Arturo la considera ya integrada (adaptado -> asimilado)
+P263,post,nombre_propio,nombre_propio,nombre_propio,
+P264,anything,cambio_codigo,cambio_codigo,cambio_codigo,
+P266,goodie,nombre_propio,nombre_propio,nombre_propio,
+P268,less,nombre_propio,nombre_propio,nombre_propio,
+P271,ballets,otro_idioma,TP,otro_idioma,galicismo; mismo criterio que vedette (P234)
+P274,governorshapiro,fragmento,nombre_propio,nombre_propio,
+P275,ksh,fragmento,fragmento,fragmento,
+P281,chips,TP,adaptado,asimilado,conserva grafia inglesa; Arturo la considera ya integrada (adaptado -> asimilado)
+P286,startup,nombre_propio,TP,TP,
+P290,bittersweet,nombre_propio,nombre_propio,nombre_propio,
+P294,chips,TP,adaptado,asimilado,conserva grafia inglesa; Arturo la considera ya integrada (adaptado -> asimilado)
+P295,mette,nombre_propio,nombre_propio,nombre_propio,

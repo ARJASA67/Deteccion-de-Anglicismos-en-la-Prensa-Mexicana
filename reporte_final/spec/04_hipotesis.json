@@ -1,0 +1,8 @@
+{"titulo": "Hipótesis",
+ "bloques": [
+  {"tipo": "parrafo", "texto": "**H1.** Los préstamos no asimilados del inglés son identificables de manera automática en la prensa mexicana a partir de su evidencia ortográfica y de un léxico documentado. Se espera que un detector construido con esos dos recursos alcance una precisión ponderada por tokens cercana a 0.87, suficiente para construir con sus aciertos un conjunto de evaluación."},
+  {"tipo": "parrafo", "texto": "**H1a.** Los préstamos tienen una firma morfológica reconocible: al no formar parte del vocabulario con el que se entrena el etiquetador gramatical, este les asigna una categoría distinta a la que recibe el vocabulario general, en particular la de nombre propio."},
+  {"tipo": "parrafo", "texto": "**H1b.** Los préstamos se integran a la oración igual que un sustantivo español: reciben determinante y adjetivo en proporciones parecidas a las de sustantivos españoles de frecuencia comparable, porque el hablante los trata como cualquier otro sustantivo de su lengua."},
+  {"tipo": "parrafo", "texto": "**H1c.** Cada préstamo ocupa en el espacio semántico una posición cercana a la de su equivalente en español, más cercana de lo que estaría un par de palabras tomado al azar, porque los dos aparecen en contextos parecidos."},
+  {"tipo": "parrafo", "texto": "**H2.** La densidad de préstamos no es uniforme en el corpus. Las secciones de alta expectativa, que son tecnología, espectáculos, deportes y negocios, presentan una densidad significativamente mayor que las de baja expectativa, que son nacional, internacional, estados y sociedad, con una razón de al menos dos a uno, porque el préstamo llega junto con los temas, productos y prácticas que nombra."}
+ ]}

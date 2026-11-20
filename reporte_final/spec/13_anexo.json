@@ -1,0 +1,64 @@
+{
+ "titulo": "Anexo: léxico completo del detector",
+ "bloques": [
+  {
+   "tipo": "parrafo",
+   "texto": "Este anexo reproduce el léxico del detector tal como está en `lexico_anglicismos.py`. La lista se escribe en 531 formas base repartidas en seis dominios; a cada una el programa le agrega su plural inglés con -s o -es, lo que da las 1,052 formas que consulta el detector. Una misma forma puede aparecer en más de un dominio, como *set* en deportes, espectáculos y sociedad. Las formas base por dominio son las siguientes:"
+  },
+  {
+   "tipo": "tabla",
+   "encabezados": [
+    "Dominio",
+    "Formas",
+    "Formas base"
+   ],
+   "anchos": [
+    1.4,
+    0.8,
+    7.2
+   ],
+   "alineacion": "izquierda",
+   "filas": [
+    [
+     "Tecnología",
+     "116",
+     "*app*, *application*, *backup*, *banner*, *blog*, *blogger*, *bluetooth*, *bot*, *browser*, *bug*, *chat*, *chip*, *click*, *cloud*, *cookie*, *cracker*, *dashboard*, *data*, *deepfake*, *deepfakes*, *default*, *desktop*, *display*, *download*, *driver*, *ebook*, *email*, *feed*, *firewall*, *firmware*, *flash*, *gadget*, *gamer*, *gamers*, *gaming*, *geek*, *hacker*, *hardware*, *hashtag*, *hosting*, *hotspot*, *influencer*, *influencers*, *input*, *interfaz*, *internet*, *joystick*, *kit*, *laptop*, *link*, *login*, *logout*, *mail*, *malware*, *meme*, *modem*, *mouse*, *netbook*, *newsletter*, *notebook*, *offline*, *online*, *password*, *pc*, *phishing*, *pixel*, *player*, *plugin*, *podcast*, *post*, *printer*, *prompt*, *prompts*, *ransomware*, *reset*, *roaming*, *router*, *scanner*, *screenshot*, *scroll*, *server*, *setup*, *share*, *site*, *smartphone*, *smartwatch*, *software*, *spam*, *stalker*, *startup*, *stream*, *streamer*, *streamers*, *streaming*, *tablet*, *tech*, *template*, *thread*, *troll*, *tweet*, *twittear*, *upgrade*, *upload*, *user*, *username*, *viral*, *wearable*, *wearables*, *web*, *webcam*, *webinar*, *widget*, *wifi*, *wireless*, *youtuber*, *youtubers*"
+    ],
+    [
+     "Negocios",
+     "70",
+     "*benchmark*, *board*, *boom*, *branding*, *briefing*, *broker*, *business*, *cash*, *ceo*, *cfo*, *coach*, *coaching*, *commodity*, *compliance*, *consulting*, *core*, *coworking*, *crowdfunding*, *deadline*, *deal*, *default*, *delivery*, *dumping*, *ecommerce*, *equity*, *feedback*, *franchising*, *freelance*, *freelancer*, *holding*, *input*, *insight*, *joint*, *lobby*, *lobbying*, *management*, *manager*, *marketing*, *marketplace*, *meeting*, *merchandising*, *networking*, *offshore*, *onboarding*, *outlet*, *outsourcing*, *partner*, *performance*, *pitch*, *portfolio*, *pricing*, *ranking*, *rating*, *retail*, *roadmap*, *roadshow*, *sponsor*, *sponsoring*, *stakeholder*, *startup*, *stock*, *target*, *ticket*, *timing*, *trader*, *trading*, *unicorn*, *unicornio*, *venture*, *workshop*"
+    ],
+    [
+     "Deportes",
+     "132",
+     "*ace*, *amateur*, *back*, *ball*, *basket*, *beisbol*, *bicampeon*, *birdie*, *bodyboard*, *bogey*, *boxeo*, *break*, *bullpen*, *bunker*, *caddie*, *catcher*, *clinch*, *closer*, *club*, *coach*, *corner*, *crack*, *crawl*, *cross*, *derby*, *doping*, *draft*, *dribbling*, *drive*, *dunk*, *eagle*, *fair*, *fairway*, *fan*, *fitness*, *football*, *forward*, *foul*, *free*, *fullback*, *fumble*, *game*, *green*, *hat*, *hattrick*, *hit*, *hobby*, *hockey*, *home*, *homerun*, *inning*, *jab*, *jersey*, *jogging*, *jonron*, *juggling*, *kick*, *kickboxing*, *knockout*, *linebacker*, *lob*, *maratonista*, *match*, *mitin*, *nocaut*, *offside*, *out*, *paddle*, *passing*, *penalty*, *pitcheo*, *pitcher*, *play*, *playoff*, *playoffs*, *press*, *pressing*, *punch*, *putt*, *quarterback*, *racket*, *rally*, *referee*, *ring*, *round*, *rugby*, *runner*, *running*, *score*, *scouting*, *scrum*, *set*, *setter*, *shoot*, *short*, *shorts*, *skate*, *skateboard*, *ski*, *slam*, *smash*, *snowboard*, *soccer*, *spike*, *sponsor*, *sprint*, *squash*, *staff*, *stop*, *strike*, *surf*, *surfing*, *sweeper*, *swing*, *tackle*, *team*, *tenis*, *tie*, *time*, *touchdown*, *trainer*, *trekking*, *trial*, *try*, *umpire*, *uppercut*, *volley*, *wedge*, *wildcard*, *windsurf*, *workout*, *yoga*"
+    ],
+    [
+     "Espectáculos",
+     "91",
+     "*backstage*, *ballet*, *band*, *biopic*, *blockbuster*, *box*, *boy*, *boyband*, *cameo*, *cast*, *casting*, *celebrity*, *charts*, *clip*, *club*, *comeback*, *comic*, *cosplay*, *cover*, *crooner*, *crossover*, *demo*, *disc*, *dj*, *documental*, *drag*, *dubstep*, *electro*, *fandom*, *fanzine*, *film*, *flashback*, *funk*, *gag*, *glam*, *groupie*, *grunge*, *hip*, *hit*, *hop*, *indie*, *jam*, *jazz*, *jingle*, *look*, *making*, *mix*, *musical*, *new*, *noise*, *nominee*, *off*, *opening*, *performance*, *playback*, *playlist*, *pop*, *premiere*, *prime*, *punk*, *rap*, *rapero*, *reality*, *remake*, *remix*, *rock*, *rocker*, *set*, *setlist*, *show*, *showman*, *sitcom*, *sketch*, *soul*, *soundtrack*, *spin*, *spoiler*, *spoilers*, *stand*, *standup*, *star*, *streaming*, *thriller*, *top*, *tour*, *tracklist*, *trailer*, *tribute*, *underground*, *videoclip*, *western*"
+    ],
+    [
+     "Moda y estilo",
+     "76",
+     "*after*, *afterwork*, *beauty*, *blazer*, *body*, *boots*, *boutique*, *brunch*, *burger*, *cardigan*, *casual*, *catering*, *chef*, *chic*, *cocktail*, *coffee*, *cool*, *cupcake*, *denim*, *detox*, *diet*, *eyeliner*, *fashion*, *fit*, *fitness*, *food*, *foodie*, *glam*, *gloss*, *gourmet*, *grill*, *gym*, *jeans*, *jet*, *legging*, *lifestyle*, *lifting*, *light*, *lounge*, *lunch*, *makeup*, *nude*, *outfit*, *overol*, *panty*, *piercing*, *pub*, *relax*, *resort*, *runway*, *scooter*, *shampoo*, *shopping*, *short*, *showroom*, *slim*, *smoking*, *snack*, *sneaker*, *sommelier*, *spa*, *sport*, *stand*, *street*, *stress*, *suite*, *sweater*, *tattoo*, *tip*, *top*, *trend*, *trendy*, *tupper*, *vintage*, *waffle*, *wellness*"
+    ],
+    [
+     "Sociedad y uso general",
+     "100",
+     "*baby*, *backup*, *bebe*, *best*, *boom*, *brother*, *bullying*, *bypass*, *camping*, *caravan*, *check*, *clown*, *copyright*, *country*, *crack*, *crash*, *default*, *escort*, *establishment*, *feeling*, *flyer*, *full*, *gap*, *gay*, *gender*, *ghosting*, *hall*, *handicap*, *hobby*, *impasse*, *jet*, *kit*, *know*, *lifting*, *lobby*, *lunch*, *mall*, *marketing*, *mobbing*, *nickname*, *nominee*, *off*, *okay*, *parking*, *penthouse*, *performance*, *picnic*, *ping*, *pink*, *planning*, *poster*, *privacy*, *rally*, *reality*, *record*, *relax*, *resort*, *revival*, *rock*, *role*, *selfie*, *set*, *sexy*, *shock*, *show*, *single*, *sketch*, *slogan*, *snob*, *spot*, *spray*, *staff*, *stand*, *standard*, *star*, *stop*, *stress*, *suite*, *summit*, *sweater*, *swinger*, *target*, *team*, *teen*, *test*, *thriller*, *ticket*, *tip*, *tour*, *trailer*, *trending*, *trick*, *underground*, *vip*, *walkman*, *whisky*, *wifi*, *workshop*, *zapping*, *zoom*"
+    ]
+   ],
+   "pie": "Lista de formas base del detector por dominio."
+  },
+  {
+   "tipo": "parrafo",
+   "texto": "Antes de consultar la lista, el detector descarta las palabras de dos filtros fijos. El primero es la lista de 63 préstamos ya adaptados a la ortografía española o palabras españolas que la lista o los patrones capturarían mal: aguacate, ballet, bar, bares, basquetbol, bebe, bebés, beisbol, bicampeon, bicampeón, boxeo, buffet, béisbol, carnet, chalet, chef, chefs, chocolate, club, clubes, clubs, correo, coyote, documental, documentales, email, emails, escanear, escaner, escáner, estandar, estres, estrés, estándar, futbol, futbolista, futbolistas, fútbol, goles, gourmet, interfaz, internet, jitomate, jonron, jonrón, lider, lideres, líder, líderes, maratonista, mitin, mitines, musical, musicales, nocaut, taxi, taxis, tenis, viral, virales, voleibol, web, webs. Algunas de ellas, como boxeo, tenis, club, web, internet, mitin, también aparecen en la lista de formas, y como el filtro va primero nunca se marcan. El segundo es la lista de 38 marcas, plataformas y apellidos comunes: airbnb, amazon, android, apple, didi, disney, facebook, gigawatts, google, hbo, instagram, ipad, iphone, jackson, jones, kilowatts, king, linux, megawatts, microsoft, netflix, paramount, prime, queen, rappi, smith, spotify, telegram, tiktok, twitch, twitter, uber, watts, whatsapp, will, windows, won, youtube."
+  },
+  {
+   "tipo": "parrafo",
+   "texto": "El tercer filtro, el de nombres propios, no se escribe a mano: se aprende del corpus con la regla descrita en la sección de métodos y contiene 18,913 formas, por lo que no se reproduce aquí."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+palabra,tipo,apariciones,secciones,intra,inter,brecha,par_mas_distinto,sim_centroides_min
+set,préstamo,91,3,0.814,0.712,0.102,deportes / tecnologia,0.813
+partido,control español,2744,6,0.783,0.706,0.077,deportes / estados,0.788
+líder,préstamo,821,8,0.791,0.756,0.035,deportes / internacional,0.914
+equipo,control español,3304,8,0.776,0.746,0.031,deportes / sociedad,0.85
+campaña,control español,854,8,0.801,0.781,0.02,deportes / estados,0.917
+estrella,control español,164,2,0.784,0.764,0.02,deportes / espectaculos,0.965
+top,préstamo,58,2,0.718,0.698,0.02,deportes / espectaculos,0.937
+programa,control español,1635,8,0.808,0.791,0.018,espectaculos / nacional,0.937
+figura,control español,565,7,0.742,0.725,0.017,deportes / internacional,0.937
+red,control español,987,8,0.761,0.744,0.016,nacional / tecnologia,0.937
+fans,préstamo,503,3,0.837,0.824,0.013,deportes / tecnologia,0.969
+streaming,préstamo,210,4,0.88,0.867,0.013,espectaculos / negocios,0.971
+marketing,préstamo,57,2,0.892,0.88,0.012,espectaculos / tecnologia,0.981
+plataforma,control español,1232,7,0.792,0.783,0.009,espectaculos / estados,0.962
+podcast,préstamo,88,2,0.882,0.876,0.006,deportes / espectaculos,0.989
+online,préstamo,55,2,0.842,0.836,0.005,negocios / tecnologia,0.987
+influencer,préstamo,435,4,0.853,0.849,0.004,espectaculos / nacional,0.979
+app,préstamo,113,3,0.866,0.862,0.004,nacional / tecnologia,0.985
+show,préstamo,330,2,0.87,0.866,0.004,deportes / espectaculos,0.99
+software,préstamo,138,2,0.923,0.92,0.003,negocios / tecnologia,0.994

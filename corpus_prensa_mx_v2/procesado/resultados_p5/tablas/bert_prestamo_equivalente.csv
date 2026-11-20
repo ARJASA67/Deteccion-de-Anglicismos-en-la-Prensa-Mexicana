@@ -1,0 +1,16 @@
+prestamo,equivalente,n_prestamo,coseno_bert,percentil_bert,lectura_bert,percentil_w2v
+streaming,transmisión,210,0.77,58.2,relacionados sin ser equivalentes,99.9
+influencer,famoso,435,0.849,98.8,estrechamente relacionados,99.7
+marketing,mercadotecnia,57,0.809,90.2,estrechamente relacionados,100.0
+show,espectáculo,330,0.864,99.5,"mismo campo, muy cercanos",100.0
+app,aplicación,113,0.846,98.4,estrechamente relacionados,100.0
+software,programa,138,0.828,95.8,estrechamente relacionados,56.1
+hacker,pirata,4,,,menos de 10 apariciones,
+podcast,programa,88,0.803,87.1,relacionados sin ser equivalentes,99.7
+fan,aficionado,64,0.891,99.8,"mismo campo, muy cercanos",99.8
+fans,aficionados,503,0.905,99.9,"mismo campo, muy cercanos",100.0
+tour,gira,41,0.942,99.9,"mismo campo, muy cercanos",100.0
+ranking,clasificación,80,0.822,94.4,estrechamente relacionados,100.0
+smartphone,celular,42,0.805,88.0,relacionados sin ser equivalentes,100.0
+look,imagen,32,0.849,98.7,estrechamente relacionados,85.0
+líder,dirigente,821,0.924,99.9,"mismo campo, muy cercanos",99.7
