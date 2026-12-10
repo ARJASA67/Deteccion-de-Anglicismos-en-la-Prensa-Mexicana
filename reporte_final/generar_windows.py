@@ -23,10 +23,9 @@ import sys
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
-SKILL = Path(os.environ.get(
-    "PRACTICAS_ARTURO",
-    r"C:\Users\arjas\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\rpm\cf463a72"
-    r"\5852d4e2\plugin_01RkArEpKuUKinCGHh4ZE57x\skills\practicas-arturo"))
+if "PRACTICAS_ARTURO" not in os.environ:
+    sys.exit("Define la variable PRACTICAS_ARTURO con la carpeta del generador de documentos.")
+SKILL = Path(os.environ["PRACTICAS_ARTURO"])
 
 os.environ["NODE_PATH"] = str(AQUI / "_node" / "node_modules")
 
